@@ -37340,10 +37340,9 @@
         "amount_display": "$1B",
         "valuation_usd": 5000000000,
         "valuation_display": "$5B",
-        "lead_investors": [
-          "NFDG"
-        ],
+        "lead_investors": [],
         "other_investors": [
+          "NFDG",
           "Andreessen Horowitz",
           "Sequoia Capital",
           "DST Global",
@@ -37352,7 +37351,7 @@
         "source_urls": [
           "https://techcrunch.com/2024/09/04/ilya-sutskevers-startup-safe-super-intelligence-raises-1b/"
         ],
-        "notes": "Founded by Ilya Sutskever"
+        "notes": "Founded by Ilya Sutskever. No lead was named: TechCrunch lists the investors as NFDG (Nat Friedman and SSI CEO Daniel Gross's partnership), a16z, Sequoia, DST Global and SV Angel. $5B valuation as reported at the time."
       },
       {
         "date": "2025-04-12",
@@ -37367,7 +37366,7 @@
         ],
         "other_investors": [
           "Andreessen Horowitz",
-          "Lightspeed",
+          "Lightspeed Venture Partners",
           "DST Global",
           "Alphabet",
           "Nvidia"
@@ -37375,7 +37374,7 @@
         "source_urls": [
           "https://techcrunch.com/2025/04/12/openai-co-founder-ilya-sutskevers-safe-superintelligence-reportedly-valued-at-32b/"
         ],
-        "notes": ""
+        "notes": "Reported by the Financial Times and relayed by TechCrunch on 12 April 2025; the date is the report date. SSI did not comment."
       },
       {
         "date": "2026-07-27",
@@ -37390,26 +37389,31 @@
         ],
         "other_investors": [],
         "source_urls": [
-          "https://techcrunch.com/2026/07/27/ilya-sutskevers-safe-superintelligence-partners-with-nvidia-to-scale-its-ai-research/"
+          "https://techcrunch.com/2026/07/27/ilya-sutskevers-safe-superintelligence-partners-with-nvidia-to-scale-its-ai-research/",
+          "https://www.bloomberg.com/news/articles/2026-07-27/nvidia-makes-substantial-investment-in-sutskever-s-ai-startup",
+          "https://nvidianews.nvidia.com/news/ilya-sutskevers-safe-superintelligence-inc-and-nvidia-announce-long-term-strategic-partnership"
         ],
-        "notes": "Strategic investment incl. priority Vera Rubin GPU access. Valuation not disclosed."
+        "notes": "Terms were not disclosed: NVIDIA's release says only that it “made an investment in SSI” and calls it “substantial”. Bloomberg reported the deal size as $5B, and a TechCrunch source said NVIDIA's investment “stretches into multiple billions”. Comes with a long-term partnership giving SSI access to NVIDIA's Vera Rubin platform, expected to raise its compute by an order of magnitude. No valuation was disclosed; the $32B that some aggregators attach to this deal is the April 2025 figure."
       }
     ],
     "metadata": {
       "sources": [
-        "https://techcrunch.com/2025/10/03/safe-superintelligence-raises-2b/",
+        "https://techcrunch.com/2025/04/12/openai-co-founder-ilya-sutskevers-safe-superintelligence-reportedly-valued-at-32b/",
         "https://betakit.com/canadian-openai-co-founder-ilya-sutskever-launches-new-company-focused-on-safe-ai-development/",
         "https://en.wikipedia.org/wiki/Ilya_Sutskever",
-        "https://news.crunchbase.com/venture/biggest-funding-rounds-safe-superintelligence-mainspring/"
+        "https://news.crunchbase.com/venture/biggest-funding-rounds-safe-superintelligence-mainspring/",
+        "https://techcrunch.com/2026/07/27/ilya-sutskevers-safe-superintelligence-partners-with-nvidia-to-scale-its-ai-research/",
+        "https://www.bloomberg.com/news/articles/2026-07-27/nvidia-makes-substantial-investment-in-sutskever-s-ai-startup",
+        "https://nvidianews.nvidia.com/news/ilya-sutskevers-safe-superintelligence-inc-and-nvidia-announce-long-term-strategic-partnership"
       ],
-      "last_verified": "2026-12-01T10:30:00-08:00",
+      "last_verified": "2026-12-01T10:45:00-08:00",
       "valuation_usd": 32000000000,
       "valuation_display": "$32B",
       "valuation_type": "post_money",
       "valuation_confidence": "medium",
-      "valuation_source_url": "https://techcrunch.com/2025/10/03/safe-superintelligence-raises-2b/",
+      "valuation_source_url": "https://techcrunch.com/2025/04/12/openai-co-founder-ilya-sutskevers-safe-superintelligence-reportedly-valued-at-32b/",
       "valuation_as_of": "2025-04",
-      "notes": "Valuation source: Series B Oct 2025. Checked 2026-12-01 in monthly sweep: no new round/exit found."
+      "notes": "Valuation is the $32B post-money of the $2B round reported in April 2025; the July 2026 NVIDIA strategic investment came with no disclosed valuation, so $32B remains the latest figure. The valuation source previously pointed at a TechCrunch URL dated October 2025 that returns 404; corrected 1 December 2026. Checked 2026-12-01 in monthly sweep: no new round/exit found."
     },
     "icon_url": "https://cdn.theorg.com/665d9726-6c85-4202-852f-89707e2f5df3_thumb.jpg",
     "capital_raised_usd": 8000000000,
