@@ -56235,5 +56235,94 @@
       "last_verified": "2026-11-27T14:45:00-08:00",
       "notes": "Added 27 November 2026 at the owner's request, found through Amur Ghose of Ergodex AI. QUALIFIES ON AMUR GHOSE, University of Waterloo M.Math. (completed August 2020), per Pascal Poupart's student page; his founder record matches the Ergodex entry. HIS FOUNDER ROLE IS SELF-REPORTED AND THE COMPANY DOES NOT LIST HIM. His LinkedIn, as shown by the owner, reads “Co-founder/CTO - SigIQ AI”, March 2023 to December 2024, Berkeley, and says he “Served as SigIQ AI's first CTO, oversaw making two products for test prep in India and also globally”; his YC bio for Ergodex says the same. SigIQ's own team page, live and in Wayback snapshots from April 2025 on, and its April 2025 seed coverage name only Karttikeya Mangalam (CEO) and Kurt Keutzer as founders. He left in December 2024, four months before the company came out of stealth. Mangalam (IIT Kanpur, UC Berkeley PhD) and Keutzer (UC Berkeley professor, former CTO of Synopsys) have no Canadian connection and are not listed. US COMPANY: the PadhAI privacy policy (last updated 11 February 2025) says “SigIQ.ai is based in the United States”, that its services are “primarily governed by U.S. laws”, and gives Suite 106, 1600 Shattuck Ave, Berkeley, CA 94709; PadhAI's footer gives a second office in Gurugram. No legal entity name, state of incorporation or Form D was found, and EDGAR returns nothing for SigIQ as of 27 November 2026, so the cap-table test rests on that policy; recheck. FOUNDED 2023: coverage says July 2023, while Ghose's LinkedIn role starts in March 2023. FUNDING: the $9.5M seed of April 2025 is the only round on record; Ghose's LinkedIn describes it as “about 9.5M USD in total funding”. ICON: logo.dev matches the site's own mark (a sigma formed from book pages), checked 27 November 2026. PHOTO: none."
     }
+  },
+  {
+    "id": "simantic",
+    "name": "Simantic",
+    "website": "https://simantic.com",
+    "description": "Firmware simulation built for AI coding agents. Its emulator, Pyrite, runs real firmware against simulated microcontrollers, from a single chip to a system of connected devices, on a workstation or CI runner; a zero-setup cloud devboard can be driven with curl, a TypeScript SDK or an MCP server. Simantic Bot, a GitHub app, builds the firmware in a pull request, tests the change in simulation and posts what it ran and what it found.",
+    "hq_city": "San Francisco",
+    "hq_region": "CA",
+    "hq_country": "US",
+    "industry": "Enterprise",
+    "stage": "Pre-Seed",
+    "status": "Private",
+    "founding_year": 2025,
+    "yc_batch": "F'26",
+    "icon_url": "https://simantic.com/simantic_logo_4_inverted.svg",
+    "founders": [
+      {
+        "id": "seungmin-hong",
+        "name": "Seungmin Hong",
+        "role": "Co-Founder & CEO",
+        "linkedin": "https://www.linkedin.com/in/shong0504",
+        "x_url": "https://x.com/shong0504",
+        "wikipedia_url": "",
+        "bio": "Co-founder and CEO of Simantic (YC F26), which he started as a solo venture in September 2025. BASc in computer engineering from the University of Waterloo (2026); YC also lists KAIST. Co-op terms as a firmware engineer at Tesla, Simbe Robotics and Rapyuta Robotics, and in machine learning at Ericsson.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Waterloo",
+        "canadian_institutions": [
+          "University of Waterloo"
+        ],
+        "canadian_city": "Waterloo, ON"
+      },
+      {
+        "id": "ahnaf-shahriar",
+        "name": "Ahnaf Shahriar",
+        "role": "Co-Founder & CTO",
+        "linkedin": "https://www.linkedin.com/in/ahnaf-s",
+        "x_url": "https://x.com/enough_ahnaf",
+        "wikipedia_url": "",
+        "bio": "Co-founder and CTO of Simantic (YC F26), joining in early 2026. Computer engineering student at the University of Waterloo. Previously an embedded software engineer at Neuralink, on the implant and charger, and an AI hardware engineer at Tesla on Dojo and Autopilot, with earlier roles at onsemi, NXP Semiconductors and Ford.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Waterloo",
+        "canadian_institutions": [
+          "University of Waterloo"
+        ],
+        "canadian_city": "Waterloo, ON"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2026-07",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 600000,
+        "amount_display": "$600K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [
+          "Y Combinator",
+          "Velocity Fund",
+          "LEAPYEAR",
+          "Barn VC",
+          "Ventioneers",
+          "BDC Capital"
+        ],
+        "source_urls": [
+          "https://uwaterloo.ca/engineering/news/student-startup-simantic-joins-y-combinator",
+          "https://www.velocityincubator.com/news/simantic-scales-from-waterloo-startup-to-global-ai-hardware-innovator",
+          "https://simantic.com/investors"
+        ],
+        "notes": "Cumulative, not a single round: Waterloo and Velocity reported on 31 July 2026 that Simantic had “raised approximately $600,000 USD to date”, just after its acceptance into YC's Fall 2026 batch. The investors are those on simantic.com/investors; the split between them is not public, and it is not stated whether the $600K includes YC's standard $500K deal, so YC's deal is not recorded separately to avoid double-counting. No lead or valuation disclosed."
+      }
+    ],
+    "capital_raised_usd": 600000,
+    "capital_raised_display": "$600K",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.ycombinator.com/companies/simantic",
+        "https://simantic.com/",
+        "https://simantic.com/terms",
+        "https://simantic.com/investors",
+        "https://uwaterloo.ca/engineering/news/student-startup-simantic-joins-y-combinator",
+        "https://www.velocityincubator.com/news/simantic-scales-from-waterloo-startup-to-global-ai-hardware-innovator"
+      ],
+      "last_verified": "2026-11-30T16:15:00-08:00",
+      "notes": "Added 30 November 2026 at the owner's request. Fall 2026 YC batch. BOTH FOUNDERS QUALIFY ON EDUCATION AT THE UNIVERSITY OF WATERLOO, confirmed first-party: YC's founder pages list both as Waterloo alumni, and Waterloo Engineering's own story of 31 July 2026 describes Simantic as “founded by two Waterloo Engineering students”, Seungmin Hong (BASc ’26) and Ahnaf Shahriar (BASc in progress), both in computer engineering. Hong started the company alone in September 2025; Shahriar joined as co-founder in early 2026. The company came through Waterloo's Velocity incubator. CAP TABLE: the terms on simantic.com are “an agreement between Simantic, Inc., a Delaware corporation” and the user, and the footer reads “© 2026 Simantic, Inc.”, so the parent is a US corporation even though the company started in Waterloo. YC lists San Francisco. No Form D yet: EDGAR returns nothing for Simantic as of 30 November 2026. FUNDING: about $600K raised by the end of July 2026, from the investors on its own page: Y Combinator, Velocity Fund, LEAPYEAR, Barn VC, Ventioneers and BDC Capital. It is recorded as one cumulative pre-seed because neither the split nor whether it includes YC's $500K standard deal is public; if YC's deal came on top, the true total is closer to $1.1M. ICON: uses the site's own light-mode icon (a black rounded square with a white dot); logo.dev serves the GoDaddy logo for simantic.com, so do not switch it to logo.dev. PHOTOS: none; YC avatars are signed URLs that expire, and the only photo found shows both founders together."
+    }
   }
 ]
