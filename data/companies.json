@@ -655,10 +655,10 @@
         "https://www.ycombinator.com/companies/aemon",
         "https://www.linkedin.com/in/richard-zhou/"
       ],
-      "last_verified": "2026-03-24T20:03:37Z",
+      "last_verified": "2026-12-01T10:30:00-08:00",
       "valuation_usd": null,
       "valuation_display": "",
-      "notes": ""
+      "notes": "Checked 2026-12-01 in monthly sweep: no new round/exit found."
     },
     "capital_raised_usd": 500000,
     "capital_raised_display": "$500K",
@@ -1321,14 +1321,14 @@
         "https://www.cvc.com/media/news/2025/airalo-becomes-the-first-esim-unicorn-with-an-investment-round-of-220m/",
         "https://www.crunchbase.com/organization/airalo"
       ],
-      "last_verified": "2026-08-14T12:00:00-08:00",
+      "last_verified": "2026-12-01T10:30:00-08:00",
       "valuation_usd": 1000000000,
       "valuation_display": "$1B+",
       "valuation_type": "post_money",
       "valuation_confidence": "medium",
       "valuation_source_url": "https://www.crunchbase.com/organization/airalo",
       "valuation_as_of": "2025-07",
-      "notes": "Checked 2026-08-14 in full financing sweep — no new round/exit found. Valuation source: Series B 2024."
+      "notes": "Valuation source: Series B 2024. Checked 2026-12-01 in monthly sweep: no new round/exit found."
     },
     "capital_raised_usd": 287300000,
     "capital_raised_display": "$287M",
@@ -1787,7 +1787,7 @@
     "founding_year": 2021,
     "industry": "AI",
     "stage": "Series H",
-    "status": "Private",
+    "status": "Public",
     "yc_batch": "",
     "icon_url": "",
     "founders": [
@@ -2096,6 +2096,22 @@
           "https://www.anthropic.com/news/series-h"
         ],
         "notes": "Includes $15B previously committed from hyperscalers ($5B from Amazon). Run-rate revenue crossed $47B."
+      },
+      {
+        "date": "2026-11-19",
+        "round": "IPO",
+        "kind": "event",
+        "amount_usd": 81300000000,
+        "amount_display": "$81.3B",
+        "valuation_usd": 1500000000000,
+        "valuation_display": "$1.5T",
+        "lead_investors": [],
+        "other_investors": [],
+        "source_urls": [
+          "https://techcrunch.com/2026/11/18/anthropic-reportedly-prices-ipo-at-83-a-share-above-projected-range/",
+          "https://www.stocktitan.net/articles/anthropic-ipo-live-ant-first-trading-day-2026"
+        ],
+        "notes": "Priced 18 Nov at $83/share; Nasdaq debut 19 Nov as ANT. Goldman Sachs and Morgan Stanley led. About $1.5T fully diluted at the IPO price."
       }
     ],
     "metadata": {
@@ -2104,19 +2120,23 @@
         "https://anthropic.com",
         "https://www.anthropic.com/news/anthropic-raises-30-billion-series-g-funding-380-billion-post-money-valuation",
         "https://www.anthropic.com/news/anthropic-raises-series-f-at-usd183b-post-money-valuation",
-        "https://www.anthropic.com/news/anthropic-raises-series-e-at-usd61-5b-post-money-valuation"
+        "https://www.anthropic.com/news/anthropic-raises-series-e-at-usd61-5b-post-money-valuation",
+        "https://techcrunch.com/2026/11/18/anthropic-reportedly-prices-ipo-at-83-a-share-above-projected-range/",
+        "https://www.stocktitan.net/articles/anthropic-ipo-live-ant-first-trading-day-2026",
+        "https://stockanalysis.com/stocks/ant/"
       ],
-      "valuation_usd": 965000000000,
-      "valuation_display": "$965B",
-      "valuation_source_url": "https://www.anthropic.com/news/anthropic-raises-30-billion-series-g-funding-380-billion-post-money-valuation",
-      "valuation_type": "post_money",
-      "valuation_confidence": "high",
-      "valuation_as_of": "2026-02",
-      "last_verified": "2026-08-14T12:00:00-08:00",
-      "notes": "Checked 2026-08-14 in full financing sweep — no new round/exit found."
+      "valuation_usd": 1500000000000,
+      "valuation_display": "$1.5T",
+      "valuation_source_url": "https://techcrunch.com/2026/11/18/anthropic-reportedly-prices-ipo-at-83-a-share-above-projected-range/",
+      "valuation_type": "ipo",
+      "valuation_confidence": "medium",
+      "valuation_as_of": "2026-11-18",
+      "last_verified": "2026-12-01T10:30:00-08:00",
+      "notes": "IPO priced 18 Nov 2026 at $83/share (above the $70-78 range), raising about $81.3B; began trading on Nasdaq as ANT on 19 Nov 2026. Valuation is TechCrunch's roughly $1.5T fully diluted at the IPO price. No month-end Market Cap mark yet: the 30 Nov 2026 close could not be retrieved in the 1 Dec sweep, so the first mark should come from https://stockanalysis.com/stocks/ant/ on the next refresh."
     },
     "capital_raised_usd": 123700000000,
-    "capital_raised_display": "$123.7B"
+    "capital_raised_display": "$123.7B",
+    "ticker": "ANT"
   },
   {
     "name": "Antigma Labs",
@@ -3503,10 +3523,10 @@
         "https://www.ycombinator.com/companies/atlasgrid",
         "https://www.linkedin.com/in/oleg-kostour/"
       ],
-      "last_verified": "2026-03-24T20:03:37Z",
+      "last_verified": "2026-12-01T10:30:00-08:00",
       "valuation_usd": null,
       "valuation_display": "",
-      "notes": ""
+      "notes": "Checked 2026-12-01 in monthly sweep: no new round/exit found."
     },
     "icon_url": "https://img.logo.dev/atlasgrid.ai?token=pk_TMPlbc0JR9SVBY_55sZSPQ&retina=true&fallback=404",
     "capital_raised_usd": 500000,
@@ -4518,14 +4538,14 @@
         "https://www.aven.com/press/series-d",
         "https://www.aven.com/press/series-e"
       ],
-      "last_verified": "2026-08-14T12:00:00-08:00",
+      "last_verified": "2026-12-01T10:30:00-08:00",
       "valuation_usd": 2200000000,
       "valuation_display": "$2.2B",
       "valuation_type": "post_money",
       "valuation_confidence": "medium",
       "valuation_source_url": "https://www.crunchbase.com/organization/aven-2",
       "valuation_as_of": "2025-09",
-      "notes": "Checked 2026-08-14 in full financing sweep — no new round/exit found. Valuation source: Series E 2025."
+      "notes": "Valuation source: Series E 2025. Checked 2026-12-01 in monthly sweep: no new round/exit found."
     },
     "capital_raised_usd": 252000000,
     "capital_raised_display": "$252M",
@@ -7981,8 +8001,8 @@
       ],
       "valuation_usd": null,
       "valuation_display": "",
-      "last_verified": "2026-03-24T20:03:37Z",
-      "notes": ""
+      "last_verified": "2026-12-01T10:30:00-08:00",
+      "notes": "Checked 2026-12-01 in monthly sweep: no new round/exit found."
     },
     "capital_raised_usd": 6000000,
     "capital_raised_display": "$6M"
@@ -8929,8 +8949,8 @@
     "metadata": {
       "valuation_usd": null,
       "valuation_display": "",
-      "last_verified": "",
-      "notes": ""
+      "last_verified": "2026-12-01T10:30:00-08:00",
+      "notes": "Checked 2026-12-01 in monthly sweep: no new round/exit found."
     }
   },
   {
@@ -11270,10 +11290,10 @@
         "https://www.ycombinator.com/companies/datacurve",
         "https://www.linkedin.com/in/serena-ge/"
       ],
-      "last_verified": "2026-09-30T16:00:00-08:00",
+      "last_verified": "2026-12-01T10:30:00-08:00",
       "valuation_usd": null,
       "valuation_display": "",
-      "notes": "No new round since 2025-10 Series A ($15M, Chemistry). Total $17.7-18.2M consistent. FLAG: co-founder Charley Lee (Waterloo CS) missing from founders list."
+      "notes": "No new round since 2025-10 Series A ($15M, Chemistry). Total $17.7-18.2M consistent. FLAG: co-founder Charley Lee (Waterloo CS) missing from founders list. Checked 2026-12-01 in monthly sweep: no new round/exit found."
     },
     "capital_raised_usd": 18200000,
     "capital_raised_display": "$18.2M",
@@ -14290,14 +14310,14 @@
         "https://theorg.com/org/evenup/org-chart/saam-mashhad",
         "https://www.evenuplaw.com/blog/evenup-series-b"
       ],
-      "last_verified": "2026-08-14T12:00:00-08:00",
+      "last_verified": "2026-12-01T10:30:00-08:00",
       "valuation_usd": 2000000000,
       "valuation_display": "$2B",
       "valuation_type": "post_money",
       "valuation_confidence": "medium",
       "valuation_source_url": "https://techcrunch.com/2024/10/15/litigation-tech-startup-evenup-raises-series-d/",
       "valuation_as_of": "2025-10",
-      "notes": "Checked 2026-08-14 in full financing sweep — no new round/exit found. Valuation source: Series D 2024."
+      "notes": "Valuation source: Series D 2024. Checked 2026-12-01 in monthly sweep: no new round/exit found."
     },
     "capital_raised_usd": 370500000,
     "capital_raised_display": "$370M",
@@ -15444,10 +15464,10 @@
         "https://www.ycombinator.com/companies/finni-health",
         "https://www.finnihealth.com/finni-health-raises-3m-to-build-the-provider-centric-future-of-autism-care"
       ],
-      "last_verified": "2026-03-24T20:03:37Z",
+      "last_verified": "2026-12-01T10:30:00-08:00",
       "valuation_usd": null,
       "valuation_display": "",
-      "notes": ""
+      "notes": "Checked 2026-12-01 in monthly sweep: no new round/exit found."
     },
     "capital_raised_usd": 3700000,
     "capital_raised_display": "$3.7M",
@@ -18666,10 +18686,10 @@
         "https://techcrunch.com/2026/03/12/gumloop-lands-50m-from-benchmark-to-turn-every-employee-into-an-ai-agent-builder/",
         "https://betakit.com/work-automation-platform-gumloop-raises-24-5-million-series-a-as-it-relocates-to-silicon-valley/"
       ],
-      "last_verified": "2026-09-30T16:00:00-08:00",
+      "last_verified": "2026-12-01T10:30:00-08:00",
       "valuation_usd": null,
       "valuation_display": "",
-      "notes": "Checked 2026-08-14 in full financing sweep — no new round/exit found."
+      "notes": "Checked 2026-12-01 in monthly sweep: no new round/exit found."
     },
     "capital_raised_usd": 70100000,
     "capital_raised_display": "$70.1M",
@@ -18735,8 +18755,8 @@
       ],
       "valuation_usd": null,
       "valuation_display": "",
-      "last_verified": "2026-03-24T20:03:37Z",
-      "notes": ""
+      "last_verified": "2026-12-01T10:30:00-08:00",
+      "notes": "Checked 2026-12-01 in monthly sweep: no new round/exit found."
     },
     "capital_raised_usd": 3800000,
     "capital_raised_display": "$3.8M"
@@ -20136,8 +20156,8 @@
     "metadata": {
       "valuation_usd": null,
       "valuation_display": "",
-      "last_verified": "2026-09-30T16:00:00-08:00",
-      "notes": "Checked 2026-08-14 in full financing sweep — no new round/exit found."
+      "last_verified": "2026-12-01T10:30:00-08:00",
+      "notes": "Checked 2026-12-01 in monthly sweep: no new round/exit found."
     }
   },
   {
@@ -20834,8 +20854,8 @@
       "valuation_type": "post_money",
       "valuation_confidence": "",
       "valuation_as_of": "2023-08",
-      "last_verified": "2026-08-14T12:00:00-08:00",
-      "notes": "Checked 2026-08-14 in full financing sweep — no new round/exit found."
+      "last_verified": "2026-12-01T10:30:00-08:00",
+      "notes": "Checked 2026-12-01 in monthly sweep: no new round/exit found."
     },
     "capital_raised_usd": 107000000,
     "capital_raised_display": "$107M"
@@ -20989,8 +21009,8 @@
       "sources": [],
       "valuation_usd": null,
       "valuation_display": "",
-      "last_verified": "2026-03-24T20:03:37Z",
-      "notes": ""
+      "last_verified": "2026-12-01T10:30:00-08:00",
+      "notes": "Checked 2026-12-01 in monthly sweep: no new round/exit found."
     },
     "capital_raised_usd": 4500000,
     "capital_raised_display": "$4.5M"
@@ -23391,8 +23411,8 @@
     "metadata": {
       "valuation_usd": null,
       "valuation_display": "",
-      "last_verified": "2026-08-14T12:00:00-08:00",
-      "notes": "Checked 2026-08-14 in full financing sweep — no new round/exit found."
+      "last_verified": "2026-12-01T10:30:00-08:00",
+      "notes": "Checked 2026-12-01 in monthly sweep: no new round/exit found."
     }
   },
   {
@@ -25321,10 +25341,10 @@
         "https://www.ycombinator.com/companies/mintlify",
         "https://www.mintlify.com/blog/series-b"
       ],
-      "last_verified": "2026-08-14T12:00:00-08:00",
+      "last_verified": "2026-12-01T10:30:00-08:00",
       "valuation_usd": 500000000,
       "valuation_display": "$500M",
-      "notes": "Checked 2026-08-14 in full financing sweep — no new round/exit found.",
+      "notes": "Checked 2026-12-01 in monthly sweep: no new round/exit found.",
       "valuation_type": "post_money",
       "valuation_as_of": "2026-04"
     },
@@ -29056,8 +29076,8 @@
       ],
       "valuation_usd": null,
       "valuation_display": "",
-      "last_verified": "2026-09-30T16:00:00-08:00",
-      "notes": "Palo Alto. Founders Jeffrey Morgan & Michael Chiang (Waterloo). Total $88M raised (Series A $15M Benchmark, Series B $65M Theory Ventures + early/undisclosed rounds). Valuation not disclosed. Checked 2026-08-14 in full financing sweep — no new round/exit found."
+      "last_verified": "2026-12-01T10:30:00-08:00",
+      "notes": "Palo Alto. Founders Jeffrey Morgan & Michael Chiang (Waterloo). Total $88M raised (Series A $15M Benchmark, Series B $65M Theory Ventures + early/undisclosed rounds). Valuation not disclosed. Checked 2026-12-01 in monthly sweep: no new round/exit found."
     },
     "capital_raised_usd": 88000000,
     "capital_raised_display": "$88M"
@@ -30079,10 +30099,10 @@
         "https://www.ycombinator.com/companies/outerport",
         "https://www.linkedin.com/in/towaki-takikawa/"
       ],
-      "last_verified": "2026-03-24T20:03:37Z",
+      "last_verified": "2026-12-01T10:30:00-08:00",
       "valuation_usd": null,
       "valuation_display": "",
-      "notes": ""
+      "notes": "Checked 2026-12-01 in monthly sweep: no new round/exit found."
     },
     "capital_raised_usd": 1000000,
     "capital_raised_display": "$1M",
@@ -31647,13 +31667,13 @@
         "https://techcrunch.com/2025/10/20/top-openai-google-brain-researchers-set-off-a-300m-vc-frenzy-for-their-startup-periodic-labs/",
         "https://techfundingnews.com/ex-openai-execs-raise-200m-at-1b-valuation-for-ai-materials-science-startup-backed-by-a16z/"
       ],
-      "last_verified": "2026-09-30T16:00:00-08:00",
+      "last_verified": "2026-12-01T10:30:00-08:00",
       "valuation_usd": 1300000000,
       "valuation_display": "$1.3B",
       "valuation_type": "post_money",
       "valuation_confidence": "medium",
       "valuation_source_url": "https://techfundingnews.com/ex-openai-execs-raise-200m-at-1b-valuation-for-ai-materials-science-startup-backed-by-a16z/",
-      "notes": "Checked 2026-08-14 in full financing sweep — no new round/exit found. Valuation source: Seed round post-money ($1B pre + $300M round)."
+      "notes": "Valuation source: Seed round post-money ($1B pre + $300M round). Checked 2026-12-01 in monthly sweep: no new round/exit found."
     },
     "capital_raised_usd": 300000000,
     "capital_raised_display": "$300M",
@@ -32317,8 +32337,8 @@
     "metadata": {
       "valuation_usd": null,
       "valuation_display": "",
-      "last_verified": "",
-      "notes": ""
+      "last_verified": "2026-12-01T10:30:00-08:00",
+      "notes": "Checked 2026-12-01 in monthly sweep: no new round/exit found."
     }
   },
   {
@@ -34299,8 +34319,8 @@
       ],
       "valuation_usd": null,
       "valuation_display": "",
-      "last_verified": "2026-08-14T12:00:00-08:00",
-      "notes": "Checked 2026-08-14 in full financing sweep — no new round/exit found."
+      "last_verified": "2026-12-01T10:30:00-08:00",
+      "notes": "Checked 2026-12-01 in monthly sweep: no new round/exit found."
     },
     "capital_raised_usd": 124000000,
     "capital_raised_display": "$124M"
@@ -34892,8 +34912,8 @@
     "metadata": {
       "valuation_usd": 250000000,
       "valuation_display": "$250M",
-      "last_verified": "2026-08-13T11:10:00-08:00",
-      "notes": "Both co-founders University of Waterloo (David Gu, Amanda Zhu). Founded 2020 as Perfect Recall (YC W20); rebranded to Recall.ai in Feb 2022.",
+      "last_verified": "2026-12-01T10:30:00-08:00",
+      "notes": "Both co-founders University of Waterloo (David Gu, Amanda Zhu). Founded 2020 as Perfect Recall (YC W20); rebranded to Recall.ai in Feb 2022. Checked 2026-12-01 in monthly sweep: no new round/exit found.",
       "valuation_type": "post_money",
       "valuation_as_of": "2025-09"
     }
@@ -37382,14 +37402,14 @@
         "https://en.wikipedia.org/wiki/Ilya_Sutskever",
         "https://news.crunchbase.com/venture/biggest-funding-rounds-safe-superintelligence-mainspring/"
       ],
-      "last_verified": "2026-08-14T12:00:00-08:00",
+      "last_verified": "2026-12-01T10:30:00-08:00",
       "valuation_usd": 32000000000,
       "valuation_display": "$32B",
       "valuation_type": "post_money",
       "valuation_confidence": "medium",
       "valuation_source_url": "https://techcrunch.com/2025/10/03/safe-superintelligence-raises-2b/",
       "valuation_as_of": "2025-04",
-      "notes": "Valuation source: Series B Oct 2025."
+      "notes": "Valuation source: Series B Oct 2025. Checked 2026-12-01 in monthly sweep: no new round/exit found."
     },
     "icon_url": "https://cdn.theorg.com/665d9726-6c85-4202-852f-89707e2f5df3_thumb.jpg",
     "capital_raised_usd": 8000000000,
@@ -39811,12 +39831,12 @@
         "https://www.slash.com",
         "https://www.businesswire.com/news/home/20260415566517/en/Slash-Achieves-Unicorn-Status-Following-$100m-Series-C-Fundraise"
       ],
-      "last_verified": "2026-08-14T12:00:00-08:00",
+      "last_verified": "2026-12-01T10:30:00-08:00",
       "valuation_usd": 1400000000,
       "valuation_display": "$1.4B",
       "valuation_type": "post_money",
       "valuation_as_of": "2026",
-      "notes": "Checked 2026-08-14 in full financing sweep — no new round/exit found."
+      "notes": "Checked 2026-12-01 in monthly sweep: no new round/exit found."
     },
     "capital_raised_usd": 160600000,
     "capital_raised_display": "$160.6M"
@@ -42262,8 +42282,8 @@
       ],
       "valuation_usd": null,
       "valuation_display": "",
-      "last_verified": "2026-03-24T20:03:37Z",
-      "notes": ""
+      "last_verified": "2026-12-01T10:30:00-08:00",
+      "notes": "Checked 2026-12-01 in monthly sweep: no new round/exit found."
     },
     "capital_raised_usd": 500000,
     "capital_raised_display": "$500K"
@@ -42913,10 +42933,10 @@
         "https://www.ycombinator.com/companies/subtrace",
         "https://www.linkedin.com/in/adhityaa-chandrasekar/"
       ],
-      "last_verified": "2026-03-24T20:03:37Z",
+      "last_verified": "2026-12-01T10:30:00-08:00",
       "valuation_usd": null,
       "valuation_display": "",
-      "notes": ""
+      "notes": "Checked 2026-12-01 in monthly sweep: no new round/exit found."
     },
     "capital_raised_usd": 1000000,
     "capital_raised_display": "$1M",
@@ -43737,10 +43757,10 @@
         "https://www.ycombinator.com/companies/swerve",
         "https://www.linkedin.com/in/soroush-saryazdi/"
       ],
-      "last_verified": "2026-03-24T20:03:37Z",
+      "last_verified": "2026-12-01T10:30:00-08:00",
       "valuation_usd": null,
       "valuation_display": "",
-      "notes": ""
+      "notes": "Checked 2026-12-01 in monthly sweep: no new round/exit found."
     },
     "capital_raised_usd": 1000000,
     "capital_raised_display": "$1M",
@@ -44538,8 +44558,8 @@
     "metadata": {
       "valuation_usd": null,
       "valuation_display": "",
-      "last_verified": "",
-      "notes": ""
+      "last_verified": "2026-12-01T10:30:00-08:00",
+      "notes": "Checked 2026-12-01 in monthly sweep: no new round/exit found."
     }
   },
   {
@@ -45220,8 +45240,8 @@
     "metadata": {
       "valuation_usd": null,
       "valuation_display": "",
-      "last_verified": "",
-      "notes": ""
+      "last_verified": "2026-12-01T10:30:00-08:00",
+      "notes": "Checked 2026-12-01 in monthly sweep: no new round/exit found."
     }
   },
   {
@@ -46105,8 +46125,8 @@
       ],
       "valuation_usd": null,
       "valuation_display": "",
-      "last_verified": "2026-03-24T20:03:37Z",
-      "notes": ""
+      "last_verified": "2026-12-01T10:30:00-08:00",
+      "notes": "Checked 2026-12-01 in monthly sweep: no new round/exit found."
     },
     "capital_raised_usd": 4800000,
     "capital_raised_display": "$4.8M"
@@ -48396,13 +48416,13 @@
         "https://techcrunch.com/2024/06/20/vapi-the-platform-for-building-voice-ai-agents/",
         "https://www.globenewswire.com/news-release/2024/12/12/2996317/0/en/Vapi-Dials-in-20M-in-Series-A"
       ],
-      "last_verified": "2026-09-30T16:00:00-08:00",
+      "last_verified": "2026-12-01T10:30:00-08:00",
       "valuation_usd": 500000000,
       "valuation_display": "$500M",
       "valuation_type": "post_money",
       "valuation_confidence": "high",
       "valuation_source_url": "https://www.globenewswire.com/news-release/2024/12/12/2996317/0/en/Vapi-Dials-in-20M-in-Series-A",
-      "notes": "Checked 2026-08-14 in full financing sweep — no new round/exit found. Valuation source: Series B 2026. Corrected valuation from $500M to $130M, added seed round and co-founder Nikhil Gupta."
+      "notes": "Valuation source: Series B 2026. Corrected valuation from $500M to $130M, added seed round and co-founder Nikhil Gupta. Checked 2026-12-01 in monthly sweep: no new round/exit found."
     },
     "capital_raised_usd": 72100000,
     "capital_raised_display": "$72.1M",
@@ -48707,8 +48727,8 @@
     "metadata": {
       "valuation_usd": null,
       "valuation_display": "",
-      "last_verified": "",
-      "notes": ""
+      "last_verified": "2026-12-01T10:30:00-08:00",
+      "notes": "Checked 2026-12-01 in monthly sweep: no new round/exit found."
     }
   },
   {
@@ -48872,8 +48892,8 @@
       "valuation_type": "post_money",
       "valuation_confidence": "high",
       "valuation_as_of": "2024-02",
-      "last_verified": "2026-08-14T12:00:00-08:00",
-      "notes": "Checked 2026-08-14 in full financing sweep — no new round/exit found."
+      "last_verified": "2026-12-01T10:30:00-08:00",
+      "notes": "Checked 2026-12-01 in monthly sweep: no new round/exit found."
     },
     "capital_raised_usd": 184000000,
     "capital_raised_display": "$184M"
@@ -49721,8 +49741,8 @@
     "metadata": {
       "valuation_usd": 1900000000,
       "valuation_display": "$1.9B",
-      "last_verified": "2026-08-20T18:00:00-08:00",
-      "notes": "May Habib was raised in Canada from early childhood after her family emigrated from Lebanon (Inc., March 2026; corroborated on Writer's own blog). Her post-secondary education is Harvard, not a Canadian university — the tie is upbringing, not schooling, and no source names the Canadian city. Co-founder Waseem AlShikh (Syria/Lebanon/Jordan) has no Canadian tie. Writer relaunched in 2020 from Qordoba, founded 2014.",
+      "last_verified": "2026-12-01T10:30:00-08:00",
+      "notes": "May Habib was raised in Canada from early childhood after her family emigrated from Lebanon (Inc., March 2026; corroborated on Writer's own blog). Her post-secondary education is Harvard, not a Canadian university — the tie is upbringing, not schooling, and no source names the Canadian city. Co-founder Waseem AlShikh (Syria/Lebanon/Jordan) has no Canadian tie. Writer relaunched in 2020 from Qordoba, founded 2014. Checked 2026-12-01 in monthly sweep: no new round/exit found.",
       "valuation_type": "post_money",
       "valuation_as_of": "2024-11"
     }
@@ -51117,8 +51137,8 @@
     "metadata": {
       "valuation_usd": null,
       "valuation_display": "",
-      "last_verified": "2026-09-30T16:00:00-08:00",
-      "notes": "Found by screening Neo-backed companies — Neo participated in the seed. HQ is San Francisco per the LinkedIn company page, Fortune and TechCrunch, and most open roles; the terms and privacy pages render client-side and could not be read, so there is no governing-law clause to test. CANADIAN CONNECTION NEEDS A NOTE: every citable source, including her own site and Wikipedia’s infobox, gives her doctorate as \"Mila — Quebec AI Institute\". Mila is a research institute and does not confer degrees; its students graduate from Université de Montréal, McGill, Polytechnique or HEC. Both her supervisors are attached to Université de Montréal, which makes UdeM the near-certain conferring university, but no public record confirms it, so the institution is recorded as the sources state it. Her undergraduate degree is from Carleton College in Minnesota, not Carleton University in Ottawa. Her years at Cohere, a Canadian company, are employment and do not count. Co-founder Sudip Roy, ex-Cohere, has no identified Canadian connection and is not listed."
+      "last_verified": "2026-12-01T10:30:00-08:00",
+      "notes": "Found by screening Neo-backed companies — Neo participated in the seed. HQ is San Francisco per the LinkedIn company page, Fortune and TechCrunch, and most open roles; the terms and privacy pages render client-side and could not be read, so there is no governing-law clause to test. CANADIAN CONNECTION NEEDS A NOTE: every citable source, including her own site and Wikipedia’s infobox, gives her doctorate as \"Mila — Quebec AI Institute\". Mila is a research institute and does not confer degrees; its students graduate from Université de Montréal, McGill, Polytechnique or HEC. Both her supervisors are attached to Université de Montréal, which makes UdeM the near-certain conferring university, but no public record confirms it, so the institution is recorded as the sources state it. Her undergraduate degree is from Carleton College in Minnesota, not Carleton University in Ottawa. Her years at Cohere, a Canadian company, are employment and do not count. Co-founder Sudip Roy, ex-Cohere, has no identified Canadian connection and is not listed. Checked 2026-12-01 in monthly sweep: no new round/exit found."
     }
   },
   {
@@ -51251,8 +51271,8 @@
       "valuation_type": "post_money",
       "valuation_as_of": "2026-04",
       "valuation_source_url": "https://nextomoro.com/standard-intelligence/",
-      "last_verified": "2026-09-18T23:30:00Z",
-      "notes": "Found by screening the Thiel Fellowship 2026 class. Company evidence is unusually strong: two SEC Form Ds give 548 Market St #26412, San Francisco CA 94104, Delaware incorporation, year 2024, with Galen Mead as Executive Officer and Director and Devansh Ratna Pandey as President. CANADIAN TIE RESTS ON TWO SECONDARY SOURCES, NOT A PRIMARY ONE. Nextomoro’s profile (8 May 2026) is the more specific: \"Both left their undergraduate programmes (Mead from the University of Toronto) to pursue the company full time.\" Specter Insights’ 2026 Thiel class report (23 Apr 2026) independently counts him as the class’s one Canadian, \"by edu\", and its card reads \"Mead comes out of the University of Toronto\". Against that: his official Thiel hometown is Chapel Hill, North Carolina, his personal site nel.ag is a stub, his LinkedIn shows no education section, and Sequoia’s own write-up says only that he \"left his undergraduate program\" without naming the school. Both sources are aggregator-style publications and may share an upstream. His X account @G413N was also checked: the profile carries no bio text, and a from:G413N search for Toronto, Canada, UofT or \"U of T\" returns nothing, so it neither confirms nor contradicts. Added on the strength of two independent statements naming the university; it would be worth replacing with a primary source if one appears. Co-founder Devansh Pandey has no identified Canadian connection and is not listed."
+      "last_verified": "2026-12-01T10:30:00-08:00",
+      "notes": "Found by screening the Thiel Fellowship 2026 class. Company evidence is unusually strong: two SEC Form Ds give 548 Market St #26412, San Francisco CA 94104, Delaware incorporation, year 2024, with Galen Mead as Executive Officer and Director and Devansh Ratna Pandey as President. CANADIAN TIE RESTS ON TWO SECONDARY SOURCES, NOT A PRIMARY ONE. Nextomoro’s profile (8 May 2026) is the more specific: \"Both left their undergraduate programmes (Mead from the University of Toronto) to pursue the company full time.\" Specter Insights’ 2026 Thiel class report (23 Apr 2026) independently counts him as the class’s one Canadian, \"by edu\", and its card reads \"Mead comes out of the University of Toronto\". Against that: his official Thiel hometown is Chapel Hill, North Carolina, his personal site nel.ag is a stub, his LinkedIn shows no education section, and Sequoia’s own write-up says only that he \"left his undergraduate program\" without naming the school. Both sources are aggregator-style publications and may share an upstream. His X account @G413N was also checked: the profile carries no bio text, and a from:G413N search for Toronto, Canada, UofT or \"U of T\" returns nothing, so it neither confirms nor contradicts. Added on the strength of two independent statements naming the university; it would be worth replacing with a primary source if one appears. Co-founder Devansh Pandey has no identified Canadian connection and is not listed. Checked 2026-12-01 in monthly sweep: no new round/exit found."
     }
   },
   {
