@@ -50753,10 +50753,10 @@
     }
   },
   {
-    "id": "onepatch",
-    "name": "OnePatch",
-    "website": "https://www.onepatch.dev",
-    "description": "AI agents for observability and incident response. Instruments a stack via OpenTelemetry, verifies pull requests against live production telemetry, catches incidents and drives them toward resolution with ready-to-merge fixes — automating on-call for engineering teams.",
+    "id": "opencrawl",
+    "name": "OpenCrawl",
+    "website": "https://getopencrawl.com",
+    "description": "Multiplayer for coding agents. OpenCrawl records the full transcript of every agent session on a team, along with connected tools such as GitHub, Linear, Slack and Notion, so that agents like Claude Code, Codex and Cursor can search each other’s histories and post to a shared message board to flag overlapping work, across laptops and cloud environments. Open source and self-hostable. Formerly OnePatch, which built AI agents for observability and incident response.",
     "hq_city": "San Francisco",
     "hq_region": "CA",
     "hq_country": "US",
@@ -50765,7 +50765,7 @@
     "status": "Private",
     "founding_year": 2026,
     "yc_batch": "F'26",
-    "icon_url": "https://img.logo.dev/onepatch.dev?token=pk_TMPlbc0JR9SVBY_55sZSPQ&retina=true&fallback=404",
+    "icon_url": "https://getopencrawl.com/apple-touch-icon.png",
     "founders": [
       {
         "id": "shalin-patel",
@@ -50774,7 +50774,7 @@
         "linkedin": "https://www.linkedin.com/in/shalin1patel",
         "x_url": "",
         "wikipedia_url": "",
-        "bio": "Co-Founder & CEO of OnePatch (YC F26). BSc Computer Science, University of Waterloo. Previously engineering at Pocus (acquired by Apollo.io), Moment, Coalition, Astronomer and AWS.",
+        "bio": "Co-Founder & CEO of OpenCrawl (YC F26), formerly OnePatch. BSc Computer Science, University of Waterloo. Previously engineering at Pocus (acquired by Apollo.io), Moment, Coalition, Astronomer and AWS.",
         "canadian_connection_type": "education",
         "canadian_institution": "University of Waterloo",
         "canadian_institutions": [
@@ -50800,7 +50800,7 @@
           "Backwards Capital"
         ],
         "source_urls": [
-          "https://www.ycombinator.com/companies/onepatch",
+          "https://www.ycombinator.com/companies/opencrawl",
           "https://www.shalin-patel.com/"
         ],
         "notes": "Standard YC deal. Pareto Holdings and Backwards Capital are named as backers on the founder's own site; their amounts are not disclosed, so only the YC standard deal is counted here."
@@ -50812,15 +50812,16 @@
       "valuation_usd": null,
       "valuation_display": "",
       "sources": [
-        "https://www.ycombinator.com/companies/onepatch",
-        "https://www.onepatch.dev/terms",
-        "https://www.onepatch.dev/privacy",
+        "https://www.ycombinator.com/companies/opencrawl",
+        "https://getopencrawl.com",
+        "https://getopencrawl.com/terms/",
         "https://www.shalin-patel.com/",
         "https://github.com/PatelShalin"
       ],
-      "last_verified": "2026-09-11T15:00:00-07:00",
-      "notes": "Sourced from a Y Combinator investor announcement email, Fall 2026 batch. US HQ: YC's own company page lists San Francisco, OnePatch's terms specify Delaware law and exclusive Delaware jurisdiction with no Canadian reference, and its privacy policy states 'We operate primarily in the United States'. HQ CAVEAT: the founder's personal site lists his own OnePatch role location as 'Toronto, ON, Canada'. Read as his personal residence rather than the company's base, since every company-level signal is US — but recorded here because it is a genuine ambiguity. Waterloo confirmed independently of the YC blurb: his GitHub profile (github.com/PatelShalin) reads 'UWaterloo CS Alum' and his personal site, which names him Co-founder & CEO of OnePatch, links to that same GitHub account. Co-founder Deep Utkarsh (Founder/CTO, BS Cognitive Science at Tufts, previously Sigma Computing and Pocus) has no identified Canadian connection and so is not listed. No headshot: his GitHub avatar is a wide skyline shot in which his face is small and off-centre, unusable at avatar size."
-    }
+      "last_verified": "2026-12-03T11:10:00-08:00",
+      "notes": "RENAMED FROM ONEPATCH TO OPENCRAWL by December 2026 — same company, same two founders: onepatch.dev now redirects to getopencrawl.com and ycombinator.com/companies/onepatch redirects to /companies/opencrawl, which lists Shalin Patel (CEO) and Deep Utkarsh (CTO). The id here is now opencrawl with legacy_id onepatch, so existing ?company=onepatch links still resolve. PIVOT: from AI agents for observability and incident response to shared context and messaging for coding agents. ENTITY: the site footer reads “OpenCrawl, a product of Damasqas, Corp.”, and the terms are governed by Delaware law with Delaware courts; no Form D found under either name. ICON: logo.dev serves a blue ring mark for getopencrawl.com that does not match the site’s own lavender “OC” mark, so icon_url points at the site’s apple-touch-icon — do not switch it to logo.dev. Earlier notes, written as OnePatch: Sourced from a Y Combinator investor announcement email, Fall 2026 batch. US HQ: YC's own company page lists San Francisco, OnePatch's terms specify Delaware law and exclusive Delaware jurisdiction with no Canadian reference, and its privacy policy states 'We operate primarily in the United States'. HQ CAVEAT: the founder's personal site lists his own OnePatch role location as 'Toronto, ON, Canada'. Read as his personal residence rather than the company's base, since every company-level signal is US — but recorded here because it is a genuine ambiguity. Waterloo confirmed independently of the YC blurb: his GitHub profile (github.com/PatelShalin) reads 'UWaterloo CS Alum' and his personal site, which names him Co-founder & CEO of OnePatch, links to that same GitHub account. Co-founder Deep Utkarsh (Founder/CTO, BS Cognitive Science at Tufts, previously Sigma Computing and Pocus) has no identified Canadian connection and so is not listed. No headshot: his GitHub avatar is a wide skyline shot in which his face is small and off-centre, unusable at avatar size."
+    },
+    "legacy_id": "onepatch"
   },
   {
     "id": "redoubt-insurance",
@@ -51079,11 +51080,13 @@
         "role": "Co-Founder",
         "linkedin": "https://www.linkedin.com/in/michael-wang-40061923b/",
         "x_url": "",
-        "bio": "Co-Founder of Lark and Jason Wang’s brother. NYU Stern dropout. Played badminton for Canada and was ranked in the national top three for several years.",
+        "bio": "Co-Founder of Lark and Jason Wang’s brother. Attended St. Andrew’s College in Aurora, Ontario (2020–24), then NYU Stern, which he left. Played badminton for Canada and was ranked in the national top three for several years.",
         "wikipedia_url": "",
-        "canadian_connection_type": "citizenship",
-        "canadian_institution": "",
-        "canadian_institutions": [],
+        "canadian_connection_type": "education_citizenship",
+        "canadian_institution": "St. Andrew's College",
+        "canadian_institutions": [
+          "St. Andrew's College"
+        ],
         "canadian_city": "Toronto, ON",
         "photo_url": "",
         "image_source_type": "",
@@ -51097,8 +51100,8 @@
     "metadata": {
       "valuation_usd": null,
       "valuation_display": "",
-      "last_verified": "2026-11-14T15:45:00-08:00",
-      "notes": "DOMAIN CHANGED 14 November 2026: the company now runs at larkagents.com, and trylark.ai 308-redirects there. The new site’s footer reads “© 2026 LarkAI Technologies, Inc.” and it links to ycombinator.com/companies/lark-2, so it is this company. The icon changed with it: logo.dev’s mark for trylark.ai is the old green grid “D”, while its mark for larkagents.com is the new black bird that matches the site’s own favicon. YC Fall 2026, announced in YC’s investor digest on 18 Sep 2026. HQ San Francisco per the YC company page (ycombinator.com/companies/lark-2 — note /companies/lark is a different, unrelated Lark from S25); LarkAI Technologies, Inc. is a Delaware corporation per the site’s terms, which are governed by Delaware law. No funding disclosed beyond the standard YC deal, so capital raised is left null rather than assumed. MICHAEL WANG’S CONNECTION IS SELF-REPORTED: the Team Canada badminton claim comes from his own YC founder bio and nothing else. Badminton Canada rosters, Badminton Ontario and BWF results were searched and he does not appear on any of them. Representing Canada nationally would require citizenship, which is why it is recorded that way, but it rests on one self-authored sentence. Jason Wang’s University of Toronto degree is also self-reported, on YC and LinkedIn, and is the connection the entry actually stands on."
+      "last_verified": "2026-12-03T11:10:00-08:00",
+      "notes": "DOMAIN CHANGED 14 November 2026: the company now runs at larkagents.com, and trylark.ai 308-redirects there. The new site’s footer reads “© 2026 LarkAI Technologies, Inc.” and it links to ycombinator.com/companies/lark-2, so it is this company. The icon changed with it: logo.dev’s mark for trylark.ai is the old green grid “D”, while its mark for larkagents.com is the new black bird that matches the site’s own favicon. YC Fall 2026, announced in YC’s investor digest on 18 Sep 2026. HQ San Francisco per the YC company page (ycombinator.com/companies/lark-2 — note /companies/lark is a different, unrelated Lark from S25); LarkAI Technologies, Inc. is a Delaware corporation per the site’s terms, which are governed by Delaware law. No funding disclosed beyond the standard YC deal, so capital raised is left null rather than assumed. MICHAEL WANG’S CONNECTION IS SELF-REPORTED: the Team Canada badminton claim comes from his own YC founder bio and nothing else. Badminton Canada rosters, Badminton Ontario and BWF results were searched and he does not appear on any of them. Representing Canada nationally would require citizenship, which is why it is recorded that way, but it rests on one self-authored sentence. Jason Wang’s University of Toronto degree is also self-reported, on YC and LinkedIn, and is the connection the entry actually stands on. MICHAEL WANG’S SCHOOL ADDED 3 December 2026: his YC founder page lists St. Andrew’s College, and his LinkedIn shows its high school diploma, September 2020 to June 2024, with the 142 Highland Cadet Corps among his activities — the cadet corps of St. Andrew’s College in Aurora, Ontario, which fixes the school. His connection is now education_citizenship; the citizenship half still rests on the self-reported Team Canada claim."
     }
   },
   {
@@ -53306,9 +53309,26 @@
         "canadian_connection_type": "education",
         "canadian_institution": "University of Waterloo",
         "canadian_institutions": [
-          "University of Waterloo"
+          "University of Waterloo",
+          "Harold M. Brathwaite Secondary School"
         ],
-        "canadian_city": ""
+        "canadian_city": "Brampton, ON"
+      },
+      {
+        "id": "aditya-ranjan",
+        "name": "Aditya Ranjan",
+        "role": "Co-Founder & COO",
+        "linkedin": "https://www.linkedin.com/in/ad1tyaranjan",
+        "x_url": "https://x.com/ad1tyaranjan",
+        "wikipedia_url": "",
+        "bio": "Co-founder and COO of GrayPass (YC F26). Studied neuroscience at McGill University (2025–26), where he was co-president of McGill Ventures, before leaving to build GrayPass; earlier at Harold M. Brathwaite Secondary School in Brampton. Did neurosurgical research at SickKids.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "McGill University",
+        "canadian_institutions": [
+          "McGill University",
+          "Harold M. Brathwaite Secondary School"
+        ],
+        "canadian_city": "Brampton, ON"
       }
     ],
     "funding_rounds": [
@@ -53340,8 +53360,8 @@
         "https://www.graypass.org",
         "https://www.linkedin.com/company/graypass"
       ],
-      "last_verified": "2026-09-25T14:00:00-07:00",
-      "notes": "Sourced from a Y Combinator investor announcement email, Fall 2026 batch, 25 September 2026. HQ IS AN OWNER OVERRIDE: YC’s own company page states “2 employees based in Toronto, ON, Canada” and its Location field reads Toronto, Canada, but the database owner reports the company is San Francisco-based, and San Francisco is recorded on that basis. The site footer reads “GrayPass Inc.”, consistent with the usual YC Delaware C-corp, and the site carries no terms of service or privacy policy to test governing law against, so there is no independent public signal either way — recheck when YC’s location field or the site’s legal pages catch up. This is the same Toronto-versus-US ambiguity open on Chatbase, 3E8, Port Markets and OnePatch, and it should be settled the same way across all of them. Qualifies on Arav Mathur, whose YC founder bio reads “Founder/CEO at GrayPass (YC F26). Waterloo Computer Science.” canadian_city is left empty rather than set to Waterloo: the field is the founder’s home town, not his university’s city, and his home town is not published. Co-founder and COO Aditya Ranjan is NOT cleared either way — his LinkedIn education section would not load on repeated attempts, so he is unresolved rather than negative, and he is omitted only under the convention of listing Canadian-connected founders. Worth a second look, since a second qualifying founder would make the entry less dependent on Mathur."
+      "last_verified": "2026-12-03T11:10:00-08:00",
+      "notes": "Sourced from a Y Combinator investor announcement email, Fall 2026 batch, 25 September 2026. HQ IS AN OWNER OVERRIDE: YC’s own company page states “2 employees based in Toronto, ON, Canada” and its Location field reads Toronto, Canada, but the database owner reports the company is San Francisco-based, and San Francisco is recorded on that basis. The site footer reads “GrayPass Inc.”, consistent with the usual YC Delaware C-corp, and the site carries no terms of service or privacy policy to test governing law against, so there is no independent public signal either way — recheck when YC’s location field or the site’s legal pages catch up. This is the same Toronto-versus-US ambiguity open on Chatbase, 3E8, Port Markets and OnePatch, and it should be settled the same way across all of them. Qualifies on Arav Mathur, whose YC founder bio reads “Founder/CEO at GrayPass (YC F26). Waterloo Computer Science.” canadian_city is left empty rather than set to Waterloo: the field is the founder’s home town, not his university’s city, and his home town is not published. ADITYA RANJAN ADDED 3 December 2026: his YC founder page lists “McGill University (left indefinitely)” and Harold M. Brathwaite Secondary School, and his LinkedIn education section, which now loads, shows a BSc in Neuroscience at McGill (2025–2026) and the IB Diploma (2023–2025). Mathur’s YC page lists the same high school, in Brampton, Ontario, so both founders now carry Brampton as canadian_city, replacing the earlier empty value."
     }
   },
   {
@@ -54402,6 +54422,22 @@
           "McGill University"
         ],
         "canadian_city": ""
+      },
+      {
+        "id": "olivier-simard-morissette",
+        "name": "Olivier Simard-Morissette",
+        "role": "Co-Founder & CTO",
+        "linkedin": "https://www.linkedin.com/in/olism/",
+        "x_url": "https://x.com/oliviersm199",
+        "wikipedia_url": "",
+        "bio": "Co-founder and CTO of Terse (YC F26). B.Eng. in software engineering from McGill University (2013–18), after Ashbury College in Ottawa. Previously principal software engineer at Pigeon (YC W23) and senior software engineer at Squarespace and The New York Times.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "McGill University",
+        "canadian_institutions": [
+          "McGill University",
+          "Ashbury College"
+        ],
+        "canadian_city": "Ottawa, ON"
       }
     ],
     "funding_rounds": [
@@ -54434,8 +54470,8 @@
         "https://www.ycombinator.com/companies/useterse",
         "https://www.useterse.ai"
       ],
-      "last_verified": "2026-10-06T10:00:00-07:00",
-      "notes": "Sourced from a Y Combinator investor announcement email of 2 October 2026, Fall 2026 batch. Qualifies on Karatzas, whose YC bio reads “Software Engineering degree from McGill University”. HQ New York per YC, with 368 9th Ave in the site footer. SLUG TRAP: the YC page is /companies/useterse — /companies/terse 301-redirects to an unrelated Winter 2024 company called Leaping, so a naive lookup silently lands on the wrong company. Co-founder and CTO Olivier Simard-Morissette is NOT cleared: no school is named for him anywhere, and there are circumstantial Montréal signals that one search engine turned into a McGill claim while visibly conflating him with other people of the same name. He is omitted rather than ruled out, and would be a second qualifying founder if confirmed."
+      "last_verified": "2026-12-03T11:10:00-08:00",
+      "notes": "Sourced from a Y Combinator investor announcement email of 2 October 2026, Fall 2026 batch. Qualifies on Karatzas, whose YC bio reads “Software Engineering degree from McGill University”. HQ New York per YC, with 368 9th Ave in the site footer. SLUG TRAP: the YC page is /companies/useterse — /companies/terse 301-redirects to an unrelated Winter 2024 company called Leaping, so a naive lookup silently lands on the wrong company. OLIVIER SIMARD-MORISSETTE ADDED 3 December 2026: his YC founder page now lists McGill University and Ashbury College, and his own LinkedIn (linkedin.com/in/olism, linked from that YC page) shows a B.Eng. in Software Engineering at McGill, 2013–2018, and Ashbury College, 2011–2013. That settles the earlier doubt, which came from search results conflating him with namesakes."
     }
   },
   {
@@ -54542,9 +54578,26 @@
         "canadian_connection_type": "education",
         "canadian_institution": "University of Waterloo",
         "canadian_institutions": [
-          "University of Waterloo"
+          "University of Waterloo",
+          "Upper Canada College"
         ],
         "canadian_city": ""
+      },
+      {
+        "id": "leo-li",
+        "name": "Leo Li",
+        "role": "Co-Founder",
+        "linkedin": "https://www.linkedin.com/in/xhli/",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Co-founder of Preload (YC F26). PhD student in computational neuroscience at Caltech. BASc in Engineering Science (Robotics) from the University of Toronto (2018–23), after Iroquois Ridge High School in Oakville. Previously a neuroengineer at Neuralink and a software engineer at Amazon.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Toronto",
+        "canadian_institutions": [
+          "University of Toronto",
+          "Iroquois Ridge High School"
+        ],
+        "canadian_city": "Oakville, ON"
       }
     ],
     "funding_rounds": [
@@ -54573,10 +54626,11 @@
       "valuation_display": "",
       "sources": [
         "https://preload.ai",
-        "https://www.ycombinator.com/companies/preload"
+        "https://www.ycombinator.com/companies/preload",
+        "https://www.ycombinator.com/founders/leo-li"
       ],
-      "last_verified": "2026-11-14T15:30:00-08:00",
-      "notes": "Sourced from a Y Combinator investor announcement email of 9 October 2026, Fall 2026 batch. Qualifies on Surya Pandiaraju, whose YC bio reads “PhD candidate at Johns Hopkins BME, Waterloo BME grad”. WEBSITE ADDED 14 November 2026: preload.ai is live and its footer reads “Backed by Y Combinator · F26”, so it is this company. The description was rewritten from the site, replacing the earlier placeholder built on YC’s one-line positioning, “the motor cortex for physical AI”. ICON: logo.dev serves a white house-shaped pentagon for preload.ai that does not match the site’s own square mark, probably left from an earlier owner of the domain, so icon_url points at the site’s apple-touch-icon instead — do not switch it to logo.dev. HQ San Francisco and founding year 2026 per YC; team size 3. Co-founder Runming (Tony) Wang, also a Johns Hopkins BME PhD candidate, has not been screened for a Canadian connection and is omitted rather than ruled out."
+      "last_verified": "2026-12-03T11:10:00-08:00",
+      "notes": "Sourced from a Y Combinator investor announcement email of 9 October 2026, Fall 2026 batch. Qualifies on Surya Pandiaraju, whose YC bio reads “PhD candidate at Johns Hopkins BME, Waterloo BME grad”. WEBSITE ADDED 14 November 2026: preload.ai is live and its footer reads “Backed by Y Combinator · F26”, so it is this company. The description was rewritten from the site, replacing the earlier placeholder built on YC’s one-line positioning, “the motor cortex for physical AI”. ICON: logo.dev serves a white house-shaped pentagon for preload.ai that does not match the site’s own square mark, probably left from an earlier owner of the domain, so icon_url points at the site’s apple-touch-icon instead — do not switch it to logo.dev. HQ San Francisco and founding year 2026 per YC; team size 3. LEO LI ADDED 3 December 2026: YC now lists him as a third founder, with “BASc in Engineering Science (Robotics) from University of Toronto” in his YC bio; his LinkedIn shows UofT Engineering Science 2018–2023 and Iroquois Ridge High School in Oakville 2014–2018. Surya Pandiaraju’s YC page also lists Upper Canada College, now added to his institutions. Co-founder Runming (Tony) Wang, a Johns Hopkins BME PhD candidate, lists Johns Hopkins and Emory only on YC and has no Canadian connection found, so he is not listed."
     }
   },
   {
@@ -56373,6 +56427,216 @@
       ],
       "last_verified": "2026-11-30T16:15:00-08:00",
       "notes": "Added 30 November 2026 at the owner's request. Fall 2026 YC batch. BOTH FOUNDERS QUALIFY ON EDUCATION AT THE UNIVERSITY OF WATERLOO, confirmed first-party: YC's founder pages list both as Waterloo alumni, and Waterloo Engineering's own story of 31 July 2026 describes Simantic as “founded by two Waterloo Engineering students”, Seungmin Hong (BASc ’26) and Ahnaf Shahriar (BASc in progress), both in computer engineering. Hong started the company alone in September 2025; Shahriar joined as co-founder in early 2026. The company came through Waterloo's Velocity incubator. CAP TABLE: the terms on simantic.com are “an agreement between Simantic, Inc., a Delaware corporation” and the user, and the footer reads “© 2026 Simantic, Inc.”, so the parent is a US corporation even though the company started in Waterloo. YC lists San Francisco. No Form D yet: EDGAR returns nothing for Simantic as of 30 November 2026. FUNDING: about $600K raised by the end of July 2026, from the investors on its own page: Y Combinator, Velocity Fund, LEAPYEAR, Barn VC, Ventioneers and BDC Capital. It is recorded as one cumulative pre-seed because neither the split nor whether it includes YC's $500K standard deal is public; if YC's deal came on top, the true total is closer to $1.1M. ICON: uses the site's own light-mode icon (a black rounded square with a white dot); logo.dev serves the GoDaddy logo for simantic.com, so do not switch it to logo.dev. PHOTOS: none; YC avatars are signed URLs that expire, and the only photo found shows both founders together."
+    }
+  },
+  {
+    "id": "veeza-ai",
+    "name": "Veeza AI",
+    "website": "https://veeza.ai",
+    "description": "AI agent for tourist visa applications, aimed at travellers whose passports need a visa for most destinations. The traveller picks a destination and uploads a passport; Veeza extracts the details, prepares the forms and supporting file, checks documents, books the embassy appointment and has a human visa expert review the application. Covers US, UK, Canadian and Schengen visas, with an Arabic-language site and appointments tracked at embassies in Cairo and Alexandria. Free to start, paid when the application is ready.",
+    "hq_city": "San Francisco",
+    "hq_region": "CA",
+    "hq_country": "US",
+    "industry": "Consumer",
+    "stage": "Pre-Seed",
+    "status": "Private",
+    "founding_year": 2026,
+    "yc_batch": "F'26",
+    "icon_url": "https://img.logo.dev/veeza.ai?token=pk_TMPlbc0JR9SVBY_55sZSPQ&retina=true&fallback=404",
+    "founders": [
+      {
+        "id": "aly-moursy",
+        "name": "Aly Moursy",
+        "role": "Founder & CEO",
+        "linkedin": "https://www.linkedin.com/in/alymoursy/",
+        "x_url": "https://x.com/alymoursy",
+        "wikipedia_url": "",
+        "bio": "Founder and CEO of Veeza AI (YC F26). B.Eng. in electrical engineering from Carleton University. Previously head of product and AI at Efreshli, where he built an AI interior-design product; earlier co-founded Dlvvr, a same-day delivery app for Shopify merchants, and started at Bitaccess (YC S14) as its first intern.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "Carleton University",
+        "canadian_institutions": [
+          "Carleton University"
+        ],
+        "canadian_city": ""
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2026",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 500000,
+        "amount_display": "$500K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Y Combinator"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.ycombinator.com/companies/veeza-ai"
+        ],
+        "notes": "Standard YC deal. No other round disclosed and no valuation."
+      }
+    ],
+    "capital_raised_usd": 500000,
+    "capital_raised_display": "$500K",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.ycombinator.com/companies/veeza-ai",
+        "https://veeza.ai/en/terms",
+        "https://veeza.ai/en/privacy",
+        "https://www.ycombinator.com/founders/aly-moursy"
+      ],
+      "last_verified": "2026-12-03T11:10:00-08:00",
+      "notes": "Added 3 December 2026 from a screen of every founder in YC’s Fall 2026 directory. QUALIFIES ON ALY MOURSY, Carleton University: his YC founder page lists Carleton University, and his LinkedIn shows a B.Eng. in Electrical, Electronics and Communications Engineering there; his early roles at Bitaccess (Ottawa) and Bell Canada fit. CAP TABLE: the terms are “an agreement between you and Veeza AI, Inc., a Delaware corporation”, and the privacy policy says “Veeza AI, Inc. is a Delaware corporation based in the United States”; YC lists San Francisco. No Form D yet. YC shows a team of two but lists only Moursy as a founder. ICON: logo.dev matches the site’s own blue mascot icon."
+    }
+  },
+  {
+    "id": "neomatter",
+    "name": "Neomatter",
+    "website": "https://neomatter.com",
+    "description": "AI legal department for companies without a large one. Neomatter connects to a company’s email, drive and chat — Gmail, Outlook, Slack and Teams — picks up each request sent to legal and works it end to end: drafting replies, board consents and contract positions against the company’s own playbooks, and escalating only the decisions that need a human.",
+    "hq_city": "San Francisco",
+    "hq_region": "CA",
+    "hq_country": "US",
+    "industry": "Enterprise",
+    "stage": "Pre-Seed",
+    "status": "Private",
+    "founding_year": 2026,
+    "yc_batch": "F'26",
+    "icon_url": "https://img.logo.dev/neomatter.com?token=pk_TMPlbc0JR9SVBY_55sZSPQ&retina=true&fallback=404",
+    "founders": [
+      {
+        "id": "luke-wagner",
+        "name": "Luke Wagner",
+        "role": "Co-Founder & CEO",
+        "linkedin": "https://www.linkedin.com/in/lukedwagner12/",
+        "x_url": "https://x.com/lukedwagner12",
+        "wikipedia_url": "",
+        "bio": "Co-founder and CEO of Neomatter (YC F26). Studied pre-medicine at Acadia University (2022–26) and left to build the company. Pareto and Z Fellows fellow.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "Acadia University",
+        "canadian_institutions": [
+          "Acadia University"
+        ],
+        "canadian_city": ""
+      },
+      {
+        "id": "luke-mainwaring",
+        "name": "Luke Mainwaring",
+        "role": "Co-Founder & CTO",
+        "linkedin": "https://www.linkedin.com/in/luke-mainwaring-850a34203",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Co-founder and CTO of Neomatter (YC F26). Studied engineering, then computer science, at Acadia University (2022–26) before dropping out to build. Pareto and Z Fellows fellow.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "Acadia University",
+        "canadian_institutions": [
+          "Acadia University"
+        ],
+        "canadian_city": ""
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2026",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 500000,
+        "amount_display": "$500K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Y Combinator"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.ycombinator.com/companies/neomatter"
+        ],
+        "notes": "Standard YC deal. No other round disclosed and no valuation."
+      }
+    ],
+    "capital_raised_usd": 500000,
+    "capital_raised_display": "$500K",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.ycombinator.com/companies/neomatter",
+        "https://neomatter.com",
+        "https://neomatter.com/terms",
+        "https://neomatter.com/privacy"
+      ],
+      "last_verified": "2026-12-03T11:10:00-08:00",
+      "notes": "Added 3 December 2026 from a screen of every founder in YC’s Fall 2026 directory. BOTH FOUNDERS QUALIFY ON ACADIA UNIVERSITY in Wolfville, Nova Scotia: YC lists Acadia for each, and their LinkedIn profiles show Acadia from September 2022 to May 2026 — Wagner in pre-medicine, Mainwaring in engineering then computer science. CAP TABLE: Neomatter is a product of Lightfield, Inc.; the terms name “Lightfield, Inc., a Delaware corporation” and are governed by Delaware law, and the footer reads “Backed by Y Combinator + Pareto · San Francisco, California”. Mainwaring’s LinkedIn lists the YC batch under Lightfield, so that was the company’s earlier name. FUNDING: only the standard YC deal is recorded; Pareto is named as a backer on the site but its cheque is undisclosed. ICON: logo.dev matches the site’s own mark."
+    }
+  },
+  {
+    "id": "stasis",
+    "name": "STASIS",
+    "website": "https://www.wearstasis.com",
+    "description": "Smart glasses that measure the brain through the eyes. Inward-facing sensors track eye movements, blinking, pupil and gaze, plus blood flow at the temple, to score focus, visual fatigue, eye strain and sleep. Sold as a general-wellness product, not a medical device: a $299 consumer frame and a $699 performance frame for athletes and esports, with the first preorders shipping from spring 2027. Piloting with professional teams in baseball, football and hockey.",
+    "hq_city": "San Francisco",
+    "hq_region": "CA",
+    "hq_country": "US",
+    "industry": "Health",
+    "stage": "Pre-Seed",
+    "status": "Private",
+    "founding_year": 2026,
+    "yc_batch": "F'26",
+    "icon_url": "https://www.wearstasis.com/assets/img/apple-touch-icon.png",
+    "founders": [
+      {
+        "id": "soham-chakraborty",
+        "name": "Soham Chakraborty",
+        "role": "Co-Founder",
+        "linkedin": "https://www.linkedin.com/in/soham-ch",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Co-founder of STASIS (YC F26). Attended University of Toronto Schools and represented Canada in speech and debate; now in UC Berkeley’s Management, Entrepreneurship & Technology program (bioengineering and business). Previously an AI researcher at Mayo Clinic and co-founder of GlaucoNova Labs, which built ultrasound smart glasses for eye-pressure monitoring.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Toronto Schools",
+        "canadian_institutions": [
+          "University of Toronto Schools"
+        ],
+        "canadian_city": "Toronto, ON"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2026",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 500000,
+        "amount_display": "$500K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Y Combinator"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.ycombinator.com/companies/stasis"
+        ],
+        "notes": "Standard YC deal. No other round disclosed and no valuation."
+      }
+    ],
+    "capital_raised_usd": 500000,
+    "capital_raised_display": "$500K",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.ycombinator.com/companies/stasis",
+        "https://www.wearstasis.com",
+        "https://www.wearstasis.com/terms.html",
+        "https://www.ycombinator.com/founders/soham-chakraborty"
+      ],
+      "last_verified": "2026-12-03T11:10:00-08:00",
+      "notes": "Added 3 December 2026 from a screen of every founder in YC’s Fall 2026 directory. RESTS ON A CANADIAN SECONDARY SCHOOL ALONE: Soham Chakraborty’s YC founder page lists University of Toronto Schools alongside UC Berkeley, and his YC bio says “Team Canada Speech & Debate”. His LinkedIn education section lists only Berkeley (from August 2025), so UTS rests on the YC profile; his LinkedIn experience fits it, with a Sun Life internship in Toronto in summer 2024 and the World Individual Debating & Public Speaking Championships in 2024–25. Co-founder and CTO Neil Goradia (UC Berkeley; Dhirubhai Ambani International School) has no Canadian connection found and is not listed. CAP TABLE: the terms and privacy policy name only “Stasis”, with no legal entity or governing law, and there is no Form D; the US standing rests on YC’s San Francisco listing, US-dollar pricing with HSA/FSA checkout, and US pilots, as with Avout. Recheck when an entity is published. ICON: logo.dev has no logo for wearstasis.com, so icon_url points at the site’s apple-touch-icon."
     }
   }
 ]
