@@ -19250,10 +19250,10 @@
     }
   },
   {
-    "id": "hiloop",
-    "name": "hiloop",
-    "website": "https://hiloop.ai",
-    "description": "Infrastructure for recursive self-improvement. Runs autoresearch campaigns across data, post-training, continual learning, prompts, tools, and harnesses to return the best verified improvement for a given model or agent, hosted or in your cloud.",
+    "id": "autoresearch-inc",
+    "name": "Autoresearch, Inc.",
+    "website": "https://autoresearch.inc",
+    "description": "Autoformalization at scale. Agent swarms discover compositional formal specifications across hardware, binaries, source code and high-level systems, turning them into machine-checked proofs. Starting with the critical software that runs the internet, and building category.wiki, a universal repository of formalizations. Formerly hiloop, which ran autoresearch campaigns to improve models and agents.",
     "hq_city": "San Francisco",
     "hq_region": "CA",
     "hq_country": "US",
@@ -19262,16 +19262,32 @@
     "status": "Private",
     "founding_year": 2026,
     "yc_batch": "S'26",
-    "icon_url": "https://hiloop.ai/favicon.svg",
+    "icon_url": "https://img.logo.dev/autoresearch.inc?token=pk_TMPlbc0JR9SVBY_55sZSPQ&retina=true&fallback=404",
     "founders": [
       {
         "id": "karan-brar",
         "name": "Karan Brar",
         "role": "Co-Founder & CEO",
         "linkedin": "https://www.linkedin.com/in/brarkaran",
-        "x_url": "",
-        "bio": "Co-Founder & CEO of hiloop. University of Toronto (HBSc, CS & Math). Previously ML at Reducto, Head of ML Infra at DynamoAI, and at BMO.",
+        "x_url": "https://x.com/deepmatmul",
+        "bio": "Co-Founder & CEO of Autoresearch, Inc. (formerly hiloop). University of Toronto (HBSc, CS & Math). Previously ML at Reducto, Head of ML Infra at DynamoAI, and at BMO.",
         "wikipedia_url": "",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Toronto",
+        "canadian_institutions": [
+          "University of Toronto"
+        ],
+        "photo_url": "https://autoresearch.inc/_astro/karan.DfIfD3Py.jpg"
+      },
+      {
+        "id": "jad-ghalayini",
+        "name": "Jad Ghalayini",
+        "role": "Co-Founder & CSO",
+        "linkedin": "https://www.linkedin.com/in/jad-ghalayini",
+        "x_url": "",
+        "wikipedia_url": "",
+        "photo_url": "https://autoresearch.inc/_astro/jad.Bu-4uG99.jpg",
+        "bio": "Co-Founder & CSO of Autoresearch, Inc. PhD student at the University of Cambridge, supervised by Neel Krishnaswami, working on categorical semantics for SSA form; co-author of Explicit Refinement Types (ICFP '23) and The Denotational Semantics of SSA. Earlier studied at the University of Toronto.",
         "canadian_connection_type": "education",
         "canadian_institution": "University of Toronto",
         "canadian_institutions": [
@@ -19310,7 +19326,7 @@
         "source_urls": [
           "https://inc42.com/buzz/meet-the-startups-from-peak-xvs-surge-12/"
         ],
-        "notes": "Selected for Peak XV Surge 12 (Surge invests up to $5M per company); amount undisclosed."
+        "notes": "Selected for Peak XV Surge 12 under the hiloop name (Surge invests up to $5M per company); amount undisclosed."
       }
     ],
     "capital_raised_usd": 500000,
@@ -19318,9 +19334,19 @@
     "metadata": {
       "valuation_usd": null,
       "valuation_display": "",
-      "last_verified": "2026-09-30T16:00:00-08:00",
-      "notes": "Oct 2026 sweep: Peak XV Surge 12 seed, undisclosed."
-    }
+      "last_verified": "2026-12-03T10:55:00-08:00",
+      "notes": "RENAMED FROM HILOOP TO AUTORESEARCH, INC. in early October 2026 — same company, same YC S'26 batch, same CEO. hiloop.ai now redirects to autoresearch.inc (first archived 4 October 2026) and ycombinator.com/companies/hiloop redirects to /companies/autoresearch-inc. The id here is now autoresearch-inc with legacy_id hiloop, so existing ?company=hiloop links still resolve. Search older coverage, including the Peak XV Surge 12 announcement, under hiloop. PIVOT: hiloop sold autoresearch as a service, running campaigns across data, post-training, prompts, tools and harnesses to return the best verified improvement for a model or agent. Autoresearch, Inc. now pitches autoformalization: formal verification at scale, starting with internet-critical software, with category.wiki as the public repository (category.wiki did not resolve on 3 December 2026). CAP TABLE: the privacy policy names “Autoresearch, Inc. (Delaware)” and the terms are governed by California law; YC lists San Francisco. FOUNDERS: autoresearch.inc/about lists three co-founders. Karan Brar (CEO) studied at the University of Toronto. Jad Ghalayini (CSO) is a PhD student at the University of Cambridge; his University of Toronto tie rests on his own GitHub (imbrem, whose profile reads “CSO @ Autoresearch Inc.”): the repo mat257-notes holds “My notes from MAT257: Analysis II (LEC0101, Professor Edward Bierstone) … as taken in 2018-2019”, and a sibling repo holds MAT454 notes; both are University of Toronto course codes and Bierstone teaches at Toronto. Thomas Boser (CTO; ex-Reducto, Crosswise, Discord, Sentropy and SoFi) has no Canadian tie found — his early GitHub work is from the UC Santa Cruz genomics lab — so he is not listed. Photos are the founders’ headshots from autoresearch.inc/about, matched by filename and alt text; the Astro asset paths are content-hashed, so re-pull them from the about page if they 404. ICON: the old hiloop.ai/favicon.svg now redirects to the homepage HTML, so it was replaced; logo.dev, the site favicon, the apple-touch icon and YC’s logo all show the same pixel mark. FUNDING: an SPV, “AGC Hiloop I, a Series of AGC Parallax Fund I LLC” (AG (Australian Gulf) Capital), filed a Form D on 22 October 2026 with an indefinite offering and nothing sold; it is a third-party vehicle, not a company round, so it is not recorded. Oct 2026 sweep: Peak XV Surge 12 seed, undisclosed.",
+      "sources": [
+        "https://www.ycombinator.com/companies/autoresearch-inc",
+        "https://autoresearch.inc/about",
+        "https://autoresearch.inc/privacy",
+        "https://www.ycombinator.com/founders/karan-brar",
+        "https://tekne.dev/",
+        "https://github.com/imbrem/mat257-notes",
+        "https://inc42.com/buzz/meet-the-startups-from-peak-xvs-surge-12/"
+      ]
+    },
+    "legacy_id": "hiloop"
   },
   {
     "name": "Hilt",
@@ -37366,7 +37392,7 @@
         ],
         "other_investors": [
           "Andreessen Horowitz",
-          "Lightspeed Venture Partners",
+          "Lightspeed",
           "DST Global",
           "Alphabet",
           "Nvidia"
