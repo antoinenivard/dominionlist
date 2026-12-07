@@ -28061,14 +28061,14 @@
   {
     "id": "nox-metals",
     "name": "Nox Metals",
-    "website": "https://noxmetals.co",
+    "website": "https://noxmetals.com",
     "description": "AI-powered metals supplier building vertically integrated, automated factories. Provides instant quotes and fast lead times for aluminum plate (with steel, tube, and sheet on the roadmap), serving American manufacturers, OEMs, and aerospace/defense.",
     "hq_city": "Detroit",
     "hq_region": "MI",
     "hq_country": "US",
     "founding_year": 2025,
     "industry": "Industrial",
-    "stage": "Seed",
+    "stage": "Series A",
     "status": "Private",
     "yc_batch": "S'25",
     "icon_url": "https://noxmetals.com/apple-icon.png",
@@ -28136,22 +28136,62 @@
           "https://x.com/ycombinator/status/2066596605755904378"
         ],
         "notes": "Announced mid-June 2026."
+      },
+      {
+        "date": "2026-12",
+        "round": "Series A",
+        "kind": "funding",
+        "amount_usd": 64000000,
+        "amount_display": "$64M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Khosla Ventures"
+        ],
+        "other_investors": [
+          "Hanwha Asset Management",
+          "8090 Industries",
+          "DTX Ventures",
+          "Y Combinator",
+          "Hyperion",
+          "645 Ventures",
+          "Paul Graham",
+          "Work-Bench",
+          "Operator Collective",
+          "640 Oxford",
+          "Original Capital",
+          "The Council",
+          "Alumni Ventures",
+          "RoboStrategy",
+          "Detroit Venture Partners",
+          "Invest Detroit",
+          "Jakob Diepenbrock",
+          "Caitlin Bolnick Rellas",
+          "Austin Bishop"
+        ],
+        "source_urls": [
+          "https://x.com/zanehengsperger/status/2129976733348860403",
+          "https://www.freshfields.com/en/our-thinking/news/news-search/2026/12/freshfields-advises-nox-metals-on-series-a-financing",
+          "https://pulse2.com/nox-metals-raises-64-million-to-expand-u-s-metals-supply-capacity/"
+        ],
+        "notes": "Announced 7 Dec 2026 by founder and CEO Zane Hengsperger, six months after the seed. Led by Jon Chu of Khosla Ventures, who joins the board. Hanwha Asset Management USA and 8090 Industries were major participants; the four angels are named on the announcement graphic, which adds \"other new and existing investors\". The company cited a run rate above $30M a year, 700+ US customers, and plans for 280,000 sq ft in Michigan and 90,000 sq ft in Southern California. Valuation not disclosed."
       }
     ],
     "metadata": {
       "sources": [
-        "https://noxmetals.co",
+        "https://noxmetals.com",
         "https://www.ycombinator.com/companies/nox-metals",
         "https://enjoyer.com/detroits-youngest-new-industrialist/",
-        "https://www.fondo.com/blog/nox-metals-launches"
+        "https://www.fondo.com/blog/nox-metals-launches",
+        "https://x.com/zanehengsperger/status/2129976733348860403"
       ],
       "valuation_usd": null,
       "valuation_display": "",
-      "last_verified": "2026-09-30T16:00:00-08:00",
-      "notes": "Oct 2026 sweep: $11.5M seed led by Hyperion."
+      "last_verified": "2026-12-07T14:10:00-08:00",
+      "notes": "Oct 2026 sweep: $11.5M seed led by Hyperion. Dec 2026: $64M Series A led by Khosla Ventures (Jon Chu joins the board), announced 7 Dec 2026. Website updated to noxmetals.com, where noxmetals.co now redirects."
     },
-    "capital_raised_usd": 16100000,
-    "capital_raised_display": "$16.1M"
+    "capital_raised_usd": 80100000,
+    "capital_raised_display": "$80.1M"
   },
   {
     "id": "atomwise",
