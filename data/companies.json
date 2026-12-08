@@ -56766,5 +56766,585 @@
       "last_verified": "2026-12-08T10:35:00-08:00",
       "notes": "Found in the Dec 2026 sweep of the YC Winter 2027 directory. Qualifies on CTO Nathan Jaremko, whose YC profile and LinkedIn list the University of Toronto (B.Sc., Specialist in Software Engineering, 2014–2018); his LinkedIn location reads Canada, but nothing public establishes birthplace or citizenship, so the connection is recorded as education. CAP TABLE: usejog.com/legal says the terms are an agreement with Machine Intelligence Technologies, Inc., a Delaware corporation, governed by California law with venue in San Francisco; YC lists the company in San Francisco. No Form D yet. CEO Matt Gapp (University of Minnesota, North Dakota State) is not listed. ICON: the site's own apple-touch-icon."
     }
+  },
+  {
+    "id": "keplar",
+    "name": "Keplar",
+    "website": "https://www.keplar.io",
+    "description": "Runs customer and market-research interviews with an AI voice moderator that talks to consumers or existing customers, asks follow-up questions and can show concepts or packaging images, then turns the conversations into reports. Named customers include Clorox and Intercom.",
+    "hq_city": "San Francisco",
+    "hq_region": "CA",
+    "hq_country": "US",
+    "industry": "AI",
+    "stage": "Seed",
+    "status": "Private",
+    "founding_year": 2022,
+    "yc_batch": "",
+    "icon_url": "https://www.keplar.io/favicon.png",
+    "founders": [
+      {
+        "id": "dhruv-guliani",
+        "name": "Dhruv Guliani",
+        "role": "Co-Founder & CEO",
+        "linkedin": "https://www.linkedin.com/in/dhruv-guliani-3407a759",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Co-founder and CEO of Keplar. B.A.Sc. in Mechatronics Engineering, University of Waterloo; IB Diploma, Turner Fenton Secondary School in Brampton, Ontario. Previously a speech, voice and privacy researcher at Google. Met co-founder Will Xin Wen in the South Park Commons fellowship.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Waterloo",
+        "canadian_institutions": [
+          "University of Waterloo",
+          "Turner Fenton Secondary School"
+        ],
+        "canadian_city": "Brampton, ON"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2025-09",
+        "round": "Seed",
+        "kind": "funding",
+        "amount_usd": 3400000,
+        "amount_display": "$3.4M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Kleiner Perkins"
+        ],
+        "other_investors": [
+          "SV Angel",
+          "Common Metal",
+          "South Park Commons"
+        ],
+        "source_urls": [
+          "https://techcrunch.com/2025/09/17/kleiner-perkins-backed-voice-ai-startup-keplar-aims-to-replace-traditional-market-research",
+          "https://www.eznewswire.com/newsroom/keplar-3-4-million-seed-funding-kleiner-perkins-voice-ai-platform-customer-research",
+          "https://theaiinsider.tech/2025/09/24/with-3-4m-seed-funding-from-kleiner-perkins-keplar-launches-voice-ai-platform-that-conducts-customer-research-at-scale/"
+        ],
+        "notes": "The company's release says $3.4M; TechCrunch's metadata has $3.2M. No valuation disclosed. A $6M Series A shown by one data vendor is not confirmed by any press or by the company and is not recorded."
+      }
+    ],
+    "capital_raised_usd": 3400000,
+    "capital_raised_display": "$3.4M",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.southparkcommons.com/companies/keplar/",
+        "https://www.keplar.io/",
+        "https://www.keplar.io/privacy-policy",
+        "https://www.keplar.io/terms",
+        "https://techcrunch.com/2025/09/17/kleiner-perkins-backed-voice-ai-startup-keplar-aims-to-replace-traditional-market-research",
+        "https://informaconnect.com/TMRE/speakers/dhruv-guliani/",
+        "https://www.linkedin.com/in/dhruv-guliani-3407a759"
+      ],
+      "last_verified": "2026-12-08T12:55:00-08:00",
+      "notes": "Found in the Dec 2026 sweep of the South Park Commons portfolio. Qualifies on CEO Dhruv Guliani, whose LinkedIn lists a B.A.Sc. from the University of Waterloo and an IB Diploma from Turner Fenton Secondary School in Brampton, ON; canadian_city follows the high school. CAP TABLE: keplar.io/privacy-policy gives the operator as Arctic Inc., 2261 Market Street #4936, San Francisco, CA; the terms are governed by California law with exclusive venue in San Francisco County. The state of incorporation is not published and there is no Form D, but a California-governed Inc. at a San Francisco address with a Kleiner Perkins-led seed is treated as a US corporation. FOUNDED: 2022 per SPC and the company's release (TechCrunch called it two years old in Sept 2025). The product moved from customer 'digital twins' to AI-moderated voice interviews. Co-founder and CTO Will Xin Wen is not listed (no Canadian link found; his LinkedIn no longer resolves). ICON: the site's own favicon.png (96x96); it has no apple-touch-icon."
+    }
+  },
+  {
+    "id": "preference-model",
+    "name": "Preference Model",
+    "website": "https://preferencemodel.com",
+    "description": "Builds reinforcement-learning environments, sandboxed tasks with graders, in which frontier labs train AI models, with a focus on AI-research and machine-learning-engineering work. Also builds tools that find model weaknesses and that test environments against agents trying to game their rewards; open-sourced Karotte, its framework for building environments, in October 2026.",
+    "hq_city": "San Francisco",
+    "hq_region": "CA",
+    "hq_country": "US",
+    "industry": "AI",
+    "stage": "Seed",
+    "status": "Private",
+    "founding_year": 2025,
+    "yc_batch": "",
+    "icon_url": "https://www.southparkcommons.com/cms/companies/cmpBPF2CkL8y.cc1ac542.webp",
+    "founders": [
+      {
+        "id": "jennifer-zhou",
+        "name": "Jennifer Zhou",
+        "role": "Co-Founder & CEO",
+        "linkedin": "https://www.linkedin.com/in/jennife-",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Co-founder and CEO of Preference Model. Bachelor of Mathematics (Computer Science, Pure Mathematics, Statistics), University of Waterloo, with an exchange term at ETH Zürich. Previously early on Anthropic's data team, working on pretraining data infrastructure, tokenizers and Claude's pretraining datasets, and before that at Stripe.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Waterloo",
+        "canadian_institutions": [
+          "University of Waterloo"
+        ],
+        "canadian_city": ""
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2026-10",
+        "round": "Seed",
+        "kind": "funding",
+        "amount_usd": 16000000,
+        "amount_display": "$16M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Andreessen Horowitz"
+        ],
+        "other_investors": [
+          "SignalFire",
+          "South Park Commons",
+          "Scale Angel Group",
+          "Fei-Fei Li",
+          "Ian Goodfellow",
+          "Julian Schrittwieser"
+        ],
+        "source_urls": [
+          "https://a16z.com/announcement/investing-in-preference-model/",
+          "https://preferencemodel.com/blog/introducing-karotte/",
+          "https://pulse2.com/preference-model-raises-16-million-seed-round-led-by-andreessen-horowitz/"
+        ],
+        "notes": "Announced Oct 7, 2026; the company's own post says $16M seed led by a16z. No valuation disclosed. The homepage also names Manifund, MoE Capital and several angels as backers without a separate round."
+      }
+    ],
+    "capital_raised_usd": 16000000,
+    "capital_raised_display": "$16M",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.southparkcommons.com/companies/preference-model/",
+        "https://preferencemodel.com",
+        "https://a16z.com/announcement/investing-in-preference-model/",
+        "https://www.linkedin.com/in/jennife-"
+      ],
+      "last_verified": "2026-12-08T12:55:00-08:00",
+      "notes": "Found in the Dec 2026 sweep of the South Park Commons portfolio. Qualifies on CEO Jennifer Zhou, whose LinkedIn lists a Bachelor of Mathematics from the University of Waterloo (the ETH Zürich entry is an exchange). No birthplace or citizenship is public, so the connection is recorded as education. CAP TABLE: the site publishes no terms or privacy page and there is no Form D, so the entity name is not public; every job is onsite in San Francisco, SPC lists San Francisco, the seed was led by Andreessen Horowitz, and nothing points to a non-US entity. Co-founder Ning Cao (strategy and recruiting, previously at DatologyAI) is not listed. ICON: SPC's 200x200 logo; the site's own favicon is 48px at most."
+    }
+  },
+  {
+    "id": "breezy",
+    "name": "Breezy",
+    "website": "https://getbreezy.app",
+    "description": "An AI front desk for small service businesses such as HVAC, plumbing and electrical contractors, instructors and consultants: a business phone number whose AI answered calls and texts, booked appointments and synced with CRMs such as ServiceTitan and Jobber. Reported 500+ customers before winding down in July 2026.",
+    "hq_city": "San Francisco",
+    "hq_region": "CA",
+    "hq_country": "US",
+    "industry": "AI",
+    "stage": "Seed",
+    "status": "Inactive",
+    "founding_year": 2023,
+    "yc_batch": "",
+    "icon_url": "https://www.southparkcommons.com/cms/companies/cmpFykvzNHcE.9fc5fa11.webp",
+    "founders": [
+      {
+        "id": "kevin-shi",
+        "name": "Kevin Shi",
+        "role": "Co-Founder",
+        "linkedin": "https://www.linkedin.com/in/shikevin",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Co-founder of Breezy. Bachelor of Computer Science, University of Waterloo. Previously at Uber and Square, then marketplace product manager at Lime and founding product manager at Kikoff, where he worked alongside co-founder Saul Fuhrmann.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Waterloo",
+        "canadian_institutions": [
+          "University of Waterloo"
+        ],
+        "canadian_city": ""
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "",
+        "round": "Seed",
+        "kind": "funding",
+        "amount_usd": 3000000,
+        "amount_display": "$3M+",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [
+          "South Park Commons",
+          "Kearny Jackson",
+          "Scribble Ventures"
+        ],
+        "source_urls": [
+          "https://breezyai.notion.site/Founding-Engineer-Breezy-SF-16198c0e472180659a35e3ef3ac91439",
+          "https://www.southparkcommons.com/companies/breezy/"
+        ],
+        "notes": "The company's founding-engineer posting says it raised \"$3MM+\" from leading seed funds (SPC, Kearny Jackson, Scribble Ventures) and subscription-product founders. Date, lead and valuation not disclosed."
+      },
+      {
+        "date": "2026-07",
+        "round": "Wind Down",
+        "kind": "event",
+        "amount_usd": null,
+        "amount_display": "—",
+        "valuation_usd": null,
+        "valuation_display": "Inactive",
+        "lead_investors": [],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.getnextphone.com/blog/breezy-alternative",
+          "https://moneypenny.com/us/resources/blog/breezy-ai-shutting-down-what-to-do/",
+          "https://www.withallo.com/alternative/getbreezy"
+        ],
+        "notes": "Customers were told \"Breezy is winding down\": billing stopped Jun 25, 2026 and service ended Jul 25, 2026. getbreezy.app is now a parked domain."
+      }
+    ],
+    "capital_raised_usd": 3000000,
+    "capital_raised_display": "$3M+",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.southparkcommons.com/companies/breezy/",
+        "https://breezyai.notion.site/Founding-Engineer-Breezy-SF-16198c0e472180659a35e3ef3ac91439",
+        "https://www.producthunt.com/posts/breezy-ai",
+        "https://www.linkedin.com/in/shikevin"
+      ],
+      "last_verified": "2026-12-08T12:55:00-08:00",
+      "notes": "Found in the Dec 2026 sweep of the South Park Commons portfolio. Qualifies on co-founder Kevin Shi, whose LinkedIn lists a Bachelor of Computer Science from the University of Waterloo; the company's own job post introduces him as \"Kevin (UWaterloo, Uber, Square)\". Recorded as education. CAP TABLE: the Android app is published by Socratic Systems, Inc. (package com.socraticSystems.breezy), and the posting is for a role in San Francisco; the legal pages are gone with the domain and there is no Form D, so the state of incorporation is not confirmed. Not the same company as Breezy Software Inc. (getbreezyapp.com, Denver), whose 2023 Form D is unrelated. Co-founder Saul Fuhrmann (Technion) is not listed. ICON: SPC's logo, since the company site is gone."
+    }
+  },
+  {
+    "id": "preseen",
+    "name": "Preseen",
+    "website": "https://preseen.com",
+    "description": "Builds AI forecasting agents for macroeconomic, geopolitical, policy and market events: a user submits a question with a deadline and gets a probability estimate within about 15 minutes that updates as events develop, through the website, an API or MCP connectors. Renamed from Rid, the text-to-sell resale service it launched in Y Combinator's Summer 2025 batch.",
+    "hq_city": "San Francisco",
+    "hq_region": "CA",
+    "hq_country": "US",
+    "industry": "AI",
+    "stage": "Seed",
+    "status": "Private",
+    "founding_year": 2025,
+    "yc_batch": "S'25",
+    "icon_url": "https://preseen.com/apple-touch-icon.png",
+    "founders": [
+      {
+        "id": "veniamin-veselovsky",
+        "name": "Veniamin Veselovsky",
+        "role": "Co-Founder & CEO",
+        "linkedin": "https://www.linkedin.com/in/veniamin-veselovsky-bb1985116",
+        "x_url": "https://x.com/VminVsky",
+        "wikipedia_url": "",
+        "bio": "Co-founder and CEO of Preseen (YC S25). University of Toronto (graduated 2021), where he did research with Ashton Anderson; then EPFL (2023) and a computer science PhD at Princeton on large language models, which he left for YC. Also did research at the Max Planck Institute.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Toronto",
+        "canadian_institutions": [
+          "University of Toronto"
+        ],
+        "canadian_city": ""
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2025",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 500000,
+        "amount_display": "$500K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Y Combinator"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.ycombinator.com/companies/preseen"
+        ],
+        "notes": "Standard YC deal, made while the company was called Rid. No valuation."
+      },
+      {
+        "date": "2026-07",
+        "round": "Seed",
+        "kind": "funding",
+        "amount_usd": null,
+        "amount_display": "",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "South Park Commons"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.southparkcommons.com/news/preseen-why-we-invested",
+          "https://www.southparkcommons.com/companies/preseen/"
+        ],
+        "notes": "SPC's investment post (Jul 30, 2026) says it led the seed; amount, other investors and valuation not disclosed."
+      }
+    ],
+    "capital_raised_usd": 500000,
+    "capital_raised_display": "$500K",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.ycombinator.com/companies/preseen",
+        "https://www.ycombinator.com/founders/1235668-veniamin-veselovsky",
+        "https://preseen.com",
+        "https://rid.me/terms",
+        "https://www.southparkcommons.com/news/preseen-why-we-invested"
+      ],
+      "last_verified": "2026-12-08T12:55:00-08:00",
+      "notes": "Found in the Dec 2026 sweep of the South Park Commons portfolio (also YC S25). Qualifies on CEO Veniamin Veselovsky, whose YC founder page lists the University of Toronto (graduation 2021) before EPFL and Princeton; recorded as education. CAP TABLE: YC lists the company in San Francisco; preseen.com's terms name no entity, but the terms of Rid, its earlier name, are an agreement with Ludus Laboratories Inc., 2261 Market Street, San Francisco, under California law. No Form D. RENAME: ycombinator.com/companies/rid serves the Preseen profile and Rid's YC launch links to preseen.com; co-founder Benedikt (Rid) is no longer listed and Theodore Summer (University of Puget Sound, App Academy) is, without a Canadian link. Only the standard YC cheque is counted in capital raised; the SPC-led seed amount is undisclosed. ICON: the site's apple-touch-icon."
+    }
+  },
+  {
+    "id": "blackwing",
+    "name": "Blackwing",
+    "website": "https://blackwing.fi",
+    "description": "Built a modular layer-2 blockchain for leveraged trading of long-tail crypto assets, whose Limitless Pools let traders hold margin positions without being liquidated. It shut down in April 2026 and its site now only lets users withdraw remaining funds.",
+    "hq_city": "San Francisco",
+    "hq_region": "CA",
+    "hq_country": "US",
+    "industry": "Crypto",
+    "stage": "Seed",
+    "status": "Inactive",
+    "founding_year": 2021,
+    "yc_batch": "",
+    "icon_url": "https://www.southparkcommons.com/cms/companies/cmpnYh6Nnctk.3069943d.webp",
+    "founders": [
+      {
+        "id": "shahmeer-navid",
+        "name": "Shahmeer Navid",
+        "role": "Co-Founder",
+        "linkedin": "https://www.linkedin.com/in/shamwow",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Co-founder of Blackwing (Nov 2022 to Jan 2026). Bachelor of Computer Science, University of Waterloo (2013–2018); high school at Frontenac Secondary School in Kingston, Ontario. Previously an engineer at Robinhood (2018–2022), with internships at Stripe and Facebook; an engineer at SpaceXAI since June 2026.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Waterloo",
+        "canadian_institutions": [
+          "University of Waterloo",
+          "Frontenac Secondary School"
+        ],
+        "canadian_city": "Kingston, ON"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2024-03",
+        "round": "Seed",
+        "kind": "funding",
+        "amount_usd": 4500000,
+        "amount_display": "$4.5M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Hashed",
+          "Gumi Cryptos"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://cryptoslate.com/press-releases/new-modular-blockchain-blackwing-raises-4-5-million-to-build-liquidation-free-trading/",
+          "https://thedefiant.io/news/press-releases/new-modular-blockchain-blackwing-raises-4-5-million-to-build-liquidation-free-trading",
+          "https://www.sec.gov/Archives/edgar/data/1968717/000196871723000001/primary_doc.xml"
+        ],
+        "notes": "Announced Mar 7, 2024. A Form D by Dolores Park Labs Inc (Delaware, San Francisco; sole executive Zorayr Khalapyan) reports $3.78M sold of a $4M offering from Mar 1, 2023, which is most likely the same money before the announcement; it is not counted twice. No valuation disclosed."
+      },
+      {
+        "date": "2026-04",
+        "round": "Wind Down",
+        "kind": "event",
+        "amount_usd": null,
+        "amount_display": "—",
+        "valuation_usd": null,
+        "valuation_display": "Inactive",
+        "lead_investors": [],
+        "other_investors": [],
+        "source_urls": [
+          "https://withdraw.blackwing.fi/"
+        ],
+        "notes": "Co-founder Zorayr Khalapyan's farewell (Apr 26, 2026): no sustainable business model was found and the brand is sunset; users can withdraw remaining funds."
+      }
+    ],
+    "capital_raised_usd": 4500000,
+    "capital_raised_display": "$4.5M",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.southparkcommons.com/companies/blackwing-finance/",
+        "https://withdraw.blackwing.fi/",
+        "https://www.sec.gov/Archives/edgar/data/1968717/000196871723000001/primary_doc.xml",
+        "https://www.linkedin.com/in/shamwow"
+      ],
+      "last_verified": "2026-12-08T12:55:00-08:00",
+      "notes": "Found in the Dec 2026 sweep of the South Park Commons portfolio. Qualifies on co-founder Shahmeer Navid, whose LinkedIn lists a Bachelor of Computer Science from the University of Waterloo and Frontenac Secondary School in Kingston, ON (canadian_city follows the high school), and a Blackwing co-founder role from Nov 2022 to Jan 2026. CAP TABLE: the only Form D tied to CEO Zorayr Khalapyan is Dolores Park Labs Inc, a Delaware corporation in San Francisco (Mar 2023, $3.78M sold), taken to be Blackwing's entity; the site's legal pages are gone. HQ: San Francisco per the Form D; SPC lists New York. CEO Zorayr Khalapyan is not listed (no Canadian link found). ICON: SPC's logo."
+    }
+  },
+  {
+    "id": "human-computer-lab",
+    "name": "Human Computer Lab",
+    "website": "https://www.humancomputerlab.com",
+    "description": "A research lab building expressive robot characters for the home. Its first robot is LeLamp, a desk lamp that moves and reacts to the people around it.",
+    "hq_city": "San Francisco",
+    "hq_region": "CA",
+    "hq_country": "US",
+    "industry": "Consumer",
+    "stage": "Pre-Seed",
+    "status": "Private",
+    "founding_year": 2025,
+    "yc_batch": "",
+    "icon_url": "https://www.southparkcommons.com/cms/companies/cmpVfInBrjFG.b4c1b883.webp",
+    "founders": [
+      {
+        "id": "shahvir-sarkary",
+        "name": "Shahvir Sarkary",
+        "role": "Founder & CEO",
+        "linkedin": "https://www.linkedin.com/in/ssarkary",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Founder and CEO of Human Computer Lab. Bachelor's degree in Psychology and Interactive Arts & Technology, Simon Fraser University (2019–2024), which he attended as an international student.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "Simon Fraser University",
+        "canadian_institutions": [
+          "Simon Fraser University"
+        ],
+        "canadian_city": ""
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": null,
+        "amount_display": "",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [
+          "South Park Commons"
+        ],
+        "source_urls": [
+          "https://www.southparkcommons.com/companies/hcl/"
+        ],
+        "notes": "SPC lists the company in its portfolio; no amount, date or other investors disclosed."
+      }
+    ],
+    "capital_raised_usd": null,
+    "capital_raised_display": "",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.southparkcommons.com/companies/hcl/",
+        "https://www.humancomputerlab.com/",
+        "https://www.humancomputerlab.com/documents/terms-of-use",
+        "https://www.producthunt.com/products/lelamp",
+        "https://www.linkedin.com/in/ssarkary"
+      ],
+      "last_verified": "2026-12-08T12:55:00-08:00",
+      "notes": "Found in the Dec 2026 sweep of the South Park Commons portfolio. Qualifies on founder Shahvir Sarkary, whose LinkedIn lists a bachelor's degree from Simon Fraser University (2019–2024); he studied there as an international student, so the connection is education only. CAP TABLE: the terms of use (Jun 21, 2025) are an agreement with Human Computer Lab, Inc., a Delaware corporation, governed by Delaware law; SPC lists San Francisco. No Form D. ICON: SPC's logo; the site has only a favicon."
+    }
+  },
+  {
+    "id": "june",
+    "name": "June",
+    "website": "https://www.tryjune.ai",
+    "description": "An AI event-design tool: planners turn inspiration into design boards built from their preferred rental vendors' products, see the combination rendered in an event scene, and forward the tracked items to the vendors for ordering.",
+    "hq_city": "San Francisco",
+    "hq_region": "CA",
+    "hq_country": "US",
+    "industry": "AI",
+    "stage": "Pre-Seed",
+    "status": "Private",
+    "founding_year": 2024,
+    "yc_batch": "",
+    "icon_url": "https://www.southparkcommons.com/cms/companies/cmpY5vDoivxh.c719b1dc.webp",
+    "founders": [
+      {
+        "id": "paul-crouther",
+        "name": "Paul Crouther",
+        "role": "Co-Founder",
+        "linkedin": "https://www.linkedin.com/in/paul-crouther-47221b52",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Co-founder of June. Master's degree in Computer Science, Université de Montréal (2020–2022), working on deep reinforcement learning and temporal abstraction. Earlier a B.S. in Electrical Engineering at Texas A&M (2013–2017) and graduate study at UMass Amherst.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "Université de Montréal",
+        "canadian_institutions": [
+          "Université de Montréal"
+        ],
+        "canadian_city": ""
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2024",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": null,
+        "amount_display": "",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [
+          "South Park Commons"
+        ],
+        "source_urls": [
+          "https://www.southparkcommons.com/companies/june/"
+        ],
+        "notes": "SPC lists the company in its portfolio; no amount or other investors disclosed."
+      }
+    ],
+    "capital_raised_usd": null,
+    "capital_raised_display": "",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.southparkcommons.com/companies/june/",
+        "https://www.tryjune.ai/",
+        "https://www.tryjune.ai/terms",
+        "https://www.linkedin.com/in/paul-crouther-47221b52"
+      ],
+      "last_verified": "2026-12-08T12:55:00-08:00",
+      "notes": "Found in the Dec 2026 sweep of the South Park Commons portfolio. Qualifies on co-founder Paul Crouther, whose LinkedIn lists a master's degree in Computer Science from the Université de Montréal (2020–2022), a full graduate degree rather than an exchange; recorded as education. CAP TABLE: the terms of service (Aug 30, 2026) are an agreement with Innovation Nation, Inc., governed by Delaware law with Delaware courts, with a notice address in San Francisco. No Form D. Co-founder Irfan-Ali Manji (Wharton) is not listed; no Canadian link found. ICON: SPC's logo; the site has only a small favicon."
+    }
+  },
+  {
+    "id": "fonus",
+    "name": "Fonus",
+    "website": "https://www.fonusmobile.com",
+    "description": "A mobile virtual network operator selling prepaid wireless plans on AT&T's US network, with calls and texts carried by its own VoIP app and unlimited calling and texting to dozens of countries. Since 2024 it has used Tata Communications' platform for coverage abroad, and its global plans reached more than 100 countries in March 2025.",
+    "hq_city": "Santa Monica",
+    "hq_region": "CA",
+    "hq_country": "US",
+    "industry": "Consumer",
+    "stage": "",
+    "status": "Private",
+    "founding_year": 2019,
+    "yc_batch": "",
+    "icon_url": "https://www.fonusmobile.com/wp-content/uploads/2023/06/fonus_logo_f_only-300x300.png",
+    "founders": [
+      {
+        "id": "simon-tian",
+        "name": "Simon Tian",
+        "role": "Founder & CEO",
+        "linkedin": "",
+        "x_url": "",
+        "wikipedia_url": "https://en.wikipedia.org/wiki/Simon_Tian",
+        "bio": "Founder and CEO of Fonus. Born in Montreal in 1994 and raised in Brossard, Quebec; attended Collège Jean de la Mennais in La Prairie and Marianopolis College in Westmount, which he left at 17 to start Neptune, the wearable-computer company behind the Neptune Pine smartwatch (acquired in 2017). 2015 Thiel Fellow.",
+        "canadian_connection_type": "birthplace_education",
+        "canadian_institution": "Marianopolis College",
+        "canadian_institutions": [
+          "Collège Jean de la Mennais",
+          "Marianopolis College"
+        ],
+        "canadian_city": "Brossard, QC"
+      }
+    ],
+    "funding_rounds": [],
+    "capital_raised_usd": null,
+    "capital_raised_display": "",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Simon_Tian",
+        "https://www.fonusmobile.com/legal/",
+        "https://www.fonusmobile.com/"
+      ],
+      "last_verified": "2026-12-08T12:55:00-08:00",
+      "notes": "Found in the Dec 2026 backfill of Thiel Fellows (Simon Tian, class of 2015, announced from Montreal). Wikipedia: born in Montreal, raised in Brossard, secondary school at Collège Jean de la Mennais (La Prairie), then Marianopolis College; canadian_city follows where he grew up. CAP TABLE: Wikipedia describes Fonus as an American telecommunications company based in Santa Monica, California, launched in November 2019; the site footer reads '© 2026 Fonus Inc.' and the terms are governed by California law, with arbitration in Los Angeles County or Hong Kong. The state of incorporation is not published and there is no Form D; the Hong Kong arbitration option is the only foreign element found. FUNDING: none disclosed for Fonus, so stage and capital raised are left blank (Neptune, his first company, raised about $7M privately plus over $2M in crowdfunding; it was a Canadian company). ICON: the site's own 300x300 logo."
+    }
   }
 ]

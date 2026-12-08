@@ -22,61 +22,16 @@ left-batch (YC no longer lists it in this batch). Held companies are searched
 on EDGAR for a new Form D each run, under `form_d_query` if the log gives one.
 """
 import datetime
-import html
 import json
 import os
 import re
 import sys
 import time
-import urllib.parse
-import urllib.request
 
-ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-UA = {"User-Agent": "Mozilla/5.0 (DominionList research)"}
-YC = "https://www.ycombinator.com"
-
-CA_SCHOOL = re.compile(
-    r"toronto|waterloo|mcgill|british columbia|\bubc\b|queen'?s university|"
-    r"western university|western ontario|mcmaster|alberta|calgary|ottawa|"
-    r"carleton|concordia university(?!,? ?(irvine|chicago|wisconsin|texas|portland|st|ann arbor|nebraska))|"
-    r"montr[eé]al|laval|sherbrooke|dalhousie|manitoba|saskatchewan|regina|"
-    r"university of victoria|simon fraser|york university|ryerson|"
-    r"toronto metropolitan|guelph|university of windsor|lakehead|laurier|"
-    r"brock university|memorial university|new brunswick|acadia|"
-    r"st\.? francis xavier|mount allison|trent university|bishop'?s university|"
-    r"thompson rivers|ontario|qu[eé]bec|uqam|polytechnique montr|"
-    r"[eé]cole de technologie sup|c[eé]gep|coll[eè]ge (jean|de |brébeuf|notre)|"
-    r"vancouver|nova scotia|canada|canadian|ivey|rotman|schulich|desautels|"
-    r"sauder|smith school|haskayne|telfer|uvic|\bsfu\b|sheridan|seneca|humber|"
-    r"\bbcit\b|upper canada college|brebeuf|collegiate|(?<!senior )secondary school|"
-    r"vector institute|\bmila\b", re.I)
-CA_BIO = re.compile(
-    r"canad|toronto|waterloo|vancouver|montr[eé]al|ottawa|calgary|edmonton|"
-    r"winnipeg|halifax|ontario|qu[eé]bec|british columbia|alberta|mcgill|"
-    r"\bubc\b|uoft|u of t|mcmaster|queen'?s", re.I)
-
-
-def get(url, tries=3):
-    for i in range(tries):
-        try:
-            req = urllib.request.Request(url, headers=UA)
-            with urllib.request.urlopen(req, timeout=30) as r:
-                return r.read().decode("utf-8", "ignore")
-        except Exception as e:  # noqa: BLE001 - retry any network error
-            if i == tries - 1:
-                print(f"  ! {url}: {e}", file=sys.stderr)
-                return ""
-            time.sleep(2 * (i + 1))
-
-
-def page_props(text):
-    m = re.search(r'data-page="([^"]+)"', text)
-    return json.loads(html.unescape(m.group(1)))["props"] if m else {}
-
-
-def domain(u):
-    u = (u or "").lower().split("//")[-1].split("/")[0]
-    return u[4:] if u.startswith("www.") else u
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from sweeplib import (CA_BIO, CA_SCHOOL, ROOT, YC, domain, edgar_form_d, get,  # noqa: E402
+                      load_db, save)
+from sweeplib import yc_props as page_props  # noqa: E402
 
 
 def batch_slugs(batch):
@@ -95,16 +50,6 @@ def batch_slugs(batch):
     return slugs, len(mirror), len(fresh)
 
 
-def load_db():
-    cos = json.load(open(os.path.join(ROOT, "data", "companies.json")))
-    by_dom = {domain(c.get("website")): c["id"] for c in cos if c.get("website")}
-    by_name = {c["name"].lower(): c["id"] for c in cos}
-    people = {}
-    for c in cos:
-        for f in c["founders"]:
-            people.setdefault(f["name"].lower(), []).append(c["id"])
-    return {c["id"] for c in cos}, by_dom, by_name, people
-
 
 def screen_founder(f):
     prof = page_props(get(f"{YC}/founders/{f['user_id']}")).get("founder") or {}
@@ -115,20 +60,6 @@ def screen_founder(f):
     return {"name": f["full_name"], "title": f.get("title") or "", "schools": schools,
             "flags": flags, "linkedin": f.get("linkedin_url") or ""}
 
-
-def edgar_form_d(name, since):
-    """Form D filings naming `name`, filed on or after `since` (YYYY-MM-DD)."""
-    q = urllib.parse.quote(f'"{name}"')
-    d = json.loads(get(f"https://efts.sec.gov/LATEST/search-index?q={q}&forms=D") or "{}")
-    hits = [(h["_source"].get("display_names"), h["_source"].get("file_date"))
-            for h in d.get("hits", {}).get("hits", [])]
-    return [h for h in hits if (h[1] or "") >= since][:3]
-
-
-def save(log, path):
-    os.makedirs(os.path.dirname(path), exist_ok=True)
-    with open(path, "w") as fh:
-        fh.write(json.dumps(log, indent=1, ensure_ascii=False) + "\n")
 
 
 def main(argv):

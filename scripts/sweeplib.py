@@ -1,0 +1,125 @@
+"""Shared helpers for the research sweeps (yc_sweep, spc_sweep, thiel_sweep).
+
+Each sweep keeps a log in research/<program>.json so a re-run only looks at
+people it has never seen. Outcomes used across logs: added, in-db, held,
+excluded, no-canadian-link, pending (flagged, waiting for a manual check),
+unchecked (education not yet looked up), left-batch.
+"""
+import datetime
+import html
+import json
+import os
+import re
+import sys
+import time
+import urllib.parse
+import urllib.request
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+UA = {"User-Agent": "Mozilla/5.0 (DominionList research)"}
+YC = "https://www.ycombinator.com"
+
+CA_SCHOOL = re.compile(
+    r"toronto|waterloo|mcgill|british columbia|\bubc\b|queen'?s university|"
+    r"\bwestern university|western ontario|mcmaster|alberta|calgary|ottawa|"
+    r"carleton university|concordia university(?!,? ?(irvine|chicago|wisconsin|texas|portland|st|ann arbor|nebraska))|"
+    r"montr[eé]al|laval|sherbrooke|dalhousie|manitoba|saskatchewan|regina|"
+    r"university of victoria|simon fraser|(?<!new )york university|ryerson|"
+    r"toronto metropolitan|guelph|university of windsor|lakehead|laurier|"
+    r"brock university|memorial university|new brunswick|acadia|"
+    r"st\.? francis xavier|mount allison|trent university|bishop'?s university|"
+    r"thompson rivers|ontario(?! christian)|qu[eé]bec|uqam|polytechnique montr|"
+    r"[eé]cole de technologie sup|c[eé]gep|coll[eè]ge (jean|de |brébeuf|notre)|"
+    r"vancouver|nova scotia|canada|canadian|ivey|rotman|schulich|desautels|"
+    r"sauder|(?<!h\. )smith school|haskayne|telfer|uvic|\bsfu\b|sheridan|seneca|humber|"
+    r"\bbcit\b|upper canada college|brebeuf|collegiate(?! school| academy)|"
+    r"(?<!senior )secondary school|st\.? lawrence college|algonquin college|"
+    r"conestoga|fanshawe|george brown|mohawk college|niagara college|"
+    r"vector institute|\bmila\b", re.I)
+CA_BIO = re.compile(
+    r"canad|toronto|waterloo|vancouver|montr[eé]al|ottawa|calgary|edmonton|"
+    r"winnipeg|halifax|ontario|qu[eé]bec|british columbia|alberta|mcgill|"
+    r"\bubc\b|uoft|u of t|mcmaster|queen['’]s|saskatoon|regina|victoria, bc|"
+    r"kitchener|mississauga|brampton|markham|hamilton, on|london, on", re.I)
+
+
+def today():
+    return datetime.date.today().isoformat()
+
+
+def get(url, tries=3):
+    for i in range(tries):
+        try:
+            req = urllib.request.Request(url, headers=UA)
+            with urllib.request.urlopen(req, timeout=30) as r:
+                return r.read().decode("utf-8", "ignore")
+        except Exception as e:  # noqa: BLE001 - retry any network error
+            if i == tries - 1:
+                print(f"  ! {url}: {e}", file=sys.stderr)
+                return ""
+            time.sleep(2 * (i + 1))
+
+
+def domain(u):
+    u = (u or "").lower().split("//")[-1].split("/")[0]
+    return u[4:] if u.startswith("www.") else u
+
+
+def bio_flags(text):
+    return [f"bio: {m}" for m in sorted({m.lower() for m in CA_BIO.findall(text or "")})]
+
+
+def school_flags(schools):
+    return [s for s in schools if s and CA_SCHOOL.search(s)]
+
+
+def load_db():
+    """Database lookups: ids, website domain -> id, name -> id, founder name -> ids."""
+    cos = json.load(open(os.path.join(ROOT, "data", "companies.json")))
+    by_dom = {domain(c.get("website")): c["id"] for c in cos if c.get("website")}
+    by_name = {c["name"].lower(): c["id"] for c in cos}
+    people = {}
+    for c in cos:
+        for f in c["founders"]:
+            people.setdefault(f["name"].lower(), []).append(c["id"])
+    return {c["id"] for c in cos}, by_dom, by_name, people
+
+
+def yc_props(text):
+    m = re.search(r'data-page="([^"]+)"', text)
+    return json.loads(html.unescape(m.group(1)))["props"] if m else {}
+
+
+def yc_founder_schools(user_id):
+    prof = yc_props(get(f"{YC}/founders/{user_id}")).get("founder") or {}
+    return [s.get("name") for s in (prof.get("schools") or []) if s.get("name")]
+
+
+def edgar_form_d(name, since):
+    """Form D filings naming `name`, filed on or after `since` (YYYY-MM-DD)."""
+    q = urllib.parse.quote(f'"{name}"')
+    d = json.loads(get(f"https://efts.sec.gov/LATEST/search-index?q={q}&forms=D") or "{}")
+    hits = [(h["_source"].get("display_names"), h["_source"].get("file_date"))
+            for h in d.get("hits", {}).get("hits", [])]
+    return [h for h in hits if (h[1] or "") >= since][:3]
+
+
+def log_path(name):
+    return os.path.join(ROOT, "research", f"{name}.json")
+
+
+def load_log(path, default):
+    return json.load(open(path)) if os.path.exists(path) else default
+
+
+def save(log, path):
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+    with open(path, "w") as fh:
+        fh.write(json.dumps(log, indent=1, ensure_ascii=False) + "\n")
+
+
+def outcome_counts(entries):
+    counts = {}
+    for e in entries:
+        counts[e.get("outcome")] = counts.get(e.get("outcome"), 0) + 1
+    return counts
