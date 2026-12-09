@@ -27,9 +27,9 @@ import sys
 import time
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from sweeplib import (YC, bio_flags, domain, get, load_db, load_log,  # noqa: E402
-                      log_path, outcome_counts, save, school_flags, today,
-                      yc_founder_schools, yc_props)
+from sweeplib import (add_yc_schools, bio_flags, domain, get, load_db,  # noqa: E402
+                      load_log, log_path, outcome_counts, save, school_flags,
+                      today, yc_index)
 
 SPC = "https://www.southparkcommons.com"
 LOG = log_path("spc")
@@ -62,24 +62,6 @@ def company_page(slug):
     site = re.search(r'<a href="([^"]+)"[^>]*>\s*<span>Website</span>', main)
     body = text_of(main.replace(aside, " "))
     return founders, (site.group(1) if site else ""), body
-
-
-def yc_index():
-    """website domain -> YC slug, from the yc-oss mirror of YC's directory."""
-    allc = json.loads(get("https://yc-oss.github.io/api/companies/all.json") or "[]")
-    return {domain(c.get("website")): c["slug"] for c in allc if c.get("website")}
-
-
-def add_yc_schools(entry, yc_slug):
-    c = yc_props(get(f"{YC}/companies/{yc_slug}")).get("company") or {}
-    yc_by_name = {f["full_name"].lower(): f["user_id"] for f in c.get("founders", [])}
-    entry["yc_slug"] = yc_slug
-    for f in entry["founders"]:
-        uid = yc_by_name.get(f["name"].lower())
-        if uid:
-            f["schools"] = yc_founder_schools(uid)
-            f["edu"] = "yc"
-            time.sleep(0.3)
 
 
 def rescore(entry, people):
