@@ -3117,9 +3117,11 @@
      ]
     }
    ],
-   "outcome": "pending",
+   "outcome": "in-db",
    "db_id": null,
-   "page_flags": []
+   "page_flags": [],
+   "decided": "2026-12-09",
+   "note": "Same company as crema-social: Crema Social renamed. Same founders (Timothy Chen, Tony Xia), founded 2023 in New York, and speedrun's crema-social page is gone. The app's terms name Someone Somewhere LLC (New York law)."
   },
   "soundmap": {
    "slug": "soundmap",
@@ -4120,12 +4122,14 @@
      "flags": []
     }
    ],
-   "outcome": "pending",
+   "outcome": "held",
    "db_id": null,
    "page_flags": [
     "bio: canad",
     "bio: vancouver"
-   ]
+   ],
+   "decided": "2026-12-09",
+   "note": "Greathorn Games Inc., Vancouver; jurisdiction not found, no Form D. Karl Kent studied at Sheridan and Seneca; Ian Dundore (RPI, New York) has no Canadian link."
   },
   "hooper": {
    "slug": "hooper",
@@ -4753,9 +4757,11 @@
      "flags": []
     }
    ],
-   "outcome": "pending",
+   "outcome": "added",
    "db_id": null,
-   "page_flags": []
+   "page_flags": [],
+   "decided": "2026-12-09",
+   "note": "Tristan Amell, born in Toronto (own speedrun profile). Plots Inc., US and California law."
   },
   "rehearsals": {
    "slug": "rehearsals",
@@ -4946,9 +4952,11 @@
      "flags": []
     }
    ],
-   "outcome": "pending",
+   "outcome": "no-canadian-link",
    "db_id": null,
-   "page_flags": []
+   "page_flags": [],
+   "decided": "2026-12-09",
+   "note": "False positive: 'Canada' only in 'municipalities across US and Canada'. Founders grew up in Iran and moved to the US at 14."
   },
   "talus-robotics": {
    "slug": "talus-robotics",
@@ -5020,11 +5028,13 @@
      "flags": []
     }
    ],
-   "outcome": "pending",
+   "outcome": "excluded",
    "db_id": null,
    "page_flags": [
     "bio: canad"
-   ]
+   ],
+   "decided": "2026-12-09",
+   "note": "Telem 61 Software Inc., Ontario law (terms); St. John's, NL. Revisit if a US parent appears."
   },
   "unbound": {
    "slug": "unbound",
@@ -6112,12 +6122,14 @@
      ]
     }
    ],
-   "outcome": "pending",
+   "outcome": "excluded",
    "db_id": null,
    "page_flags": [
     "bio: canad",
     "bio: toronto"
-   ]
+   ],
+   "decided": "2026-12-09",
+   "note": "General Magic Technologies Inc., incorporated under the laws of Ontario (EULA); Toronto. Jai Mansukhani (U of T) and Anthony Azrak qualify. Revisit if a US parent appears."
   },
   "jigsaw": {
    "slug": "jigsaw",
@@ -8045,11 +8057,13 @@
      "flags": []
     }
    ],
-   "outcome": "pending",
+   "outcome": "no-canadian-link",
    "db_id": null,
    "page_flags": [
     "bio: mcmaster"
-   ]
+   ],
+   "decided": "2026-12-09",
+   "note": "False positive: 'McMaster' is General H.R. McMaster, a backer. Founders Yale/Oxford and UK."
   },
   "concorda": {
    "slug": "concorda",
@@ -9126,9 +9140,11 @@
      ]
     }
    ],
-   "outcome": "pending",
+   "outcome": "held",
    "db_id": null,
-   "page_flags": []
+   "page_flags": [],
+   "decided": "2026-12-09",
+   "note": "Quanto Technology Labs Holdings Inc. (jurisdiction not stated) plus Quanto Technology Labs Canada Inc. (Toronto, Apr 2024); came through Toronto programs and moved to SF for the residency. Kajanth Nithiyananthan (Toronto Metropolitan) qualifies; Anderson Petergeorge's schools not on LinkedIn."
   },
   "quinn": {
    "slug": "quinn",
@@ -11790,9 +11806,11 @@
      ]
     }
    ],
-   "outcome": "pending",
+   "outcome": "added",
    "db_id": null,
-   "page_flags": []
+   "page_flags": [],
+   "decided": "2026-12-09",
+   "note": "Jaffar Keikei, University of Toronto CS and Waterloo MBET. Mecone Markets, Inc., California law."
   },
   "mirai": {
    "slug": "mirai",
@@ -12547,9 +12565,11 @@
      "flags": []
     }
    ],
-   "outcome": "pending",
+   "outcome": "added",
    "db_id": null,
-   "page_flags": []
+   "page_flags": [],
+   "decided": "2026-12-09",
+   "note": "All three co-founders Waterloo. Entity GAIA REAL ESTATE AI INC. dba Proper Motion (Aug 2026 terms); jurisdiction unconfirmed, recheck."
   },
   "reelful": {
    "slug": "reelful",
@@ -12980,9 +13000,11 @@
      "flags": []
     }
    ],
-   "outcome": "pending",
+   "outcome": "added",
    "db_id": null,
-   "page_flags": []
+   "page_flags": [],
+   "decided": "2026-12-09",
+   "note": "As space-computer. Matthew Ao (U of T, Richmond Hill HS), Arihant Bapna (U of T), Jason Zhao (Queen's). Space Computer, Inc., Delaware."
   },
   "spun-labs": {
    "slug": "spun-labs",
@@ -13204,9 +13226,11 @@
      ]
     }
    ],
-   "outcome": "pending",
+   "outcome": "added",
    "db_id": null,
-   "page_flags": []
+   "page_flags": [],
+   "decided": "2026-12-09",
+   "note": "Yuqi Li, University of Waterloo computer engineering. Tenera AI, Inc., California law."
   },
   "truli": {
    "slug": "truli",

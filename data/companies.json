@@ -10666,9 +10666,9 @@
   {
     "id": "crema-social",
     "legacy_id": "348",
-    "name": "Crema Social",
-    "website": "",
-    "description": "Social/dating platform. a16z Speedrun backed.",
+    "name": "SomeSome",
+    "website": "https://somesome.co",
+    "description": "Global video-chat app for meeting real people around the world, with mandatory AI face verification, live AI translation and moderation. Formerly Crema Social, a dating app built around shared virtual meals.",
     "hq_city": "New York",
     "hq_region": "NY",
     "hq_country": "US",
@@ -10677,14 +10677,14 @@
     "stage": "Pre-Seed",
     "status": "Private",
     "yc_batch": "",
-    "icon_url": "",
+    "icon_url": "https://framerusercontent.com/images/O6PxVsJOZNh5CayXHgl0BzXsc.png",
     "founders": [
       {
         "id": "tony-xia",
         "name": "Tony Xia",
         "linkedin": "https://www.linkedin.com/in/tonnie1028",
         "role": "Co-Founder & CTO",
-        "bio": "Co-Founder & CTO of Crema Social. Vision/AI research at the University of Toronto.",
+        "bio": "Co-founder and CTO of SomeSome (formerly Crema Social). Previously computer vision at DJI and Arraiy (acquired by Matterport), and machine-learning research at the University of Toronto. Scout for the a16z speedrun scout fund.",
         "canadian_connection_type": "education",
         "canadian_institution": "University of Toronto",
         "canadian_city": "Toronto, ON",
@@ -10706,22 +10706,27 @@
         "valuation_display": "",
         "lead_investors": [],
         "other_investors": [
-          "Andreessen Horowitz"
+          "a16z speedrun"
         ],
         "source_urls": [
+          "https://speedrun.a16z.com/companies/somesome",
           "https://www.crunchbase.com/organization/crema-social"
         ],
-        "notes": ""
+        "notes": "a16z speedrun SR003 cohort."
       }
     ],
     "metadata": {
       "sources": [
-        "https://speedrun.a16z.com/companies/crema-social"
+        "https://speedrun.a16z.com/companies/somesome",
+        "https://somesome.co/tos",
+        "https://somesome.co/privacy",
+        "https://www.crunchbase.com/organization/crema-social",
+        "https://www.linkedin.com/in/tonnie1028"
       ],
-      "last_verified": "2026-04-02T00:00:00Z",
+      "last_verified": "2026-12-09T12:47:00-08:00",
       "valuation_usd": null,
       "valuation_display": "",
-      "notes": ""
+      "notes": "RENAMED FROM CREMA SOCIAL (Dec 2026): speedrun's SR003 record now shows SomeSome with the same founders (Timothy Chen, CEO; Tony Xia, CTO) and founding year (2023, New York), and its crema-social page returns 404. The id stays crema-social so existing links keep working. CAP TABLE: Crema Social, Inc. was plaintiff in Crema Social, Inc. v. Apple Inc. (N.D. Cal., 5:25-cv-08905, Oct 2025); the SomeSome app's terms name Someone Somewhere LLC under New York law and its privacy policy Someone Somewhere Inc. CANADIAN LINK: Tony Xia's LinkedIn lists no education, only a part-time machine-learning research role at the University of Toronto (Jun–Sep 2022); YesPress and Google's profile summary give him a University of Toronto computer science degree. Timothy Chen (MIT) has no Canadian link."
     },
     "capital_raised_usd": 500000,
     "capital_raised_display": "$500K"
@@ -58182,6 +58187,457 @@
       ],
       "last_verified": "2026-12-08T21:24:00-08:00",
       "notes": "Sent by the owner (Kajen Thavaraj's YC W27 announcement on X, Dec 8, 2026); not yet in YC's directory, so the W27 sweep has not seen it. Both co-founders qualify: Kajen Thavaraj studied computer engineering at the University of Toronto after Markham District High School (class of 2022), and Tommy Lee studies computer engineering at the University of Waterloo, per their LinkedIn profiles as shown in search results and Dealroom (LinkedIn itself was not reachable). Neither has a completed degree on record; both left to start the company. CAP TABLE: San Francisco per Dealroom and the founders' profiles, founded Sep 2026; the site has no legal pages and there is no Form D yet, so the entity is unconfirmed. YC's standard deal is made with a US (Delaware) corporation. Recheck once the company appears in the YC directory or files a Form D."
+    }
+  },
+  {
+    "id": "plots",
+    "name": "Plots",
+    "website": "https://plots.events",
+    "description": "AI-powered event discovery app for Gen Z that helps people find live experiences, meet new people and spend more time in real life.",
+    "hq_city": "Los Angeles",
+    "hq_region": "CA",
+    "hq_country": "US",
+    "industry": "Consumer",
+    "stage": "Seed",
+    "status": "Private",
+    "founding_year": 2023,
+    "yc_batch": "",
+    "icon_url": "https://plots.events/apple-touch-icon.png",
+    "founders": [
+      {
+        "id": "tristan-amell",
+        "name": "Tristan Amell",
+        "role": "Co-Founder & CEO",
+        "linkedin": "https://www.linkedin.com/in/tristan-amell-888399133",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Co-founder and CEO of Plots since July 2023. Born in Toronto and raised in Paris; former Division I track and field athlete at UCLA.",
+        "canadian_connection_type": "birthplace",
+        "canadian_institution": "",
+        "canadian_institutions": [],
+        "canadian_city": "Toronto, ON"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2025-01",
+        "round": "Seed",
+        "kind": "funding",
+        "amount_usd": null,
+        "amount_display": "Undisclosed",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [
+          "a16z speedrun"
+        ],
+        "source_urls": [
+          "https://speedrun.a16z.com/companies/plots",
+          "https://www.crunchbase.com/organization/plots"
+        ],
+        "notes": "a16z speedrun SR004 cohort. Seed announced January 2025. Best Nights VC, Ethos Fund and angel Glen Anderson are also reported as investors, with about $2.5M raised in total across pre-seed, angel and seed (VCBacked, via search results; not confirmed from a primary source)."
+      }
+    ],
+    "capital_raised_usd": null,
+    "capital_raised_display": "",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://speedrun.a16z.com/companies/plots",
+        "https://plots.events/support/termsofservice",
+        "https://www.crunchbase.com/organization/plots"
+      ],
+      "last_verified": "2026-12-09T12:39:00-08:00",
+      "notes": "Found in the a16z speedrun sweep (SR004). Tristan Amell's own speedrun profile says he was born in Toronto and grew up in Paris before moving to Los Angeles; his co-founder Ryan Ogle (Tinder's founding CTO, from Seattle) has no Canadian link. CAP TABLE: the terms of service are an agreement with Plots Inc. under US and California law; Los Angeles headquarters. No Form D found."
+    }
+  },
+  {
+    "id": "tenera",
+    "name": "Tenera",
+    "website": "https://trytenera.ai",
+    "description": "Simulation models that predict how users will react to software changes, and the effect on business metrics, before they ship; sold to product teams at large companies.",
+    "hq_city": "San Francisco",
+    "hq_region": "CA",
+    "hq_country": "US",
+    "industry": "AI",
+    "stage": "Pre-Seed",
+    "status": "Private",
+    "founding_year": 2026,
+    "yc_batch": "",
+    "icon_url": "https://trytenera.ai/tenera-icon.png",
+    "founders": [
+      {
+        "id": "yuqi-li",
+        "name": "Yuqi Li",
+        "role": "Co-Founder & CTO",
+        "linkedin": "https://www.linkedin.com/in/yuqiliofficial",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Co-founder and CTO of Tenera. Previously built simulated users at NVIDIA and was founding AI engineer at Doctronic; published reinforcement-learning researcher. BASc in Computer Engineering from the University of Waterloo, then a master's at Carnegie Mellon.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Waterloo",
+        "canadian_institutions": [
+          "University of Waterloo"
+        ]
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2026-07",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 500000,
+        "amount_display": "$500K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "a16z speedrun"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://speedrun.a16z.com/companies/tenera",
+          "https://speedrun.a16z.com/faq"
+        ],
+        "notes": "Standard a16z speedrun deal: $500K for 10% on a SAFE, with up to $500K more in the next qualifying round (speedrun FAQ). SR007 cohort (Jul–Oct 2026). No other round disclosed."
+      }
+    ],
+    "capital_raised_usd": 500000,
+    "capital_raised_display": "$500K",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://speedrun.a16z.com/companies/tenera",
+        "https://trytenera.ai/terms",
+        "https://www.linkedin.com/in/yuqiliofficial"
+      ],
+      "last_verified": "2026-12-09T12:39:00-08:00",
+      "notes": "Found in the a16z speedrun sweep (SR007). Yuqi Li's University of Waterloo computer engineering degree is on his speedrun profile and his LinkedIn. Co-founder and CEO Nicole Orsak (Stanford MS&E, ex-Uber Eats) has no Canadian link. Founded April 2026. CAP TABLE: the terms name Tenera AI, Inc. under California law; San Francisco. No Form D (SAFE funding)."
+    }
+  },
+  {
+    "id": "mecone",
+    "name": "Mecone",
+    "website": "https://mecone.trade",
+    "description": "Infrastructure that lets exchanges list perpetual futures on long-tail and illiquid assets, using prediction-market data to set reference prices.",
+    "hq_city": "Stanford",
+    "hq_region": "CA",
+    "hq_country": "US",
+    "industry": "Fintech",
+    "stage": "Pre-Seed",
+    "status": "Private",
+    "founding_year": 2026,
+    "yc_batch": "",
+    "icon_url": "https://img.logo.dev/mecone.trade?token=pk_TMPlbc0JR9SVBY_55sZSPQ&retina=true&fallback=404",
+    "founders": [
+      {
+        "id": "jaffar-keikei",
+        "name": "Jaffar Keikei",
+        "role": "Co-Founder & CTO",
+        "linkedin": "https://www.linkedin.com/in/jaffarkeikei",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Co-founder and CTO of Mecone. BSc in Computer Science from the University of Toronto (2021–2025), then the Master of Business, Entrepreneurship and Technology at the University of Waterloo. Two Google internships.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Toronto",
+        "canadian_institutions": [
+          "University of Toronto",
+          "University of Waterloo"
+        ]
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2026-06",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 500000,
+        "amount_display": "$500K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "a16z speedrun"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://speedrun.a16z.com/companies/mecone",
+          "https://speedrun.a16z.com/faq"
+        ],
+        "notes": "Standard a16z speedrun deal: $500K for 10% on a SAFE, with up to $500K more in the next qualifying round (speedrun FAQ). PitchBook records a $500K a16z deal on June 26, 2026 (via search results). SR007 cohort."
+      }
+    ],
+    "capital_raised_usd": 500000,
+    "capital_raised_display": "$500K",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://speedrun.a16z.com/companies/mecone",
+        "https://mecone.trade/legal/terms-conditions",
+        "https://www.linkedin.com/in/jaffarkeikei"
+      ],
+      "last_verified": "2026-12-09T12:39:00-08:00",
+      "notes": "Found in the a16z speedrun sweep (SR007). Jaffar Keikei's speedrun profile and LinkedIn give a University of Toronto computer science degree (2021–2025) and the University of Waterloo MBET (2025–2028). His co-founders Alexander Wesley (Berkeley, Stanford Law), Hugo Stack (Wofford, Cambridge) and Anastasia Larionova were not found to have Canadian links. CAP TABLE: the terms and privacy policy name Mecone Markets, Inc. under California law; Stanford, California. No Form D (SAFE funding)."
+    }
+  },
+  {
+    "id": "space-computer",
+    "name": "Space",
+    "website": "https://spacefs.com",
+    "description": "AI-native distributed filesystem that makes cloud-hosted files behave like local ones, streaming only the bytes an application or agent needs so people and agents can work from one live filesystem.",
+    "hq_city": "San Francisco",
+    "hq_region": "CA",
+    "hq_country": "US",
+    "industry": "AI",
+    "stage": "Pre-Seed",
+    "status": "Private",
+    "founding_year": 2026,
+    "yc_batch": "",
+    "icon_url": "https://spacefs.com/favicon.png",
+    "founders": [
+      {
+        "id": "matthew-ao",
+        "name": "Matthew Ao",
+        "role": "Co-Founder & CEO",
+        "linkedin": "https://www.linkedin.com/in/matthew-r-ao",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Co-founder and CEO of Space. Previously bootstrapped Eden.so to over $1M ARR in under ten months. Studied computer engineering at the University of Toronto (2020–2024) before leaving to build startups, after Richmond Hill High School.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Toronto",
+        "canadian_institutions": [
+          "University of Toronto",
+          "Richmond Hill High School"
+        ],
+        "canadian_city": "Richmond Hill, ON"
+      },
+      {
+        "id": "arihant-bapna",
+        "name": "Arihant Bapna",
+        "role": "Co-Founder & CTO",
+        "linkedin": "https://www.linkedin.com/in/abapna",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Co-founder and CTO of Space. BSc in Computer Science from the University of Toronto (2021–2026). Co-founded Eden.so with Matthew Ao.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Toronto",
+        "canadian_institutions": [
+          "University of Toronto"
+        ]
+      },
+      {
+        "id": "jason-zhao",
+        "name": "Jason Zhao",
+        "role": "Co-Founder & COO",
+        "linkedin": "https://www.linkedin.com/in/zhaoyjason",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Co-founder and COO of Space. BASc in Engineering Physics and Computing from Queen's University.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "Queen's University",
+        "canadian_institutions": [
+          "Queen's University"
+        ]
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2026-08-18",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 2400000,
+        "amount_display": "$2.4M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "a16z speedrun"
+        ],
+        "other_investors": [
+          "Golden Ventures",
+          "Northside Ventures"
+        ],
+        "source_urls": [
+          "https://www.globenewswire.com/news-release/2026/08/18/3347063/0/en/space-raises-2-4m-led-by-a16z-speedrun-to-build-the-ai-native-filesystem-for-humans-and-agents.html"
+        ],
+        "notes": "SR007 cohort. About a dozen angels also took part, from companies including Parsec, Sentry, Stan, Superwhisper and Modem."
+      }
+    ],
+    "capital_raised_usd": 2400000,
+    "capital_raised_display": "$2.4M",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://speedrun.a16z.com/companies/space",
+        "https://spacefs.com/terms/",
+        "https://www.globenewswire.com/news-release/2026/08/18/3347063/0/en/space-raises-2-4m-led-by-a16z-speedrun-to-build-the-ai-native-filesystem-for-humans-and-agents.html",
+        "https://www.linkedin.com/in/matthew-r-ao",
+        "https://www.linkedin.com/in/abapna",
+        "https://www.linkedin.com/in/zhaoyjason"
+      ],
+      "last_verified": "2026-12-09T12:39:00-08:00",
+      "notes": "Found in the a16z speedrun sweep (SR007). All three co-founders qualify on education, per LinkedIn: Matthew Ao (University of Toronto computer engineering 2020–2024, left without a degree; Richmond Hill High School, Ontario), Arihant Bapna (University of Toronto computer science) and Jason Zhao (Queen's engineering physics). Arihant goes by Ari on speedrun; his LinkedIn also lists a Winston Churchill High School (2019–2021), not added because several schools share the name. CAP TABLE: the terms are with Space Computer, Inc., a Delaware corporation; the press release is datelined San Francisco. No Form D found."
+    }
+  },
+  {
+    "id": "proper-motion",
+    "name": "Proper Motion",
+    "website": "https://propermotion.ai",
+    "description": "Continual-learning infrastructure for AI agents that turns real-world agent interactions into lessons, so deployed agents become more reliable and capable over time.",
+    "hq_city": "San Francisco",
+    "hq_region": "CA",
+    "hq_country": "US",
+    "industry": "AI",
+    "stage": "Pre-Seed",
+    "status": "Private",
+    "founding_year": 2025,
+    "yc_batch": "",
+    "icon_url": "https://www.propermotion.ai/apple-icon",
+    "founders": [
+      {
+        "id": "advitya-chhabra",
+        "name": "Advitya Chhabra",
+        "role": "Co-Founder & CEO",
+        "linkedin": "https://www.linkedin.com/in/advityachhabra",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Co-founder and CEO of Proper Motion. Previously a software engineer at Citadel Securities (2022–2026), where he owned US equities market data. Honours Software Engineering at the University of Waterloo, where he was valedictorian.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Waterloo",
+        "canadian_institutions": [
+          "University of Waterloo"
+        ]
+      },
+      {
+        "id": "adrian-aliu",
+        "name": "Adrian Aliu",
+        "role": "Co-Founder & COO",
+        "linkedin": "https://www.linkedin.com/in/adrian-aliu",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Co-founder and COO of Proper Motion. Bachelor of Environmental Studies in Honours Planning at the University of Waterloo; worked as a planner at WSP in Toronto, Montreal and London on large infrastructure projects. Deferred Harvard Law School to start the company.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Waterloo",
+        "canadian_institutions": [
+          "University of Waterloo"
+        ]
+      },
+      {
+        "id": "rafit-jamil",
+        "name": "Rafit Jamil",
+        "role": "Co-Founder",
+        "linkedin": "https://www.linkedin.com/in/rafitj",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Co-founder of Proper Motion. At OpenAI he founded the User Reward Model team and co-created self-healing agents for ChatGPT. Software Engineering at the University of Waterloo.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Waterloo",
+        "canadian_institutions": [
+          "University of Waterloo"
+        ]
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2026-07",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 500000,
+        "amount_display": "$500K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "a16z speedrun"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://speedrun.a16z.com/companies/proper-motion",
+          "https://speedrun.a16z.com/faq"
+        ],
+        "notes": "Standard a16z speedrun deal: $500K for 10% on a SAFE, with up to $500K more in the next qualifying round (speedrun FAQ). SR007 cohort. The company also cites angels from Anthropic, OpenAI, Ramp, Citadel, Linear and Baseten; no amounts disclosed."
+      }
+    ],
+    "capital_raised_usd": 500000,
+    "capital_raised_display": "$500K",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://speedrun.a16z.com/companies/proper-motion",
+        "https://www.propermotion.ai/terms",
+        "https://www.linkedin.com/in/advityachhabra",
+        "https://www.linkedin.com/in/adrian-aliu",
+        "https://www.linkedin.com/in/rafitj"
+      ],
+      "last_verified": "2026-12-09T12:39:00-08:00",
+      "notes": "Found in the a16z speedrun sweep (SR007). All three co-founders studied at the University of Waterloo, per LinkedIn and their speedrun profiles. CAP TABLE: speedrun lists San Francisco. The August 14, 2026 terms and privacy policy (as indexed by Google) were an agreement with GAIA REAL ESTATE AI INC. doing business as Proper Motion; the current pages name no entity and no jurisdiction, and there is no Form D. Jurisdiction unconfirmed: recheck for a US (e.g. Delaware) registration."
+    }
+  },
+  {
+    "id": "world-mechanics",
+    "name": "World Mechanics",
+    "website": "https://worldmechanics.ai",
+    "description": "Interpretability research and tools for AI models of the physical world (vision, video, robotics and other sensor data): methods to see what a model has learned, how it uses it and why it fails, for teams building physical AI.",
+    "hq_city": "San Francisco",
+    "hq_region": "CA",
+    "hq_country": "US",
+    "industry": "AI",
+    "stage": "Pre-Seed",
+    "status": "Private",
+    "founding_year": 2026,
+    "yc_batch": "",
+    "icon_url": "https://worldmechanics.ai/apple-touch-icon.png",
+    "founders": [
+      {
+        "id": "sonia-joseph",
+        "name": "Sonia Joseph",
+        "role": "Co-Founder & CEO",
+        "linkedin": "https://www.linkedin.com/in/soniamjoseph",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Co-founder and CEO of World Mechanics. Master's in Computer Science from McGill University (2021–2023), then PhD research at Mila and McGill's LiNC Lab (2021–2026) on the interpretability of vision, video and world models, advised by Blake Richards. Visiting researcher on Meta FAIR's JEPA world-model team (2024–2026). BA in neuroscience and computer science from Princeton.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "McGill University",
+        "canadian_institutions": [
+          "McGill University",
+          "Mila — Quebec AI Institute"
+        ]
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2026-12-09",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 30000000,
+        "amount_display": "$30M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Andreessen Horowitz"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://worldmechanics.ai/blog/letter-from-our-ceo/",
+          "https://www.linkedin.com/feed/update/urn:li:activity:7536514216439074817/"
+        ],
+        "notes": "Announced Dec 9, 2026 in the CEO's letter and in a16z's post (Justine Moore, Christine Cheng, Martin Casado). Other investors not named."
+      }
+    ],
+    "capital_raised_usd": 30000000,
+    "capital_raised_display": "$30M",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://worldmechanics.ai/",
+        "https://worldmechanics.ai/blog/letter-from-our-ceo/",
+        "https://www.linkedin.com/feed/update/urn:li:activity:7536514216439074817/",
+        "https://www.linkedin.com/in/soniamjoseph"
+      ],
+      "last_verified": "2026-12-09T12:47:00-08:00",
+      "notes": "Sent by the owner (a16z's announcement post and Sonia Joseph's LinkedIn). Sonia Joseph qualifies on education: McGill master's in computer science (2021–2023) and PhD at Mila/McGill (2021–2026); she grew up in Massachusetts (Acton-Boxborough Regional High School). Co-founders Constantin Venhoff (Oxford, RWTH Aachen; London) and Ananya Kachru (Yale) have no Canadian link. CAP TABLE: the CEO's letter says World Mechanics is headquartered in San Francisco, will open a Montreal office in early 2027, and was incorporated as a public benefit corporation (state not stated). The site has no legal pages and there is no Form D yet; recheck for one. CEO since Aug 2026."
     }
   }
 ]

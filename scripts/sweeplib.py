@@ -40,7 +40,7 @@ CA_SCHOOL = re.compile(
 CA_BIO = re.compile(
     r"canad|toronto|waterloo|vancouver|montr[eé]al|ottawa|calgary|edmonton|"
     r"winnipeg|halifax|ontario|qu[eé]bec|british columbia|alberta|mcgill|"
-    r"\bubc\b|uoft|u of t|mcmaster|queen['’]s|saskatoon|regina|victoria, bc|"
+    r"\bubc\b|uoft|u of t|(?<!h\.r\. )mcmaster|queen['’]s|saskatoon|regina|victoria, bc|"
     r"kitchener|mississauga|brampton|markham|hamilton, on|london, on", re.I)
 
 
