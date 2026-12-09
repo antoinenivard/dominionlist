@@ -35,7 +35,7 @@ import time
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from sweeplib import (CA_BIO, YC, bio_flags, domain, get, load_db,  # noqa: E402
                       load_log, log_path, outcome_counts, save, school_flags,
-                      today, yc_founder_schools, yc_props)
+                      today, yc_founder_schools, yc_index, yc_props)
 
 EMBED = "https://portal.neo.com/embed/portfolio"
 LOG = log_path("neo")
@@ -55,12 +55,6 @@ def company_list():
             s += part[1]
     i = s.find('{"companies":')
     return json.JSONDecoder().raw_decode(s[i:])[0]["companies"] if i >= 0 else []
-
-
-def yc_index():
-    """website domain -> YC slug, from the yc-oss mirror of YC's directory."""
-    allc = json.loads(get("https://yc-oss.github.io/api/companies/all.json") or "[]")
-    return {domain(c.get("website")): c["slug"] for c in allc if c.get("website")}
 
 
 def add_yc_founders(entry, yc_slug):

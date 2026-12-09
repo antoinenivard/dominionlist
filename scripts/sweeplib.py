@@ -1,4 +1,4 @@
-"""Shared helpers for the research sweeps (yc_sweep, spc_sweep, thiel_sweep).
+"""Shared helpers for the research sweeps (yc, spc, thiel, neo, speedrun).
 
 Each sweep keeps a log in research/<program>.json so a re-run only looks at
 people it has never seen. Outcomes used across logs: added, in-db, held,
@@ -94,6 +94,25 @@ def yc_props(text):
 def yc_founder_schools(user_id):
     prof = yc_props(get(f"{YC}/founders/{user_id}")).get("founder") or {}
     return [s.get("name") for s in (prof.get("schools") or []) if s.get("name")]
+
+
+def yc_index():
+    """website domain -> YC slug, from the yc-oss mirror of YC's directory."""
+    allc = json.loads(get("https://yc-oss.github.io/api/companies/all.json") or "[]")
+    return {domain(c.get("website")): c["slug"] for c in allc if c.get("website")}
+
+
+def add_yc_schools(entry, yc_slug):
+    """Give the entry's founders who are also founders of this YC company their YC schools."""
+    c = yc_props(get(f"{YC}/companies/{yc_slug}")).get("company") or {}
+    yc_by_name = {f["full_name"].lower(): f["user_id"] for f in c.get("founders", [])}
+    entry["yc_slug"] = yc_slug
+    for f in entry["founders"]:
+        uid = yc_by_name.get(f["name"].lower())
+        if uid:
+            f["schools"] = yc_founder_schools(uid)
+            f["edu"] = "yc"
+            time.sleep(0.3)
 
 
 def edgar_form_d(name, since):
