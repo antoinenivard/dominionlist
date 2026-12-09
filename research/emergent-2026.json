@@ -8,6 +8,10 @@
       "companies": 29,
       "founders": 59,
       "method": "LinkedIn search for founder profiles (session hit a LinkedIn security check after ~50 searches), then public sources: personal sites, press, YC, Crunchbase/RocketReach snippets."
+    },
+    {
+      "date": "2026-12-08",
+      "note": "Resolved the 3 unclear companies on LinkedIn after the owner cleared the security check: none qualify."
     }
   ],
   "companies": {
@@ -43,8 +47,8 @@
       ]
     },
     "Ampersand": {
-      "outcome": "unclear",
-      "note": "Joey Wang not positively identified; Jai Kondapalli (Florida, Georgetown) and Josh Dresner (NY, Michigan) have no Canadian link.",
+      "outcome": "no-canadian-link",
+      "note": "Joey Wang is linkedin.com/in/joeyyuwang (headline '&', ex-Palantir like Josh Dresner): Fox Chapel Area High School (PA), Carnegie Mellon BS/MS CS. Jai Kondapalli (Florida, Georgetown) and Josh Dresner (NY, Michigan) also have no Canadian link.",
       "founders": [
         "Jai Kondapalli",
         "Joey Wang",
@@ -104,8 +108,8 @@
       ]
     },
     "Ghost": {
-      "outcome": "unclear",
-      "note": "Zain Javaid: no hometown or high school found; no Canadian mention anywhere.",
+      "outcome": "no-canadian-link",
+      "note": "Zain Javaid: Anderson High School, Austin, TX, 2021–2025 (LinkedIn); hometown Austin per FloWrestling. No Canadian link.",
       "founders": [
         "Zain Javaid"
       ]
@@ -214,8 +218,8 @@
       ]
     },
     "Tomo": {
-      "outcome": "unclear",
-      "note": "Raymond Chen: no school or hometown found; Justin Quan is UC Berkeley. Check Raymond's LinkedIn (/in/raymondhechen).",
+      "outcome": "no-canadian-link",
+      "note": "Raymond Chen: Duke BS Computer Science; Retool, Meta, Anduril, all US (LinkedIn, checked 8 Dec 2026). Justin Quan: UC Berkeley.",
       "founders": [
         "Justin Quan",
         "Raymond Chen"
