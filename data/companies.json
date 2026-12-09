@@ -55161,10 +55161,10 @@
         "id": "jeffrey-lin",
         "name": "Jeffrey Lin",
         "role": "Co-Founder & CEO",
-        "linkedin": "",
+        "linkedin": "https://www.linkedin.com/in/jeffreyllin",
         "x_url": "",
         "wikipedia_url": "",
-        "bio": "Co-founder and CEO of Tesser (YC W27). Systems Design Engineering at the University of Waterloo. Previously founding engineer at Fleetline (YC S25) and a software engineering intern at Shopify and at Agentnoon (YC W22). Twice a founder with two exits.",
+        "bio": "Co-founder and CEO of Tesser (YC W27). Studied Systems Design Engineering at the University of Waterloo (2024–2026). Previously founding engineer at Fleetline (YC S25) and a software engineering intern at Shopify and at Agentnoon (YC W22), both in Toronto. Twice a founder with two exits.",
         "canadian_connection_type": "education",
         "canadian_institution": "University of Waterloo",
         "canadian_institutions": [
@@ -55199,10 +55199,11 @@
       "valuation_display": "",
       "sources": [
         "https://www.ycombinator.com/companies/tesser",
-        "https://tesser.sh"
+        "https://tesser.sh",
+        "https://www.linkedin.com/in/jeffreyllin"
       ],
-      "last_verified": "2026-11-01T12:00:00-08:00",
-      "notes": "Sourced from the Y Combinator investor announcement email of 30 October 2026. BATCH: the email grouped it with the Fall 2026 announcements but its YC page reads “Winter 2027”, so it is recorded as W'27. Qualifies on Jeffrey Lin, whose YC bio reads “Systems Design Engineering at University of Waterloo”. NOTE ON THE FOUNDER SLUG: /founders/jeffrey-lin is a DIFFERENT Jeffrey Lin (CTO of Datoric, NYU) — do not source this entry from that page. HQ IS UNKNOWN: YC lists no location for Tesser, so hq_city and hq_region are left empty rather than guessed. Co-founder and CTO Rohan Godha is Georgia Tech CS and is not listed. LOGO: logo.dev returns a 200 for tesser.sh but serves a screenshot of the homepage, not a mark, so icon_url points at the site's own /icon.svg instead."
+      "last_verified": "2026-12-08T16:04:00-08:00",
+      "notes": "Sourced from the Y Combinator investor announcement email of 30 October 2026. BATCH: the email grouped it with the Fall 2026 announcements but its YC page reads “Winter 2027”, so it is recorded as W'27. Qualifies on Jeffrey Lin, whose YC bio reads “Systems Design Engineering at University of Waterloo”. NOTE ON THE FOUNDER SLUG: /founders/jeffrey-lin is a DIFFERENT Jeffrey Lin (CTO of Datoric, NYU) — do not source this entry from that page. HQ IS UNKNOWN: YC lists no location for Tesser, so hq_city and hq_region are left empty rather than guessed. Co-founder and CTO Rohan Godha is Georgia Tech CS and is not listed. LOGO: logo.dev returns a 200 for tesser.sh but serves a screenshot of the homepage, not a mark, so icon_url points at the site's own /icon.svg instead. LINKEDIN (Dec 2026): /in/jeffreyllin confirms him as Co-founder & CEO of Tesser (YC W27), University of Waterloo BASc Systems Design Engineering 2024–2026, Shopify and Agentnoon internships in Toronto (2025). YC still lists no city, so HQ stays empty."
     }
   },
   {
