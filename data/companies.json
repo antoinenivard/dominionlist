@@ -58099,5 +58099,89 @@
       "notes": "Added at the owner's request on co-founder and CEO Alex Garden (born and raised in Canada, hometown Vancouver; co-founded Relic Entertainment in Vancouver), also listed under Mnemom. Co-founder Julia Collins is not listed. CAP TABLE: all three Form Ds name a Delaware corporation incorporated in 2015 (Zume Pizza, Inc., renamed Zume, Inc. by 2018) at 250 Polaris Ave, Mountain View, CA; Wikipedia gives a later headquarters in Camarillo, CA. FUNDING: capital raised is the sum of the three Form Ds; press totals run $445M to $446M. Valuation is recorded as 0 (Inactive) after the June 2023 shutdown and assignment for the benefit of creditors, following the Getaround convention; the last priced valuation was $2.25B in 2018. ICON: the post-2020 Zume mark via logo.dev for zume.com (zumepizza.com now serves an unrelated site).",
       "valuation_type": "post_bankruptcy"
     }
+  },
+  {
+    "id": "iterative-labs",
+    "name": "Iterative Labs",
+    "website": "https://iterativelabs.ai",
+    "description": "A research lab for scientific AI that trains models to run open-ended research with labs, pharma and biotech companies, and builds DiscoveryGym, a benchmark in which agents get a lab simulator, a budget and a research problem and must choose, pay for and iterate on experiments.",
+    "hq_city": "San Francisco",
+    "hq_region": "CA",
+    "hq_country": "US",
+    "industry": "AI",
+    "stage": "Pre-Seed",
+    "status": "Private",
+    "founding_year": 2026,
+    "yc_batch": "W'27",
+    "icon_url": "https://iterativelabs.ai/apple-icon.png",
+    "founders": [
+      {
+        "id": "kajen-thavaraj",
+        "name": "Kajen Thavaraj",
+        "role": "Co-Founder & CEO",
+        "linkedin": "https://www.linkedin.com/in/kajen-thavaraj",
+        "x_url": "https://x.com/kajencf",
+        "wikipedia_url": "",
+        "bio": "Co-founder and CEO of Iterative Labs. Previously a machine-learning engineer on Figure's Helix AI (2026) and on Neuralink's brain-computer interface team (2026). Earlier co-founded CallFusion in Toronto (2023–2025), which built voice AI agents for financial companies, and, while in high school, the Toronto digital-marketing agency Ionic-X Media. Studied computer engineering at the University of Toronto after Markham District High School (2022).",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Toronto",
+        "canadian_institutions": [
+          "University of Toronto",
+          "Markham District High School"
+        ],
+        "canadian_city": "Markham, ON"
+      },
+      {
+        "id": "tommy-lee",
+        "name": "Tommy Lee",
+        "role": "Co-Founder & CTO",
+        "linkedin": "https://www.linkedin.com/in/tommylee-",
+        "x_url": "https://x.com/tommy_c_lee",
+        "wikipedia_url": "",
+        "bio": "Co-founder and CTO of Iterative Labs. Previously a machine-learning engineer at Neuralink and an engineer at NVIDIA and on Tesla Autopilot. Studies computer engineering at the University of Waterloo.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Waterloo",
+        "canadian_institutions": [
+          "University of Waterloo"
+        ]
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2026",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 500000,
+        "amount_display": "$500K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Y Combinator"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://x.com/kajencf/status/2130392437264679118",
+          "https://iterativelabs.ai/"
+        ],
+        "notes": "Standard YC deal (Winter 2027 batch, announced Dec 8, 2026). No other round disclosed and no valuation."
+      }
+    ],
+    "capital_raised_usd": 500000,
+    "capital_raised_display": "$500K",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://iterativelabs.ai/",
+        "https://x.com/kajencf/status/2130392437264679118",
+        "https://x.com/kajencf",
+        "https://dealroom.co/just-founded/iterative-labs",
+        "https://app.dealroom.co/companies/iterative_labs",
+        "https://www.linkedin.com/in/kajen-thavaraj",
+        "https://www.linkedin.com/in/tommylee-"
+      ],
+      "last_verified": "2026-12-08T21:24:00-08:00",
+      "notes": "Sent by the owner (Kajen Thavaraj's YC W27 announcement on X, Dec 8, 2026); not yet in YC's directory, so the W27 sweep has not seen it. Both co-founders qualify: Kajen Thavaraj studied computer engineering at the University of Toronto after Markham District High School (class of 2022), and Tommy Lee studies computer engineering at the University of Waterloo, per their LinkedIn profiles as shown in search results and Dealroom (LinkedIn itself was not reachable). Neither has a completed degree on record; both left to start the company. CAP TABLE: San Francisco per Dealroom and the founders' profiles, founded Sep 2026; the site has no legal pages and there is no Form D yet, so the entity is unconfirmed. YC's standard deal is made with a US (Delaware) corporation. Recheck once the company appears in the YC directory or files a Form D."
+    }
   }
 ]
