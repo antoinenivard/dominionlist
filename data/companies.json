@@ -21150,10 +21150,11 @@
         "canadian_connection_type": "education",
         "canadian_institution": "University of British Columbia",
         "canadian_institutions": [
-          "University of British Columbia"
+          "University of British Columbia",
+          "McGill University"
         ],
         "wikipedia_url": "",
-        "x_url": "https://x.com/veerpy"
+        "x_url": "https://x.com/veerbia"
       }
     ],
     "funding_rounds": [
@@ -57667,6 +57668,436 @@
       ],
       "last_verified": "2026-12-08T20:47:00-08:00",
       "notes": "Found in the Dec 2026 sweep of the Neo portfolio. Qualifies on former co-founder Jack Luo, whose LinkedIn lists a Doctor of Medicine from McGill University (2018–2023) and Marianopolis College (2015–2017), with a Flyby co-founder role from Aug 2019 to May 2024; he lives in Toronto. Added on the owner's call (8 Dec 2026): 2023 press names only Jason Lu (CEO) and Cat Orman (COO) as co-founders and dates the founding to 2020, so his co-founder title rests on his own LinkedIn. No canadian_city: his home town is not published and Marianopolis is a pre-university college. CAP TABLE: the privacy policy and terms name Flyby Robotics, Inc., 610 E Franklin Ave, El Segundo, CA 90245, with California governing law (state of incorporation not published). The only Form D is a $23,500 investor SPV (New Era Ventures Flyby Robotics, a series of CGF2021 LLC, Apr 2025), not the company's own raise. FUNDING: $4M seed in 2023 plus a $3.3M round reported only by CB Insights (total $7.3M per CB Insights). ICON: the site's SVG logo."
+    }
+  },
+  {
+    "yc_batch": "",
+    "status": "Private",
+    "hq_country": "US",
+    "id": "peak",
+    "name": "Peak",
+    "website": "https://peak.inc",
+    "description": "Builds a fast cloud for code, starting with drop-in CI runners for GitHub Actions on high-frequency bare-metal fleets: teams switch by changing one line and their builds run several times faster.",
+    "hq_city": "Palo Alto",
+    "hq_region": "CA",
+    "industry": "Enterprise",
+    "stage": "Early Stage",
+    "founding_year": 2026,
+    "icon_url": "https://peak.inc/brand/apple-touch-icon.png",
+    "founders": [
+      {
+        "id": "veer-bhatia",
+        "name": "Veer Bhatia",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/veerbhatia",
+        "x_url": "https://x.com/veerbia",
+        "wikipedia_url": "",
+        "bio": "Founder of Peak. Previously an engineer at Datadog (2025–2026), working on Bits Code, AI special projects and new products, and at Baseten (2025) on early voice models and forward-deployed engineering; before that a founding engineer at Julius AI. Studied mathematics and computer science at the University of British Columbia (Dean's List, ACM ICPC Pacific Northwest) and computer science at McGill University.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of British Columbia",
+        "canadian_institutions": [
+          "University of British Columbia",
+          "McGill University"
+        ]
+      }
+    ],
+    "funding_rounds": [],
+    "capital_raised_usd": null,
+    "capital_raised_display": "",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://peak.inc/",
+        "https://peak.inc/terms",
+        "https://peak.inc/privacy",
+        "https://peak.inc/careers",
+        "https://www.newcomer.co/p/emergent-2026",
+        "https://x.com/veerbia",
+        "https://www.linkedin.com/in/veerbhatia"
+      ],
+      "last_verified": "2026-12-08T21:11:00-08:00",
+      "notes": "Found on Newcomer and Felicis' Emergent list (Nov 2026), nominated by Rogo's Gabriel Stengel; to qualify, a company cannot have raised more than a seed round. Qualifies on founder Veer Bhatia (UBC mathematics and computer science, plus McGill computer science, per his LinkedIn), who is also listed under Julius AI. CAP TABLE: the beta terms of service name PeakInfra Inc. (the privacy policy says Peak Inc.), with Delaware governing law and arbitration in Delaware. No Form D found. Palo Alto per the founder's X and LinkedIn profiles. FOUNDING YEAR: his current role started Oct 2026 per LinkedIn; the company's first public pages date from Nov 2026. FUNDING: none disclosed."
+    }
+  },
+  {
+    "yc_batch": "",
+    "status": "Private",
+    "hq_country": "US",
+    "id": "alljoined",
+    "name": "Alljoined",
+    "website": "https://www.alljoined.com",
+    "description": "Builds non-invasive brain-computer interfaces that decode what people see and attend to from EEG, training models on its own large-scale datasets, including Alljoined-1.6M, the largest public EEG-image dataset. Its AIR-O model identifies which physical object a person is looking at.",
+    "hq_city": "San Francisco",
+    "hq_region": "CA",
+    "industry": "AI",
+    "stage": "Seed",
+    "founding_year": 2023,
+    "icon_url": "https://www.alljoined.com/apple-touch-icon.png",
+    "founders": [
+      {
+        "id": "jonathan-xu",
+        "name": "Jonathan Xu",
+        "role": "Founder & CEO",
+        "linkedin": "https://www.linkedin.com/in/jonathanxu01",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Founder and CEO of Alljoined. Studied computer science at the University of Waterloo, did machine-learning research at Stanford under Stefano Ermon and David Lobell, and worked on neural decoding at the National University of Singapore; a contributor to the MindEye2 paper.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Waterloo",
+        "canadian_institutions": [
+          "University of Waterloo"
+        ]
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2026-08",
+        "round": "Seed",
+        "kind": "funding",
+        "amount_usd": 16185000,
+        "amount_display": "$16.2M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.sec.gov/Archives/edgar/data/2166029/000216602926000001/primary_doc.xml",
+          "https://glitchwire.com/news/a-san-francisco-startup-says-it-can-tell-what-youre-looking/"
+        ],
+        "notes": "Form D filed Nov 23, 2026: $16.185M sold of an $18.745M equity offering to 45 investors, first sale Aug 6, 2026; no investors named. Vasudev Bailey (formerly a managing partner at ARTIS Ventures, an early backer) is listed as a director. PitchBook puts total funding at $16.2M. Labelled Seed because Emergent only admits companies that have raised no more than a seed round."
+      }
+    ],
+    "capital_raised_usd": 16185000,
+    "capital_raised_display": "$16.2M",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.alljoined.com/",
+        "https://www.newcomer.co/p/emergent-2026",
+        "https://www.sec.gov/Archives/edgar/data/2166029/000216602926000001/primary_doc.xml",
+        "https://glitchwire.com/news/a-san-francisco-startup-says-it-can-tell-what-youre-looking/",
+        "https://corememory.com/p/exclusive-alljoined-bci",
+        "https://github.com/Alljoined"
+      ],
+      "last_verified": "2026-12-08T21:11:00-08:00",
+      "notes": "Found on Newcomer and Felicis' Emergent list (Nov 2026), nominated by Runway's Cristóbal Valenzuela. Qualifies on founder Jonathan Xu, who studied computer science at the University of Waterloo (Glitchwire profile; whether he finished the degree is not published). CAP TABLE: Form D issuer Alljoined, Inc., incorporated in Delaware in 2023, 1157 Harrison St, San Francisco. A separate Gaingels AllJoined LLC SPV filed its own Form D (Sep 2026) and is not counted."
+    }
+  },
+  {
+    "yc_batch": "",
+    "status": "Private",
+    "hq_country": "US",
+    "id": "mnemom",
+    "name": "Mnemom",
+    "website": "https://www.mnemom.ai",
+    "description": "Builds open protocols and a hosted trust plane for AI agents: signed, independently held records of what an agent was asked, how it reasoned and what it was allowed to do, plus trust scores and a gateway that screens every model call.",
+    "hq_city": "Mill Valley",
+    "hq_region": "CA",
+    "industry": "AI",
+    "stage": "Early Stage",
+    "founding_year": 2026,
+    "icon_url": "https://www.mnemom.ai/apple-touch-icon.png",
+    "founders": [
+      {
+        "id": "alex-garden",
+        "name": "Alex Garden",
+        "role": "Co-Founder & CEO",
+        "linkedin": "https://www.linkedin.com/in/agarden",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Co-founder and CEO of Mnemom. Born and raised in Canada, he started in games at 15 as a tester at Distinctive Software in Vancouver and in 1997 co-founded Vancouver's Relic Entertainment (Homeworld, Company of Heroes), which he led as CEO until 2004. He later founded Nexon's North American publishing arm, was general manager of Xbox Live and Xbox Music at Microsoft, president of Zynga Studios, and co-founder and CEO of Zume. Also chief investment officer of O'Neil Strategic Capital.",
+        "canadian_connection_type": "birthplace",
+        "canadian_institution": "",
+        "canadian_institutions": [],
+        "canadian_city": "Vancouver, BC"
+      }
+    ],
+    "funding_rounds": [],
+    "capital_raised_usd": null,
+    "capital_raised_display": "",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.mnemom.ai/",
+        "https://www.mnemom.ai/about",
+        "https://www.mnemom.ai/privacy",
+        "https://www.mnemom.ai/terms",
+        "https://www.newcomer.co/p/emergent-2026",
+        "https://dev.to/alexgardenmnemom",
+        "https://restaurantspaces.co/speaker/alex-garden-zume",
+        "https://www.giantbomb.com/wiki/People/Alex_Garden",
+        "https://en.wikipedia.org/wiki/Relic_Entertainment"
+      ],
+      "last_verified": "2026-12-08T21:11:00-08:00",
+      "notes": "Found on Newcomer and Felicis' Emergent list (Nov 2026), nominated by Reid Hoffman. Qualifies on co-founder and CEO Alex Garden: his Zume speaker bio says he was born and raised in Canada, Giant Bomb lists his hometown as Vancouver, BC, and he co-founded Relic Entertainment in Vancouver. Co-founder and CTO Wassim Wehbi (Bellevue, WA; Télécom Paris) is not listed. CAP TABLE: the privacy policy and terms name Mnemom, Inc., 27 Throckmorton Lane, Mill Valley, CA 94941, under Delaware law. No Form D found. FOUNDING YEAR: its GitHub organisation and first public posts date from Feb 2026; one directory says 2023, unconfirmed. FUNDING: none disclosed."
+    }
+  },
+  {
+    "id": "instance-bio",
+    "name": "Instance",
+    "website": "https://instance.bio",
+    "description": "Builds a massively parallel experimental platform, starting with high-throughput DNA synthesis, that measures how many candidate protein binders interact with many targets in a single reaction, generating ground-truth data and grounded environments for post-training and reinforcement learning of biological AI models.",
+    "hq_city": "San Francisco",
+    "hq_region": "CA",
+    "hq_country": "US",
+    "industry": "Health",
+    "stage": "Seed",
+    "status": "Private",
+    "founding_year": 2023,
+    "yc_batch": "",
+    "icon_url": "https://cdn.sanity.io/images/810lcj21/production/347ec8785fa344c94805eab8d1ba5636e4642279-256x256.png",
+    "founders": [
+      {
+        "id": "shawn-morel",
+        "name": "Shawn Morel",
+        "role": "Co-Founder",
+        "linkedin": "https://www.linkedin.com/in/shawnmorel",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Co-founder of Instance. Earlier co-founded Inscriptive (2015–2018) and held engineering roles at Plenty and Rivian. Bachelor of Mathematics in computer science from the University of Waterloo (2002–2007).",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Waterloo",
+        "canadian_institutions": [
+          "University of Waterloo"
+        ]
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2025",
+        "round": "Seed",
+        "kind": "funding",
+        "amount_usd": null,
+        "amount_display": "Undisclosed",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [
+          "Union Square Ventures",
+          "Root Ventures"
+        ],
+        "source_urls": [
+          "https://www.usv.com/portfolio/company/instance"
+        ],
+        "notes": "USV's portfolio lists a 2025 seed investment in Instance; Root Ventures' portfolio also lists the company. Amount and lead not disclosed. PitchBook records a seed round completed in June 2024, which may be an earlier tranche."
+      }
+    ],
+    "capital_raised_usd": null,
+    "capital_raised_display": "",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://instance.bio/",
+        "https://instance.bio/policies/terms-and-conditions",
+        "https://www.usv.com/portfolio/company/instance",
+        "https://www.newcomer.co/p/emergent-2026",
+        "https://www.linkedin.com/in/shawnmorel",
+        "https://www.crunchbase.com/person/shawn-morel"
+      ],
+      "last_verified": "2026-12-08T21:14:00-08:00",
+      "notes": "Found on Newcomer and Felicis' Emergent list (Nov 2026) as Instance Bio, nominated by Adept's David Luan. Qualifies on co-founder Shawn Morel, Bachelor of Mathematics (computer science) from the University of Waterloo, 2002–2007, per his LinkedIn and Crunchbase. Co-founder and CEO David Scott (UC San Diego, MIT PhD) is not listed. CAP TABLE: the terms and conditions name Instance, Inc., under California law with JAMS arbitration in California; the site footer says instance Inc. No Form D found. San Francisco and a 2023 founding per PitchBook."
+    }
+  },
+  {
+    "id": "attention-engineering",
+    "name": "Attention Engineering",
+    "website": "https://attention.inc",
+    "description": "Makes Coast, a desktop AI assistant that keeps a fully local memory of a user's on-screen work and turns it into context for people and their AI agents, anticipating actions and automating repetitive multi-app workflows.",
+    "hq_city": "Palo Alto",
+    "hq_region": "CA",
+    "hq_country": "US",
+    "industry": "AI",
+    "stage": "Pre-Seed",
+    "status": "Private",
+    "founding_year": 2025,
+    "yc_batch": "",
+    "icon_url": "https://attention.inc/favicon.png",
+    "founders": [
+      {
+        "id": "aidan-guo",
+        "name": "Aidan Guo",
+        "role": "Co-Founder",
+        "linkedin": "https://www.linkedin.com/in/aidanguo",
+        "x_url": "https://x.com/aidangch",
+        "wikipedia_url": "",
+        "bio": "Co-founder of Attention Engineering, maker of Coast. Born and raised in Vancouver, he started botting sneakers at 13, grew the sneaker-resale group PremeProfits and co-founded the eco-stationery company Fern. After high school he left computer science at Carnegie Mellon to move to the Bay Area, and is a Z Fellow and Emergent Ventures winner.",
+        "canadian_connection_type": "birthplace",
+        "canadian_institution": "",
+        "canadian_institutions": [],
+        "canadian_city": "Vancouver, BC"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2025-10",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 1250000,
+        "amount_display": "$1.25M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [
+          "Village Global",
+          "Liquid 2 Ventures",
+          "Everyday Intelligence",
+          "Lukas Haas",
+          "Marvin von Hagen",
+          "Felix Schlegel",
+          "Silas Alberti",
+          "Bryan Pellegrino"
+        ],
+        "source_urls": [
+          "https://startupsmagazine.co.uk/article-teen-founder-raises-125m-uncapped-build-ai-desktop-assistant",
+          "https://www.aol.com/articles/two-gen-z-founders-raised-105902534.html"
+        ],
+        "notes": "Uncapped pre-seed announced Oct 9, 2025. The Economic Times (Oct 2026) puts total funding at about $1.6M, unconfirmed."
+      }
+    ],
+    "capital_raised_usd": 1250000,
+    "capital_raised_display": "$1.25M",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://attention.inc/",
+        "https://coast.app/",
+        "https://coast.app/terms",
+        "https://coast.app/privacy",
+        "https://guo.so/",
+        "https://www.newcomer.co/p/emergent-2026",
+        "https://startupsmagazine.co.uk/article-teen-founder-raises-125m-uncapped-build-ai-desktop-assistant",
+        "https://www.aol.com/articles/two-gen-z-founders-raised-105902534.html"
+      ],
+      "last_verified": "2026-12-08T21:17:00-08:00",
+      "notes": "Found on Newcomer and Felicis' Emergent list (Nov 2026), nominated by Snorkel AI's Alex Ratner. Qualifies on co-founder Aidan Guo: his own site says he was born and raised in Vancouver, Startups Magazine calls him a 19-year-old Canadian, and Business Insider says he is originally from Vancouver. Co-founder Julian Windeck (Germany; Cambridge PhD research) is not listed. CAP TABLE: Coast's terms of service and privacy notice name Attention Engineering, Inc., with California governing law; state of incorporation not published, and no Form D found. Palo Alto per Tracxn and the founder's LinkedIn; early press said San Francisco. Engineering team partly in Cambridge, Zurich and Munich."
+    }
+  },
+  {
+    "id": "zume",
+    "name": "Zume",
+    "website": "https://zume.com",
+    "description": "Started as Zume Pizza, a robot-assisted pizza kitchen whose delivery trucks baked pies on the way to customers, then pivoted in 2020 to compostable molded-fiber food packaging and delivery logistics before shutting down in 2023.",
+    "hq_city": "Mountain View",
+    "hq_region": "CA",
+    "hq_country": "US",
+    "industry": "Industrial",
+    "stage": "Series C",
+    "status": "Inactive",
+    "founding_year": 2015,
+    "yc_batch": "",
+    "icon_url": "https://img.logo.dev/zume.com?token=pk_TMPlbc0JR9SVBY_55sZSPQ&retina=true&fallback=404",
+    "founders": [
+      {
+        "id": "alex-garden",
+        "name": "Alex Garden",
+        "role": "Co-Founder & CEO",
+        "linkedin": "https://www.linkedin.com/in/agarden",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Co-founder and CEO of Mnemom. Born and raised in Canada, he started in games at 15 as a tester at Distinctive Software in Vancouver and in 1997 co-founded Vancouver's Relic Entertainment (Homeworld, Company of Heroes), which he led as CEO until 2004. He later founded Nexon's North American publishing arm, was general manager of Xbox Live and Xbox Music at Microsoft, president of Zynga Studios, and co-founder and CEO of Zume. Also chief investment officer of O'Neil Strategic Capital.",
+        "canadian_connection_type": "birthplace",
+        "canadian_institution": "",
+        "canadian_institutions": [],
+        "canadian_city": "Vancouver, BC"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2016-12",
+        "round": "Series A",
+        "kind": "funding",
+        "amount_usd": 22690000,
+        "amount_display": "$22.7M",
+        "valuation_usd": 50000000,
+        "valuation_display": "$50M",
+        "lead_investors": [],
+        "other_investors": [
+          "AME Cloud Ventures",
+          "Maveron",
+          "SignalFire",
+          "Kortschak Investments"
+        ],
+        "source_urls": [
+          "https://www.sec.gov/Archives/edgar/data/1690914/000169091416000001/primary_doc.xml",
+          "https://www.cnbc.com/2017/02/28/zume-pizza-profile.html"
+        ],
+        "notes": "Form D (Zume Pizza, Inc.) filed Dec 7, 2016: $22.69M sold to 51 investors, first sale Nov 22, 2016. Press reported $23M at a $50M post-money valuation (PitchBook via CNBC); lead not disclosed."
+      },
+      {
+        "date": "2017-10",
+        "round": "Series B",
+        "kind": "funding",
+        "amount_usd": 48000001,
+        "amount_display": "$48M",
+        "valuation_usd": 170000000,
+        "valuation_display": "$170M",
+        "lead_investors": [],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.sec.gov/Archives/edgar/data/1690914/000169091417000001/primary_doc.xml",
+          "https://techcrunch.com/2017/10/09/zume-scores-48-million-in-funding-to-expand-its-robotic-pizza-delivery-service/",
+          "https://www.therobotreport.com/robotic-food-prep-biz-zume-raises-48m-in-series-b/"
+        ],
+        "notes": "Form D filed Oct 6, 2017: $48M sold of a $50M offering to 9 investors, first sale Sep 22, 2017. Valuation of about $170M per the WSJ's Nov 2018 report; investors not named."
+      },
+      {
+        "date": "2018-11",
+        "round": "Series C",
+        "kind": "funding",
+        "amount_usd": 374999954,
+        "amount_display": "$375M",
+        "valuation_usd": 2250000000,
+        "valuation_display": "$2.25B",
+        "lead_investors": [
+          "SoftBank Vision Fund"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.sec.gov/Archives/edgar/data/1690914/000169091418000002/primary_doc.xml",
+          "https://techcrunch.com/2018/11/01/zume-reportedly-snags-375-million-from-softbank-for-its-robotic-food-operations/",
+          "https://www.wsj.com/articles/zume-a-food-robotics-startup-gets-375-million-from-softbank-1541102406"
+        ],
+        "notes": "Form D (Zume, Inc.) filed Nov 1, 2018: $375M from a single investor, first sale Oct 17, 2018. The WSJ reported SoftBank Vision Fund's investment valued Zume at $2.25B; a second planned $375M tranche was reported but not confirmed by filings."
+      },
+      {
+        "date": "2023-06",
+        "round": "Wind Down",
+        "kind": "event",
+        "amount_usd": null,
+        "amount_display": "",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.bloomberg.com/news/articles/2023-06-03/fallen-pizza-startup-zume-shuts-down-after-raising-millions",
+          "https://www.businessinsider.com/zume-robot-pizza-delivery-startup-shuts-down-2023-6"
+        ],
+        "notes": "Shut down in June 2023 (The Information, via Bloomberg and Business Insider) and entered an assignment for the benefit of creditors. It had laid off most staff and dropped pizza for compostable packaging in January 2020."
+      }
+    ],
+    "capital_raised_usd": 445689955,
+    "capital_raised_display": "$445.7M",
+    "metadata": {
+      "valuation_usd": 0,
+      "valuation_display": "Inactive",
+      "sources": [
+        "https://www.sec.gov/Archives/edgar/data/1690914/000169091416000001/primary_doc.xml",
+        "https://www.sec.gov/Archives/edgar/data/1690914/000169091417000001/primary_doc.xml",
+        "https://www.sec.gov/Archives/edgar/data/1690914/000169091418000002/primary_doc.xml",
+        "https://en.wikipedia.org/wiki/Zume",
+        "https://news.crunchbase.com/business/memo-from-zume-ceo-says-no-more-pizza-just-packaging/",
+        "https://www.businessinsider.com/zume-pizza-inside-story-softbank-alex-garden-robots-2020-2",
+        "https://restaurantspaces.co/speaker/alex-garden-zume"
+      ],
+      "last_verified": "2026-12-08T21:21:00-08:00",
+      "notes": "Added at the owner's request on co-founder and CEO Alex Garden (born and raised in Canada, hometown Vancouver; co-founded Relic Entertainment in Vancouver), also listed under Mnemom. Co-founder Julia Collins is not listed. CAP TABLE: all three Form Ds name a Delaware corporation incorporated in 2015 (Zume Pizza, Inc., renamed Zume, Inc. by 2018) at 250 Polaris Ave, Mountain View, CA; Wikipedia gives a later headquarters in Camarillo, CA. FUNDING: capital raised is the sum of the three Form Ds; press totals run $445M to $446M. Valuation is recorded as 0 (Inactive) after the June 2023 shutdown and assignment for the benefit of creditors, following the Getaround convention; the last priced valuation was $2.25B in 2018. ICON: the post-2020 Zume mark via logo.dev for zume.com (zumepizza.com now serves an unrelated site).",
+      "valuation_type": "post_bankruptcy"
     }
   }
 ]
