@@ -57347,5 +57347,326 @@
       "last_verified": "2026-12-08T12:55:00-08:00",
       "notes": "Found in the Dec 2026 backfill of Thiel Fellows (Simon Tian, class of 2015, announced from Montreal). Wikipedia: born in Montreal, raised in Brossard, secondary school at Collège Jean de la Mennais (La Prairie), then Marianopolis College; canadian_city follows where he grew up. CAP TABLE: Wikipedia describes Fonus as an American telecommunications company based in Santa Monica, California, launched in November 2019; the site footer reads '© 2026 Fonus Inc.' and the terms are governed by California law, with arbitration in Los Angeles County or Hong Kong. The state of incorporation is not published and there is no Form D; the Hong Kong arbitration option is the only foreign element found. FUNDING: none disclosed for Fonus, so stage and capital raised are left blank (Neptune, his first company, raised about $7M privately plus over $2M in crowdfunding; it was a Canadian company). ICON: the site's own 300x300 logo."
     }
+  },
+  {
+    "id": "chai-discovery",
+    "name": "Chai Discovery",
+    "website": "https://www.chaidiscovery.com",
+    "description": "Builds frontier AI models that predict and reprogram the interactions between biochemical molecules, including the Chai-1 structure-prediction model and Chai-2 for de novo antibody design. Its models power drug-discovery partnerships with Eli Lilly, Novartis and Pfizer.",
+    "hq_city": "San Francisco",
+    "hq_region": "CA",
+    "hq_country": "US",
+    "industry": "AI",
+    "stage": "Series C",
+    "status": "Private",
+    "founding_year": 2024,
+    "yc_batch": "",
+    "icon_url": "https://framerusercontent.com/images/GJGIRhiMoAIv0hl9KDGSIa5FCEw.png",
+    "founders": [
+      {
+        "id": "jacques-boitreaud",
+        "name": "Jacques Boitreaud",
+        "role": "Co-Founder",
+        "linkedin": "https://www.linkedin.com/in/jacques-boitreaud",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Co-founder of Chai Discovery (2024–present). Master of Science in Computer Science at McGill University (2019–2020) in Jérôme Waldispühl's lab, working on graph learning for RNA drug design and generative molecular optimization, after a research internship there in 2019; studied computer science, biology and applied mathematics at École Polytechnique (2016–2020). Previously AI scientist and then machine learning lead at Aqemia (2020–2023).",
+        "canadian_connection_type": "education",
+        "canadian_institution": "McGill University",
+        "canadian_institutions": [
+          "McGill University"
+        ]
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2024-09",
+        "round": "Seed",
+        "kind": "funding",
+        "amount_usd": 30000000,
+        "amount_display": "~$30M",
+        "valuation_usd": 150000000,
+        "valuation_display": "$150M",
+        "lead_investors": [
+          "Thrive Capital",
+          "OpenAI",
+          "Dimension Capital"
+        ],
+        "other_investors": [
+          "Conviction",
+          "Neo",
+          "Lachy Groom",
+          "Amplify Partners"
+        ],
+        "source_urls": [
+          "https://chaidiscovery.com/news/seed-announcement",
+          "https://www.bloomberg.com/news/articles/2024-09-09/openai-thrive-capital-back-six-month-old-ai-drug-discovery-startup"
+        ],
+        "notes": "Announced Sep 9, 2024, six months after founding; Chai's announcement gives 'approximately $30M'. Bloomberg reported the $150M valuation."
+      },
+      {
+        "date": "2025-08",
+        "round": "Series A",
+        "kind": "funding",
+        "amount_usd": 70000000,
+        "amount_display": "$70M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Menlo Ventures"
+        ],
+        "other_investors": [
+          "Yosemite",
+          "DST Global",
+          "SV Angel",
+          "Avenir",
+          "DCVC",
+          "Thrive Capital",
+          "OpenAI",
+          "Dimension Capital"
+        ],
+        "source_urls": [
+          "https://www.businesswire.com/news/home/20250806670137/en",
+          "https://builtin.com/articles/chai-discovery-secures-70m-series-a-20250808"
+        ],
+        "notes": "Announced Aug 2025; brought total funding to $100M. No valuation disclosed."
+      },
+      {
+        "date": "2025-12",
+        "round": "Series B",
+        "kind": "funding",
+        "amount_usd": 130000000,
+        "amount_display": "$130M",
+        "valuation_usd": 1300000000,
+        "valuation_display": "$1.3B",
+        "lead_investors": [
+          "General Catalyst",
+          "Oak HC/FT"
+        ],
+        "other_investors": [
+          "Menlo Ventures",
+          "OpenAI",
+          "Dimension Capital",
+          "Thrive Capital",
+          "Neo",
+          "Yosemite",
+          "Lachy Groom",
+          "SV Angel",
+          "Glade Brook",
+          "Emerson Collective"
+        ],
+        "source_urls": [
+          "https://techcrunch.com/2025/12/15/openai-backed-biotech-firm-chai-discovery-raises-130m-series-b-at-1-3b-valuation/",
+          "https://www.businesswire.com/news/home/20251214931432/en/"
+        ],
+        "notes": "Announced Dec 15, 2025 at a $1.3B valuation; total raised over $225M."
+      },
+      {
+        "date": "2026-07",
+        "round": "Series C",
+        "kind": "funding",
+        "amount_usd": 400000000,
+        "amount_display": "$400M",
+        "valuation_usd": 3800000000,
+        "valuation_display": "$3.8B",
+        "lead_investors": [
+          "Index Ventures"
+        ],
+        "other_investors": [
+          "Kleiner Perkins",
+          "Sequoia Capital",
+          "Dimension Capital",
+          "OpenAI",
+          "Thrive Capital"
+        ],
+        "source_urls": [
+          "https://www.businesswire.com/news/home/20260713849009/en/",
+          "https://siliconangle.com/2026/07/14/chai-discovery-nabs-400m-series-c-ai-designed-antibodies-reach-big-pharma/",
+          "https://fiercebiotech.com/biotech/chai-brews-400m-series-c-fuel-ai-used-lilly-novartis-and-pfizer"
+        ],
+        "notes": "Announced Jul 14, 2026; led by Index Ventures with Kleiner Perkins, Sequoia and Dimension, and OpenAI and Thrive returning. $3.8B valuation, about triple the Series B mark; total raised about $630M."
+      }
+    ],
+    "capital_raised_usd": 630000000,
+    "capital_raised_display": "$630M",
+    "metadata": {
+      "valuation_usd": 3800000000,
+      "valuation_display": "$3.8B",
+      "valuation_type": "post_money",
+      "sources": [
+        "https://www.chaidiscovery.com/",
+        "https://www.chaidiscovery.com/privacy-policy",
+        "https://portal.neo.com/embed/portfolio",
+        "https://www.linkedin.com/in/jacques-boitreaud",
+        "https://techcrunch.com/2026/01/16/from-openais-offices-to-a-deal-with-eli-lilly-how-chai-discovery-became-one-of-the-flashiest-names-in-ai-drug-development/",
+        "https://www.fenwick.com/insights/experience/fenwick-represents-chai-discovery-400m-series-c-funding"
+      ],
+      "last_verified": "2026-12-08T17:37:00-08:00",
+      "notes": "Found in the Dec 2026 sweep of the Neo portfolio (Neo invested in the seed and Series B). Qualifies on co-founder Jacques Boitreaud, whose LinkedIn lists a Master of Science in Computer Science from McGill University (2019–2020) and 17 months at McGill (research intern Apr–Aug 2019, then graduate research fellow Sep 2019–Aug 2020), overlapping his École Polytechnique years; it is listed as a degree, not an exchange term. The other co-founders (CEO Joshua Meier, Jack Dent, Matthew McPartlon) studied at Harvard and the University of Chicago and have no Canadian link found. No canadian_city: his Canadian tie is university only. CAP TABLE: founded in San Francisco in 2024 by OpenAI, Meta, Stripe and Absci alumni; press and data providers place HQ in San Francisco, and an SEC filing by General Catalyst Global Resilience Merger Corp. names 'Chai Discovery, Inc.'. No Form D is on EDGAR and the privacy policy does not name the entity; no foreign parent was found. ICON: the site's favicon."
+    }
+  },
+  {
+    "id": "makora",
+    "name": "Makora",
+    "website": "https://makora.com",
+    "description": "Uses AI agents to automatically write and tune GPU kernels and optimize every layer of the inference stack, sold as optimized inference endpoints (MakoraInference) alongside its kernel generator (MakoraGenerate). Formerly called Mako, it grew out of research at Cornell Tech.",
+    "hq_city": "New York",
+    "hq_region": "NY",
+    "hq_country": "US",
+    "industry": "AI",
+    "stage": "Seed",
+    "status": "Private",
+    "founding_year": 2024,
+    "yc_batch": "",
+    "icon_url": "https://framerusercontent.com/images/qNNRyX6gfjHOtyWmuzKmJe55T0.png",
+    "founders": [
+      {
+        "id": "mohamed-abdelfattah",
+        "name": "Mohamed Abdelfattah",
+        "role": "Co-Founder & Chief Science Officer",
+        "linkedin": "https://www.linkedin.com/in/mabdelfattah",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Co-founder and Chief Science Officer of Makora (since June 2024) and assistant professor at Cornell Tech and Cornell Engineering (since 2022). PhD in Computer Engineering from the University of Toronto (2011–2016); MSc in Embedded Systems from the University of Stuttgart and BSc in Electronics from the German University in Cairo. Previously a principal scientist and manager at Samsung's AI Center in Cambridge, UK.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Toronto",
+        "canadian_institutions": [
+          "University of Toronto"
+        ]
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2025-08",
+        "round": "Seed",
+        "kind": "funding",
+        "amount_usd": 8500000,
+        "amount_display": "$8.5M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "M13"
+        ],
+        "other_investors": [
+          "Neo",
+          "Flybridge",
+          "K5 Global",
+          "Irregular Expressions"
+        ],
+        "source_urls": [
+          "https://www.news.cornell.edu/stories/2025/08/mako-faculty-led-startup-based-cornell-tech-raises-85-million",
+          "https://aimmediahouse.com/manufacturing/mako-secures-8-5m-to-speed-gpu-programming-across-hardware-platforms",
+          "https://www.sec.gov/Archives/edgar/data/2050856/000205085625000001/primary_doc.xml"
+        ],
+        "notes": "Announced Aug 25, 2025, under the name Mako. A Form D by A2 Labs, Inc. (Delaware, incorporated 2024; executive Waleed Atallah) reports $8,566,222 of equity and debt sold, first sale Dec 20, 2024, which is taken to be the same round, so it is not counted twice. No valuation disclosed."
+      }
+    ],
+    "capital_raised_usd": 8500000,
+    "capital_raised_display": "$8.5M",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://makora.com/",
+        "https://makora.com/privacy-policy",
+        "https://portal.neo.com/embed/portfolio",
+        "https://www.linkedin.com/in/mabdelfattah",
+        "https://www.m13.co/company/makora",
+        "https://dealroom.co/news/163336-makora-lands-1-75m-grant-to-make-ai-inference-cheaper-to-run"
+      ],
+      "last_verified": "2026-12-08T17:37:00-08:00",
+      "notes": "Found in the Dec 2026 sweep of the Neo portfolio. Qualifies on co-founder and CSO Mohamed Abdelfattah, whose LinkedIn lists a PhD in Computer Engineering from the University of Toronto (2011–2016). Co-founders Waleed Atallah (CEO) and Łukasz Dudziak (CTO) have no Canadian education. No canadian_city: his Canadian tie is university only. CAP TABLE: the privacy policy names 'A2 Labs Inc. (d/b/a Makora Inc.)' with a mailing address at 11 E Loop Rd, Suite 381, New York, NY 10044 (Roosevelt Island, home of Cornell Tech); the Form D shows A2 Labs, Inc. is a Delaware corporation incorporated in 2024. FUNDING: the $1.75M NSF-backed STRIDE Ventures AI Efficiency Challenge grant (Oct 2026) is non-dilutive and is not counted in capital raised. ICON: the site's apple-touch icon."
+    }
+  },
+  {
+    "id": "flyby-robotics",
+    "name": "Flyby Robotics",
+    "website": "https://www.flybyrobotics.com",
+    "description": "Designs and assembles the F-11 Series in the US: NDAA-compliant, programmable drones with an open NVIDIA Jetson Orin NX GPU, RTK mapping and swappable payloads, sold to developers, researchers, critical-infrastructure and national-security users as a DJI alternative. It began with last-mile food delivery by drone, launching in Phoenix in 2023.",
+    "hq_city": "El Segundo",
+    "hq_region": "CA",
+    "hq_country": "US",
+    "industry": "Industrial",
+    "stage": "Seed",
+    "status": "Private",
+    "founding_year": 2020,
+    "yc_batch": "",
+    "icon_url": "https://www.flybyrobotics.com/logo/flyby_robotics_logo_black_32px.svg",
+    "founders": [
+      {
+        "id": "jack-luo",
+        "name": "Jack Luo",
+        "role": "Co-Founder",
+        "linkedin": "https://www.linkedin.com/in/jackwluo",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Co-founder of Flyby Robotics (Aug 2019 to May 2024), where he built the product and infrastructure for last-mile drone delivery. Doctor of Medicine from McGill University (2018–2023), after pre-university studies at Marianopolis College in Montreal (2015–2017). Earlier a software engineer at Plotly in Montreal (2016–2018), working on Dash and Dash Bio, and an analyst at Matrix Capital Management (2018–2019). Now based in Toronto as co-founder and CEO of Quantified Health and co-founder of Modern Menopause.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "McGill University",
+        "canadian_institutions": [
+          "McGill University",
+          "Marianopolis College"
+        ]
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2023-04",
+        "round": "Seed",
+        "kind": "funding",
+        "amount_usd": 4000000,
+        "amount_display": "$4M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "MaC Venture Capital"
+        ],
+        "other_investors": [
+          "Weekend Fund",
+          "Anthemis",
+          "Evening Fund"
+        ],
+        "source_urls": [
+          "https://www.builtinla.com/articles/flyby-rasies-4m-launches",
+          "https://dronedj.com/2023/04/07/flyby-pairs-4-million-seed-infusion-with-drone-delivery-pilot-launch/",
+          "https://foodondemand.com/04122023/flyby-raises-4m-launches-phoenix-drone-delivery/"
+        ],
+        "notes": "Announced Apr 5, 2023 alongside the Phoenix delivery launch. Built In calls it a pre-seed, while DroneDJ and others call it a seed. No valuation disclosed."
+      },
+      {
+        "date": "2024-10",
+        "round": "Seed",
+        "kind": "funding",
+        "amount_usd": 3300000,
+        "amount_display": "$3.3M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [
+          "Neo"
+        ],
+        "source_urls": [
+          "https://www.cbinsights.com/company/flyby-2/financials"
+        ],
+        "notes": "Listed by CB Insights as a 'Seed VC - III' round on Oct 1, 2024, with Neo participating; not confirmed by the company or in press. Neo lists Flyby in its portfolio."
+      }
+    ],
+    "capital_raised_usd": 7300000,
+    "capital_raised_display": "$7.3M",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.flybyrobotics.com/",
+        "https://www.flybyrobotics.com/privacy-policy",
+        "https://www.flybyrobotics.com/terms-of-service",
+        "https://portal.neo.com/embed/portfolio",
+        "https://www.linkedin.com/in/jackwluo",
+        "https://techfundingnews.com/this-drone-startup-co-founded-by-a-political-refugee-parks-4m-to-deliver-sushi-and-smoothies-within-4-minutes/",
+        "https://www.sec.gov/Archives/edgar/data/2066819/000206681925000001/primary_doc.xml"
+      ],
+      "last_verified": "2026-12-08T20:47:00-08:00",
+      "notes": "Found in the Dec 2026 sweep of the Neo portfolio. Qualifies on former co-founder Jack Luo, whose LinkedIn lists a Doctor of Medicine from McGill University (2018–2023) and Marianopolis College (2015–2017), with a Flyby co-founder role from Aug 2019 to May 2024; he lives in Toronto. Added on the owner's call (8 Dec 2026): 2023 press names only Jason Lu (CEO) and Cat Orman (COO) as co-founders and dates the founding to 2020, so his co-founder title rests on his own LinkedIn. No canadian_city: his home town is not published and Marianopolis is a pre-university college. CAP TABLE: the privacy policy and terms name Flyby Robotics, Inc., 610 E Franklin Ave, El Segundo, CA 90245, with California governing law (state of incorporation not published). The only Form D is a $23,500 investor SPV (New Era Ventures Flyby Robotics, a series of CGF2021 LLC, Apr 2025), not the company's own raise. FUNDING: $4M seed in 2023 plus a $3.3M round reported only by CB Insights (total $7.3M per CB Insights). ICON: the site's SVG logo."
+    }
   }
 ]
