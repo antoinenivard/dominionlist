@@ -1080,8 +1080,9 @@ async function loadData() {
     c.hqDisplay = c.hqCity || c.hq_display || '';
     const insts = [], seen = new Set();
     (c.founders || []).forEach(f => {
-      const inst = (f.canadianInstitution || '').trim();
-      if (inst && !seen.has(inst)) { seen.add(inst); insts.push(inst); }
+      founderDisplayInstitutions(f).forEach(inst => {
+        if (!seen.has(inst)) { seen.add(inst); insts.push(inst); }
+      });
     });
     c._institutionDisplay = insts;
     const conns = [], seenC = new Set();
@@ -1191,6 +1192,15 @@ const INSTITUTION_SHORT_LABELS = {
   'Vanier College': 'Vanier',
 };
 function instShortLabel(canonical) { return INSTITUTION_SHORT_LABELS[canonical] || canonical; }
+
+/* What the Institution column and a founder's profile show: every school the founder lists,
+   leaving out a high school when they also list a university or college (the school filter
+   ignores high schools too). A founder whose only Canadian school is a high school keeps it. */
+function founderDisplayInstitutions(f) {
+  const all = founderInstitutions(f);
+  const post = all.filter(i => !HIGH_SCHOOLS.has(normalizeInstitution(i)));
+  return post.length ? post : all;
+}
 
 /* Connection signal normalization: raw values → clean signal set */
 const CONNECTION_SIGNAL_MAP = {
@@ -2270,7 +2280,7 @@ function openDetail(c) {
       ? '<a href="' + f.linkedinUrl + '" target="_blank">' + f.name + '</a>'
       : f.name;
     const details = [];
-    if (f.canadianInstitution) details.push(f.canadianInstitution);
+    details.push(...founderDisplayInstitutions(f));
     const badges = [];
     if (f.canadianConnectionType) {
       normalizeConnectionSignals(f.canadianConnectionType).forEach(sig => {
