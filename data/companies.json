@@ -14606,7 +14606,7 @@
       {
         "id": "marcelo-cortes",
         "name": "Marcelo Cortes",
-        "linkedin": "https://www.linkedin.com/in/marcelocortes",
+        "linkedin": "https://www.linkedin.com/in/marcelo-cortes-b34317",
         "role": "Founder",
         "bio": "",
         "canadian_connection_type": "education",
@@ -27963,7 +27963,7 @@
       {
         "id": "ivan-zhao",
         "name": "Ivan Zhao",
-        "linkedin": "https://www.linkedin.com/in/ivnzhao",
+        "linkedin": "https://www.linkedin.com/in/ivanhzhao",
         "role": "Founder",
         "bio": "",
         "canadian_connection_type": "education",
@@ -30606,7 +30606,7 @@
       {
         "id": "alex-solomon",
         "name": "Alex Solomon",
-        "linkedin": "https://www.linkedin.com/in/alexsolomon",
+        "linkedin": "https://www.linkedin.com/in/alexsolo",
         "role": "Founder",
         "bio": "",
         "canadian_connection_type": "education",
@@ -58649,6 +58649,87 @@
       ],
       "last_verified": "2026-12-09T12:47:00-08:00",
       "notes": "Sent by the owner (a16z's announcement post and Sonia Joseph's LinkedIn). Sonia Joseph qualifies on education: McGill master's in computer science (2021–2023) and PhD at Mila/McGill (2021–2026); she grew up in Massachusetts (Acton-Boxborough Regional High School). Co-founders Constantin Venhoff (Oxford, RWTH Aachen; London) and Ananya Kachru (Yale) have no Canadian link. CAP TABLE: the CEO's letter says World Mechanics is headquartered in San Francisco, will open a Montreal office in early 2027, and was incorporated as a public benefit corporation (state not stated). The site has no legal pages and there is no Form D yet; recheck for one. CEO since Aug 2026."
+    }
+  },
+  {
+    "id": "fawn-friends",
+    "name": "Fawn Friends",
+    "website": "https://www.fawnfriends.com",
+    "description": "AI characters that text, call and spend time with people (\"Living Entertainment\"), starting with Fawn, first built as a social robot to help adolescents with emotional skills and friendships.",
+    "hq_city": "San Francisco",
+    "hq_region": "CA",
+    "hq_country": "US",
+    "industry": "Consumer",
+    "stage": "Pre-Seed",
+    "status": "Private",
+    "founding_year": 2023,
+    "yc_batch": "",
+    "icon_url": "https://www.fawnfriends.com/images/logos/fawn_friends_icon.png",
+    "founders": [
+      {
+        "id": "peter-fitzpatrick",
+        "name": "Peter Fitzpatrick",
+        "role": "Co-Founder & CEO",
+        "linkedin": "https://www.linkedin.com/in/peterjfitzpatrick",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Co-founder and CEO of Fawn Friends. BCom from the University of British Columbia. Previously VP and Head of Commerce at Thinkific (2020–2023) and VP of Payment Networks at Agreement Express (2014–2020), both in Vancouver.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of British Columbia",
+        "canadian_institutions": [
+          "University of British Columbia"
+        ]
+      },
+      {
+        "id": "robyn-campbell",
+        "name": "Robyn Campbell",
+        "role": "Co-Founder & Chief Creative Officer",
+        "linkedin": "https://www.linkedin.com/in/robyn-campbell123",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Co-founder and Chief Creative Officer of Fawn Friends. BASc in Biology and BA in Sociology from the University of Saskatchewan. Previously a screenwriter on the animated series LEGO Friends: The Next Chapter.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Saskatchewan",
+        "canadian_institutions": [
+          "University of Saskatchewan"
+        ]
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2025-04-18",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 2600000,
+        "amount_display": "$2.6M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Maple VC"
+        ],
+        "other_investors": [
+          "SNR"
+        ],
+        "source_urls": [
+          "https://www.roboticstomorrow.com/news/2025/06/04/fawn-friends-social-robotics-startup-secures-26-million-in-seed-funding-/24876"
+        ],
+        "notes": "Led by Andre Charoo (Maple VC) with Kevin Mahaffey (SNR); angels include Joon Sung Park and Louis Kearns. Crunchbase lists $2.9M raised in total."
+      }
+    ],
+    "capital_raised_usd": 2600000,
+    "capital_raised_display": "$2.6M",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.fawnfriends.com/",
+        "https://www.fawnfriends.com/terms",
+        "https://www.roboticstomorrow.com/news/2025/06/04/fawn-friends-social-robotics-startup-secures-26-million-in-seed-funding-/24876",
+        "https://www.linkedin.com/in/peterjfitzpatrick",
+        "https://www.linkedin.com/in/robyn-campbell123"
+      ],
+      "last_verified": "2026-12-09T15:40:00-08:00",
+      "notes": "Suggested in GitHub issue #4. Both founders qualify on education: Peter Fitzpatrick (BCom, University of British Columbia) and Robyn Campbell (BASc and BA, University of Saskatchewan). CAP TABLE: the terms of service name Fawn Friends Inc. and Delaware governing law; both founders list San Francisco and the funding release is datelined San Francisco. No Form D found. Both founders' LinkedIn profiles also use the name Living Fiction, possibly a rebrand; the site still reads Fawn Friends."
     }
   }
 ]
