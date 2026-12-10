@@ -35197,9 +35197,9 @@
     "icon_url": "https://www.redirecthealth.com/wp-content/uploads/2026/11/cropped-adaptive-icon-180x180.png"
   },
   {
-    "name": "Reflex",
-    "website": "https://tryreflex.ai",
-    "description": "Datacenter-scale inference for autonomous systems. The inference layer for physical AI — every robot controlled by a single API call. No onboard GPUs, no expensive clusters. ~90x cheaper, ~100x faster. Stream observations, execute actions via WebSocket.",
+    "name": "Abstract",
+    "website": "https://abstract.inc",
+    "description": "Cloud inference for robots. Abstract runs a robot's AI models on its own GPUs and returns actions over the network, so the robot needs no onboard GPU. One API key covers robot action models such as π0.5 and MolmoAct2 as well as open LLMs. Formerly Reflex.",
     "hq_city": "San Francisco",
     "hq_region": "CA",
     "hq_country": "US",
@@ -35208,32 +35208,32 @@
     "stage": "Pre-Seed",
     "status": "Private",
     "yc_batch": "",
-    "icon_url": "",
-    "capital_raised_usd": null,
-    "capital_raised_display": "",
+    "icon_url": "https://abstract.inc/apple-touch-icon.png",
+    "capital_raised_usd": 2500000,
+    "capital_raised_display": "$2.5M",
     "founders": [
       {
         "id": "lucas-miranda",
         "name": "Lucas Miranda",
         "linkedin": "https://www.linkedin.com/in/cielofinsoen",
-        "bio": "Founder. BS in CS, Math & Finance at Concordia University. From Quebec. 15x hackathon winner. Previously Quantitative Developer at a hedge fund. HF0 residency. Founded Quarcc at Concordia.",
+        "bio": "Co-founder of Abstract (formerly Reflex). BS in CS, Math & Finance at Concordia University. From Quebec. 15x hackathon winner. Previously Quantitative Developer at a hedge fund. HF0 residency. Founded Quarcc at Concordia.",
         "canadian_connection_type": "education",
         "canadian_institution": "Concordia University",
         "canadian_city": "Montreal, QC",
         "canadian_institutions": [
           "Concordia University"
         ],
-        "x_url": "",
+        "x_url": "https://x.com/quantbagel",
         "wikipedia_url": "",
-        "role": ""
+        "role": "Co-Founder"
       },
       {
         "id": "arnaud-denis-remillard",
         "name": "Arnaud Denis-Remillard",
-        "role": "",
+        "role": "Co-Founder",
         "linkedin": "https://www.linkedin.com/in/arnaud-denis-remillard-25b3a8296",
         "x_url": "",
-        "bio": "Co-Founder of Reflex. Université de Montréal. Previously interned at Canadian Space Agency.",
+        "bio": "Co-founder of Abstract (formerly Reflex). Studied mathematics and computer science at the Université de Montréal, serving as president of UdeM AI and co-president of UdeMHacks. Previously a part-time contract software engineer at Google in Montreal (2024–2026).",
         "wikipedia_url": "",
         "canadian_connection_type": "education",
         "canadian_institution": "Université de Montréal",
@@ -35242,12 +35242,44 @@
         ]
       }
     ],
-    "funding_rounds": [],
+    "funding_rounds": [
+      {
+        "date": "2026-11-25",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 2500000,
+        "amount_display": "$2.5M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "HF0"
+        ],
+        "other_investors": [
+          "Susa Ventures",
+          "Northside Ventures",
+          "Dyna Robotics"
+        ],
+        "source_urls": [
+          "https://x.com/quantbagel/status/2125650766438523377",
+          "https://www.launchvideo.com/directory/abstract",
+          "https://abstract.inc/careers",
+          "https://www.northside.ventures/portfolio"
+        ],
+        "notes": "Announced Nov 25, 2026; the launch video says the pre-seed closed about three months earlier. The announcement names HF0 and Susa Ventures plus angels from OpenAI, Anthropic and NVIDIA; the careers page also lists Northside and Dyna Robotics as backers."
+      }
+    ],
     "metadata": {
-      "last_verified": "2026-05-05T17:26:00-08:00",
+      "last_verified": "2026-12-10T13:23:00-08:00",
       "valuation_usd": null,
       "valuation_display": "",
-      "notes": ""
+      "notes": "RENAMED FROM REFLEX (December 2026, on the owner's word): the Abstract launch video is presented by “Lucas” and “Arnaud”, Arnaud Denis-Remillard's LinkedIn lists him as co-founder of Abstract (HF0 S26) from January 2026, and tryreflex.ai no longer resolves to an app. The id stays reflex so existing links keep working. FUNDING: the “Northside” on Abstract's careers page is Northside Ventures, whose own portfolio page lists Reflex under Robotics and AI, serving robot models on a low-latency GPU cloud. CAP TABLE NOT DOCUMENTED: the terms of use (updated 2026-11-11) name no legal entity, address or governing law, and no SEC Form D was found under either founder's name as of December 10, 2026; HQ San Francisco is carried over from the original entry. Re-check once a Form D or full terms appear. EDUCATION: Denis-Remillard's LinkedIn lists a BSc in Mathematics and Computer Science at the Université de Montréal, 2024–2027, so the degree is not described as completed. An earlier bio mentioned a Canadian Space Agency internship, which the profile no longer lists. DISTINCT from Abstract Ventures (the VC firm), and from the Reflex Python web framework and Reflexion.",
+      "sources": [
+        "https://abstract.inc/",
+        "https://abstract.inc/careers",
+        "https://x.com/quantbagel/status/2125650766438523377",
+        "https://www.launchvideo.com/directory/abstract",
+        "https://www.northside.ventures/portfolio"
+      ]
     },
     "id": "reflex",
     "legacy_id": "437"
@@ -55226,7 +55258,7 @@
   {
     "id": "alpaca",
     "name": "Alpaca",
-    "website": "",
+    "website": "https://web.archive.org/web/20230522093226/https://www.getalpaca.io/",
     "description": "AI canvas for digital artists. Alpaca stylised and rendered early concept sketches inside a layered drawing surface with generation masks, so an illustrator could iterate on composition and look without leaving the canvas. Acquired by the AI video company Captions in November 2024 and shut down the same autumn.",
     "hq_city": "",
     "hq_region": "",
@@ -55236,7 +55268,7 @@
     "status": "Acquired",
     "founding_year": 2022,
     "yc_batch": "",
-    "icon_url": "",
+    "icon_url": "https://dominionlist.com/photos/alpaca-logo.png",
     "founders": [
       {
         "id": "nicole-fitzgerald",
@@ -55245,11 +55277,12 @@
         "linkedin": "https://www.linkedin.com/in/nicole-fitzgerald",
         "x_url": "https://x.com/ninklefitz",
         "wikipedia_url": "",
-        "bio": "Co-founder and CEO of Tacit Labs. Graduate student at Mila, the Montreal Institute for Learning Algorithms, at the Université de Montréal, under Laurent Charlin, studying the dynamics of learning at scale in large language models. Co-founded Alpaca in 2022 with William Buchwalter; it was acquired by Captions in 2024. Also a research scientist at MosaicML and a research engineer at Microsoft Research Montreal.",
+        "bio": "Co-founder and CEO of Tacit Labs. BSc in Computer Science and BA (Honours) in Philosophy from Queen's University, then graduate studies at Mila, the Montreal Institute for Learning Algorithms, at the Université de Montréal, under Laurent Charlin, studying the dynamics of learning at scale in large language models. Co-founded Alpaca in 2022 with William Buchwalter; it was acquired by Captions in 2024. Previously a research scientist at MosaicML and a research engineer at Microsoft Research Montreal.",
         "canadian_connection_type": "education",
         "canadian_institution": "Université de Montréal",
         "canadian_institutions": [
-          "Université de Montréal"
+          "Université de Montréal",
+          "Queen's University"
         ],
         "canadian_city": ""
       }
@@ -55298,10 +55331,12 @@
       "sources": [
         "https://ninkle.github.io/",
         "https://slator.com/ai-video-editing-startup-captions-acquires-digital-canvas-platform-alpaca/",
-        "https://mila.quebec/en/about/impact-reports/impact-report-2022-23"
+        "https://mila.quebec/en/about/impact-reports/impact-report-2022-23",
+        "https://web.archive.org/web/20210226155128/https://philpeople.org/profiles/nicole-fitzgerald",
+        "https://web.archive.org/web/20230522093226/https://www.getalpaca.io/"
       ],
-      "last_verified": "2026-11-03T12:00:00-08:00",
-      "notes": "Added on the owner's suggestion, November 2026. Qualifies on Nicole Fitzgerald, who states on her own site that she was “a graduate student at the Montreal Institute for Learning Algorithms (Universite de Montreal)”; Mila's 2022-23 impact report lists Alpaca under its startups with “Cofounder: Nicole Fitzgerald, M.Sc., Mila”. Her years as a research engineer at Microsoft Research Montreal are employment and were NOT relied on. WEBSITE IS DEAD: alpacaml.com now returns a Framer “Site Not Found” page, so the website field is left empty rather than pointing at a stub; the same goes for icon_url. CAP TABLE: the operating entity was AlpacaML, Inc., and before the site went down its Terms of Use named that entity, gave a Wilmington, Delaware address and set Delaware governing law with venue in Wilmington — the signature of a Delaware parent. That evidence can no longer be re-read at source, and there is no Form D, so it rests on a single reading. No Canadian or other non-US parent is suggested anywhere. HQ left empty: the team worked out of Montreal (Mila lists the company there) and the only US address on record was a registered-agent mail drop, so neither is an honest HQ city. Co-founder William Buchwalter, named CEO in the acquisition coverage, has no Canadian connection found and is not listed. NOT the stock-trading API company at alpaca.markets (AlpacaDB, Inc., San Mateo) and not the Stanford language model of the same name."
+      "last_verified": "2026-12-10T13:26:00-08:00",
+      "notes": "Added on the owner's suggestion, November 2026. Qualifies on Nicole Fitzgerald, who states on her own site that she was “a graduate student at the Montreal Institute for Learning Algorithms (Universite de Montreal)”; Mila's 2022-23 impact report lists Alpaca under its startups with “Cofounder: Nicole Fitzgerald, M.Sc., Mila”. Her years as a research engineer at Microsoft Research Montreal are employment and were NOT relied on. WEBSITE IS AN ARCHIVED COPY ON PURPOSE: Alpaca's first domain was getalpaca.io (2022–2023, later redirecting to alpacaml.com). It lapsed in 2024 and by December 2026 shows an online-casino affiliate page under a new owner, so DO NOT link the live domain; the website field points at the Wayback Machine copy of 22 May 2023. alpacaml.com returns a Framer “Site Not Found” page. LOGO: supplied by the owner and kept in this repository at photos/alpaca-logo.png because no live copy remains; it is the company's mark and is not covered by the dataset or code licences. CAP TABLE: the operating entity was AlpacaML, Inc., and before the site went down its Terms of Use named that entity, gave a Wilmington, Delaware address and set Delaware governing law with venue in Wilmington — the signature of a Delaware parent. That evidence can no longer be re-read at source, and there is no Form D, so it rests on a single reading. No Canadian or other non-US parent is suggested anywhere. HQ left empty: the team worked out of Montreal (Mila lists the company there) and the only US address on record was a registered-agent mail drop, so neither is an honest HQ city. Co-founder William Buchwalter, named CEO in the acquisition coverage, has no Canadian connection found and is not listed. NOT the stock-trading API company at alpaca.markets (AlpacaDB, Inc., San Mateo) and not the Stanford language model of the same name. EDUCATION: the owner confirmed in December 2026 that Nicole Fitzgerald is an alumna of both Queen's University and the Université de Montréal. The Queen's degrees (BSc Computer Science, BA Honours Philosophy) come from a search-indexed copy of the former Microsoft Research profile (people/nifitzge), which is no longer online; an archived PhilPeople profile also lists a Queen's philosophy undergraduate of the same name."
     }
   },
   {
@@ -55313,9 +55348,9 @@
     "hq_region": "CA",
     "hq_country": "US",
     "industry": "Health",
-    "stage": "Seed",
+    "stage": "Series A",
     "status": "Private",
-    "founding_year": 2026,
+    "founding_year": 2025,
     "yc_batch": "",
     "icon_url": "https://tacitlabs.co/favicon.svg",
     "founders": [
@@ -55326,28 +55361,59 @@
         "linkedin": "https://www.linkedin.com/in/nicole-fitzgerald",
         "x_url": "https://x.com/ninklefitz",
         "wikipedia_url": "",
-        "bio": "Co-founder and CEO of Tacit Labs. Graduate student at Mila, the Montreal Institute for Learning Algorithms, at the Université de Montréal, under Laurent Charlin, studying the dynamics of learning at scale in large language models. Co-founded Alpaca in 2022 with William Buchwalter; it was acquired by Captions in 2024. Also a research scientist at MosaicML and a research engineer at Microsoft Research Montreal.",
+        "bio": "Co-founder and CEO of Tacit Labs. BSc in Computer Science and BA (Honours) in Philosophy from Queen's University, then graduate studies at Mila, the Montreal Institute for Learning Algorithms, at the Université de Montréal, under Laurent Charlin, studying the dynamics of learning at scale in large language models. Co-founded Alpaca in 2022 with William Buchwalter; it was acquired by Captions in 2024. Previously a research scientist at MosaicML and a research engineer at Microsoft Research Montreal.",
         "canadian_connection_type": "education",
         "canadian_institution": "Université de Montréal",
         "canadian_institutions": [
-          "Université de Montréal"
+          "Université de Montréal",
+          "Queen's University"
         ],
         "canadian_city": ""
       }
     ],
-    "funding_rounds": [],
-    "capital_raised_usd": null,
-    "capital_raised_display": "",
+    "funding_rounds": [
+      {
+        "date": "2026-12-10",
+        "round": "Series A",
+        "kind": "funding",
+        "amount_usd": 48000000,
+        "amount_display": "$48M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Sequoia Capital",
+          "Andreessen Horowitz"
+        ],
+        "other_investors": [
+          "Zetta",
+          "Basecase",
+          "Otherwise Fund",
+          "Entrepreneurs First"
+        ],
+        "source_urls": [
+          "https://tacitlabs.co/blog/announcing-tacit-labs-series-a",
+          "https://fortune.com/2026/12/10/exclusive-tacit-labs-lands-48-million-series-a-led-by-a16z-and-sequoia/",
+          "https://a16z.com/announcement/investing-in-tacit-labs/"
+        ],
+        "notes": "Andrew Reed (Sequoia) joins the board. Zetta, Basecase, Otherwise and Entrepreneurs First were existing investors; the amount and date of their earlier investment have not been disclosed."
+      }
+    ],
+    "capital_raised_usd": 48000000,
+    "capital_raised_display": "$48M",
     "metadata": {
       "valuation_usd": null,
       "valuation_display": "",
       "sources": [
         "https://tacitlabs.co/team",
-        "https://tacitlabs.co/introducing-tacit-labs",
-        "https://ninkle.github.io/"
+        "https://tacitlabs.co/blog/announcing-tacit-labs-series-a",
+        "https://fortune.com/2026/12/10/exclusive-tacit-labs-lands-48-million-series-a-led-by-a16z-and-sequoia/",
+        "https://a16z.com/announcement/investing-in-tacit-labs/",
+        "https://tacitlabs.co/blog/introducing-tacit-labs",
+        "https://ninkle.github.io/",
+        "https://web.archive.org/web/20210226155128/https://philpeople.org/profiles/nicole-fitzgerald"
       ],
-      "last_verified": "2026-11-03T12:00:00-08:00",
-      "notes": "Added on the owner's suggestion, November 2026. Launched publicly 17 June 2026. Qualifies on Nicole Fitzgerald, Co-Founder/CEO per the company's own team page, who states on her personal site that she was a graduate student at Mila, Université de Montréal. HQ San Francisco, taken from the contact block on the company's own team page. THE “LONDON” CLAIM IS WRONG: Falcon and some aggregators place Tacit Labs in London, but the only UK company of that name, TACIT LABS LTD no. 17110976 at 71-75 Shelton Street, is an unrelated March 2026 incorporation whose three directors are Joseph Adby, Arnaud Betourne and Christopher Hull — neither founder appears as an officer or PSC. The London reading is a name collision, possibly reinforced by co-founder Anne Marie Droste's years in London. CAP TABLE NOT DOCUMENTED: no SEC Form D exists and no Delaware record was retrievable, so the US entity rests on the company's own San Francisco self-description and the absence of any non-US parent; re-check once a Form D appears. FUNDING: PitchBook shows one undisclosed early-stage round dated 1 March 2026 and Dan Shipper of Every and the angel Ron Alfa have each said publicly they backed it, but no amount, date or lead is confirmed by any primary source, so no round is recorded. Co-founder and COO Anne Marie Droste studied at Cambridge and Utrecht and has no Canadian connection, so she is not listed. DISTINCT from Tacit Machines (tacitmachines.com, Muhammad Usman Farooq), which is a separate company already in this database, and from Tacit Therapeutics."
+      "last_verified": "2026-12-10T13:20:00-08:00",
+      "notes": "Added on the owner's suggestion, November 2026. Founded late 2025 (the Series A post of 10 December 2026 says “a year ago, we founded Tacit Labs”); launched publicly 17 June 2026. Qualifies on Nicole Fitzgerald, Co-Founder/CEO per the company's own team page, who states on her personal site that she was a graduate student at Mila, Université de Montréal. HQ San Francisco, from the contact block formerly on the company's own team page and its current job listings. THE “LONDON” CLAIM IS WRONG: Falcon and some aggregators place Tacit Labs in London, but the only UK company of that name, TACIT LABS LTD no. 17110976 at 71-75 Shelton Street, is an unrelated March 2026 incorporation whose three directors are Joseph Adby, Arnaud Betourne and Christopher Hull — neither founder appears as an officer or PSC. The London reading is a name collision, possibly reinforced by co-founder Anne Marie Droste's years in London. CAP TABLE NOT DOCUMENTED: no SEC Form D exists as of 10 December 2026 and no Delaware record was retrievable, so the US entity rests on the company's own San Francisco self-description and the absence of any non-US parent; re-check once a Form D appears. FUNDING: $48M Series A announced 10 December 2026, led by Sequoia and a16z. An earlier round from Zetta, Basecase, Otherwise and Entrepreneurs First is not recorded because no amount or date is public; PitchBook shows one undisclosed early-stage round dated 1 March 2026, and Dan Shipper of Every and the angel Ron Alfa have each said publicly they backed the company. The raised total covers the Series A only. EDUCATION: the owner confirmed in December 2026 that Nicole Fitzgerald is an alumna of both Queen's University and the Université de Montréal. The Queen's degrees (BSc Computer Science, BA Honours Philosophy) come from a search-indexed copy of the former Microsoft Research profile (people/nifitzge), which is no longer online; an archived PhilPeople profile also lists a Queen's philosophy undergraduate of the same name. Co-founder and COO Anne Marie Droste studied at Cambridge and Utrecht and has no Canadian connection, so she is not listed. DISTINCT from Tacit Machines (tacitmachines.com, Muhammad Usman Farooq), which is a separate company already in this database, and from Tacit Therapeutics."
     }
   },
   {
