@@ -2101,17 +2101,41 @@
         "date": "2026-11-19",
         "round": "IPO",
         "kind": "event",
-        "amount_usd": 81300000000,
-        "amount_display": "$81.3B",
+        "amount_usd": 93500000000,
+        "amount_display": "$93.5B",
         "valuation_usd": 1500000000000,
         "valuation_display": "$1.5T",
         "lead_investors": [],
         "other_investors": [],
         "source_urls": [
+          "https://www.anthropic.com/news/ipo-close",
           "https://techcrunch.com/2026/11/18/anthropic-reportedly-prices-ipo-at-83-a-share-above-projected-range/",
           "https://www.stocktitan.net/articles/anthropic-ipo-live-ant-first-trading-day-2026"
         ],
-        "notes": "Priced 18 Nov at $83/share; Nasdaq debut 19 Nov as ANT. Goldman Sachs and Morgan Stanley led. About $1.5T fully diluted at the IPO price."
+        "notes": "Priced 18 Nov at $83/share; Nasdaq debut 19 Nov as ANT; closed 20 Nov. 1,127,000,000 Class A shares including the underwriters' full option of 147,000,000: 1,103,351,354 sold by Anthropic and 23,648,646 by selling stockholders. Gross proceeds about $93.5B, of which about $91.6B went to Anthropic. The base deal before the option was about $81.3B. Goldman Sachs and Morgan Stanley led. About $1.5T fully diluted at the IPO price. The concurrent $26.0B Class N private placement is recorded as its own row."
+      },
+      {
+        "date": "2026-11-20",
+        "round": "Private Placement",
+        "kind": "funding",
+        "amount_usd": 26000000000,
+        "amount_display": "$26B",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [
+          "AMD",
+          "Broadcom",
+          "Google",
+          "Micron",
+          "Microsoft",
+          "NVIDIA",
+          "TSMC"
+        ],
+        "source_urls": [
+          "https://www.anthropic.com/news/ipo-close"
+        ],
+        "notes": "313,253,007 Class N shares sold at the $83 IPO price, unregistered, closing alongside the IPO. Not part of the IPO's $93.5B; IPO plus placement came to about $119.5B gross."
       }
     ],
     "metadata": {
@@ -2131,11 +2155,11 @@
       "valuation_type": "ipo",
       "valuation_confidence": "medium",
       "valuation_as_of": "2026-11-18",
-      "last_verified": "2026-12-01T10:30:00-08:00",
+      "last_verified": "2026-12-11T12:00:00-08:00",
       "notes": "IPO priced 18 Nov 2026 at $83/share (above the $70-78 range), raising about $81.3B; began trading on Nasdaq as ANT on 19 Nov 2026. Valuation is TechCrunch's roughly $1.5T fully diluted at the IPO price. No month-end Market Cap mark yet: the 30 Nov 2026 close could not be retrieved in the 1 Dec sweep, so the first mark should come from https://stockanalysis.com/stocks/ant/ on the next refresh."
     },
-    "capital_raised_usd": 123700000000,
-    "capital_raised_display": "$123.7B",
+    "capital_raised_usd": 149700000000,
+    "capital_raised_display": "$149.7B",
     "ticker": "ANT"
   },
   {
@@ -9145,11 +9169,11 @@
     ],
     "funding_rounds": [
       {
-        "date": "2023",
+        "date": "2024-02-29",
         "round": "Seed",
         "kind": "funding",
         "amount_usd": 1500000,
-        "amount_display": "$2M",
+        "amount_display": "$1.5M",
         "valuation_usd": null,
         "valuation_display": "",
         "lead_investors": [],
@@ -9157,9 +9181,25 @@
           "Base10 Partners"
         ],
         "source_urls": [
-          "https://www.crunchbase.com/organization/clasp"
+          "https://www.axios.com/pro/health-tech-deals/2024/02/29/clasp-1m-employee-benefits-experience",
+          "https://www.gunder.com/en/news-insights/client-news/saas-platform-clasp-announces-dollar15m-financing"
         ],
-        "notes": ""
+        "notes": "Announced as $1.5M of initial funding (previously recorded here as a $2M 2023 seed from an aggregator). A Form D filed 28 May 2024 reports $6,382,994 sold to 11 investors, so the round may have grown after the announcement."
+      },
+      {
+        "date": "2026-09-23",
+        "round": "Venture",
+        "kind": "funding",
+        "amount_usd": 13249996,
+        "amount_display": "$13.2M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [],
+        "source_urls": [
+          "https://formds.com/issuers/clasp-inc"
+        ],
+        "notes": "Not announced. Form D filed 8 Oct 2026: $13,249,996 sold to 7 investors of a $15.2M offering, first sale 23 Sep 2026. No round name or lead disclosed."
       }
     ],
     "metadata": {
@@ -9168,11 +9208,11 @@
       ],
       "valuation_usd": null,
       "valuation_display": "",
-      "last_verified": "2026-03-24T20:03:37Z",
+      "last_verified": "2026-12-11T12:00:00-08:00",
       "notes": ""
     },
-    "capital_raised_usd": 1500000,
-    "capital_raised_display": "$1.5M"
+    "capital_raised_usd": 14749996,
+    "capital_raised_display": "$14.7M"
   },
   {
     "id": "clay",
@@ -9184,7 +9224,7 @@
     "hq_country": "US",
     "founding_year": 2017,
     "industry": "Enterprise",
-    "stage": "Series C",
+    "stage": "Series D",
     "status": "Private",
     "yc_batch": "",
     "founders": [
@@ -9320,6 +9360,35 @@
           "https://www.clay.com/blog/tender-offer-2026"
         ],
         "notes": "Employee tender offer — secondary, not primary capital."
+      },
+      {
+        "date": "2026-09-09",
+        "round": "Series D",
+        "kind": "funding",
+        "amount_usd": 115000000,
+        "amount_display": "$115M",
+        "valuation_usd": 7100000000,
+        "valuation_display": "$7.1B",
+        "lead_investors": [
+          "Wellington Management"
+        ],
+        "other_investors": [
+          "Sequoia Capital",
+          "StepStone",
+          "Andreessen Horowitz",
+          "Meritech Capital",
+          "DST Global",
+          "CapitalG",
+          "BoxGroup",
+          "Boldstart Ventures",
+          "Bloomberg Beta",
+          "Evolution"
+        ],
+        "source_urls": [
+          "https://www.clay.com/blog/series-d",
+          "https://betakit.com/clay-lands-115-million-usd-series-d-at-7-billion-valuation/"
+        ],
+        "notes": "Andreessen Horowitz invested through its Perennial fund."
       }
     ],
     "metadata": {
@@ -9328,17 +9397,17 @@
         "https://www.builtinnyc.com/articles/clay-raises-46m-in-series-b-20240628",
         "https://techcrunch.com/2024/04/24/clay-is-building-an-ai-powered-contacts-management-tool/"
       ],
-      "last_verified": "2026-08-14T12:00:00-08:00",
-      "valuation_usd": 5000000000,
-      "valuation_display": "$5B",
+      "last_verified": "2026-12-11T12:00:00-08:00",
+      "valuation_usd": 7100000000,
+      "valuation_display": "$7.1B",
       "valuation_type": "post_money",
-      "valuation_confidence": "medium",
-      "valuation_source_url": "https://techcrunch.com/2024/04/24/clay-is-building-an-ai-powered-contacts-management-tool/",
-      "valuation_as_of": "2025-08",
+      "valuation_confidence": "high",
+      "valuation_source_url": "https://www.clay.com/blog/series-d",
+      "valuation_as_of": "2026-09",
       "notes": "Valuation source: Series B 2024."
     },
-    "capital_raised_usd": 156000000,
-    "capital_raised_display": "$156M",
+    "capital_raised_usd": 271000000,
+    "capital_raised_display": "$271M",
     "icon_url": "https://cdn.prod.website-files.com/61477f2c24a826836f969afe/6a3a92ab3c92c9caa6245619_dot-com_favicon_2026_512.png"
   },
   {
@@ -10919,7 +10988,7 @@
     "hq_country": "US",
     "founding_year": 2013,
     "industry": "AI",
-    "stage": "Series K",
+    "stage": "Series L",
     "status": "Private",
     "yc_batch": "",
     "founders": [
@@ -11174,8 +11243,54 @@
         "notes": ""
       },
       {
-        "date": "2026-08-13",
+        "date": "2025-09-08",
         "round": "Series K",
+        "kind": "funding",
+        "amount_usd": 1000000000,
+        "amount_display": "$1B",
+        "valuation_usd": 100000000000,
+        "valuation_display": "$100B+",
+        "lead_investors": [
+          "Andreessen Horowitz",
+          "Insight Partners",
+          "MGX",
+          "Thrive Capital",
+          "WCM Investment Management"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.databricks.com/company/newsroom/press-releases/databricks-surpasses-4b-revenue-run-rate-exceeding-1b-ai-revenue",
+          "https://siliconangle.com/2025/09/08/databricks-discloses-latest-funding-round-path-toward-profitability/"
+        ],
+        "notes": "Term sheet announced 19 Aug 2025 at a valuation above $100B; closed at $1B on 8 Sep 2025."
+      },
+      {
+        "date": "2026-02-09",
+        "round": "Series L",
+        "kind": "funding",
+        "amount_usd": 5000000000,
+        "amount_display": "$5B",
+        "valuation_usd": 134000000000,
+        "valuation_display": "$134B",
+        "lead_investors": [
+          "Insight Partners",
+          "Fidelity",
+          "J.P. Morgan Asset Management"
+        ],
+        "other_investors": [
+          "Andreessen Horowitz",
+          "BlackRock",
+          "Blackstone"
+        ],
+        "source_urls": [
+          "https://www.databricks.com/company/newsroom/press-releases/databricks-surpasses-4-8b-revenue-run-rate-growing-55-year-over-year",
+          "https://www.cnbc.com/2026/02/09/databricks-completes-5-billion-funding-round-with-2-billion-in-debt.html"
+        ],
+        "notes": "Announced 16 Dec 2025 as raising more than $4B at $134B; completed 9 Feb 2026 with $5B of equity. About $2B of debt capacity raised alongside is not counted (debt is not tracked)."
+      },
+      {
+        "date": "2026-08-13",
+        "round": "Strategic",
         "kind": "funding",
         "amount_usd": 5000000000,
         "amount_display": "$5B",
@@ -11198,9 +11313,10 @@
           "Thrive Capital"
         ],
         "source_urls": [
+          "https://www.databricks.com/company/newsroom/press-releases/databricks-grows-80-yoy-surpasses-7b-revenue-run-rate-scales",
           "https://www.databricks.com/company/newsroom/press-releases/databricks-grows-80-yoy-surpasses-7b-revenue-run-rate-scales"
         ],
-        "notes": "Closed at $190B (announced Jul 16 at $188B)."
+        "notes": "Closed at $190B (announced Jul 16 at $188B). Databricks calls this 'strategic funding'; no series letter. It was labelled Series K here until December 2026, but the Series K was the September 2025 round."
       }
     ],
     "metadata": {
@@ -11212,17 +11328,17 @@
         "https://www.crunchbase.com/organization/databricks",
         "https://techcrunch.com/2017/08/22/big-data-analytics-platform-databricks-raises-140m-series-d-round-led-by-andreessen-horowitz/"
       ],
-      "last_verified": "2026-08-14T12:00:00-08:00",
+      "last_verified": "2026-12-11T12:00:00-08:00",
       "valuation_usd": 190000000000,
       "valuation_display": "$190B",
       "valuation_type": "post_money",
-      "valuation_confidence": "medium",
-      "valuation_source_url": "https://www.cnbc.com/2026/02/09/databricks-completes-5-billion-funding-round-with-2-billion-in-debt.html",
-      "valuation_as_of": "2026-02",
+      "valuation_confidence": "high",
+      "valuation_source_url": "https://www.databricks.com/company/newsroom/press-releases/databricks-grows-80-yoy-surpasses-7b-revenue-run-rate-scales",
+      "valuation_as_of": "2026-08",
       "notes": "Valuation source: Series J Dec 2024."
     },
-    "capital_raised_usd": 19000000000,
-    "capital_raised_display": "$19B",
+    "capital_raised_usd": 25000000000,
+    "capital_raised_display": "$25B",
     "icon_url": "https://www.databricks.com/en-website-assets/icons/icon-512x512.png?v=c9b9916c3b27dc51866c46b79a6e9b88"
   },
   {
@@ -12290,11 +12406,28 @@
           "https://www.crunchbase.com/organization/devcycle"
         ],
         "notes": ""
+      },
+      {
+        "date": "2026-01-13",
+        "round": "Acquired",
+        "kind": "event",
+        "amount_usd": null,
+        "amount_display": "Undisclosed",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.dynatrace.com/news/blog/dynatrace-acquires-devcycle-to-strengthen-feature-delivery/",
+          "https://betakit.com/yc-alum-devcycle-bought-by-dynatrace-to-help-developers-move-fast-but-hopefully-not-break-things/"
+        ],
+        "notes": "Terms not disclosed.",
+        "acquirer": "Dynatrace"
       }
     ],
     "metadata": {
       "sources": [],
-      "last_verified": "2026-03-24T20:03:37Z",
+      "last_verified": "2026-12-11T12:00:00-08:00",
       "valuation_usd": null,
       "valuation_display": "",
       "notes": ""
@@ -18504,9 +18637,11 @@
           "https://groq.com/newsroom/groq-and-nvidia-enter-non-exclusive-inference-technology-licensing-agreement-to-accelerate-ai-inference-at-global-scale",
           "https://www.cnbc.com/2025/12/24/nvidia-buying-ai-chip-startup-groq-for-about-20-billion-biggest-deal.html",
           "https://www.cnbc.com/2025/12/26/nvidia-groq-deal-is-structured-to-keep-fiction-of-competition-alive.html",
-          "https://www.axios.com/2025/12/28/nvidia-groq-shareholders"
+          "https://www.axios.com/2025/12/28/nvidia-groq-shareholders",
+          "https://groq.com/newsroom/groq-raises-usd650m-to-scale-its-ai-inference-cloud-business",
+          "https://groq.com/newsroom/groq-closes-usd350-million-series-a-building-the-world-s-leading-ai-inference-cloud"
         ],
-        "notes": "Non-exclusive licensing agreement structured as de facto acquisition; ~$17B in cash across 3 installments through end of 2026. Founder Jonathan Ross and key leaders joined Nvidia. Groq nominally continues independently under CFO Simon Edwards as CEO.",
+        "notes": "Non-exclusive licensing agreement structured as de facto acquisition; ~$17B in cash across 3 installments through end of 2026. Founder Jonathan Ross and key leaders joined Nvidia. Groq nominally continues independently under CFO Simon Edwards as CEO. Groq's own August 2026 release says the prior company 'exited to NVIDIA for $17 billion' in Q4 2025. The GroqCloud business carries on as a new company, Groq LLC, which raised $650M (22 Jun 2026, led by Disruptive and Infinitum) and a $350M Series A (17 Aug 2026, led by Disruptive, valuing it at $3.5B). Those rounds belong to the successor, so they are not counted on this entry.",
         "acquirer": "Nvidia"
       }
     ],
@@ -18525,7 +18660,7 @@
       "valuation_type": "acquisition",
       "valuation_confidence": "high",
       "valuation_as_of": "2025-12",
-      "last_verified": "2026-04-11T00:00:00Z",
+      "last_verified": "2026-12-11T12:00:00-08:00",
       "notes": "Valuation source: Nvidia licensing deal Dec 2025."
     },
     "capital_raised_usd": 1814300000,
@@ -24122,7 +24257,7 @@
     "hq_region": "NY",
     "hq_country": "US",
     "industry": "AI",
-    "stage": "Series B",
+    "stage": "Series C",
     "status": "Private",
     "founding_year": 2025,
     "yc_batch": "",
@@ -24274,21 +24409,52 @@
           "https://betakit.com/mecka-ai-reveals-60-million-usd-series-b-round-backed-by-sequoia-nvidia/"
         ],
         "notes": "Investor list is from the company’s own announcement: led by Sequoia Capital, new money from NVIDIA, M12 (Microsoft’s venture fund), Qualcomm Ventures and Samsung, with Kindred, Framework and Neo following on, plus angels Tony Xu of DoorDash, Frank Slootman and Milan Kovac, formerly head of Optimus at Tesla. NO VALUATION DISCLOSED. TechCrunch reported on 11 September 2026, while the round was being raised, that it was nearing a $500M valuation; that figure was not repeated at announcement, is not specified as pre- or post-money, and is therefore not recorded. Several aggregators have already hardened it into a headline — do not adopt it from them. This is the company’s first round with a disclosed letter and a priced structure; the earlier Series A and its extension were SAFEs."
+      },
+      {
+        "date": "2026-12-09",
+        "round": "Series C",
+        "kind": "funding",
+        "amount_usd": 126000000,
+        "amount_display": "$126M",
+        "valuation_usd": 1400000000,
+        "valuation_display": "$1.4B",
+        "lead_investors": [
+          "Lightspeed Venture Partners"
+        ],
+        "other_investors": [
+          "CapitalG",
+          "SoftBank",
+          "Intel Capital",
+          "Kindred Ventures",
+          "Sequoia Capital",
+          "Neo",
+          "Timeless",
+          "Framework Ventures"
+        ],
+        "source_urls": [
+          "https://betakit.com/physical-ai-unicorn-mecka-raises-series-c-round-adds-research-expertise-with-taso-labs/",
+          "https://theaiinsider.tech/2026/12/09/mecka-raises-126m-in-series-c-funding-at-1-4b-valuation-to-expand-robotics-data-business/"
+        ],
+        "notes": "All-equity, all-primary. Announced with the acquisition of Taso Labs. The $1.4B is not stated as pre- or post-money."
       }
     ],
-    "capital_raised_usd": 128000000,
-    "capital_raised_display": "$128M",
+    "capital_raised_usd": 254000000,
+    "capital_raised_display": "$254M",
     "metadata": {
-      "valuation_usd": null,
-      "valuation_display": "",
-      "last_verified": "2026-10-07T18:00:00-07:00",
+      "valuation_usd": 1400000000,
+      "valuation_display": "$1.4B",
+      "last_verified": "2026-12-11T12:00:00-08:00",
       "notes": "Legal entity Carbon Based Technology Corporation, dba Mecka AI. Three of four co-founders are Canadian: Josh Gao (Ivey/Western, confirmed by a Western University primary source), Jason Chong (UBC) and Mogen Cheng (U of T) — the latter two rest on aggregator and search-index data since LinkedIn is login-walled, so both are lower confidence. Fourth co-founder Duy Nguyen (Arizona State) has NO Canadian tie beyond adult residence in Toronto and is not listed. HQ NOTE: Fortune states it is headquartered in New York and BetaKit confirms it is US-domiciled, but roughly 40 of 45 staff are in Toronto and it launched from stealth in Aug 2025 as a Toronto-based company — a genuinely cross-border business whose operational centre is Ontario. FOUNDING YEAR IS CONTESTED: 2025 is recorded here, but TechCrunch says “founded in 2024” and other coverage repeats it; the company came out of stealth in August 2025, which may be what 2025 reflects. Worth resolving. VALUATION STILL NULL AFTER THE SERIES B: the October 2026 round disclosed no valuation. TechCrunch reported a ~$500M figure in September while the round was being raised, unlabelled as pre- or post-money and not repeated at announcement, so it is not recorded even though aggregators have started printing it as fact. IMPORTANT ON FUNDING: the widely reported \"$60M Series A\" is not one round — it is $25M (Nov 2025) plus a $35M extension, both SAFEs, announced together. Total including the $8M seed and the October 2026 $60M Series B is $128M. No valuation has ever been disclosed because the rounds were SAFEs. The company claims it passed a $100M run rate in June 2026 and projects $300M by the end of 2026; both are unverified company claims.",
       "sources": [
         "https://www.mecka.ai/news/series-b",
         "https://techcrunch.com/2026/10/07/robot-data-startup-mecka-ai-nabs-60m-from-sequoia/",
         "https://techcrunch.com/2026/09/11/mecka-ai-nears-500m-valuation-in-sequoia-led-deal-amid-rush-for-robot-training-data/",
         "https://betakit.com/mecka-ai-reveals-60-million-usd-series-b-round-backed-by-sequoia-nvidia/"
-      ]
+      ],
+      "valuation_as_of": "2026-12",
+      "valuation_source_url": "https://betakit.com/physical-ai-unicorn-mecka-raises-series-c-round-adds-research-expertise-with-taso-labs/",
+      "valuation_type": "post_money",
+      "valuation_confidence": "medium"
     }
   },
   {
@@ -25459,14 +25625,29 @@
         "other_investors": [],
         "source_urls": [],
         "notes": "Standard YC S'26 deal"
+      },
+      {
+        "date": "2026-09-15",
+        "round": "Venture",
+        "kind": "funding",
+        "amount_usd": 1009995,
+        "amount_display": "$1M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [],
+        "source_urls": [
+          "https://formds.com/issuers/mireye-inc"
+        ],
+        "notes": "Not announced. Form D filed 30 Sep 2026: $1,009,995 sold to 15 investors of a $3.26M offering, first sale 15 Sep 2026, after the YC S26 investment."
       }
     ],
-    "capital_raised_usd": 500000,
-    "capital_raised_display": "$500K",
+    "capital_raised_usd": 1509995,
+    "capital_raised_display": "$1.51M",
     "metadata": {
       "valuation_usd": null,
       "valuation_display": "",
-      "last_verified": "2026-09-30T16:00:00-08:00",
+      "last_verified": "2026-12-11T12:00:00-08:00",
       "notes": ""
     }
   },
@@ -25999,19 +26180,28 @@
         "notes": ""
       },
       {
-        "date": "",
+        "date": "2025-11-24",
         "round": "Series A",
         "kind": "funding",
         "amount_usd": 15000000,
         "amount_display": "$15M",
         "valuation_usd": null,
         "valuation_display": "",
-        "lead_investors": [],
-        "other_investors": [],
-        "source_urls": [
-          "https://www.crunchbase.com/organization/momentic"
+        "lead_investors": [
+          "Standard Capital"
         ],
-        "notes": ""
+        "other_investors": [
+          "Dropbox Ventures",
+          "Y Combinator",
+          "FCVC",
+          "Transpose Platform",
+          "Karman Ventures"
+        ],
+        "source_urls": [
+          "https://techcrunch.com/2025/11/24/momentic-raises-15m-to-automate-software-testing",
+          "https://momentic.ai/blog/series-a"
+        ],
+        "notes": "A Form D filed 27 Jan 2026 reports $18,609,221 sold to 68 investors from 14 Nov 2025, likely including converted earlier notes; the announced $15M is recorded."
       }
     ],
     "metadata": {
@@ -26019,7 +26209,7 @@
         "https://www.ycombinator.com/companies/momentic",
         "https://www.linkedin.com/in/jeff-an/"
       ],
-      "last_verified": "2026-09-30T16:00:00-08:00",
+      "last_verified": "2026-12-11T12:00:00-08:00",
       "valuation_usd": null,
       "valuation_display": "",
       "notes": "No new round since 2025-11 Series A ($15M, Standard Capital). $19.2M total confirmed ($500K YC + $3.7M seed + $15M A); Tracxn's $22.8M is an aggregator outlier."
@@ -29452,25 +29642,6 @@
         "notes": ""
       },
       {
-        "date": "2026-02",
-        "amount_usd": 110000000000,
-        "amount_display": "$110B",
-        "valuation_usd": 840000000000,
-        "valuation_display": "$840B",
-        "lead_investors": [
-          "Amazon",
-          "Nvidia",
-          "SoftBank"
-        ],
-        "other_investors": [],
-        "source_urls": [
-          "https://techcrunch.com/2026/02/27/openai-raises-110b-in-one-of-the-largest-private-funding-rounds-in-history/"
-        ],
-        "notes": "",
-        "round": "Series F",
-        "kind": "funding"
-      },
-      {
         "date": "2026-03-31",
         "round": "Series G",
         "kind": "funding",
@@ -29492,9 +29663,10 @@
           "D.E. Shaw Ventures"
         ],
         "source_urls": [
-          "https://openai.com/index/accelerating-the-next-phase-ai/"
+          "https://openai.com/index/accelerating-the-next-phase-ai/",
+          "https://techcrunch.com/2026/02/27/openai-raises-110b-in-one-of-the-largest-private-funding-rounds-in-history/"
         ],
-        "notes": "$122B committed capital at $852B post-money. Amazon $50B, Nvidia $30B, SoftBank $30B. Includes >$3B retail."
+        "notes": "$122B committed capital at $852B post-money. Amazon $50B, Nvidia $30B, SoftBank $30B. Includes >$3B retail. This is the final close of the round first announced on 27 February 2026 as $110B from Amazon, Nvidia and SoftBank at $840B; that announcement was recorded as a separate $110B Series F until December 2026, which counted the same money twice."
       },
       {
         "date": "2026-11-06",
@@ -29532,7 +29704,7 @@
         "https://247wallst.com/investing/2026/11/07/openai-just-raised-11-billion-at-a-1-25-trillion-valuation-below-the-1-4-trillion-it-first-sought/",
         "https://www.techmonitor.ai/news/openai-secures-11bn-in-funding-round-with-1-25tn-valuation"
       ],
-      "last_verified": "2026-11-09T16:00:00-08:00",
+      "last_verified": "2026-12-11T12:00:00-08:00",
       "valuation_usd": 1261000000000,
       "valuation_display": "$1.26T",
       "valuation_type": "post_money",
@@ -29541,8 +29713,8 @@
       "notes": "Valuation is the $852B post-money of the Series G that closed 31 March 2026. The previous note here read “Series F Feb 2026 post-money”, which was wrong — that round priced at $840B and is a separate, earlier row. VALUATION UPDATED 9 November 2026 and the $1.4T question is now settled. The September Bloomberg report of a round at about $1.4T pre-money was deliberately excluded here because it had not closed, was pre-money, and had no lead investor. It never happened on those terms: OpenAI cut its ask after an AI selloff and the round actually priced at $1.25 TRILLION PRE-MONEY, confirmed by CFO Sarah Friar on CNBC on 6 November. Friar also disputed the $1.4T and $1.5T figures on air, saying they originated with a media report and never came from OpenAI — so the earlier decision not to record $1.4T was correct, and anyone finding that number in a secondary source should not reinstate it. About $11B was wired on 6 November as the first tranche; the company mark is the derived post-money of $1.25T plus $11B. It will need revisiting when the remainder closes — the round may reach $20B, which would put the post-money near $1.27T. Confidence is medium rather than high: the price is CFO-confirmed but the post-money is derived and the round is incomplete. For scale, the March Series G priced at $852B, so this is a step-up of roughly 47%. TWO OTHER THINGS TO TIDY WHEN SOMEONE IS IN HERE: two separate rounds are both labelled Series F (March 2025 at $300B and February 2026 at $840B), and the April 2023 round carries a range, “$27-29B”, in valuation_display where the field expects a single figure.",
       "valuation_as_of": "2026-11"
     },
-    "capital_raised_usd": 300900000000,
-    "capital_raised_display": "$300.9B",
+    "capital_raised_usd": 190900000000,
+    "capital_raised_display": "$190.9B",
     "icon_url": "https://openai.com/apple-icon.png?apple-icon.3o0tf8iy4mx7y.png"
   },
   {
@@ -35065,15 +35237,31 @@
         ],
         "source_urls": [],
         "notes": "Emerged from stealth with no funding figure disclosed. Investor is aggregator-sourced."
+      },
+      {
+        "date": "2026-10-16",
+        "round": "Venture",
+        "kind": "funding",
+        "amount_usd": 18843383,
+        "amount_display": "$18.8M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [],
+        "source_urls": [
+          "https://formds.com/issuers/recast-systems-inc",
+          "https://dealroom.co/news/180007-cloud-seeding-startup-recast-banks-18-8m-toward-20-3m-raise/"
+        ],
+        "notes": "Not announced. Form D filed 4 Dec 2026: $18,843,383 sold to 22 investors of a $20.3M offering, first sale 16 Oct 2026. Aggregators disagree on whether it is a seed or a Series A."
       }
     ],
-    "capital_raised_usd": null,
-    "capital_raised_display": "",
+    "capital_raised_usd": 18843383,
+    "capital_raised_display": "$18.8M",
     "icon_url": "https://www.recastsystems.com/apple-touch-icon.png",
     "metadata": {
       "valuation_usd": null,
       "valuation_display": "",
-      "last_verified": "",
+      "last_verified": "2026-12-11T12:00:00-08:00",
       "notes": ""
     }
   },
@@ -35727,14 +35915,30 @@
           "https://remitian.ghost.io/remitian-raises-7m/"
         ],
         "notes": "Operator/angel syndicate; no single lead disclosed and no valuation disclosed."
+      },
+      {
+        "date": "2026-10-06",
+        "round": "Venture",
+        "kind": "funding",
+        "amount_usd": 14031768,
+        "amount_display": "$14M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [],
+        "source_urls": [
+          "https://formds.com/issuers/remitian-inc",
+          "https://www.crowdfundinsider.com/2026/10/318864-remitian-raises-20-million-for-ai-powered-accounting/"
+        ],
+        "notes": "Not announced. Form D filed 15 Oct 2026: $14,031,768 sold to 84 investors of a $20M offering, first sale 6 Oct 2026. No round name or lead disclosed."
       }
     ],
-    "capital_raised_usd": 7000000,
-    "capital_raised_display": "$7M",
+    "capital_raised_usd": 21031768,
+    "capital_raised_display": "$21M",
     "metadata": {
       "valuation_usd": null,
       "valuation_display": "",
-      "last_verified": "2026-08-17T13:30:00-08:00",
+      "last_verified": "2026-12-11T12:00:00-08:00",
       "notes": "Built in Ottawa as TaxPay; now headquartered in Miami. Canadian founders Larry Hasson (Ottawa CPA/CA) and Solon Angel (MSc Carleton; grew up in the Caribbean and France, so the tie is education not upbringing). Third co-originator Andrew Milne (same Ottawa firm) not listed — exact title unverified."
     }
   },
@@ -41514,16 +41718,18 @@
         "date": "2026-06-12",
         "round": "IPO",
         "kind": "event",
-        "amount_usd": 75000000000,
-        "amount_display": "$75B",
+        "amount_usd": 85700000000,
+        "amount_display": "$85.7B",
         "valuation_usd": 1770000000000,
         "valuation_display": "$1.77T",
         "lead_investors": [],
         "other_investors": [],
         "source_urls": [
-          "https://www.nasdaq.com/newsroom/spacex-ipo-rocket-company-launches-historic-ipo"
+          "https://www.nasdaq.com/newsroom/spacex-ipo-rocket-company-launches-historic-ipo",
+          "https://ir.spacex.com/updates/releases-details/2026/Space-Exploration-Technologies-Corp--Announces-Closing-of-Initial-Public-Offering-Including-Full-Exercise-of-Underwriters-Option-to-Purchase-Additional-Shares-2026-RgoR-Y1Vwh/default.aspx",
+          "https://www.thestar.com.my/tech/tech-news/2026/06/15/spacex-ipo-raises-857-billion-as-underwriters-exercise-039greenshoe-option"
         ],
-        "notes": "Nasdaq debut at $135/share; largest IPO on record."
+        "notes": "Nasdaq debut 12 Jun at $135/share; largest IPO on record at the time. Base deal of 555,555,555 shares raised about $75B; underwriters fully exercised their option for 83,333,333 more shares, and the closing on 15 Jun brought gross proceeds to about $85.7B."
       },
       {
         "round": "Market Cap",
@@ -41593,7 +41799,7 @@
         "https://www.cnbc.com/2023/01/02/spacex-raising-750-million-at-137-billion-valuation-a16z-investing.html",
         "https://www.bloomberg.com/news/articles/2024-12-11/spacex-completes-record-tender-offer-at-350-billion-valuation"
       ],
-      "last_verified": "2026-11-06T14:00:00-08:00",
+      "last_verified": "2026-12-11T12:00:00-08:00",
       "valuation_usd": 1827600000000,
       "valuation_display": "$1.83T",
       "valuation_type": "market_cap",
@@ -41602,8 +41808,8 @@
       "valuation_as_of": "2026-10-30",
       "notes": "Market cap at the 30 Sep 2026 close ($150.86 x shares outstanding), from the monthly sweep run on 1 Oct. Valuation source: public_market_data. October month-end mark: valuation refreshed to the close of Friday 30 October 2026, the last trading day of the month (31 October fell on a Saturday). Market cap derived from stockanalysis.com as shares outstanding times that day's close."
     },
-    "capital_raised_usd": 81300000000,
-    "capital_raised_display": "$81.3B",
+    "capital_raised_usd": 92000000000,
+    "capital_raised_display": "$92B",
     "icon_url": "https://www.spacex.com/assets/favicon-spacex.ico",
     "ticker": "SPCX"
   },
@@ -45870,7 +46076,7 @@
     "hq_country": "US",
     "founding_year": 2016,
     "industry": "Industrial",
-    "stage": "Series C",
+    "stage": "Series D",
     "status": "Private",
     "yc_batch": "",
     "icon_url": "https://www.boringcompany.com/assets/688561974933c2b4d50147ae_webclip.png",
@@ -45948,6 +46154,34 @@
           "https://techcrunch.com/2022/04/20/elon-musks-boring-company-raises-675m-to-scale-loop-projects/"
         ],
         "notes": ""
+      },
+      {
+        "date": "2026-09-09",
+        "round": "Series D",
+        "kind": "funding",
+        "amount_usd": 3000000000,
+        "amount_display": "$3B",
+        "valuation_usd": 23000000000,
+        "valuation_display": "$23B",
+        "lead_investors": [
+          "United Arab Emirates"
+        ],
+        "other_investors": [
+          "Human Capital",
+          "Vy Capital",
+          "Valor Equity Partners",
+          "Sequoia Capital",
+          "Andreessen Horowitz",
+          "Temasek",
+          "Shamal Holding",
+          "Baron Capital"
+        ],
+        "source_urls": [
+          "https://www.boringcompany.com/seriescround",
+          "https://www.zawya.com/en/business/transport-logistics/musks-boring-company-raises-3bln-in-uae-led-round-valuing-startup-at-23bln-522532",
+          "https://thenextweb.com/news/boring-company-3bn-raise-23bn-valuation-uae-term-sheet"
+        ],
+        "notes": "Company page: led by the United Arab Emirates and affiliated investment entities, tied to 150+ km of UAE tunnels. The other investors are from press reports, not the company page. The $23B is not stated as pre- or post-money."
       }
     ],
     "metadata": {
@@ -45955,17 +46189,17 @@
         "https://www.boringcompany.com",
         "https://en.wikipedia.org/wiki/The_Boring_Company"
       ],
-      "valuation_usd": 5675000000,
-      "valuation_display": "$5.7B",
+      "valuation_usd": 23000000000,
+      "valuation_display": "$23B",
       "valuation_source_url": "https://www.boringcompany.com/seriescround",
       "valuation_type": "post_money",
-      "valuation_confidence": "high",
-      "valuation_as_of": "2022-04",
-      "last_verified": "2026-08-14T12:00:00-08:00",
+      "valuation_confidence": "medium",
+      "valuation_as_of": "2026-09",
+      "last_verified": "2026-12-11T12:00:00-08:00",
       "notes": "Checked 2026-08-14 in full financing sweep — no new round/exit found."
     },
-    "capital_raised_usd": 908000000,
-    "capital_raised_display": "$908M"
+    "capital_raised_usd": 3908000000,
+    "capital_raised_display": "$3.9B"
   },
   {
     "id": "the-coterie",
@@ -47304,7 +47538,7 @@
     "hq_country": "US",
     "founding_year": 2018,
     "industry": "Health",
-    "stage": "Series E",
+    "stage": "Series F",
     "status": "Private",
     "yc_batch": "",
     "founders": [
@@ -47383,6 +47617,22 @@
           "https://fortune.com/2025/08/21/exclusive-twin-health-metabolic-health-startup-raises-53-million-series-e-at-950-million-valuation/"
         ],
         "notes": ""
+      },
+      {
+        "date": "2026-06-29",
+        "round": "Series F",
+        "kind": "funding",
+        "amount_usd": 59007305,
+        "amount_display": "$59M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [],
+        "source_urls": [
+          "https://formds.com/issuers/twin-health-inc",
+          "https://forgeglobal.com/twin_stock"
+        ],
+        "notes": "Not announced. Form D filed 16 Sep 2026: $59,007,305 sold to 9 investors of a $61.5M offering, first sale 29 Jun 2026. The Series F label is from Forge Global, which also estimates a ~$1.4B post-money valuation; that figure is unconfirmed and not recorded."
       }
     ],
     "metadata": {
@@ -47391,7 +47641,7 @@
         "https://www.businesswire.com/news/home/20211006005297/en/Twin-Health-Raises-$140M-Series-C",
         "https://fortune.com/2025/08/21/exclusive-twin-health-metabolic-health-startup-raises-53-million-series-e/"
       ],
-      "last_verified": "2026-08-14T12:00:00-08:00",
+      "last_verified": "2026-12-11T12:00:00-08:00",
       "valuation_usd": 950000000,
       "valuation_display": "$950M",
       "valuation_type": "post_money",
@@ -47400,8 +47650,8 @@
       "valuation_as_of": "2025-08",
       "notes": "Checked 2026-08-14 in full financing sweep — no new round/exit found. Valuation source: Series D 2023."
     },
-    "capital_raised_usd": 243000000,
-    "capital_raised_display": "$243M",
+    "capital_raised_usd": 302007305,
+    "capital_raised_display": "$302M",
     "icon_url": "https://cdn.prod.website-files.com/6633b8d9a22b8378b3d63b09/664cb380a5f3f4bf820d1410_twinhealth-webclip.svg"
   },
   {
@@ -49022,6 +49272,21 @@
           "https://www.crunchbase.com/organization/watershed-07e2"
         ],
         "notes": ""
+      },
+      {
+        "date": "2025-12-22",
+        "round": "Venture",
+        "kind": "funding",
+        "amount_usd": 14499988,
+        "amount_display": "$14.5M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [],
+        "source_urls": [
+          "https://formds.com/issuers/watershed-technology-inc"
+        ],
+        "notes": "Not announced. Form D filed 6 Jan 2026: $14,499,988 sold to 4 investors, first sale 22 Dec 2025. No round name or lead disclosed."
       }
     ],
     "metadata": {
@@ -49034,11 +49299,11 @@
       "valuation_type": "post_money",
       "valuation_confidence": "high",
       "valuation_as_of": "2024-02",
-      "last_verified": "2026-12-01T10:30:00-08:00",
+      "last_verified": "2026-12-11T12:00:00-08:00",
       "notes": "Checked 2026-12-01 in monthly sweep: no new round/exit found."
     },
-    "capital_raised_usd": 184000000,
-    "capital_raised_display": "$184M"
+    "capital_raised_usd": 198499988,
+    "capital_raised_display": "$198.5M"
   },
   {
     "id": "watt-data",
@@ -50127,7 +50392,7 @@
     "hq_country": "US",
     "founding_year": 2019,
     "industry": "Industrial",
-    "stage": "Series C",
+    "stage": "Series D",
     "status": "Private",
     "yc_batch": "",
     "icon_url": "https://framerusercontent.com/images/jbCmaGz8rXEwqt62et5s6v5os.png",
@@ -50169,6 +50434,32 @@
         "notes": ""
       },
       {
+        "date": "2025-06-26",
+        "round": "Series B",
+        "kind": "funding",
+        "amount_usd": 72000000,
+        "amount_display": "$72M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Craft Ventures"
+        ],
+        "other_investors": [
+          "Stellar Ventures",
+          "Seraphim Ventures",
+          "Toyota Ventures",
+          "First Spark",
+          "Industrious Ventures",
+          "Future Ventures",
+          "NGP Capital"
+        ],
+        "source_urls": [
+          "https://www.xonaspace.com/news/series-b",
+          "https://www.satellitetoday.com/finance/2025/06/26/xona-raises-close-to-100m-in-new-funding-round/"
+        ],
+        "notes": "Announced as $92M of new funding, of which $20M is a non-dilutive SpaceWERX STRATFI award; only the $72M equity round is counted."
+      },
+      {
         "date": "2026-03-25",
         "round": "Series C",
         "kind": "funding",
@@ -50191,6 +50482,24 @@
           "https://www.businesswire.com/news/home/20260325413403/en/"
         ],
         "notes": ""
+      },
+      {
+        "date": "2026-10-22",
+        "round": "Series D",
+        "kind": "funding",
+        "amount_usd": 250000000,
+        "amount_display": "$250M",
+        "valuation_usd": 2450000000,
+        "valuation_display": "$2.45B",
+        "lead_investors": [
+          "Future Ventures"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://payloadspace.com/xona-raises-250m-series-d-to-scale-commercial-gps-constellation/",
+          "https://satnews.com/2026/10/22/xona-space-systems-secures-250m-series-d-at-2-45b-valuation-to-scale-pulsar-pnt-fleet/"
+        ],
+        "notes": "Led by Steve Jurvetson of Future Ventures, an existing investor; other investors undisclosed. $2.45B post-money. Xona puts total funding at $570M+, so some early rounds are still missing here."
       }
     ],
     "metadata": {
@@ -50198,13 +50507,17 @@
         "https://www.linkedin.com/in/tyler-reid-06398936/",
         "https://www.xonaspace.com"
       ],
-      "last_verified": "2026-08-14T12:00:00-08:00",
-      "valuation_usd": null,
-      "valuation_display": "",
-      "notes": "Checked 2026-08-14 in full financing sweep — no new round/exit found."
+      "last_verified": "2026-12-11T12:00:00-08:00",
+      "valuation_usd": 2450000000,
+      "valuation_display": "$2.45B",
+      "notes": "Checked 2026-12-11: Series B (2025) and Series D (2026) added; early seed rounds still missing (company reports $570M+ raised).",
+      "valuation_as_of": "2026-10",
+      "valuation_source_url": "https://satnews.com/2026/10/22/xona-space-systems-secures-250m-series-d-at-2-45b-valuation-to-scale-pulsar-pnt-fleet/",
+      "valuation_type": "post_money",
+      "valuation_confidence": "high"
     },
-    "capital_raised_usd": 189000000,
-    "capital_raised_display": "$189M"
+    "capital_raised_usd": 511000000,
+    "capital_raised_display": "$511M"
   },
   {
     "id": "yai",
@@ -50620,6 +50933,26 @@
     ],
     "funding_rounds": [
       {
+        "date": "2024-02-14",
+        "round": "Seed",
+        "kind": "funding",
+        "amount_usd": 5500000,
+        "amount_display": "$5.5M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Lightspeed Venture Partners"
+        ],
+        "other_investors": [
+          "Ascend",
+          "Global Founders Capital"
+        ],
+        "source_urls": [
+          "https://www.businesswire.com/news/home/20240214265779/en"
+        ],
+        "notes": "Announced with the company launch."
+      },
+      {
         "date": "2025-03",
         "round": "Series A",
         "kind": "funding",
@@ -50661,13 +50994,13 @@
     ],
     "metadata": {
       "sources": [],
-      "last_verified": "2026-08-14T12:00:00-08:00",
+      "last_verified": "2026-12-11T12:00:00-08:00",
       "valuation_usd": null,
       "valuation_display": "",
       "notes": "Checked 2026-08-14 in full financing sweep — no new round/exit found."
     },
-    "capital_raised_usd": 58800000,
-    "capital_raised_display": "$58.8M",
+    "capital_raised_usd": 64300000,
+    "capital_raised_display": "$64.3M",
     "icon_url": "https://cdn.prod.website-files.com/67f74eda1b8c9b4c09dc5893/68e8aee2fb5a42ad37ccfb2f_Fav_%20256%20x%20256.png"
   },
   {
@@ -54754,7 +55087,7 @@
     "hq_region": "CA",
     "hq_country": "US",
     "industry": "AI",
-    "stage": "Seed",
+    "stage": "Series A",
     "status": "Private",
     "founding_year": 2025,
     "yc_batch": "",
@@ -54798,15 +55131,37 @@
           "https://techcrunch.com/2026/05/28/has-the-hunt-for-ai-compute-uncovered-the-next-cerebras/"
         ],
         "notes": "TechCrunch, exclusive: “a $15 million seed round at a $60 million post-money valuation, led by FUSE VC with participation from Carya Venture Partners and Village Global Ventures.” The valuation is stated as post-money in those words, so it is recorded as given. Evercrest Capital Partners is named in the same piece; Gaingels is inferred from an SPV Form D it filed in September 2026 (Gaingels General Compute LLC, CIK 0002149700) rather than from any announcement — neither appears on the company’s own backer list."
+      },
+      {
+        "date": "2026-10-27",
+        "round": "Series A",
+        "kind": "funding",
+        "amount_usd": 100000000,
+        "amount_display": "$100M",
+        "valuation_usd": 800000000,
+        "valuation_display": "$800M",
+        "lead_investors": [
+          "Blackbird Ventures",
+          "Abstract Ventures"
+        ],
+        "other_investors": [
+          "FUSE",
+          "Village Global"
+        ],
+        "source_urls": [
+          "https://techcrunch.com/2026/10/27/general-compute-raises-100-million-series-a-countering-the-neocloud-disaster-narrative/",
+          "https://formds.com/issuers/general-compute-inc"
+        ],
+        "notes": "$800M post-money per TechCrunch. A Form D filed 30 Oct 2026 reports $132.2M sold to 89 investors (first sale 14 Oct); the announced $100M is recorded."
       }
     ],
-    "capital_raised_usd": 15000000,
-    "capital_raised_display": "$15M",
+    "capital_raised_usd": 115000000,
+    "capital_raised_display": "$115M",
     "metadata": {
-      "valuation_usd": 60000000,
-      "valuation_display": "$60M",
+      "valuation_usd": 800000000,
+      "valuation_display": "$800M",
       "valuation_type": "post_money",
-      "valuation_as_of": "2026-05",
+      "valuation_as_of": "2026-10",
       "sources": [
         "https://techcrunch.com/2026/05/28/has-the-hunt-for-ai-compute-uncovered-the-next-cerebras/",
         "https://techcrunch.com/2026/07/17/why-the-first-gpu-financiers-are-turning-to-inference-chips-in-a-400-million-deal/",
@@ -54816,8 +55171,10 @@
         "https://www.ycombinator.com/companies/pair-ai",
         "https://opencorporates.com/companies/us_de/10439770"
       ],
-      "last_verified": "2026-10-16T12:00:00-07:00",
-      "notes": "DEBT REMOVED 16 OCTOBER 2026 under the rule that this database does not track debt financings: Debt Financing Undisclosed on 2026-07-17 from Upper90. Recorded here so the fact is not lost, but it is not a round and is not counted. Qualifies on Jason Goodison. The company’s own team page calls him “a Waterloo CS grad”, and that is corroborated independently of the company: Y Combinator’s launch post for his previous startup, Pair AI (W23), says he “graduated with distinction from the University of Waterloo”, and the University of Waterloo Computer Science Club billed him in Winter 2024 as “a YC founder, Ex-Microsoft, YouTuber, and Waterloo alumnus”. US ENTITY RESTS ON REGISTRY AND AGGREGATOR EVIDENCE, NOT A FILING. There is no Form D for the operating company — the only EDGAR hits are investor SPVs set up to invest in it (General Compute, a Series of Carya Funds, LLC; Gaingels General Compute LLC), which say nothing about the issuer’s own jurisdiction. The Delaware name index carries GENERAL COMPUTE INC. as a domestic corporation, file 10439770, and Crunchbase states the legal name as General Compute Inc. on a profile that unambiguously matches this company. A probable California foreign qualification exists as ‘General Compute of Delaware Inc.’, the standard device when the true name is taken in-state, but an unrelated New Jersey entity shares that name, so it is corroborating only. Worth upgrading to filing-grade proof if a Form D ever appears. HQ San Francisco from the company’s own careers page, which lists every open role as San Francisco, and its launch press release. Founding year 2025 from that same release; no registry date was obtained. The terms and privacy pages are empty shells with no entity, address or governing-law clause, so the usual HQ check was unavailable. CO-FOUNDER AND CEO FINN PUKLOWSKI IS SCREENED AND DOES NOT QUALIFY: he is a New Zealander, raised in Raglan, on the board of Endeavor New Zealand, and built Fluency Academy, a Brazilian language-learning company, to $40M ARR with General Atlantic backing. No Canadian institution, birth or citizenship appears anywhere, so he is not listed. Commercial context, company-stated: a multi-year agreement with Cerebras announced 29 September 2026 with capacity live Q1 2027, $300M of SambaNova SN50 chips on order, and 30MW+ in colocation pipeline."
+      "last_verified": "2026-12-11T12:00:00-08:00",
+      "notes": "DEBT REMOVED 16 OCTOBER 2026 under the rule that this database does not track debt financings: Debt Financing Undisclosed on 2026-07-17 from Upper90. Recorded here so the fact is not lost, but it is not a round and is not counted. Qualifies on Jason Goodison. The company’s own team page calls him “a Waterloo CS grad”, and that is corroborated independently of the company: Y Combinator’s launch post for his previous startup, Pair AI (W23), says he “graduated with distinction from the University of Waterloo”, and the University of Waterloo Computer Science Club billed him in Winter 2024 as “a YC founder, Ex-Microsoft, YouTuber, and Waterloo alumnus”. US ENTITY RESTS ON REGISTRY AND AGGREGATOR EVIDENCE, NOT A FILING. There is no Form D for the operating company — the only EDGAR hits are investor SPVs set up to invest in it (General Compute, a Series of Carya Funds, LLC; Gaingels General Compute LLC), which say nothing about the issuer’s own jurisdiction. The Delaware name index carries GENERAL COMPUTE INC. as a domestic corporation, file 10439770, and Crunchbase states the legal name as General Compute Inc. on a profile that unambiguously matches this company. A probable California foreign qualification exists as ‘General Compute of Delaware Inc.’, the standard device when the true name is taken in-state, but an unrelated New Jersey entity shares that name, so it is corroborating only. Worth upgrading to filing-grade proof if a Form D ever appears. HQ San Francisco from the company’s own careers page, which lists every open role as San Francisco, and its launch press release. Founding year 2025 from that same release; no registry date was obtained. The terms and privacy pages are empty shells with no entity, address or governing-law clause, so the usual HQ check was unavailable. CO-FOUNDER AND CEO FINN PUKLOWSKI IS SCREENED AND DOES NOT QUALIFY: he is a New Zealander, raised in Raglan, on the board of Endeavor New Zealand, and built Fluency Academy, a Brazilian language-learning company, to $40M ARR with General Atlantic backing. No Canadian institution, birth or citizenship appears anywhere, so he is not listed. Commercial context, company-stated: a multi-year agreement with Cerebras announced 29 September 2026 with capacity live Q1 2027, $300M of SambaNova SN50 chips on order, and 30MW+ in colocation pipeline.",
+      "valuation_source_url": "https://techcrunch.com/2026/10/27/general-compute-raises-100-million-series-a-countering-the-neocloud-disaster-narrative/",
+      "valuation_confidence": "high"
     }
   },
   {
