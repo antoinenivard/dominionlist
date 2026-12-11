@@ -903,8 +903,12 @@ document.getElementById('s2insight').textContent =
   'The AI supercycle is driving the gap. Canadian founders in AI have raised '+fmt(indRaised['AI']||0)+' \u2014 '+aiPct+'% of all capital \u2014 and are forming companies at an unprecedented rate.';
 
 var secondInd = indEntries.length > 1 ? indEntries[1] : null;
+/* Say how far behind the runner-up is from the data, not a fixed phrase:
+   counting public-market raises (v1.5.0) put Industrial within 5x of AI. */
+var gapX = secondInd && secondInd[1] > 0 ? indEntries[0][1] / secondInd[1] : 0;
+var gapTxt = gapX >= 10 ? ' trails by an order of magnitude.' : gapX >= 1.5 ? ' trails by about ' + Math.round(gapX) + 'x.' : ' is close behind.';
 document.getElementById('s2subinsight').textContent =
-  'Canadian diaspora founders are not merely participating in the AI wave — they are riding it aggressively. Funding clusters where they have the strongest technical advantage, and AI now accounts for '+aiPct+'% of all capital raised. The next largest sector'+(secondInd ? ', '+secondInd[0]+' at '+fmt(secondInd[1])+',' : '')+' trails by an order of magnitude.';
+  'Canadian diaspora founders are not merely participating in the AI wave — they are riding it aggressively. Funding clusters where they have the strongest technical advantage, and AI now accounts for '+aiPct+'% of all capital raised. The next largest sector'+(secondInd ? ', '+secondInd[0]+' at '+fmt(secondInd[1])+',' : '')+(secondInd ? gapTxt : '.');
 
 /* Build top-5 companies per industry */
 var indTop5 = {};
