@@ -2101,8 +2101,9 @@
         "date": "2026-11-19",
         "round": "IPO",
         "kind": "event",
-        "amount_usd": 93500000000,
+        "amount_usd": 93541000000,
         "amount_display": "$93.5B",
+        "to_company_usd": 91578162382,
         "valuation_usd": 1500000000000,
         "valuation_display": "$1.5T",
         "lead_investors": [],
@@ -2116,10 +2117,11 @@
       },
       {
         "date": "2026-11-20",
-        "round": "Private Placement",
-        "kind": "funding",
-        "amount_usd": 26000000000,
+        "round": "Post-IPO Equity",
+        "kind": "event",
+        "amount_usd": 25999999581,
         "amount_display": "$26B",
+        "to_company_usd": 25999999581,
         "valuation_usd": null,
         "valuation_display": "",
         "lead_investors": [],
@@ -2135,7 +2137,22 @@
         "source_urls": [
           "https://www.anthropic.com/news/ipo-close"
         ],
-        "notes": "313,253,007 Class N shares sold at the $83 IPO price, unregistered, closing alongside the IPO. Not part of the IPO's $93.5B; IPO plus placement came to about $119.5B gross."
+        "notes": "313,253,007 Class N shares sold at the $83 IPO price in an unregistered placement that closed alongside the IPO. Not part of the IPO's $93.5B; IPO plus placement came to about $119.5B gross, of which about $117.6B went to Anthropic."
+      },
+      {
+        "date": "2026-11-30",
+        "round": "Market Cap",
+        "kind": "event",
+        "amount_usd": null,
+        "amount_display": "",
+        "valuation_usd": 1456220000000,
+        "valuation_display": "$1.46T",
+        "lead_investors": [],
+        "other_investors": [],
+        "source_urls": [
+          "https://stockanalysis.com/stocks/ant/"
+        ],
+        "notes": "Market cap at the close on 30 November 2026 across all share classes, from stockanalysis.com; the first month-end mark since the IPO."
       }
     ],
     "metadata": {
@@ -2149,17 +2166,17 @@
         "https://www.stocktitan.net/articles/anthropic-ipo-live-ant-first-trading-day-2026",
         "https://stockanalysis.com/stocks/ant/"
       ],
-      "valuation_usd": 1500000000000,
-      "valuation_display": "$1.5T",
-      "valuation_source_url": "https://techcrunch.com/2026/11/18/anthropic-reportedly-prices-ipo-at-83-a-share-above-projected-range/",
-      "valuation_type": "ipo",
-      "valuation_confidence": "medium",
-      "valuation_as_of": "2026-11-18",
+      "valuation_usd": 1456220000000,
+      "valuation_display": "$1.46T",
+      "valuation_source_url": "https://stockanalysis.com/stocks/ant/",
+      "valuation_type": "market_cap",
+      "valuation_confidence": "high",
+      "valuation_as_of": "2026-11-30",
       "last_verified": "2026-12-11T12:00:00-08:00",
-      "notes": "IPO priced 18 Nov 2026 at $83/share (above the $70-78 range), raising about $81.3B; began trading on Nasdaq as ANT on 19 Nov 2026. Valuation is TechCrunch's roughly $1.5T fully diluted at the IPO price. No month-end Market Cap mark yet: the 30 Nov 2026 close could not be retrieved in the 1 Dec sweep, so the first mark should come from https://stockanalysis.com/stocks/ant/ on the next refresh."
+      "notes": "IPO priced 18 Nov 2026 at $83/share (above the $70-78 range) and began trading on Nasdaq as ANT on 19 Nov 2026. Valuation is the 30 Nov 2026 month-end market cap from stockanalysis.com."
     },
-    "capital_raised_usd": 149700000000,
-    "capital_raised_display": "$149.7B",
+    "capital_raised_usd": 241282161963,
+    "capital_raised_display": "$241.3B",
     "ticker": "ANT"
   },
   {
@@ -3139,17 +3156,22 @@
         "valuation_display": ""
       },
       {
-        "amount_usd": null,
-        "date": "2014-06",
-        "valuation_display": "$2.75B",
-        "valuation_usd": 2750000000,
+        "date": "2014-06-06",
         "round": "IPO",
         "kind": "event",
-        "source_urls": [],
-        "notes": "",
+        "amount_usd": 259612500,
+        "amount_display": "$260M",
+        "to_company_usd": 259612500,
+        "valuation_usd": 2750000000,
+        "valuation_display": "$2.75B",
         "lead_investors": [],
         "other_investors": [],
-        "amount_display": ""
+        "source_urls": [
+          "https://s21.q4cdn.com/861911615/files/doc_financials/2014/02ecfc78-2a15-4d8a-a9b6-21f2ffef3018.pdf",
+          "https://www.summitpartners.com/news/arista-announces-pricing-of-initial-public-offering",
+          "https://techcrunch.com/?p=1013076"
+        ],
+        "notes": "Priced 5 Jun 2014 at $43; NYSE debut 6 Jun. Arista sold all 6,037,500 shares, including the underwriters' option exercised in full."
       },
       {
         "amount_usd": null,
@@ -3217,7 +3239,7 @@
         "https://www.crunchbase.com/organization/arista-networks",
         "https://finance.yahoo.com/quote/ANET/"
       ],
-      "last_verified": "2026-11-06T14:00:00-08:00",
+      "last_verified": "2026-12-11T12:00:00-08:00",
       "valuation_usd": 213340000000,
       "valuation_display": "$213.3B",
       "valuation_type": "market_cap",
@@ -3227,8 +3249,8 @@
       "notes": "Market cap at the 30 Sep 2026 close ($203.59 x shares outstanding), from the monthly sweep run on 1 Oct. Valuation source: public_market_data. October month-end mark: valuation refreshed to the close of Friday 30 October 2026, the last trading day of the month (31 October fell on a Saturday). Market cap derived from stockanalysis.com as shares outstanding times that day's close."
     },
     "ticker": "ANET",
-    "capital_raised_usd": 10000000,
-    "capital_raised_display": "$10M",
+    "capital_raised_usd": 269612500,
+    "capital_raised_display": "$270M",
     "icon_url": "https://www.arista.com/templates/arista_v2/favicon.ico"
   },
   {
@@ -3928,17 +3950,90 @@
         "amount_display": ""
       },
       {
-        "amount_usd": null,
-        "date": "2021-11",
-        "valuation_display": "$13B",
-        "valuation_usd": 13000000000,
+        "date": "2021-11-03",
         "round": "SPAC",
         "kind": "event",
-        "source_urls": [],
-        "notes": "",
+        "amount_usd": 1222911000,
+        "amount_display": "$1.22B",
+        "to_company_usd": 1222911000,
+        "valuation_usd": 13000000000,
+        "valuation_display": "$13B",
         "lead_investors": [],
         "other_investors": [],
-        "amount_display": ""
+        "source_urls": [
+          "https://ir.aurora.tech/news-events/press-releases/detail/25/aurora-closes-business-combination-with-over-1-8-billion-in-gross-proceeds-and-cash-on-hand",
+          "https://ir.aurora.tech/news-events/press-releases/detail/23/aurora-expected-to-close-business-combination-with-reinvent-technology-partners-y-with-over-1-8-billion-in-proceeds-and-cash-on-hand",
+          "https://ir.aurora.tech/news-events/press-releases/detail/6/in-major-step-toward-commercializing-self-driving-technology-aurora-to-become-a-public-company-by-merging-with-reinvent-technology-partners-y",
+          "https://ir.aurora.tech/sec-filings/all-sec-filings/content/0001628280-22-005886/aur-20211231.htm",
+          "https://techcrunch.com/2021/07/15/spacs-keep-rolling-as-autonomous-vehicle-startup-aurora-targets-blank-check-debut-with-13b-valuation"
+        ],
+        "notes": "Merger with Reinvent Technology Partners Y closed 3 Nov 2021; AUR began trading 4 Nov. Cash delivered: $222.9M left in trust after redemptions plus the $1.0B PIPE. The $1.8B headline also counted cash Aurora already held. Valuation is the pro forma figure before redemptions."
+      },
+      {
+        "date": "2023-07-21",
+        "round": "Post-IPO Equity",
+        "kind": "event",
+        "amount_usd": 252999996,
+        "amount_display": "$253M",
+        "to_company_usd": 252999996,
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [],
+        "source_urls": [
+          "https://ir.aurora.tech/news-events/press-releases/detail/77/aurora-announces-pricing-of-220-million-upsized-public-offering-of-class-a-common-stock",
+          "https://ir.aurora.tech/news-events/press-releases/detail/79/aurora-announces-closing-of-820-million-upsized-public-offering-and-private-placement-of-class-a-common-stock",
+          "https://ir.aurora.tech/sec-filings/all-sec-filings/content/0001828108-24-000028/aur-20231231.htm",
+          "https://ir.aurora.tech/sec-filings/all-sec-filings/content/0001828108-25-000028/aur-20241231.htm"
+        ],
+        "notes": "Public offering of 84,333,332 Class A shares at $3.00, including the underwriters' option."
+      },
+      {
+        "date": "2023-07-21",
+        "round": "Post-IPO Equity",
+        "kind": "event",
+        "amount_usd": 599999983,
+        "amount_display": "$600M",
+        "to_company_usd": 599999983,
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [
+          "Uber",
+          "T. Rowe Price",
+          "Morgan Stanley Investment Management",
+          "Capital Group",
+          "Fidelity",
+          "Baillie Gifford",
+          "XN",
+          "Durable Capital"
+        ],
+        "source_urls": [
+          "https://ir.aurora.tech/news-events/press-releases/detail/76/aurora-announces-proposed-public-offering-and-600-million-concurrent-private-placement-of-class-a-common-stock",
+          "https://ir.aurora.tech/news-events/press-releases/detail/79/aurora-announces-closing-of-820-million-upsized-public-offering-and-private-placement-of-class-a-common-stock",
+          "https://ir.aurora.tech/sec-filings/all-sec-filings/content/0001628280-23-026509/aurora424b38123.htm",
+          "https://ir.aurora.tech/sec-filings/all-sec-filings/content/0001828108-24-000028/aur-20231231.htm",
+          "https://techcrunch.com/2023/07/20/av-company-aurora-innovation-sells-820m-worth-of-stock"
+        ],
+        "notes": "Concurrent placement of 222,222,216 Class A shares at $2.70 to existing and new investors."
+      },
+      {
+        "date": "2024-08-02",
+        "round": "Post-IPO Equity",
+        "kind": "event",
+        "amount_usd": 483000001,
+        "amount_display": "$483M",
+        "to_company_usd": 483000001,
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [],
+        "source_urls": [
+          "https://ir.aurora.tech/news-events/press-releases/detail/104/aurora-announces-pricing-of-420-million-upsized-public-offering-of-class-a-common-stock",
+          "https://ir.aurora.tech/news-events/press-releases/detail/105/aurora-announces-closing-of-483-million-upsized-public-offering-of-class-a-common-stock-and-full-exercise-of-underwriters-option-to-purchase-additional-shares",
+          "https://ir.aurora.tech/sec-filings/all-sec-filings/content/0001828108-25-000028/aur-20241231.htm"
+        ],
+        "notes": "Public offering of 134,166,667 Class A shares at $3.60, including the underwriters' option."
       },
       {
         "amount_usd": null,
@@ -3986,6 +4081,24 @@
         "notes": "Market cap as of September 30, 2026"
       },
       {
+        "date": "2026-09-30",
+        "round": "Post-IPO ATM",
+        "kind": "event",
+        "amount_usd": 1174785034,
+        "amount_display": "$1.17B",
+        "to_company_usd": 1174785034,
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [],
+        "source_urls": [
+          "https://ir.aurora.tech/sec-filings/all-sec-filings/content/0001828108-26-000094/aur-20260930.htm",
+          "https://ir.aurora.tech/sec-filings/all-sec-filings/content/0001628280-26-067914/auroraoperations-424b5oct2.htm",
+          "https://ir.aurora.tech/sec-filings/all-sec-filings/content/0001828108-26-000016/aur-20251231.htm"
+        ],
+        "notes": "Shares sold through the at-the-market program started in February 2025: 189,522,984 Class A shares to 30 Sep 2026. The program was reloaded in October 2026, so later sales are not yet counted."
+      },
+      {
         "date": "2026-10-30",
         "round": "Market Cap",
         "kind": "event",
@@ -4013,12 +4126,12 @@
       "valuation_type": "market_cap",
       "valuation_confidence": "high",
       "valuation_as_of": "2026-10-30",
-      "last_verified": "2026-11-06T14:00:00-08:00",
+      "last_verified": "2026-12-11T12:00:00-08:00",
       "notes": "Market cap at the 30 Sep 2026 close ($5.54 x shares outstanding), from the monthly sweep run on 1 Oct. Valuation source: public_market_data. October month-end mark: valuation refreshed to the close of Friday 30 October 2026, the last trading day of the month (31 October fell on a Saturday). Market cap derived from stockanalysis.com as shares outstanding times that day's close."
     },
     "ticker": "AUR",
-    "capital_raised_usd": 620000000,
-    "capital_raised_display": "$620M"
+    "capital_raised_usd": 4353696014,
+    "capital_raised_display": "$4.4B"
   },
   {
     "id": "autocode",
@@ -5741,6 +5854,84 @@
         "notes": "IPO September 2024"
       },
       {
+        "date": "2024-09-26",
+        "round": "IPO",
+        "kind": "event",
+        "amount_usd": 227700000,
+        "amount_display": "$228M",
+        "to_company_usd": 227700000,
+        "valuation_usd": 645300000,
+        "valuation_display": "$645M",
+        "lead_investors": [],
+        "other_investors": [],
+        "source_urls": [
+          "https://ir.bioagelabs.com/news-releases/news-release-details/bioage-labs-announces-closing-initial-public-offering-full",
+          "https://www.biospace.com/press-releases/bioage-labs-announces-pricing-of-upsized-initial-public-offering",
+          "https://ir.bioagelabs.com/node/8126/html",
+          "https://www.stocktitan.net/news/BIOA/bio-age-labs-announces-closing-of-initial-public-offering-full-yhcwn8aa9hxl.html",
+          "https://www.renaissancecapital.com/IPO-Center/News/106893/BioAge-Labs-prices-IPO-at-$18-midpoint-after-upsizing-again"
+        ],
+        "notes": "Priced 25 Sep 2024 at $18; Nasdaq debut 26 Sep as BIOA; closed 27 Sep. BioAge sold all 12,650,000 shares, including the underwriters' option exercised in full. Valuation is the 35.85M shares outstanding after the offering at the IPO price."
+      },
+      {
+        "date": "2024-09-27",
+        "round": "Post-IPO Equity",
+        "kind": "event",
+        "amount_usd": 10599984,
+        "amount_display": "$10.6M",
+        "to_company_usd": 10599984,
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Sofinnova Investments"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://ir.bioagelabs.com/news-releases/news-release-details/bioage-labs-announces-closing-initial-public-offering-full",
+          "https://ir.bioagelabs.com/node/8126/html",
+          "https://medcitynews.com/2024/09/bioage-labs-ipo-obesity-weight-loss-azelaprag-apelin-receptor-bioa/",
+          "https://www.renaissancecapital.com/IPO-Center/News/106893/BioAge-Labs-prices-IPO-at-$18-midpoint-after-upsizing-again"
+        ],
+        "notes": "588,888 shares sold to Sofinnova Venture Partners at the $18 IPO price in a placement alongside the IPO."
+      },
+      {
+        "date": "2026-01-23",
+        "round": "Post-IPO Equity",
+        "kind": "event",
+        "amount_usd": 132249975,
+        "amount_display": "$132M",
+        "to_company_usd": 132249975,
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [],
+        "source_urls": [
+          "https://ir.bioagelabs.com/news-releases/news-release-details/bioage-announces-pricing-upsized-1150-million-public-offering",
+          "https://ir.bioagelabs.com/node/8126/html",
+          "https://www.stocktitan.net/sec-filings/BIOA/10-q-bio-age-labs-inc-quarterly-earnings-report-d99cdd6286d5.html"
+        ],
+        "notes": "Follow-on offering of 6,782,050 shares at $19.50, including the underwriters' option."
+      },
+      {
+        "date": "2026-06-30",
+        "round": "Post-IPO ATM",
+        "kind": "event",
+        "amount_usd": 33900000,
+        "amount_display": "$33.9M",
+        "to_company_usd": 33900000,
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [],
+        "source_urls": [
+          "https://ir.bioagelabs.com/node/8126/html",
+          "https://ir.bioagelabs.com/node/7756/html",
+          "https://www.stocktitan.net/sec-filings/BIOA/10-q-bio-age-labs-inc-quarterly-earnings-report-d99cdd6286d5.html",
+          "https://www.stocktitan.net/sec-filings/BIOA/s-3-bio-age-labs-inc-shelf-registration-statement-11767d305db8.html"
+        ],
+        "notes": "Shares sold through the Leerink Partners at-the-market program: about $17.6M in late 2025 and $16.3M in Q2 2026. Cumulative to 30 Sep 2026."
+      },
+      {
         "date": "2026-07-31",
         "round": "Market Cap",
         "kind": "event",
@@ -5804,7 +5995,7 @@
         "https://bioagelabs.com",
         "https://www.felicis.com/portfolio"
       ],
-      "last_verified": "2026-11-06T14:00:00-08:00",
+      "last_verified": "2026-12-11T12:00:00-08:00",
       "valuation_usd": 269000000,
       "valuation_display": "$269M",
       "notes": "Market cap at the 30 Sep 2026 close ($7.09 x shares outstanding), from the monthly sweep run on 1 Oct. Close of $7.09 taken from a search summary; the quote page was stale. Lower confidence. Valuation source: public_market_data. October month-end mark: valuation refreshed to the close of Friday 30 October 2026, the last trading day of the month (31 October fell on a Saturday). Market cap derived from stockanalysis.com as shares outstanding times that day's close.",
@@ -5812,8 +6003,8 @@
       "valuation_type": "market_cap",
       "valuation_source_url": "https://stockanalysis.com/stocks/bioa/"
     },
-    "capital_raised_usd": 283000000,
-    "capital_raised_display": "$283M",
+    "capital_raised_usd": 687449959,
+    "capital_raised_display": "$687M",
     "ticker": "BIOA"
   },
   {
@@ -6333,17 +6524,40 @@
         "amount_display": ""
       },
       {
-        "amount_usd": 360000000,
-        "date": "2021-07",
-        "valuation_display": "$4B",
-        "valuation_usd": 4000000000,
+        "date": "2021-07-16",
         "round": "IPO",
         "kind": "event",
-        "source_urls": [],
-        "notes": "",
+        "amount_usd": 404425998,
+        "amount_display": "$404M",
+        "to_company_usd": 404425998,
+        "valuation_usd": 4000000000,
+        "valuation_display": "$4B",
         "lead_investors": [],
         "other_investors": [],
-        "amount_display": ""
+        "source_urls": [
+          "https://www.prnewswire.com/news-releases/blend-announces-pricing-of-initial-public-offering-301335352.html"
+        ],
+        "notes": "Priced 15 Jul 2021 at $18; NYSE debut 16 Jul; closed 20 Jul. Blend sold all 20,000,000 shares ($360M) and 2,468,111 more from the underwriters' option on 17 Aug ($44.4M)."
+      },
+      {
+        "date": "2024-04-29",
+        "round": "Post-IPO Equity",
+        "kind": "event",
+        "amount_usd": 150000000,
+        "amount_display": "$150M",
+        "to_company_usd": 150000000,
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Haveli Investments"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://cdn.yahoofinance.com/prod/sec-filings/0001855747/000185574724000043/ex991_pressrelease.htm",
+          "https://www.housingwire.com/articles/blend-receives-150m-infusion-from-haveli-investments/",
+          "https://www.stocktitan.net/sec-filings/BLND/10-q-blend-labs-inc-quarterly-earnings-report-372e8fa61866.html"
+        ],
+        "notes": "Haveli Investments bought $150M of Series A convertible preferred (convertible at $3.25, no coupon), with a warrant that expired unexercised. Most of the cash repaid Blend's term loan."
       },
       {
         "amount_usd": null,
@@ -6412,7 +6626,7 @@
         "https://finance.yahoo.com/quote/BLND/",
         "https://www.prnewswire.com/news-releases/blend-closes-300m-in-funding-nearly-doubling-valuation-to-3-3b-301207008.html"
       ],
-      "last_verified": "2026-11-06T14:00:00-08:00",
+      "last_verified": "2026-12-11T12:00:00-08:00",
       "valuation_usd": 265000000,
       "valuation_display": "$265M",
       "valuation_type": "market_cap",
@@ -6422,8 +6636,8 @@
       "notes": "Market cap at the 30 Sep 2026 close ($1.03 x shares outstanding), from the monthly sweep run on 1 Oct. Valuation source: public_market_data. October month-end mark: valuation refreshed to the close of Friday 30 October 2026, the last trading day of the month (31 October fell on a Saturday). Market cap derived from stockanalysis.com as shares outstanding times that day's close."
     },
     "ticker": "BLND",
-    "capital_raised_usd": 1005000000,
-    "capital_raised_display": "$1.0B",
+    "capital_raised_usd": 1199425998,
+    "capital_raised_display": "$1.2B",
     "icon_url": "https://blend.com/wp-content/themes/blend/img/favicon/apple-touch-icon.png"
   },
   {
@@ -9664,17 +9878,21 @@
         "notes": ""
       },
       {
+        "date": "2019-09-13",
         "round": "IPO",
         "kind": "event",
-        "date": "2019-09",
-        "amount_usd": 525000000,
-        "amount_display": "$525M",
-        "lead_investors": [],
-        "other_investors": [],
+        "amount_usd": 603750000,
+        "amount_display": "$604M",
+        "to_company_usd": 603750000,
         "valuation_usd": null,
         "valuation_display": "",
-        "source_urls": [],
-        "notes": "NYSE: NET"
+        "lead_investors": [],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.cloudflare.com/press/press-releases/2019/cloudflare-announces-pricing-of-initial-public-offering/",
+          "https://www.cloudflare.com/press-releases/2019/cloudflare-announces-third-quarter-financial-results"
+        ],
+        "notes": "Priced 12 Sep 2019 at $15; NYSE debut 13 Sep; closed 17 Sep. Cloudflare sold all 40,250,000 Class A shares, including the underwriters' option exercised in full."
       },
       {
         "round": "Market Cap",
@@ -9742,7 +9960,7 @@
         "https://en.wikipedia.org/wiki/Michelle_Zatlyn",
         "https://techcrunch.com/2015/09/22/cloudflare-locks-down-110m-from-fidelity-microsoft-google-baidu-and-qualcomm/"
       ],
-      "last_verified": "2026-11-06T14:00:00-08:00",
+      "last_verified": "2026-12-11T12:00:00-08:00",
       "valuation_usd": 100600000000,
       "valuation_display": "$100.6B",
       "valuation_type": "market_cap",
@@ -9752,8 +9970,8 @@
       "notes": "Market cap at the 30 Sep 2026 close ($347.28 x shares outstanding), from the monthly sweep run on 1 Oct. Valuation source: public_market_data. October month-end mark: valuation refreshed to the close of Friday 30 October 2026, the last trading day of the month (31 October fell on a Saturday). Market cap derived from stockanalysis.com as shares outstanding times that day's close."
     },
     "ticker": "NET",
-    "capital_raised_usd": 332100000,
-    "capital_raised_display": "$332.1M",
+    "capital_raised_usd": 935850000,
+    "capital_raised_display": "$936M",
     "icon_url": "https://www.cloudflare.com/favicon.ico"
   },
   {
@@ -13336,14 +13554,37 @@
         "date": "1998-09-24",
         "round": "IPO",
         "kind": "event",
-        "amount_usd": 63000000,
-        "amount_display": "$63M",
+        "amount_usd": 72450000,
+        "amount_display": "$72.5M",
+        "to_company_usd": 72256950,
         "valuation_usd": null,
         "valuation_display": "",
         "lead_investors": [],
         "other_investors": [],
-        "source_urls": [],
-        "notes": "NASDAQ: EBAY. IPO price $18/share, opened above $54."
+        "source_urls": [
+          "https://investors.ebayinc.com/investor-news/press-release-details/1998/EBay-Inc-Announces-Third-Quarter-1998-Financial-Results/default.aspx",
+          "https://pages.ebay.de/community/aboutebay/investor/q3-98.html",
+          "https://en.wikipedia.org/wiki/EBay",
+          "https://www.euromoney.com/article/b1320fmxhk002b/best-us-ipo-ebay-expands-the-net"
+        ],
+        "notes": "Priced at $18; Nasdaq debut 24 Sep 1998. eBay sold 4,025,000 shares including the underwriters' option; 10,725 of them were sold for a charitable foundation."
+      },
+      {
+        "date": "1999-04-16",
+        "round": "Post-IPO Equity",
+        "kind": "event",
+        "amount_usd": 1105000000,
+        "amount_display": "$1.1B",
+        "to_company_usd": 722500000,
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.techmonitor.ai/?p=88737",
+          "https://ebay.q4cdn.com/610426115/files/doc_news/archive/EBAY_News_1999_7_26_Earnings.pdf"
+        ],
+        "notes": "Follow-on offering at $170: eBay sold 4,250,000 shares and selling stockholders 2,250,000, which are not counted."
       },
       {
         "date": "2026-07-31",
@@ -13404,13 +13645,13 @@
         "notes": "Market cap as of the close on October 30, 2026, the last trading day of the month (31 October fell on a Saturday)."
       }
     ],
-    "capital_raised_usd": 6700000,
-    "capital_raised_display": "$6.7M",
+    "capital_raised_usd": 801456950,
+    "capital_raised_display": "$801M",
     "icon_url": "https://www.ebay.com/apple-touch-icon.png",
     "metadata": {
       "valuation_usd": 53400000000,
       "valuation_display": "$53.4B",
-      "last_verified": "2026-11-06T14:00:00-08:00",
+      "last_verified": "2026-12-11T12:00:00-08:00",
       "notes": "Market cap at the 30 Sep 2026 close ($106.05 x shares outstanding), from the monthly sweep run on 1 Oct. Valuation source: public_market_data. October month-end mark: valuation refreshed to the close of Friday 30 October 2026, the last trading day of the month (31 October fell on a Saturday). Market cap derived from stockanalysis.com as shares outstanding times that day's close.",
       "valuation_as_of": "2026-10-30",
       "valuation_type": "market_cap",
@@ -17546,21 +17787,24 @@
         "notes": ""
       },
       {
-        "date": "2022-12-09",
+        "date": "2022-12-08",
         "round": "SPAC",
         "kind": "event",
-        "amount_usd": 228000000,
-        "amount_display": "$228M",
+        "amount_usd": 15500000,
+        "amount_display": "$15.5M",
+        "to_company_usd": 15500000,
         "valuation_usd": 1200000000,
         "valuation_display": "$1.2B",
-        "lead_investors": [
-          "InterPrivate II"
-        ],
+        "lead_investors": [],
         "other_investors": [],
         "source_urls": [
+          "https://old.spacinsider.com/2022/12/09/interprivate-ii-shareholders-approve-getaround-deal/",
+          "https://techcrunch.com/2022/12/09/getaround-braves-chilly-public-markets-with-spac-combination/",
+          "https://www.stocktitan.net/news/IPVA/getaround-a-pioneering-digital-and-global-carsharing-marketplace-to-mcusxndahsv2.html",
+          "https://www.stocktitan.net/sec-filings/GETR/def-14a-getaround-inc-definitive-proxy-statement-7a9f374d3ae7.html",
           "https://www.businesswire.com/news/home/20221209005329/en/Getaround-Announces-Closing-of-Business-Combination-with-InterPrivate-II-Acquisition-Corp"
         ],
-        "notes": "NYSE: GETR"
+        "notes": "Merger with InterPrivate II closed 8 Dec 2022; NYSE: GETR from 9 Dec. About 94% of the trust was redeemed and there was no PIPE, leaving roughly $15.5M of new equity cash (implied from the redemption count; the exact figure is in filings not read). The $228M closing headline also counted Mudrick Capital's $175M of convertible notes and converted bridge notes, which are debt. Valuation is the pro forma figure at signing, before redemptions."
       },
       {
         "date": "2025-02-12",
@@ -17591,11 +17835,11 @@
       "valuation_type": "post_bankruptcy",
       "valuation_confidence": "high",
       "valuation_as_of": "",
-      "last_verified": "2026-04-14T00:00:00Z",
+      "last_verified": "2026-12-11T12:00:00-08:00",
       "notes": "Valuation source: US wind-down Feb 2025."
     },
-    "capital_raised_usd": 754300000,
-    "capital_raised_display": "$754.3M"
+    "capital_raised_usd": 541800000,
+    "capital_raised_display": "$542M"
   },
   {
     "id": "glen",
@@ -20576,17 +20820,39 @@
         "amount_display": ""
       },
       {
-        "amount_usd": 660000000,
-        "date": "2023-09",
-        "valuation_display": "$9.9B",
-        "valuation_usd": 9900000000,
+        "date": "2023-09-19",
         "round": "IPO",
         "kind": "event",
-        "source_urls": [],
-        "notes": "",
+        "amount_usd": 660000000,
+        "amount_display": "$660M",
+        "to_company_usd": 423000000,
+        "valuation_usd": 9900000000,
+        "valuation_display": "$9.9B",
         "lead_investors": [],
         "other_investors": [],
-        "amount_display": ""
+        "source_urls": [
+          "https://company.instacart.com/pressreleases/instacart-announces-pricing-of-initial-public-offering"
+        ],
+        "notes": "Priced 18 Sep 2023 at $30; Nasdaq debut 19 Sep; closed 21 Sep. Of the 22,000,000 shares, Instacart sold 14,100,000 ($423M) and selling stockholders 7,900,000 ($237M); the underwriters' option was not exercised."
+      },
+      {
+        "date": "2023-09-21",
+        "round": "Post-IPO Equity",
+        "kind": "event",
+        "amount_usd": 175000000,
+        "amount_display": "$175M",
+        "to_company_usd": 175000000,
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "PepsiCo"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.supermarketnews.com/technology/instacart-files-its-long-awaited-ipo-plans-pepsico-big-backer",
+          "https://www.stocktitan.net/sec-filings/CART/8-k-maplebear-inc-reports-material-event-5b692fce65b5.html"
+        ],
+        "notes": "PepsiCo bought $175M of Series A convertible preferred at the $30 IPO price in a private placement closing right after the IPO. It converted 1:1 into common stock in September 2026; none was redeemed."
       },
       {
         "amount_usd": null,
@@ -20656,7 +20922,7 @@
         "https://finance.yahoo.com/quote/CART/",
         "https://techcrunch.com/2017/03/07/instacart-raises-400-million-at-a-3-4-billion-valuation/"
       ],
-      "last_verified": "2026-11-06T14:00:00-08:00",
+      "last_verified": "2026-12-11T12:00:00-08:00",
       "valuation_usd": 13350000000,
       "valuation_display": "$13.35B",
       "valuation_type": "market_cap",
@@ -20666,8 +20932,8 @@
       "notes": "Market cap at the 30 Sep 2026 close ($43.12 x shares outstanding), from the monthly sweep run on 1 Oct. Valuation source: public_market_data. October month-end mark: valuation refreshed to the close of Friday 30 October 2026, the last trading day of the month (31 October fell on a Saturday). Market cap derived from stockanalysis.com as shares outstanding times that day's close."
     },
     "ticker": "CART",
-    "capital_raised_usd": 2164800000,
-    "capital_raised_display": "$2.2B",
+    "capital_raised_usd": 2102800000,
+    "capital_raised_display": "$2.1B",
     "icon_url": "https://d2guulkeunn7d8.cloudfront.net/assets/Icon-60@3x-73f80604373da67ef3fadbc54f4548b1.png"
   },
   {
@@ -23413,17 +23679,22 @@
         "amount_display": ""
       },
       {
-        "amount_usd": 2310000000,
-        "date": "2019-03",
-        "valuation_display": "$24B",
-        "valuation_usd": 24000000000,
+        "date": "2019-03-29",
         "round": "IPO",
         "kind": "event",
-        "source_urls": [],
-        "notes": "",
+        "amount_usd": 2555772840,
+        "amount_display": "$2.56B",
+        "to_company_usd": 2555772840,
+        "valuation_usd": 24000000000,
+        "valuation_display": "$24B",
         "lead_investors": [],
         "other_investors": [],
-        "amount_display": ""
+        "source_urls": [
+          "https://investor.lyft.com/news-events-presentations/press-releases/detail/184/lyft-announces-pricing-of-initial-public-offering",
+          "https://investor.lyft.com/news-events-presentations/press-releases/detail/180/lyft-announces-record-second-quarter-results",
+          "https://investor.lyft.com/financials/sec-filings/content/0001564590-19-039781/lyft-10q_20190930.htm"
+        ],
+        "notes": "Priced 28 Mar 2019 at $72; Nasdaq debut 29 Mar; closed 2 Apr. Lyft sold all 32,500,000 shares, plus 2,996,845 more from the underwriters' option on 9 Apr."
       },
       {
         "amount_usd": null,
@@ -23500,12 +23771,12 @@
       "valuation_type": "market_cap",
       "valuation_confidence": "high",
       "valuation_as_of": "2026-10-30",
-      "last_verified": "2026-11-06T14:00:00-08:00",
+      "last_verified": "2026-12-11T12:00:00-08:00",
       "notes": "Market cap at the 30 Sep 2026 close ($15.01 x shares outstanding), from the monthly sweep run on 1 Oct. Valuation source: public_market_data. October month-end mark: valuation refreshed to the close of Friday 30 October 2026, the last trading day of the month (31 October fell on a Saturday). Market cap derived from stockanalysis.com as shares outstanding times that day's close."
     },
     "ticker": "LYFT",
-    "capital_raised_usd": 4772200000,
-    "capital_raised_display": "$4.8B"
+    "capital_raised_usd": 5017972840,
+    "capital_raised_display": "$5.0B"
   },
   {
     "id": "machina-labs",
@@ -25913,17 +26184,60 @@
         "amount_display": ""
       },
       {
-        "amount_usd": 621000000,
-        "date": "2018-12",
-        "valuation_display": "$7.5B",
-        "valuation_usd": 7500000000,
+        "date": "2018-12-07",
         "round": "IPO",
         "kind": "event",
-        "source_urls": [],
-        "notes": "",
+        "amount_usd": 604347839,
+        "amount_display": "$604M",
+        "to_company_usd": 604347839,
+        "valuation_usd": 7500000000,
+        "valuation_display": "$7.5B",
         "lead_investors": [],
         "other_investors": [],
-        "amount_display": ""
+        "source_urls": [
+          "https://s29.q4cdn.com/435878511/files/doc_news/2018/12/06/moderna-announces-pricing-initial-public-offering.pdf",
+          "https://www.goodwinlaw.com/en/news-and-events/news/2018/12/12_18-goodwin-advises-moderna-on-largest-ever",
+          "https://www.renaissancecapital.com/IPO-Center/News/61104/moderna-prices-upsized-ipo-at-23-midpoint",
+          "https://irp.cdn-website.com/f4bfabcc/files/uploaded/Chasen-Richter-Moderna-Annual-Report-2020.pdf",
+          "https://globalventuring.com/university/moderna-loads-up-604m-in-ipo/"
+        ],
+        "notes": "Priced 6 Dec 2018 at $23; Nasdaq debut 7 Dec; closed 11 Dec. Moderna sold all 26,275,993 shares; the underwriters' option was not exercised. The largest biotech IPO on record at the time."
+      },
+      {
+        "date": "2020-02-14",
+        "round": "Post-IPO Equity",
+        "kind": "event",
+        "amount_usd": 575000002,
+        "amount_display": "$575M",
+        "to_company_usd": 575000002,
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.goodwinlaw.com/en/news-and-events/news/2020/02/02_18-moderna-raises-500-million",
+          "https://irp.cdn-website.com/f4bfabcc/files/uploaded/Moderna-2022-Annual-ReportvF.pdf",
+          "https://investors.modernatx.com/financials/annual-reports/default.aspx"
+        ],
+        "notes": "Follow-on offering of 30,263,158 shares at $19, including the underwriters' option."
+      },
+      {
+        "date": "2020-05-21",
+        "round": "Post-IPO Equity",
+        "kind": "event",
+        "amount_usd": 1337600000,
+        "amount_display": "$1.34B",
+        "to_company_usd": 1337600000,
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.cnbc.com/2020/05/18/moderna-plans-to-issue-1point25-billion-in-fresh-equity-following-20percent-stock-jump.html",
+          "https://irp.cdn-website.com/f4bfabcc/files/uploaded/Moderna-2022-Annual-ReportvF.pdf",
+          "https://irp.cdn-website.com/f4bfabcc/files/uploaded/Chasen-Richter-Moderna-Annual-Report-2020.pdf"
+        ],
+        "notes": "Follow-on offering of 17,600,000 shares at $76."
       },
       {
         "amount_usd": null,
@@ -25993,7 +26307,7 @@
         "https://www.fiercebiotech.com/venture-capital/moderna-hauls-450m-to-push-its-pioneering-approach-to-mrna",
         "https://www.fiercebiotech.com/biotech/moderna-raises-500m-to-move-mrna-drugs-deeper-into-human-tests"
       ],
-      "last_verified": "2026-11-06T14:00:00-08:00",
+      "last_verified": "2026-12-11T12:00:00-08:00",
       "valuation_usd": 88520000000,
       "valuation_display": "$88.52B",
       "valuation_type": "market_cap",
@@ -26003,8 +26317,8 @@
       "notes": "Market cap at the 30 Sep 2026 close ($192.57 x shares outstanding), from the monthly sweep run on 1 Oct. Valuation source: public_market_data. October month-end mark: valuation refreshed to the close of Friday 30 October 2026, the last trading day of the month (31 October fell on a Saturday). Market cap derived from stockanalysis.com as shares outstanding times that day's close."
     },
     "ticker": "MRNA",
-    "capital_raised_usd": 2795000000,
-    "capital_raised_display": "$2.8B",
+    "capital_raised_usd": 4690947841,
+    "capital_raised_display": "$4.7B",
     "icon_url": "https://www.modernatx.com/assets/favicons/apple-touch-icon.png"
   },
   {
@@ -27427,17 +27741,22 @@
         "amount_display": ""
       },
       {
-        "amount_usd": 908000000,
-        "date": "2025-09",
-        "valuation_display": "$7.3B",
-        "valuation_usd": 7300000000,
+        "date": "2025-09-18",
         "round": "IPO",
         "kind": "event",
-        "source_urls": [],
-        "notes": "",
+        "amount_usd": 1044430000,
+        "amount_display": "$1.04B",
+        "to_company_usd": 1044430000,
+        "valuation_usd": 7300000000,
+        "valuation_display": "$7.3B",
         "lead_investors": [],
         "other_investors": [],
-        "amount_display": ""
+        "source_urls": [
+          "https://www.prnewswire.com/news-releases/netskope-announces-pricing-of-initial-public-offering-302559810.html",
+          "https://aijourn.com/netskope-announces-closing-of-initial-public-offering-and-full-exercise-of-over-allotment-option/",
+          "https://www.netskope.com/press-releases/netskope-announces-closing-of-initial-public-offering-and-full-exercise-of-over-allotment-option"
+        ],
+        "notes": "Priced 17 Sep 2025 at $19; Nasdaq debut 18 Sep. Netskope sold all 54,970,000 Class A shares, including the underwriters' option of 7,170,000 exercised in full."
       },
       {
         "amount_usd": null,
@@ -27506,7 +27825,7 @@
         "https://techcrunch.com/2013/10/03/netskope-comes-out-of-stealth-with-21m-from-socialcapital-and-lightspeed/",
         "https://www.netskope.com/press-releases/netskope-attracts-300-million-in-additional-investment"
       ],
-      "last_verified": "2026-11-06T14:00:00-08:00",
+      "last_verified": "2026-12-11T12:00:00-08:00",
       "valuation_usd": 9932000000,
       "valuation_display": "$9.932B",
       "valuation_type": "market_cap",
@@ -27516,8 +27835,8 @@
       "notes": "Market cap at the 30 Sep 2026 close ($17.44 x shares outstanding), from the monthly sweep run on 1 Oct. Valuation source: public_market_data. October month-end mark: valuation refreshed to the close of Friday 30 October 2026, the last trading day of the month (31 October fell on a Saturday). Market cap derived from stockanalysis.com as shares outstanding times that day's close."
     },
     "ticker": "NTSK",
-    "capital_raised_usd": 1947700000,
-    "capital_raised_display": "$1.9B",
+    "capital_raised_usd": 2084130000,
+    "capital_raised_display": "$2.1B",
     "icon_url": "https://www.netskope.com/wp-content/uploads/2019/04/cropped-favicon-180x180.png"
   },
   {
@@ -27752,16 +28071,18 @@
         "date": "2014-12-12",
         "round": "IPO",
         "kind": "event",
-        "amount_usd": 115000000,
-        "amount_display": "$115M",
+        "amount_usd": 132250000,
+        "amount_display": "$132M",
+        "to_company_usd": 132250000,
         "valuation_usd": 1000000000,
         "valuation_display": "$1B",
         "lead_investors": [],
         "other_investors": [],
         "source_urls": [
-          "https://venturebeat.com/business/new-relic-ipo-pricing/"
+          "https://newrelic.com/press-release/20141211",
+          "https://www.cooley.com/news/coverage/2014/new-relic-completes-132-million-initial-public-offering"
         ],
-        "notes": "NYSE: NEWR at $23/share"
+        "notes": "Priced 11 Dec 2014 at $23; NYSE debut 12 Dec; closed 17 Dec. New Relic sold all 5,750,000 shares, including the underwriters' option exercised in full."
       },
       {
         "date": "2023-11-08",
@@ -27788,7 +28109,7 @@
         "https://www.insightpartners.com/ideas/on-the-heels-of-a-record-breaking-year-new-relic-raises-80-million/",
         "https://newrelic.com/blog/nerd-life/new-relic-private"
       ],
-      "last_verified": "2026-08-14T12:00:00-08:00",
+      "last_verified": "2026-12-11T12:00:00-08:00",
       "valuation_usd": 6500000000,
       "valuation_display": "$6.5B",
       "valuation_type": "ipo",
@@ -27797,8 +28118,8 @@
       "valuation_as_of": "2014-12",
       "notes": "Valuation source: TPG/F. Prime acquisition 2023."
     },
-    "capital_raised_usd": 199500000,
-    "capital_raised_display": "$200M",
+    "capital_raised_usd": 331750000,
+    "capital_raised_display": "$332M",
     "icon_url": "https://newrelic.com/themes/custom/erno/assets/images/metadata/apple-touch-icon.png"
   },
   {
@@ -30910,17 +31231,20 @@
         "valuation_display": ""
       },
       {
-        "amount_usd": null,
-        "date": "2019-04",
-        "valuation_display": "$1.8B",
-        "valuation_usd": 1800000000,
+        "date": "2019-04-11",
         "round": "IPO",
         "kind": "event",
-        "source_urls": [],
-        "notes": "",
+        "amount_usd": 250332000,
+        "amount_display": "$250M",
+        "to_company_usd": 236652000,
+        "valuation_usd": 1800000000,
+        "valuation_display": "$1.8B",
         "lead_investors": [],
         "other_investors": [],
-        "amount_display": ""
+        "source_urls": [
+          "https://investor.pagerduty.com/news/news-details/2019/PagerDuty-Inc-Announces-Closing-of-Initial-Public-Offering-and-Exercise-in-Full-of-the-Underwriters-Option-to-Purchase-Additional-Shares/default.aspx"
+        ],
+        "notes": "Priced 10 Apr 2019 at $24; NYSE debut 11 Apr; closed 15 Apr with the underwriters' option exercised in full. PagerDuty sold 9,860,500 of the 10,430,500 shares ($236.7M); selling stockholders sold the rest."
       },
       {
         "amount_usd": null,
@@ -30990,7 +31314,7 @@
         "https://www.pagerduty.com/newsroom/raises-series-d-investment/",
         "https://finance.yahoo.com/quote/PD/"
       ],
-      "last_verified": "2026-11-06T14:00:00-08:00",
+      "last_verified": "2026-12-11T12:00:00-08:00",
       "valuation_usd": 1317000000,
       "valuation_display": "$1.317B",
       "valuation_type": "market_cap",
@@ -31000,8 +31324,8 @@
       "notes": "Market cap at the 30 Sep 2026 close ($15.1 x shares outstanding), from the monthly sweep run on 1 Oct. Close of $15.10 taken from a search summary, consistent with the Oct 1 quote; lower confidence. Valuation source: public_market_data. October month-end mark: valuation refreshed to the close of Friday 30 October 2026, the last trading day of the month (31 October fell on a Saturday). Market cap derived from stockanalysis.com as shares outstanding times that day's close."
     },
     "ticker": "PD",
-    "capital_raised_usd": 173600000,
-    "capital_raised_display": "$174M",
+    "capital_raised_usd": 410252000,
+    "capital_raised_display": "$410M",
     "icon_url": "https://www.pagerduty.com/favicon/prod/apple-touch-icon.png"
   },
   {
@@ -31478,17 +31802,21 @@
         "notes": ""
       },
       {
+        "date": "2002-02-15",
         "round": "IPO",
         "kind": "event",
-        "date": "2002-02-15",
-        "amount_usd": 70200000,
-        "amount_display": "$70.2M",
-        "lead_investors": [],
-        "other_investors": [],
+        "amount_usd": 80730000,
+        "amount_display": "$80.7M",
+        "to_company_usd": 80730000,
         "valuation_usd": null,
         "valuation_display": "",
-        "source_urls": [],
-        "notes": ""
+        "lead_investors": [],
+        "other_investors": [],
+        "source_urls": [
+          "https://rcrwireless.com/20020215/archived-articles/paypal-raises-70-2-million-in-ipo",
+          "https://www.paypalobjects.com/html/pr-092801.html"
+        ],
+        "notes": "Priced 14 Feb 2002 at $13; Nasdaq debut 15 Feb. PayPal sold all 6,210,000 shares, including the underwriters' option."
       },
       {
         "round": "Market Cap",
@@ -31561,11 +31889,11 @@
       "valuation_type": "market_cap",
       "valuation_confidence": "high",
       "valuation_as_of": "2026-10-30",
-      "last_verified": "2026-11-06T14:00:00-08:00",
+      "last_verified": "2026-12-11T12:00:00-08:00",
       "notes": "Market cap at the 30 Sep 2026 close ($52.53 x shares outstanding), from the monthly sweep run on 1 Oct. Valuation source: public_market_data. October month-end mark: valuation refreshed to the close of Friday 30 October 2026, the last trading day of the month (31 October fell on a Saturday). Market cap derived from stockanalysis.com as shares outstanding times that day's close."
     },
-    "capital_raised_usd": 217500000,
-    "capital_raised_display": "$217.5M"
+    "capital_raised_usd": 298230000,
+    "capital_raised_display": "$298M"
   },
   {
     "id": "pebble",
@@ -33500,11 +33828,12 @@
         "notes": ""
       },
       {
-        "date": "2022-09",
+        "date": "2022-09-21",
         "round": "SPAC",
         "kind": "event",
-        "amount_usd": null,
-        "amount_display": "",
+        "amount_usd": 64900000,
+        "amount_display": "$64.9M",
+        "to_company_usd": 64900000,
         "valuation_usd": 525000000,
         "valuation_display": "$525M",
         "lead_investors": [
@@ -33520,7 +33849,114 @@
           "https://www.businesswire.com/news/home/20220921005924/en/",
           "https://www.restaurantbusinessonline.com/technology/tech-supplier-presto-reworks-spac-deal-lowers-valuation"
         ],
-        "notes": "Merged with Ventoux CCM; traded as PRST on Nasdaq. $60M PIPE led by Cleveland Avenue + $40M other sources. Valuation cut from initial $800M to $525M."
+        "notes": "Merged with Ventoux CCM Acquisition Corp, closing 21 Sep 2022; traded on Nasdaq as PRST. Cash delivered: about $9.5M left in trust after redemptions plus a PIPE of about $55.4M led by Cleveland Avenue. The '$120M' at closing also counted a term loan. Valuation was cut from the original deal terms."
+      },
+      {
+        "date": "2023-05-24",
+        "round": "Post-IPO Equity",
+        "kind": "event",
+        "amount_usd": 9521000,
+        "amount_display": "$9.5M",
+        "to_company_usd": 9521000,
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.stocktitan.net/news/PRST/presto-unlocks-approximately-20m-of-cash-in-pipe-4vkfv79r42nk.html",
+          "https://www.stocktitan.net/news/PRST/presto-announces-fy2023-financial-results-increased-ownership-jter7y9ytbx7.html",
+          "https://www.stocktitan.net/news/PRST/presto-announces-fiscal-third-quarter-2023-financial-fppthy7wo3xi.html"
+        ],
+        "notes": "Private placement of 4,760,500 shares at $2.00 to existing and new investors."
+      },
+      {
+        "date": "2023-10-16",
+        "round": "Post-IPO Equity",
+        "kind": "event",
+        "amount_usd": 3000000,
+        "amount_display": "$3M",
+        "to_company_usd": 3000000,
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Cleveland Avenue"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.stocktitan.net/news/PRST/presto-announces-fy2023-financial-results-increased-ownership-jter7y9ytbx7.html",
+          "https://www.stocktitan.net/news/PRST/presto-raises-capital-from-remus-investor-group-announces-addition-9y1blt17ksaz.html"
+        ],
+        "notes": "Cleveland Avenue bought 1,500,000 shares at $2.00."
+      },
+      {
+        "date": "2023-11-21",
+        "round": "Post-IPO Equity",
+        "kind": "event",
+        "amount_usd": 7000000,
+        "amount_display": "$7M",
+        "to_company_usd": 7000000,
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Remus Capital"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.stocktitan.net/news/PRST/presto-raises-capital-from-remus-investor-group-announces-addition-9y1blt17ksaz.html",
+          "https://www.stocktitan.net/news/PRST/presto-automation-announces-fiscal-first-quarter-2024-financial-hvtl12emsg7c.html",
+          "https://www.stocktitan.net/news/PRST/presto-automation-announces-fiscal-third-quarter-2024-financial-yo0vaiui6t7e.html"
+        ],
+        "notes": "Registered offering of 7,000,000 shares at $1.00 to a syndicate led by Remus Capital."
+      },
+      {
+        "date": "2024-03-04",
+        "round": "Post-IPO Equity",
+        "kind": "event",
+        "amount_usd": 2133250,
+        "amount_display": "$2.1M",
+        "to_company_usd": 2133250,
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.stocktitan.net/news/PRST/presto-automation-announces-pricing-of-approximately-2-1m-registered-iuhhw95gggcg.html"
+        ],
+        "notes": "Registered direct offering of 8,533,000 shares at $0.25."
+      },
+      {
+        "date": "2024-03-18",
+        "round": "Post-IPO Equity",
+        "kind": "event",
+        "amount_usd": 1200000,
+        "amount_display": "$1.2M",
+        "to_company_usd": 1200000,
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.stocktitan.net/news/PRST/presto-automation-announces-pricing-of-1-2m-registered-direct-2wj7bi41jdmf.html"
+        ],
+        "notes": "Registered direct offering of 4,800,000 shares at $0.25."
+      },
+      {
+        "date": "2024-05-22",
+        "round": "Post-IPO Equity",
+        "kind": "event",
+        "amount_usd": 1525000,
+        "amount_display": "$1.5M",
+        "to_company_usd": 1525000,
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.stocktitan.net/news/PRST/presto-automation-announces-fiscal-third-quarter-2024-financial-yo0vaiui6t7e.html",
+          "https://ca.marketscreener.com/quote/stock/PRESTO-AUTOMATION-INC-144171172/news/Presto-Automation-Inc-announced-that-it-has-received-3-million-in-funding-from-REMUS-Capital-46781798/",
+          "https://ca.marketscreener.com/quote/stock/PRESTO-AUTOMATION-INC-144171172/news/Presto-Automation-Inc-announced-that-it-has-received-1-5-million-in-funding-46751192/"
+        ],
+        "notes": "Registered offering of common stock alongside a $1.5M Remus convertible note, which is not counted."
       },
       {
         "date": "2024-12",
@@ -33618,7 +34054,7 @@
       }
     ],
     "metadata": {
-      "last_verified": "2026-11-06T15:00:00-08:00",
+      "last_verified": "2026-12-11T12:00:00-08:00",
       "valuation_usd": null,
       "valuation_display": "",
       "notes": "STATUS CORRECTED November 2026. This entry had been carrying status Public with a $525M valuation that had no valuation_type — a stale 2022 SPAC figure, not a market cap. What actually happened: Presto Automation's assets were sold in an Article 9 foreclosure auction on 3 December 2024, announced 7 January 2025, to a consortium led by Remus Capital with Link Ventures and the prior lender Metropolitan Partners Group. The buyer named the new private entity Presto Phoenix, Inc., which kept the Presto Voice platform, technology, team and brand, and injected $18M. Public shareholders were wiped; the listed shell PRST still trades OTC at $0.0001 for a market cap of about $41K on 411.69M shares, so the old $525M was wrong by four orders of magnitude and the company mark is now null. Recorded as Acquired rather than Inactive because the business did not wind down — status Acquired with stage Growth, which is what the orthogonal status/stage split is for. The post-sale financings of Presto Phoenix are kept as rounds, following the convention this entry already used for the December 2024 $18M restructuring and the January 2026 $10M: added the $10M announced 28 September 2026. Note capital_raised includes the $18M restructuring, which the validator's funding-only sum excludes, hence the standing gap warning. Presto Phoenix's CEO is Krishna Gupta; Gee Lefevre was CEO at the time of the sale. Rajat Suri, the Canadian founder this entry qualifies on, founded the original company and is no longer involved — founder history does not lapse, so the entry stays.",
@@ -33631,8 +34067,8 @@
         "https://stockanalysis.com/quote/otc/PRST/"
       ]
     },
-    "capital_raised_usd": 120500000,
-    "capital_raised_display": "$120.5M",
+    "capital_raised_usd": 191779250,
+    "capital_raised_display": "$192M",
     "yc_batch": "S'10",
     "hq_region": "CA",
     "status": "Acquired"
@@ -36797,24 +37233,6 @@
         "notes": "Series A + B announced together as $64M combined"
       },
       {
-        "date": "2017-11-17",
-        "round": "Series B Extension",
-        "kind": "funding",
-        "amount_usd": 50000000,
-        "amount_display": "$50M",
-        "valuation_usd": null,
-        "valuation_display": "",
-        "lead_investors": [],
-        "other_investors": [
-          "Andreessen Horowitz",
-          "Vy Capital"
-        ],
-        "source_urls": [
-          "https://news.crunchbase.com/startups/quantum-shop-rigetti-computing-has-raised-over-71m-in-new-funding-per-sec-filing/"
-        ],
-        "notes": "Per SEC filing"
-      },
-      {
         "date": "2020-08-04",
         "round": "Series C",
         "kind": "funding",
@@ -36842,6 +37260,7 @@
         "kind": "event",
         "amount_usd": 261750000,
         "amount_display": "$261.75M",
+        "to_company_usd": 261750000,
         "valuation_usd": 1500000000,
         "valuation_display": "$1.5B",
         "lead_investors": [
@@ -36855,11 +37274,48 @@
         "notes": "SPAC merger with Supernova II; gross proceeds incl. $147.5M PIPE. NASDAQ: RGTI"
       },
       {
+        "date": "2022-06-30",
+        "round": "Post-IPO Equity",
+        "kind": "event",
+        "amount_usd": 5000000,
+        "amount_display": "$5M",
+        "to_company_usd": 5000000,
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Ampere Computing"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://investors.rigetti.com/static-files/e055668b-c1b5-4001-8643-a1cb13fd1229",
+          "https://techcrunch.com/2021/10/06/rigetti-computing-goes-public-via-spac-merger/"
+        ],
+        "notes": "Ampere Computing paid $5.0M for 500,000 new shares under the forward warrant agreed with the SPAC merger; a second $5.0M tranche expired unpaid."
+      },
+      {
+        "date": "2024-02-15",
+        "round": "Post-IPO Equity",
+        "kind": "event",
+        "amount_usd": 33380000,
+        "amount_display": "$33.4M",
+        "to_company_usd": 33380000,
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [],
+        "source_urls": [
+          "https://investors.rigetti.com/static-files/e055668b-c1b5-4001-8643-a1cb13fd1229",
+          "https://investors.rigetti.com/static-files/396b944f-3c2d-42c6-aa6a-89a086849ef7"
+        ],
+        "notes": "Shares sold to B. Riley Principal Capital II under a $75M equity line from 2023 until the share cap ended it in February 2024."
+      },
+      {
         "date": "2024-11-25",
         "round": "Post-IPO ATM",
         "kind": "event",
         "amount_usd": 100000000,
         "amount_display": "$100M",
+        "to_company_usd": 100000000,
         "valuation_usd": null,
         "valuation_display": "",
         "lead_investors": [],
@@ -36868,7 +37324,43 @@
           "https://investors.rigetti.com/news-releases/news-release-details/rigetti-announces-successful-completion-100-million-market",
           "https://www.globenewswire.com/news-release/2024/11/25/2986647/0/en/Rigetti-Announces-Successful-Completion-of-100-Million-At-the-Market-Equity-Offering.html"
         ],
-        "notes": "At-the-market equity offering"
+        "notes": "At-the-market program with B. Riley Securities and Needham: 68,809,485 shares at an average $1.45."
+      },
+      {
+        "date": "2024-11-27",
+        "round": "Post-IPO Equity",
+        "kind": "event",
+        "amount_usd": 100000000,
+        "amount_display": "$100M",
+        "to_company_usd": 100000000,
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [],
+        "source_urls": [
+          "https://investors.rigetti.com/news-releases/news-release-details/rigetti-computing-announces-pricing-100-million-registered",
+          "https://investors.rigetti.com/static-files/396b944f-3c2d-42c6-aa6a-89a086849ef7"
+        ],
+        "notes": "Registered direct offering of 50,000,000 shares at $2.00 to two institutional investors."
+      },
+      {
+        "date": "2025-04-29",
+        "round": "Post-IPO Equity",
+        "kind": "event",
+        "amount_usd": 35000000,
+        "amount_display": "$35M",
+        "to_company_usd": 35000000,
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Quanta Computer"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://investors.rigetti.com/static-files/396b944f-3c2d-42c6-aa6a-89a086849ef7",
+          "https://investors.rigetti.com/news-releases/news-release-details/rigetti-computing-reports-fourth-quarter-and-full-year-2024"
+        ],
+        "notes": "Quanta Computer bought 3,020,412 shares at about $11.59 under its collaboration agreement, with a 3-year lock-up."
       },
       {
         "date": "2025-06-11",
@@ -36876,17 +37368,16 @@
         "kind": "event",
         "amount_usd": 350000000,
         "amount_display": "$350M",
+        "to_company_usd": 350000000,
         "valuation_usd": null,
         "valuation_display": "",
-        "lead_investors": [
-          "Jefferies LLC"
-        ],
+        "lead_investors": [],
         "other_investors": [],
         "source_urls": [
           "https://investors.rigetti.com/news-releases/news-release-details/rigetti-computing-completes-350-million-market-equity-offering",
           "https://thequantuminsider.com/2025/06/11/rigetti-finalizes-350-million-atm-offering-to-fuel-quantum-computing-scale-up/"
         ],
-        "notes": "At-the-market equity offering; brought total cash to ~$575M with no debt"
+        "notes": "At-the-market program with Jefferies: 30,309,780 shares at an average $11.55; brought cash to about $575M with no debt."
       },
       {
         "date": "2026-07-31",
@@ -36958,7 +37449,7 @@
         "https://techcrunch.com/2020/08/04/rigetti-raises-79m-series-c-for-its-quantum-computing-platform/",
         "https://www.globenewswire.com/news-release/2022/03/02/2395179/0/en/Rigetti-Computing-Announces-Closing-of-Business-Combination-with-Supernova-Partners-Acquisition-Company-II-Ltd-Begins-Trading-on-Nasdaq-Capital-Market-Today.html"
       ],
-      "last_verified": "2026-11-06T14:00:00-08:00",
+      "last_verified": "2026-12-11T12:00:00-08:00",
       "valuation_usd": 3752000000,
       "valuation_display": "$3.752B",
       "notes": "Market cap at the 30 Sep 2026 close ($15.74 x shares outstanding), from the monthly sweep run on 1 Oct. Valuation source: public_market_data. October month-end mark: valuation refreshed to the close of Friday 30 October 2026, the last trading day of the month (31 October fell on a Saturday). Market cap derived from stockanalysis.com as shares outstanding times that day's close.",
@@ -36966,8 +37457,8 @@
       "valuation_type": "market_cap",
       "valuation_source_url": "https://stockanalysis.com/stocks/rgti/"
     },
-    "capital_raised_usd": 907250000,
-    "capital_raised_display": "$907M",
+    "capital_raised_usd": 1030630000,
+    "capital_raised_display": "$1.0B",
     "ticker": "RGTI"
   },
   {
@@ -38714,7 +39205,7 @@
     "id": "serve-robotics",
     "name": "Serve Robotics",
     "website": "https://www.serverobotics.com",
-    "description": "Autonomous robots for restaurant kitchens.",
+    "description": "Autonomous sidewalk delivery robots, spun out of Postmates (Uber).",
     "hq_city": "Redwood City",
     "hq_region": "CA",
     "hq_country": "US",
@@ -38760,30 +39251,247 @@
         "valuation_display": ""
       },
       {
-        "amount_usd": 30000000,
-        "date": "2023-08",
-        "round": "SPAC",
-        "kind": "event",
-        "source_urls": [],
-        "notes": "",
-        "lead_investors": [],
-        "other_investors": [],
-        "amount_display": "",
+        "date": "2021-03-02",
+        "round": "Seed",
+        "kind": "funding",
+        "amount_usd": 6750000,
+        "amount_display": "$6.8M",
         "valuation_usd": null,
-        "valuation_display": ""
+        "valuation_display": "",
+        "lead_investors": [
+          "Neo"
+        ],
+        "other_investors": [
+          "Uber",
+          "Long Journey Ventures",
+          "Western Technology Investment",
+          "Scott Banister"
+        ],
+        "source_urls": [
+          "https://investors.serverobotics.com/news-releases/news-release-details/serve-robotics-spins-out-postmates-seed-funding-neo-build-next",
+          "https://investors.serverobotics.com/node/6616/html"
+        ],
+        "notes": "SAFEs sold January to March 2021 as Serve spun out of Postmates."
       },
       {
-        "amount_usd": 40000000,
-        "date": "2024-04",
-        "valuation_display": "$247M",
-        "valuation_usd": 247000000,
-        "round": "Secondary Public Offering",
+        "date": "2021-12-06",
+        "round": "Seed",
+        "kind": "funding",
+        "amount_usd": 13000000,
+        "amount_display": "$13M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [
+          "Uber",
+          "DX Ventures",
+          "7-Ventures",
+          "Wavemaker",
+          "NVIDIA",
+          "Neo",
+          "Western Technology Investment",
+          "Scott Banister"
+        ],
+        "source_urls": [
+          "https://investors.serverobotics.com/news-releases/news-release-details/serve-robotics-secures-funding-strategic-investors-uber-delivery",
+          "https://techcrunch.com/2021/12/06/uber-spinout-serve-robotics-gets-13m-seed-round-to-expand-sidewalk-robot-deliveries/",
+          "https://investors.serverobotics.com/node/6616/html"
+        ],
+        "notes": "Announced as a $13M seed round; the priced Series Seed closed in October and November 2021."
+      },
+      {
+        "date": "2022-03-09",
+        "round": "SAFE",
+        "kind": "funding",
+        "amount_usd": 10590000,
+        "amount_display": "$10.6M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "NVIDIA"
+        ],
+        "other_investors": [
+          "Uber",
+          "Neo",
+          "Wavemaker"
+        ],
+        "source_urls": [
+          "https://investors.serverobotics.com/node/6616/html"
+        ],
+        "notes": "SAFEs sold February to March 2022, including NVIDIA's $9M; converted into shares at the 2023 reverse merger."
+      },
+      {
+        "date": "2023-01-18",
+        "round": "SAFE",
+        "kind": "funding",
+        "amount_usd": 4970000,
+        "amount_display": "$5M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [
+          "Neo",
+          "Wavemaker"
+        ],
+        "source_urls": [
+          "https://investors.serverobotics.com/node/6616/html"
+        ],
+        "notes": "SAFEs sold December 2022 to January 2023; converted into shares at the 2023 reverse merger."
+      },
+      {
+        "date": "2023-07-31",
+        "round": "Reverse Merger",
         "kind": "event",
-        "source_urls": [],
-        "notes": "",
+        "amount_usd": 12734684,
+        "amount_display": "$12.7M",
+        "to_company_usd": 12734684,
+        "valuation_usd": null,
+        "valuation_display": "",
         "lead_investors": [],
         "other_investors": [],
-        "amount_display": ""
+        "source_urls": [
+          "https://investors.serverobotics.com/news-releases/news-release-details/serve-robotics-inc-announces-go-public-transaction-and-30",
+          "https://investors.serverobotics.com/node/6616/html",
+          "https://investors.serverobotics.com/node/8026/html"
+        ],
+        "notes": "Went public by reverse merger into the shell Patricia Acquisition Corp, quoted on OTCQB as SBOT. Cash came from a concurrent private placement at $4.00 a share that closed in three tranches (31 Jul, 31 Aug and 26 Oct 2023). The $30M announced at the time also counted SAFEs and bridge notes converting into shares."
+      },
+      {
+        "date": "2024-04-22",
+        "round": "Post-IPO Equity",
+        "kind": "event",
+        "amount_usd": 40000000,
+        "amount_display": "$40M",
+        "to_company_usd": 40000000,
+        "valuation_usd": 247000000,
+        "valuation_display": "$247M",
+        "lead_investors": [],
+        "other_investors": [],
+        "source_urls": [
+          "https://investors.serverobotics.com/news-releases/news-release-details/serve-robotics-inc-announces-pricing-40-million-public-offering",
+          "https://investors.serverobotics.com/news-releases/news-release-details/serve-robotics-inc-announces-closing-40-million-public-offering",
+          "https://investors.serverobotics.com/node/8026/html"
+        ],
+        "notes": "Underwritten offering of 10,000,000 new shares at $4.00, closing with the move from OTCQB to Nasdaq as SERV."
+      },
+      {
+        "date": "2024-07-24",
+        "round": "Post-IPO Equity",
+        "kind": "event",
+        "amount_usd": 14999750,
+        "amount_display": "$15M",
+        "to_company_usd": 14999750,
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [],
+        "source_urls": [
+          "https://investors.serverobotics.com/news-releases/news-release-details/serve-robotics-announces-pricing-150-million-private-placement",
+          "https://investors.serverobotics.com/news-releases/news-release-details/serve-robotics-announces-closing-15-million-private-placement"
+        ],
+        "notes": "Private placement of 2,500,000 pre-funded warrants at about $6.00 to a single institutional investor."
+      },
+      {
+        "date": "2024-08-28",
+        "round": "Post-IPO Equity",
+        "kind": "event",
+        "amount_usd": 4999939,
+        "amount_display": "$5M",
+        "to_company_usd": 4999939,
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [],
+        "source_urls": [
+          "https://investors.serverobotics.com/news-releases/news-release-details/serve-robotics-announces-closing-20-million-private-placement",
+          "https://investors.serverobotics.com/node/8026/html"
+        ],
+        "notes": "Private placement of 555,555 pre-funded warrants at about $9.00. The $20M announced included $15M from the investor exercising its July warrants, which is not counted."
+      },
+      {
+        "date": "2024-12-31",
+        "round": "Post-IPO ATM",
+        "kind": "event",
+        "amount_usd": 80000000,
+        "amount_display": "$80M",
+        "to_company_usd": 80000000,
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [],
+        "source_urls": [
+          "https://investors.serverobotics.com/node/8026/html",
+          "https://investors.serverobotics.com/news-releases/news-release-details/serve-robotics-secures-86-million-new-financing-december",
+          "https://investors.serverobotics.com/node/9436/html"
+        ],
+        "notes": "First at-the-market program: $80M of a $100M program sold in November and December 2024."
+      },
+      {
+        "date": "2025-01-07",
+        "round": "Post-IPO Equity",
+        "kind": "event",
+        "amount_usd": 79999975,
+        "amount_display": "$80M",
+        "to_company_usd": 79999975,
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [],
+        "source_urls": [
+          "https://investors.serverobotics.com/news-releases/news-release-details/serve-robotics-announces-80-million-registered-direct-offering",
+          "https://investors.serverobotics.com/node/9436/html"
+        ],
+        "notes": "Registered direct offering of 4,210,525 shares at $19.00."
+      },
+      {
+        "date": "2025-10-14",
+        "round": "Post-IPO Equity",
+        "kind": "event",
+        "amount_usd": 100000000,
+        "amount_display": "$100M",
+        "to_company_usd": 100000000,
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [],
+        "source_urls": [
+          "https://investors.serverobotics.com/news-releases/news-release-details/serve-robotics-announces-100-million-registered-direct-offering",
+          "https://investors.serverobotics.com/node/9436/html"
+        ],
+        "notes": "Registered direct offering of 6,250,000 shares at $16.00."
+      },
+      {
+        "date": "2026-05-06",
+        "round": "Post-IPO ATM",
+        "kind": "event",
+        "amount_usd": 91200000,
+        "amount_display": "$91.2M",
+        "to_company_usd": 91200000,
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [],
+        "source_urls": [
+          "https://investors.serverobotics.com/node/9436/html",
+          "https://investors.serverobotics.com/node/10046/html"
+        ],
+        "notes": "Second at-the-market program: $91.2M of $150M sold before it was terminated in May 2026."
+      },
+      {
+        "date": "2026-06-30",
+        "round": "Post-IPO ATM",
+        "kind": "event",
+        "amount_usd": 77600000,
+        "amount_display": "$77.6M",
+        "to_company_usd": 77600000,
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [],
+        "source_urls": [
+          "https://investors.serverobotics.com/node/10046/html"
+        ],
+        "notes": "Third at-the-market program, opened May 2026: $77.6M sold to 30 Sep 2026."
       },
       {
         "amount_usd": null,
@@ -38851,7 +39559,7 @@
         "https://finance.yahoo.com/quote/SERV/",
         "https://techcrunch.com/2023/08/10/uber-nvidia-backed-delivery-robot-startup-serve-robotics-to-go-public/"
       ],
-      "last_verified": "2026-11-06T14:00:00-08:00",
+      "last_verified": "2026-12-11T12:00:00-08:00",
       "valuation_usd": 225000000,
       "valuation_display": "$225M",
       "valuation_type": "market_cap",
@@ -38861,8 +39569,8 @@
       "notes": "Market cap at the 30 Sep 2026 close ($4.65 x shares outstanding), from the monthly sweep run on 1 Oct. Valuation source: public_market_data. October month-end mark: valuation refreshed to the close of Friday 30 October 2026, the last trading day of the month (31 October fell on a Saturday). Market cap derived from stockanalysis.com as shares outstanding times that day's close."
     },
     "ticker": "SERV",
-    "capital_raised_usd": 70000000,
-    "capital_raised_display": "$70M",
+    "capital_raised_usd": 536844348,
+    "capital_raised_display": "$537M",
     "icon_url": "https://www.serverobotics.com/apple-touch-icon.png"
   },
   {
@@ -40022,10 +40730,10 @@
       },
       {
         "date": "2019-06-20",
-        "round": "IPO",
+        "round": "Direct Listing",
         "kind": "event",
-        "amount_usd": 0,
-        "amount_display": "N/A",
+        "amount_usd": null,
+        "amount_display": "",
         "valuation_usd": 19500000000,
         "valuation_display": "$19.5B",
         "lead_investors": [],
@@ -40033,7 +40741,7 @@
         "source_urls": [
           "https://www.cnbc.com/2019/06/20/slack-direct-listing-stock-begins-trading-on-new-york-stock-exchange.html"
         ],
-        "notes": "Direct listing on NYSE at $38.50 open price"
+        "notes": "Direct listing on NYSE at a $38.50 opening price; no new shares were sold."
       },
       {
         "date": "2021-07-21",
@@ -40061,7 +40769,7 @@
         "https://www.salesforce.com/news/press-releases/2021/07/21/salesforce-completes-acquisition-of-slack/",
         "https://www.cnbc.com/2020/12/01/salesforce-buys-slack-for-27point7-billion-in-cloud-companys-largest-deal.html"
       ],
-      "last_verified": "2026-03-24T20:03:37Z",
+      "last_verified": "2026-12-11T12:00:00-08:00",
       "valuation_usd": 27700000000,
       "valuation_display": "$27.7B",
       "valuation_type": "acquisition",
@@ -41026,16 +41734,69 @@
         "date": "2022-01-18",
         "round": "SPAC",
         "kind": "event",
-        "amount_usd": null,
-        "amount_display": "Public",
+        "amount_usd": 325958348,
+        "amount_display": "$326M",
+        "to_company_usd": 325958348,
         "valuation_usd": null,
         "valuation_display": "",
         "lead_investors": [],
         "other_investors": [],
         "source_urls": [
-          "https://www.crunchbase.com/organization/sonderstays"
+          "https://www.hospitalitynet.org/news/4108536/sonder-holdings-inc-and-gores-metropoulos-ii-announce-closing-of-business-combination",
+          "https://news.bloomberglaw.com/capital-markets/gores-spacs-high-redemptions-signal-worsening-sector-sentiment"
         ],
-        "notes": "NASDAQ: SOND via SPAC merger"
+        "notes": "Merger with Gores Metropoulos II closed 18 Jan 2022; Nasdaq: SOND. Cash delivered: $16.6M left in trust after about 96% of public shares were redeemed, plus a PIPE of about $309.4M. The $165M of delayed-draw notes arranged alongside are debt and not counted."
+      },
+      {
+        "date": "2024-08-13",
+        "round": "Post-IPO Equity",
+        "kind": "event",
+        "amount_usd": 14700000,
+        "amount_display": "$14.7M",
+        "to_company_usd": 14700000,
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.stocktitan.net/sec-filings/SOND/10-q-sonder-holdings-inc-sond-sondw-cik-0001819395-143dcbeb724e.html",
+          "https://www.stocktitan.net/news/SOND/sonder-holdings-inc-provides-update-on-preferred-equity-transaction-7m5o7sbeeg8n.html"
+        ],
+        "notes": "First closing of Series A convertible preferred sold at $1.00 a share to an investor group that included CEO Francis Davidson."
+      },
+      {
+        "date": "2024-11-06",
+        "round": "Post-IPO Equity",
+        "kind": "event",
+        "amount_usd": 28600000,
+        "amount_display": "$28.6M",
+        "to_company_usd": 28600000,
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.stocktitan.net/sec-filings/SOND/10-q-sonder-holdings-inc-sond-sondw-cik-0001819395-143dcbeb724e.html",
+          "https://www.stocktitan.net/news/SOND/sonder-holdings-inc-provides-update-on-preferred-equity-transaction-7m5o7sbeeg8n.html"
+        ],
+        "notes": "Second closing of the Series A convertible preferred at $1.00 a share."
+      },
+      {
+        "date": "2025-04-11",
+        "round": "Post-IPO Equity",
+        "kind": "event",
+        "amount_usd": 17980000,
+        "amount_display": "$18M",
+        "to_company_usd": 17980000,
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.stocktitan.net/sec-filings/SOND/10-q-sonder-holdings-inc-sond-sondw-cik-0001819395-143dcbeb724e.html",
+          "https://www.stocktitan.net/news/SOND/sonder-holdings-inc-announces-capital-raise-and-provides-update-on-cu7gy7igi806.html"
+        ],
+        "notes": "Final closing of the Series A convertible preferred at $1.00 a share, alongside the Marriott licensing deal."
       },
       {
         "date": "2025-11-01",
@@ -41060,12 +41821,12 @@
       "valuation_display": "Bankrupt",
       "valuation_type": "post_bankruptcy",
       "valuation_confidence": "high",
-      "last_verified": "2026-04-14T00:00:00Z",
+      "last_verified": "2026-12-11T12:00:00-08:00",
       "notes": "Valuation source: Delisted Nov 2025 — Chapter 7 bankruptcy."
     },
     "ticker": "SOND",
-    "capital_raised_usd": 491050000,
-    "capital_raised_display": "$491M"
+    "capital_raised_usd": 878288348,
+    "capital_raised_display": "$878M"
   },
   {
     "id": "sonibel-instruments",
@@ -41302,8 +42063,9 @@
         "date": "2022-04-26",
         "round": "SPAC",
         "kind": "event",
-        "amount_usd": 244000000,
-        "amount_display": "$244M",
+        "amount_usd": 118400000,
+        "amount_display": "$118.4M",
+        "to_company_usd": 118400000,
         "valuation_usd": 2100000000,
         "valuation_display": "$2.1B",
         "lead_investors": [
@@ -41315,25 +42077,83 @@
           "Qatar First Bank"
         ],
         "source_urls": [
-          "https://voicebot.ai/2022/04/28/soundhound-goes-public-on-nasdaq-following-spac-merger/",
-          "https://www.thestreet.com/markets/mergers-acquisitions/voice-assistant-platform-soundhound-to-go-public-in-2-1b-spac-merger"
+          "https://investors.soundhound.com/node/7641/html",
+          "https://techcrunch.com/2021/11/25/why-soundhound-is-valued-at-5-shazams/",
+          "https://voicebot.ai/2022/04/28/soundhound-goes-public-on-nasdaq-following-spac-merger/"
         ],
-        "notes": "SPAC merger with Archimedes Tech; ~$133M from SPAC trust + $111M PIPE. NASDAQ: SOUN"
+        "notes": "Merger with Archimedes Tech SPAC Partners closed 26 Apr 2022; trading began 28 Apr. Cash delivered: $5.4M left in trust after about 96% of public shares were redeemed, plus a $113.0M PIPE. The 2021 announcement's 'up to $244M' assumed no redemptions."
       },
       {
-        "date": "2023-01-24",
+        "date": "2023-01-20",
         "round": "Post-IPO Equity",
         "kind": "event",
-        "amount_usd": 25000000,
+        "amount_usd": 25050330,
         "amount_display": "$25M",
+        "to_company_usd": 25050330,
         "valuation_usd": null,
         "valuation_display": "",
         "lead_investors": [],
         "other_investors": [],
         "source_urls": [
-          "https://www.crunchbase.com/funding_round/soundhound-post-ipo-equity--d628b1ee"
+          "https://investors.soundhound.com/node/10611/html",
+          "https://investors.soundhound.com/node/8461/html",
+          "https://techcrunch.com/2023/01/24/soundhound-the-voice-ai-company-raises-25m-after-laying-off-40-of-staff-earlier-this-month/"
         ],
-        "notes": "Preferred equity from financial and strategic investors"
+        "notes": "835,011 shares of Series A convertible preferred sold for cash at $30 to financial and strategic investors; all converted to Class A common in 2023-24."
+      },
+      {
+        "date": "2023-06-30",
+        "round": "Post-IPO Equity",
+        "kind": "event",
+        "amount_usd": 71700000,
+        "amount_display": "$71.7M",
+        "to_company_usd": 71700000,
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [],
+        "source_urls": [
+          "https://investors.soundhound.com/node/8051/html",
+          "https://investors.soundhound.com/node/8461/html",
+          "https://investors.soundhound.com/node/10611/html"
+        ],
+        "notes": "25,000,000 Class A shares sold to CF Principal Investments (Cantor) under an equity line during 2023."
+      },
+      {
+        "date": "2024-03-31",
+        "round": "Post-IPO ATM",
+        "kind": "event",
+        "amount_usd": 150000000,
+        "amount_display": "$150M",
+        "to_company_usd": 150000000,
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [],
+        "source_urls": [
+          "https://investors.soundhound.com/node/8461/html",
+          "https://investors.soundhound.com/node/8711/html",
+          "https://investors.soundhound.com/node/10611/html"
+        ],
+        "notes": "At-the-market program with Cantor, H.C. Wainwright and D.A. Davidson, fully used by March 2024."
+      },
+      {
+        "date": "2024-07-31",
+        "round": "Post-IPO ATM",
+        "kind": "event",
+        "amount_usd": 150000000,
+        "amount_display": "$150M",
+        "to_company_usd": 150000000,
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [],
+        "source_urls": [
+          "https://investors.soundhound.com/node/8711/html",
+          "https://investors.soundhound.com/node/8981/html",
+          "https://investors.soundhound.com/node/10611/html"
+        ],
+        "notes": "At-the-market program with Citigroup, Barclays and others, fully used by July 2024."
       },
       {
         "date": "2024-12",
@@ -41341,20 +42161,34 @@
         "kind": "event",
         "amount_usd": 120000000,
         "amount_display": "$120M",
+        "to_company_usd": 120000000,
         "valuation_usd": null,
         "valuation_display": "",
-        "lead_investors": [
-          "Barclays Capital"
-        ],
-        "other_investors": [
-          "Piper Sandler",
-          "D.A. Davidson",
-          "H.C. Wainwright"
-        ],
+        "lead_investors": [],
+        "other_investors": [],
         "source_urls": [
-          "https://www.investing.com/news/company-news/soundhound-ai-enters-atthemarket-equity-deal-93CH-3713648"
+          "https://investors.soundhound.com/node/9541/html",
+          "https://investors.soundhound.com/node/10611/html"
         ],
-        "notes": "At-the-market equity offering program for up to $120M"
+        "notes": "At-the-market program with Barclays, Piper Sandler and others: 16,224,989 shares at an average $7.40, fully used in Q4 2024."
+      },
+      {
+        "date": "2026-04-30",
+        "round": "Post-IPO ATM",
+        "kind": "event",
+        "amount_usd": 250000000,
+        "amount_display": "$250M",
+        "to_company_usd": 250000000,
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [],
+        "source_urls": [
+          "https://investors.soundhound.com/node/10611/html",
+          "https://investors.soundhound.com/node/10936/html",
+          "https://investors.soundhound.com/node/11571/html"
+        ],
+        "notes": "Second at-the-market program of January 2025: $201.5M sold in 2025 and $48.5M in April 2026, fully used."
       },
       {
         "date": "2026-07-31",
@@ -41424,7 +42258,7 @@
         "https://techcrunch.com/2018/05/03/soundhound-has-raised-a-big-100m-round-to-take-on-alexa-and-google-assistant/",
         "https://voicebot.ai/2022/04/28/soundhound-goes-public-on-nasdaq-following-spac-merger/"
       ],
-      "last_verified": "2026-11-06T14:00:00-08:00",
+      "last_verified": "2026-12-11T12:00:00-08:00",
       "valuation_usd": 2066000000,
       "valuation_display": "$2.066B",
       "notes": "DEBT REMOVED 16 OCTOBER 2026 under the rule that this database does not track debt financings: Post-IPO Debt $100M on 2023-04-17 from Atlas Credit Partners. Capital raised was reduced from $700M to $600M accordingly — note this company’s total legitimately includes event rows (the 2022 SPAC, 2023 post-IPO equity and 2024 ATM), so it is not the sum of the funding rows alone. Recorded here so the fact is not lost, but it is not a round and is not counted. Market cap at the 30 Sep 2026 close ($6.02 x shares outstanding), from the monthly sweep run on 1 Oct. Valuation source: public_market_data. October month-end mark: valuation refreshed to the close of Friday 30 October 2026, the last trading day of the month (31 October fell on a Saturday). Market cap derived from stockanalysis.com as shares outstanding times that day's close.",
@@ -41432,8 +42266,8 @@
       "valuation_type": "market_cap",
       "valuation_source_url": "https://stockanalysis.com/stocks/soun/"
     },
-    "capital_raised_usd": 600000000,
-    "capital_raised_display": "$600M",
+    "capital_raised_usd": 1096150330,
+    "capital_raised_display": "$1.1B",
     "ticker": "SOUN"
   },
   {
@@ -41718,18 +42552,20 @@
         "date": "2026-06-12",
         "round": "IPO",
         "kind": "event",
-        "amount_usd": 85700000000,
-        "amount_display": "$85.7B",
+        "amount_usd": 86249999880,
+        "amount_display": "$86.25B",
+        "to_company_usd": 86249999880,
         "valuation_usd": 1770000000000,
         "valuation_display": "$1.77T",
         "lead_investors": [],
         "other_investors": [],
         "source_urls": [
-          "https://www.nasdaq.com/newsroom/spacex-ipo-rocket-company-launches-historic-ipo",
           "https://ir.spacex.com/updates/releases-details/2026/Space-Exploration-Technologies-Corp--Announces-Closing-of-Initial-Public-Offering-Including-Full-Exercise-of-Underwriters-Option-to-Purchase-Additional-Shares-2026-RgoR-Y1Vwh/default.aspx",
-          "https://www.thestar.com.my/tech/tech-news/2026/06/15/spacex-ipo-raises-857-billion-as-underwriters-exercise-039greenshoe-option"
+          "https://content.spacex.com/cms-assets/FINAL_Documents%20and%20Updates/SpaceX_PricingAnnouncement.pdf",
+          "https://content.spacex.com/cms-assets/FINAL_Documents%20and%20Updates/SpaceX%20-%20EU%20Prospectus%20(Approved%20by%20Bafin)%20-%20June%205,%202026.pdf",
+          "https://www.nasdaq.com/newsroom/spacex-ipo-rocket-company-launches-historic-ipo"
         ],
-        "notes": "Nasdaq debut 12 Jun at $135/share; largest IPO on record at the time. Base deal of 555,555,555 shares raised about $75B; underwriters fully exercised their option for 83,333,333 more shares, and the closing on 15 Jun brought gross proceeds to about $85.7B."
+        "notes": "Priced 11 Jun at $135/share; Nasdaq debut 12 Jun; closed 15 Jun. All 638,888,888 Class A shares were newly issued by SpaceX: 555,555,555 base shares plus the underwriters' full option of 83,333,333, so gross proceeds were $86.25B. The closing release's 'about $85.7B' is that figure less the underwriting discount and expenses. Largest IPO on record at the time."
       },
       {
         "round": "Market Cap",
@@ -41808,8 +42644,8 @@
       "valuation_as_of": "2026-10-30",
       "notes": "Market cap at the 30 Sep 2026 close ($150.86 x shares outstanding), from the monthly sweep run on 1 Oct. Valuation source: public_market_data. October month-end mark: valuation refreshed to the close of Friday 30 October 2026, the last trading day of the month (31 October fell on a Saturday). Market cap derived from stockanalysis.com as shares outstanding times that day's close."
     },
-    "capital_raised_usd": 92000000000,
-    "capital_raised_display": "$92B",
+    "capital_raised_usd": 92562699880,
+    "capital_raised_display": "$92.6B",
     "icon_url": "https://www.spacex.com/assets/favicon-spacex.ico",
     "ticker": "SPCX"
   },
@@ -44715,36 +45551,56 @@
         "notes": ""
       },
       {
-        "round": "Series C",
-        "kind": "funding",
         "date": "2010-10",
+        "round": "Secondary",
+        "kind": "event",
         "amount_usd": 32000000,
         "amount_display": "$32M",
+        "valuation_usd": null,
+        "valuation_display": "",
         "lead_investors": [
           "Meritech Capital Partners"
         ],
         "other_investors": [
           "New Enterprise Associates"
         ],
-        "valuation_usd": null,
-        "valuation_display": "",
         "source_urls": [
           "https://www.geekwire.com/2013/vcs-founders-tableaus-blockbuster-ipo/"
         ],
-        "notes": "Secondary share purchase / tender offer"
+        "notes": "Secondary share purchase / tender offer: the money went to selling shareholders, not Tableau."
       },
       {
+        "date": "2013-05-17",
         "round": "IPO",
         "kind": "event",
-        "date": "2013-05-17",
-        "amount_usd": 254000000,
-        "amount_display": "$254M",
-        "lead_investors": [],
-        "other_investors": [],
+        "amount_usd": 292330000,
+        "amount_display": "$292M",
+        "to_company_usd": 193130000,
         "valuation_usd": null,
         "valuation_display": "",
-        "source_urls": [],
-        "notes": "8.2M shares at $31/share on NYSE"
+        "lead_investors": [],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.fenwick.com/insights/experience/fenwick-represents-underwriters-in-initial-public-offering-of-tableau-software"
+        ],
+        "notes": "Priced 16 May 2013 at $31; NYSE debut 17 May; closed 22 May with the underwriters' option. Of the 9,430,000 Class A shares, Tableau sold 6,230,000 ($193M) and selling stockholders 3,200,000."
+      },
+      {
+        "date": "2014-03-26",
+        "round": "Post-IPO Equity",
+        "kind": "event",
+        "amount_usd": 357000000,
+        "amount_display": "$357M",
+        "to_company_usd": 357000000,
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.fenwick.com/insights/experience/fenwick-represents-underwriters-in-tableau-softwares-357m-follow-on-offering",
+          "https://techcrunch.com/2014/03/15/tableau-preps-345m-offering-less-than-a-year-after-its-gangbusters-ipo"
+        ],
+        "notes": "Follow-on offering of 4,000,000 Class A shares at $89.25."
       },
       {
         "round": "Acquired",
@@ -44772,11 +45628,11 @@
       "valuation_source_url": "https://techcrunch.com/2019/08/01/salesforce-closes-15-7b-tableau-deal/",
       "valuation_type": "acquisition",
       "valuation_as_of": "2019-08",
-      "last_verified": "",
+      "last_verified": "2026-12-11T12:00:00-08:00",
       "notes": ""
     },
-    "capital_raised_usd": 47000000,
-    "capital_raised_display": "$47M"
+    "capital_raised_usd": 565130000,
+    "capital_raised_display": "$565M"
   },
   {
     "id": "tacit-machines",
@@ -45903,17 +46759,289 @@
         "notes": ""
       },
       {
+        "date": "2010-06-29",
         "round": "IPO",
         "kind": "event",
-        "date": "2010-06-29",
         "amount_usd": 226100000,
-        "amount_display": "$226.1M",
-        "lead_investors": [],
-        "other_investors": [],
+        "amount_display": "$226M",
+        "to_company_usd": 201970200,
         "valuation_usd": null,
         "valuation_display": "",
-        "source_urls": [],
-        "notes": "13.3M shares at $17/share on NASDAQ"
+        "lead_investors": [],
+        "other_investors": [],
+        "source_urls": [
+          "https://ir.tesla.com/press-release/tesla-announces-pricing-initial-public-offering",
+          "https://ir.tesla.com/_flysystem/s3/sec/000119312513096241/d452995d10k.html",
+          "https://techcrunch.com/2010/06/28/tesla-prices-ipo-at-17-per-share/"
+        ],
+        "notes": "Priced 28 Jun 2010 at $17; Nasdaq debut 29 Jun; closed 2 Jul. Of the 13,300,000 shares, Tesla sold 11,880,600 ($202M) and selling stockholders 1,419,400; the underwriters' option came from the selling stockholders."
+      },
+      {
+        "date": "2010-07-02",
+        "round": "Post-IPO Equity",
+        "kind": "event",
+        "amount_usd": 49999992,
+        "amount_display": "$50M",
+        "to_company_usd": 49999992,
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Toyota"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://ir.tesla.com/_flysystem/s3/sec/000119312513096241/d452995d10k.html"
+        ],
+        "notes": "Toyota bought 2,941,176 shares at the $17 IPO price in a placement closing with the IPO."
+      },
+      {
+        "date": "2010-11-02",
+        "round": "Post-IPO Equity",
+        "kind": "event",
+        "amount_usd": 30002819,
+        "amount_display": "$30M",
+        "to_company_usd": 30002819,
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Panasonic"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://ir.tesla.com/press-release/panasonic-invests-30-million-tesla-companies-strengthen",
+          "https://ir.tesla.com/_flysystem/s3/sec/000119312513096241/d452995d10k.html"
+        ],
+        "notes": "Panasonic bought 1,418,573 shares at $21.15."
+      },
+      {
+        "date": "2011-06-03",
+        "round": "Post-IPO Equity",
+        "kind": "event",
+        "amount_usd": 175292200,
+        "amount_display": "$175M",
+        "to_company_usd": 175292200,
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [],
+        "source_urls": [
+          "https://ir.tesla.com/press-release/tesla-motors-inc-announces-pricing-its-follow-offering",
+          "https://ir.tesla.com/_flysystem/s3/sec/000119312513096241/d452995d10k.html"
+        ],
+        "notes": "Follow-on offering of 6,095,000 shares at $28.76, including the underwriters' option."
+      },
+      {
+        "date": "2011-06-03",
+        "round": "Post-IPO Equity",
+        "kind": "event",
+        "amount_usd": 59057941,
+        "amount_display": "$59.1M",
+        "to_company_usd": 59057941,
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Elon Musk",
+          "Daimler"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://ir.tesla.com/press-release/tesla-motors-inc-announces-pricing-its-follow-offering",
+          "https://ir.tesla.com/_flysystem/s3/sec/000119312513096241/d452995d10k.html"
+        ],
+        "notes": "Elon Musk ($40.7M) and Daimler's Blackstar Investco ($18.3M) bought shares at the $28.76 offering price in concurrent placements."
+      },
+      {
+        "date": "2012-10-03",
+        "round": "Post-IPO Equity",
+        "kind": "event",
+        "amount_usd": 224999978,
+        "amount_display": "$225M",
+        "to_company_usd": 224999978,
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [],
+        "source_urls": [
+          "https://ir.tesla.com/press-release/tesla-motors-announces-pricing-its-follow-offering",
+          "https://ir.tesla.com/_flysystem/s3/sec/000119312513096241/d452995d10k.html",
+          "https://ir.tesla.com/_flysystem/s3/sec/000156459016013195/tsla-10k_20151231-gen_0.pdf"
+        ],
+        "notes": "Follow-on offering of 7,964,601 shares at $28.25, including the underwriters' option."
+      },
+      {
+        "date": "2013-05-22",
+        "round": "Post-IPO Equity",
+        "kind": "event",
+        "amount_usd": 359999991,
+        "amount_display": "$360M",
+        "to_company_usd": 359999991,
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [],
+        "source_urls": [
+          "https://ir.tesla.com/_flysystem/s3/sec/000156459016013195/tsla-10k_20151231-gen_0.pdf"
+        ],
+        "notes": "Follow-on offering of 3,902,862 shares at $92.24, including the underwriters' option. The concurrent convertible notes are debt and not counted."
+      },
+      {
+        "date": "2013-06",
+        "round": "Post-IPO Equity",
+        "kind": "event",
+        "amount_usd": 55000000,
+        "amount_display": "$55M",
+        "to_company_usd": 55000000,
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Elon Musk"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://ir.tesla.com/_flysystem/s3/sec/000156459016013195/tsla-10k_20151231-gen_0.pdf"
+        ],
+        "notes": "Elon Musk bought 596,272 shares directly from Tesla at the May 2013 offering price."
+      },
+      {
+        "date": "2015-08-19",
+        "round": "Post-IPO Equity",
+        "kind": "event",
+        "amount_usd": 749999866,
+        "amount_display": "$750M",
+        "to_company_usd": 749999866,
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [],
+        "source_urls": [
+          "https://ir.tesla.com/_flysystem/s3/sec/000156459016013195/tsla-10k_20151231-gen_0.pdf",
+          "https://fortune.com/2015/08/20/tesla-stock-sale-cash/"
+        ],
+        "notes": "Follow-on offering of 3,099,173 shares at $242, including the underwriters' option."
+      },
+      {
+        "date": "2016-05-25",
+        "round": "Post-IPO Equity",
+        "kind": "event",
+        "amount_usd": 2299999910,
+        "amount_display": "$2.3B",
+        "to_company_usd": 1701725860,
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [],
+        "source_urls": [
+          "https://ir.tesla.com/_flysystem/s3/sec/000156459017003118/tsla-10k_20161231-gen_0.pdf",
+          "https://www.fool.com/investing/2016/05/26/tesla-motors-maxed-out-its-secondary-offering.aspx",
+          "https://electrek.co/2016/05/27/elon-musk-taxes-tesla-tsla-stock-option/",
+          "https://electrek.co/2016/05/18/tesla-raising-2-billion-finance-model-3-production-program/"
+        ],
+        "notes": "Follow-on offering at $215: Tesla sold 7,915,004 shares, including the underwriters' option. The $2.3B deal also included 2,782,670 shares Elon Musk sold to pay taxes, which are not counted."
+      },
+      {
+        "date": "2017-03-22",
+        "round": "Post-IPO Equity",
+        "kind": "event",
+        "amount_usd": 402499858,
+        "amount_display": "$402M",
+        "to_company_usd": 402499858,
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [],
+        "source_urls": [
+          "https://ir.tesla.com/_flysystem/s3/sec/000156459018002956/tsla-10k_20171231-gen_0.pdf",
+          "https://techcrunch.com/2017/03/17/tesla-raised-1-2-billion-via-share-and-convertible-debt-sale/"
+        ],
+        "notes": "Follow-on offering of 1,536,259 shares at $262, including the underwriters' option. The concurrent convertible notes are debt and not counted."
+      },
+      {
+        "date": "2018-11",
+        "round": "Post-IPO Equity",
+        "kind": "event",
+        "amount_usd": 20000000,
+        "amount_display": "$20M",
+        "to_company_usd": 20000000,
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Elon Musk"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://ir.tesla.com/_flysystem/s3/sec/000156459021004599/tsla-10k_20201231-gen.pdf",
+          "https://insideevs.com/news/341130/elon-musk-buys-20-million-in-additional-tsla-stock/"
+        ],
+        "notes": "Elon Musk bought $20M of newly issued shares directly from Tesla."
+      },
+      {
+        "date": "2019-05-07",
+        "round": "Post-IPO Equity",
+        "kind": "event",
+        "amount_usd": 862499583,
+        "amount_display": "$862M",
+        "to_company_usd": 862499583,
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [],
+        "source_urls": [
+          "https://ir.tesla.com/_flysystem/s3/sec/000156459021004599/tsla-10k_20201231-gen.pdf",
+          "https://electrek.co/2019/05/08/tesla-tsla-closes-capital-raise/",
+          "https://www.investing.com/news/stock-market-news/tesla-files-for-offering-to-raise-capital-1853832",
+          "https://www.investing.com/news/technology-news/tesla-closes-27-billion-mixed-offering-of-shares-debt-1860584"
+        ],
+        "notes": "Follow-on offering of 3,549,381 shares at $243, including the underwriters' option. The concurrent convertible notes are debt and not counted."
+      },
+      {
+        "date": "2020-02-19",
+        "round": "Post-IPO Equity",
+        "kind": "event",
+        "amount_usd": 2337432500,
+        "amount_display": "$2.34B",
+        "to_company_usd": 2337432500,
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [],
+        "source_urls": [
+          "https://ir.tesla.com/_flysystem/s3/sec/000156459021004599/tsla-10k_20201231-gen.pdf",
+          "https://electrek.co/?p=123067",
+          "https://www.cnbc.com/2020/02/14/tesla-prices-its-secondary-offering-at-767-a-share.html"
+        ],
+        "notes": "Follow-on offering of 3,047,500 shares at $767, including the underwriters' option."
+      },
+      {
+        "date": "2020-09-04",
+        "round": "Post-IPO ATM",
+        "kind": "event",
+        "amount_usd": 5000000000,
+        "amount_display": "$5B",
+        "to_company_usd": 5000000000,
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [],
+        "source_urls": [
+          "https://ir.tesla.com/_flysystem/s3/sec/000156459021004599/tsla-10k_20201231-gen.pdf"
+        ],
+        "notes": "First $5B at-the-market program, sold in four days."
+      },
+      {
+        "date": "2020-12-09",
+        "round": "Post-IPO ATM",
+        "kind": "event",
+        "amount_usd": 5000000000,
+        "amount_display": "$5B",
+        "to_company_usd": 5000000000,
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [],
+        "source_urls": [
+          "https://ir.tesla.com/_flysystem/s3/sec/000156459021004599/tsla-10k_20201231-gen.pdf"
+        ],
+        "notes": "Second $5B at-the-market program, sold in two days."
       },
       {
         "round": "Market Cap",
@@ -45986,11 +47114,11 @@
       "valuation_type": "market_cap",
       "valuation_confidence": "high",
       "valuation_as_of": "2026-10-30",
-      "last_verified": "2026-11-06T14:00:00-08:00",
+      "last_verified": "2026-12-11T12:00:00-08:00",
       "notes": "Market cap at the 30 Sep 2026 close ($354.81 x shares outstanding), from the monthly sweep run on 1 Oct. Valuation source: public_market_data. October month-end mark: valuation refreshed to the close of Friday 30 October 2026, the last trading day of the month (31 October fell on a Saturday). Market cap derived from stockanalysis.com as shares outstanding times that day's close."
     },
-    "capital_raised_usd": 278000000,
-    "capital_raised_display": "$278M"
+    "capital_raised_usd": 17508480788,
+    "capital_raised_display": "$17.5B"
   },
   {
     "id": "tetrix",
@@ -47790,17 +48918,41 @@
         "amount_display": ""
       },
       {
-        "amount_usd": 8100000000,
-        "date": "2019-05",
-        "valuation_display": "$82.4B",
-        "valuation_usd": 82400000000,
+        "date": "2019-05-10",
         "round": "IPO",
         "kind": "event",
-        "source_urls": [],
-        "notes": "",
+        "amount_usd": 8100000000,
+        "amount_display": "$8.1B",
+        "to_company_usd": 8100000000,
+        "valuation_usd": 82400000000,
+        "valuation_display": "$82.4B",
         "lead_investors": [],
         "other_investors": [],
-        "amount_display": ""
+        "source_urls": [
+          "https://investor.uber.com/news-events/news/press-release-details/2019/Uber-Announces-Pricing-of-Initial-Public-Offering/default.aspx",
+          "https://investor.uber.com/news-events/news/press-release-details/2019/Uber-Reports-Second-Quarter-2019-Results/default.aspx",
+          "https://www.davispolk.com/experience/uber-technologies-8-1-billion-ipo"
+        ],
+        "notes": "Priced 9 May 2019 at $45; NYSE debut 10 May; closed 14 May. Uber sold all 180,000,000 shares; the underwriters' 27,000,000-share option came from selling stockholders."
+      },
+      {
+        "date": "2019-05-16",
+        "round": "Post-IPO Equity",
+        "kind": "event",
+        "amount_usd": 500000000,
+        "amount_display": "$500M",
+        "to_company_usd": 500000000,
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "PayPal"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://investor.uber.com/news-events/news/press-release-details/2019/Uber-Reports-Second-Quarter-2019-Results/default.aspx",
+          "https://www.businessinsider.com/paypal-investing-500-million-uber-90-billion-ipo-2019-4"
+        ],
+        "notes": "PayPal bought $500M of common stock at the $45 IPO price in a private placement alongside the IPO."
       },
       {
         "amount_usd": null,
@@ -47871,7 +49023,7 @@
         "https://fortune.com/2016/06/01/uber-funding-saudi-arabia/",
         "https://techcrunch.com/2013/08/22/google-ventures-puts-258m-into-uber-its-largest-deal-ever/"
       ],
-      "last_verified": "2026-11-06T14:00:00-08:00",
+      "last_verified": "2026-12-11T12:00:00-08:00",
       "valuation_usd": 133230000000,
       "valuation_display": "$133.2B",
       "valuation_type": "market_cap",
@@ -47881,8 +49033,8 @@
       "notes": "Market cap at the 30 Sep 2026 close ($68.51 x shares outstanding), from the monthly sweep run on 1 Oct. Valuation source: public_market_data. October month-end mark: valuation refreshed to the close of Friday 30 October 2026, the last trading day of the month (31 October fell on a Saturday). Market cap derived from stockanalysis.com as shares outstanding times that day's close."
     },
     "ticker": "UBER",
-    "capital_raised_usd": 15256000000,
-    "capital_raised_display": "$15.3B",
+    "capital_raised_usd": 15756000000,
+    "capital_raised_display": "$15.8B",
     "icon_url": "https://www.uber.com/favicon.ico"
   },
   {
@@ -49912,17 +51064,21 @@
         "amount_display": ""
       },
       {
-        "amount_usd": null,
-        "date": "2020-12",
-        "valuation_display": "$14B",
-        "valuation_usd": 14000000000,
+        "date": "2020-12-16",
         "round": "IPO",
         "kind": "event",
-        "source_urls": [],
-        "notes": "",
+        "amount_usd": 1104000000,
+        "amount_display": "$1.1B",
+        "to_company_usd": 1104000000,
+        "valuation_usd": 14000000000,
+        "valuation_display": "$14B",
         "lead_investors": [],
         "other_investors": [],
-        "amount_display": ""
+        "source_urls": [
+          "https://www.businesswire.com/news/home/20201215006183/en/Wish-Announces-Pricing-of-Initial-Public-Offering",
+          "https://www.renaissancecapital.com/IPO-Center/News/74089/bargain-e-commerce-platform-wish-prices-ipo-at-24-high-end"
+        ],
+        "notes": "ContextLogic priced at $24 on 15 Dec 2020; Nasdaq debut 16 Dec; closed 18 Dec. It sold all 46,000,000 Class A shares; the underwriters' option was not exercised. Raises by the ContextLogic shell after the Wish business was sold in 2024 are not counted."
       },
       {
         "date": "2024-04-19",
@@ -49947,7 +51103,7 @@
         "https://www.crunchbase.com/organization/wish",
         "https://en.wikipedia.org/wiki/Wish_(company)"
       ],
-      "last_verified": "2026-05-31T20:58:00-08:00",
+      "last_verified": "2026-12-11T12:00:00-08:00",
       "valuation_usd": 173000000,
       "valuation_display": "$173M",
       "valuation_type": "market_cap",
@@ -49957,8 +51113,8 @@
       "notes": "Wish marketplace acquired by Qoo10 (Apr 2024, ~$173M). Founders Peter Szulczewski (Waterloo) & Danny Zhang. The public shell pivoted to ContextLogic (US Salt business); that entity is not tracked here. Valuation source: public_market_data."
     },
     "ticker": "",
-    "capital_raised_usd": 1370700000,
-    "capital_raised_display": "$1.4B",
+    "capital_raised_usd": 2474700000,
+    "capital_raised_display": "$2.5B",
     "icon_url": "https://main.cdn.wish.com/web/ac80df1e8d74/cozy/desktop/assets/icon/WishFavicon.png"
   },
   {

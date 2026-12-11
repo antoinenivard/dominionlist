@@ -244,7 +244,7 @@ a{color:var(--link);text-decoration:none}a:hover{color:var(--link-h);text-decora
 <main class="page">
 
   <h2>Methodology</h2>
-  <p>The Dominion List is an open-source database of US companies founded or co-founded by people with significant Canadian roots. A company counts as a US company when the entity at the top of its cap table is a US corporation, whatever the location of its offices. It tracks <strong id="methCount">430</strong> companies that have collectively raised <strong id="methRaised">$347B</strong> in venture capital. This page documents how the database is built, maintained, and verified.</p>
+  <p>The Dominion List is an open-source database of US companies founded or co-founded by people with significant Canadian roots. A company counts as a US company when the entity at the top of its cap table is a US corporation, whatever the location of its offices. It tracks <strong id="methCount">674</strong> companies that have collectively raised <strong id="methRaised">$699B</strong> in equity funding. This page documents how the database is built, maintained, and verified.</p>
 
   <hr class="divider">
 
@@ -328,7 +328,7 @@ a{color:var(--link);text-decoration:none}a:hover{color:var(--link-h);text-decora
   </div>
 
   <h3>Canadian institutions</h3>
-  <p>The database tracks <strong id="methInst">40</strong> Canadian institutions, including universities, colleges, and select secondary schools. The most represented are:</p>
+  <p>The database tracks <strong id="methInst">62</strong> Canadian institutions, including universities, colleges, and select secondary schools. The most represented are:</p>
   <div style="margin-bottom:14px">
     <span class="tag">University of Toronto</span>
     <span class="tag">University of Waterloo</span>
@@ -357,7 +357,7 @@ a{color:var(--link);text-decoration:none}a:hover{color:var(--link-h);text-decora
   <p>Once verified, each entry is enriched with structured data:</p>
   <ul>
     <li><strong>Funding history</strong> — full round-by-round data sourced from venture databases, SEC filings, and press releases. Round types are normalized to a standard taxonomy (Seed, Series A–G, Growth, etc.) and exit events (IPO, Acquisition, SPAC) are tagged separately.</li>
-    <li><strong>Valuations</strong> — post-money valuations from funding rounds where disclosed, always post-money and never pre-money, so that figures are comparable across the database. Where a source publishes only a pre-money valuation, the round amount is added to it and the resulting post-money is recorded, with the entry noting that the figure is derived. Public companies use market capitalization as of the most recent data point.</li>
+    <li><strong>Valuations</strong> — post-money valuations from funding rounds where disclosed, always post-money and never pre-money, so that figures are comparable across the database. Where a source publishes only a pre-money valuation, the round amount is added to it and the resulting post-money is recorded, with the entry noting that the figure is derived. Public companies use their market cap at the latest month-end, across all share classes. See the Analytics Methodology section for how capital raised is counted once a company is public.</li>
     <li><strong>Founder profiles</strong> — professional profile URLs, X/Twitter handles, Wikipedia links, biographical summaries, and headshot images sourced from company websites and public profiles.</li>
     <li><strong>Institutional mapping</strong> — each founder's Canadian institution(s) are mapped to their city for geographic analysis (e.g., University of Waterloo and Wilfrid Laurier both map to Waterloo, ON).</li>
   </ul>
@@ -385,7 +385,7 @@ a{color:var(--link);text-decoration:none}a:hover{color:var(--link-h);text-decora
     <tr><td>stage</td><td>Current company stage</td></tr>
     <tr><td>status</td><td>Active, Private, Public, Acquired, Inactive, or Defunct</td></tr>
     <tr><td>yc_batch</td><td>Y Combinator batch, if applicable</td></tr>
-    <tr><td>capital_raised_usd</td><td>Total capital raised in USD (computed)</td></tr>
+    <tr><td>capital_raised_usd</td><td>Total capital raised in USD: private rounds plus <code>to_company_usd</code> from listings and later share sales (computed)</td></tr>
   </table>
 
   <h3>Founder fields</h3>
@@ -407,7 +407,8 @@ a{color:var(--link);text-decoration:none}a:hover{color:var(--link-h);text-decora
     <tr><th>Field</th><th>Description</th></tr>
     <tr><td>date</td><td>Round close date (YYYY-MM-DD)</td></tr>
     <tr><td>round</td><td>Normalized round type (Seed, Series A, etc.)</td></tr>
-    <tr><td>amount_usd</td><td>Amount raised in USD</td></tr>
+    <tr><td>amount_usd</td><td>Amount raised in USD. For an IPO this is the whole deal, including shares sold by existing holders</td></tr>
+    <tr><td>to_company_usd</td><td>On an IPO, SPAC, reverse merger or post-IPO share sale only: the gross amount paid to the company for its own new shares. Counted in capital raised</td></tr>
     <tr><td>valuation_usd</td><td>Post-money valuation, if known</td></tr>
     <tr><td>lead_investors</td><td>Array of lead investor names</td></tr>
     <tr><td>other_investors</td><td>Array of participating investors</td></tr>
@@ -420,7 +421,9 @@ a{color:var(--link);text-decoration:none}a:hover{color:var(--link-h);text-decora
   <p>The <a href="analytics.html">Analytics</a> page presents several computed views of the data. Key methodological notes:</p>
   <ul>
     <li><strong>Combined value</strong> uses the best available valuation for each company: last funding round post-money valuation for private companies, market capitalization for public companies. This is a point-in-time estimate, not a sum of capital raised.</li>
-    <li><strong>Capital raised</strong> sums all venture funding rounds. Exit events (IPO proceeds, acquisition prices) and post-IPO rounds are excluded from the total.</li>
+    <li><strong>Capital raised</strong> counts every dollar paid to the company for new shares, before and after it goes public: private funding rounds, the company&rsquo;s own share of an IPO (including the underwriters&rsquo; extra shares when they are bought), the cash delivered when a SPAC merger or reverse merger closes, and later share sales such as follow-on offerings, at-the-market programs and private placements. It does not count shares sold by existing holders (including their part of an IPO), tender offers, debt (including convertible notes a company issues once it is public; a startup&rsquo;s convertible notes and SAFEs do count), warrant and option exercises, or shares issued to buy other companies. Amounts are gross, before fees. A listed company&rsquo;s panel splits its total into what it raised while private, which compares directly with a startup&rsquo;s figure, and what it raised after going public. The analytics charts that compare US and Canadian venture funding use private rounds only.</li>
+    <li><strong>Why money raised after listing counts.</strong> Valuations here are post-money: they include the cash from the round just raised, and that round is counted in capital raised. A market cap likewise includes the cash an IPO put in the bank. Leaving the IPO out of capital raised would count that cash as value the company created: at its IPO price Anthropic was worth 12.1 times its private funding, but 6.2 times all the money paid to it. This rule took effect in v1.5.0 (December 2026). Before it, capital raised was meant to count private rounds only, though 12 companies that had gone public already included some money from their listings or later share sales, so the totals were inconsistent.</li>
+    <li><strong>Public company valuations</strong> are month-end market caps covering every share class, listed or not, from <a href="https://stockanalysis.com">Stock Analysis</a>. Two differences from private valuations remain. They are disclosed rather than adjusted, because correcting them would need each company&rsquo;s cap table. A private valuation can be years old while a market cap is current, so every valuation carries its as-of date. And a post-money valuation prices every share, options included, at the latest round&rsquo;s price, ignoring investors&rsquo; preferred terms, while a market cap leaves options out. Both make private companies look slightly larger next to public ones.</li>
     <li><strong>US vs. Canada comparisons</strong> (the "gap is widening" and "more capital, fewer companies" charts) use CVCA Market Overview data for the Canadian side and Dominion List data for the US side. The comparison window is 2010–2025. CVCA 2025 figures are linear estimates based on Q3 YTD data. All amounts are in USD, with CVCA figures converted at Bank of Canada annual average FX rates.</li>
     <li><strong>The "Dominion 5"</strong> (OpenAI, Anthropic, xAI, Tesla, SpaceX) are flagged separately in deal-size analysis because their scale distorts averages. Analytics show both inclusive and exclusive views.</li>
     <li><strong>Institution-to-city mapping</strong> in the Sankey diagram maps each institution to its physical city (e.g., University of Waterloo and Wilfrid Laurier both appear as "Waterloo").</li>
@@ -432,7 +435,7 @@ a{color:var(--link);text-decoration:none}a:hover{color:var(--link-h);text-decora
   <p>Each entry carries implicit quality signals based on how it was sourced and verified.</p>
 
   <h3>Verification status</h3>
-  <p>A company is considered <em>verified</em> when its Canadian founder connection has been confirmed against at least one independent public source. As of the latest update, <strong id="methVerified">375</strong> of <strong id="methCount2">430</strong> entries are verified. Unverified entries remain in the database but should be treated with appropriate caution.</p>
+  <p>A company is considered <em>verified</em> when its Canadian founder connection has been confirmed against at least one independent public source. As of the latest update, <strong id="methVerified">644</strong> of <strong id="methCount2">674</strong> entries are verified. Unverified entries remain in the database but should be treated with appropriate caution.</p>
 
   <h3>Valuation confidence</h3>
   <p>Valuations are tagged with a confidence level where available:</p>

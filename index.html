@@ -533,6 +533,7 @@ a:hover{color:var(--link-h);text-decoration:underline}
 
 .dp-section{padding:16px 24px;border-bottom:1px solid var(--border)}
 .dp-section:last-child{border-bottom:none}
+.dp-raised-split{color:var(--fg-muted);font-size:13px;margin:0 0 8px;font-variant-numeric:tabular-nums}
 .dp-section-title{
   font-size:12px;font-weight:500;text-transform:uppercase;
   letter-spacing:0.05em;color:var(--fg-muted);margin-bottom:12px;
@@ -2062,6 +2063,17 @@ function median(nums) {
   return a.length % 2 ? a[mid] : (a[mid - 1] + a[mid]) / 2;
 }
 
+/* A listing's headline size includes shares sold by existing holders, so the
+   part paid to the company is shown beside it when the two differ. */
+function roundAmountHtml(r) {
+  const shown = r.amountDisplay || r.amount_display || '';
+  const tc = r.to_company_usd;
+  if (!Number.isInteger(tc)) return shown || '\u2014';
+  if (!shown) return fmtMoney(tc) + ' <span style="color:var(--fg-muted)">to company</span>';
+  if (tc === r.amount_usd) return shown;
+  return shown + ' <span style="color:var(--fg-muted)">(' + fmtMoney(tc) + ' to company)</span>';
+}
+
 function fmtMoney(v) {
   if (v == null) return '—';
   if (v >= 1e12) return '$' + (v / 1e12).toFixed(1) + 'T';
@@ -2329,12 +2341,22 @@ function openDetail(c) {
               ? ' <span style="color:var(--fg-muted)">by ' + r.acquirer + '</span>'
               : (r.acquirer === 'Undisclosed' ? ' <span style="color:var(--fg-muted)">buyer undisclosed</span>' : ''))
         + '</td>'
-        + '<td style="font-variant-numeric:tabular-nums">' + (r.amountDisplay || r.amount_display || '\u2014') + '</td>'
+        + '<td style="font-variant-numeric:tabular-nums">' + roundAmountHtml(r) + '</td>'
         + '<td style="font-variant-numeric:tabular-nums">' + (r.valuationDisplay || r.valuation_display || '\u2014') + '</td>'
         + '<td>' + formatInvestors(r.leadInvestors || r.lead_investors || []) + '</td>'
         + '</tr>';
     }).join('');
-    fundingHtml = '<table class="dp-funding-table"><thead><tr><th>Year</th><th>Round</th><th>Amount</th><th>Valuation</th><th>Lead</th></tr></thead><tbody>' + rows + '</tbody></table>';
+    /* Since methodology v1.5.0 Raised counts what a listing and later share
+       sales paid to the company (to_company_usd) as well as the private
+       rounds, so a listed company's total is split here: the private part is
+       what compares with a startup's Raised. */
+    const listed = rounds.reduce((t, r) => t + (Number.isInteger(r.to_company_usd) ? r.to_company_usd : 0), 0);
+    const total = c.capitalRaisedUsd || c.capital_raised_usd || 0;
+    const splitHtml = (listed > 0 && total >= listed)
+      ? '<div class="dp-raised-split">Raised ' + fmtMoney(total) + ': '
+        + fmtMoney(total - listed) + ' while private, ' + fmtMoney(listed) + ' after going public</div>'
+      : '';
+    fundingHtml = splitHtml + '<table class="dp-funding-table"><thead><tr><th>Year</th><th>Round</th><th>Amount</th><th>Valuation</th><th>Lead</th></tr></thead><tbody>' + rows + '</tbody></table>';
   } else {
     fundingHtml = '<div class="dp-empty">No public funding history found</div>';
   }

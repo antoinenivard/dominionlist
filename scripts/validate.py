@@ -43,7 +43,7 @@ ROUND_ARRAYS = ["lead_investors", "other_investors", "source_urls"]
 #   event   — anything else: ownership changes, listings, liquidity for existing
 #             holders, post-listing instruments, and pure valuation marks
 EVENT_ROUNDS = {
-    "Acquired", "IPO", "SPAC", "Direct Listing",
+    "Acquired", "IPO", "SPAC", "Direct Listing", "Reverse Merger",
     "Spin-Off", "Wind Down", "Bankruptcy", "Restructuring", "Recapitalization",
     "Secondary", "Secondary Public Offering", "Tender Offer",
     "Post-IPO ATM", "Post-IPO Equity", "Market Cap",
@@ -63,6 +63,23 @@ DEBT_ROUNDS = {
     "Post-IPO Debt", "Term Loan", "Credit Facility", "Revolver",
 }
 ROUND_KINDS = {"funding", "event"}
+
+# Raised counts every dollar paid to the company for new shares, before and
+# after it lists (methodology v1.5.0, December 2026). A valuation is post-money
+# and a market cap includes the cash a listing put in the bank, so leaving the
+# IPO out of Raised counted that cash as value the company had created:
+# Anthropic read 12.1x its capital at the IPO price instead of 6.2x.
+#
+# Listings and post-listing share sales stay events, so "funding" still means
+# the private-market rounds (raised while private, and what the analytics
+# page compares with Canadian venture data). The money a listing or a later
+# share sale paid to the company sits on the event row as to_company_usd:
+# the company's own shares only, gross of fees, greenshoe included when it
+# was exercised. amount_usd stays the headline deal size, which for an IPO
+# also includes shares sold by existing holders. Those sellers' money, debt
+# and convertibles, warrant and option exercises, and shares issued to buy
+# other companies are not counted.
+TO_COMPANY_ROUNDS = {"IPO", "SPAC", "Reverse Merger", "Post-IPO Equity", "Post-IPO ATM"}
 
 # What kind of number metadata.valuation_usd is. Anything outside this set has
 # no label in index.html and renders as a raw enum in the tooltip.
@@ -491,11 +508,13 @@ def main():
         cr = c.get("capital_raised_usd")
         summed = sum(r["amount_usd"] for r in c.get("funding_rounds", [])
                      if r.get("kind") == "funding" and isinstance(r.get("amount_usd"), int))
+        summed += sum(r["to_company_usd"] for r in c.get("funding_rounds", [])
+                      if isinstance(r.get("to_company_usd"), int))
         if isinstance(cr, int) and summed and cr != summed:
             gap = cr - summed
             if gap not in YC_CHEQUES:
                 warn(f"{who}: capital_raised_usd is {cr:,} but the funding rounds "
-                     f"sum to {summed:,} (gap {gap:+,})")
+                     f"and to_company_usd sum to {summed:,} (gap {gap:+,})")
 
         # The outcome has to agree with the LAST terminal event on record, not
         # merely with the presence of one. Getaround and Sonder both went public
@@ -504,7 +523,7 @@ def main():
         terminal = {
             "Acquired": "Acquired", "Acquisition": "Acquired",
             "IPO": "Public", "SPAC": "Public", "IPO (SPAC)": "Public",
-            "Direct Listing": "Public",
+            "Direct Listing": "Public", "Reverse Merger": "Public",
             "Wind Down": "Inactive", "Bankruptcy": "Inactive",
         }
         evs = [r for r in c.get("funding_rounds", [])
@@ -591,6 +610,28 @@ def main():
 
             if r.get("valuation_usd") == 0:
                 err(f"{who} / {label}: valuation_usd is 0 — use null for unknown")
+
+            # to_company_usd: what a listing or post-listing share sale paid
+            # to the company. Only those rows may carry it, and it can never
+            # exceed the deal it is part of.
+            tc = r.get("to_company_usd", None)
+            if "to_company_usd" in r:
+                if r.get("round") not in TO_COMPANY_ROUNDS or kind != "event":
+                    err(f"{who} / {label}: to_company_usd belongs only on "
+                        f"{sorted(TO_COMPANY_ROUNDS)} rows; a private round's "
+                        f"amount_usd already is the money paid to the company")
+                elif not isinstance(tc, int) or isinstance(tc, bool) or tc <= 0:
+                    err(f"{who} / {label}: to_company_usd {tc!r} must be a positive "
+                        f"integer; leave the field out if nothing was raised or it is unknown")
+                elif isinstance(r.get("amount_usd"), int) and tc > r["amount_usd"]:
+                    err(f"{who} / {label}: to_company_usd {tc:,} exceeds the deal's "
+                        f"amount_usd {r['amount_usd']:,}")
+            elif r.get("round") in ("Post-IPO Equity", "Post-IPO ATM"):
+                warn(f"{who} / {label}: a share sale with no to_company_usd is not "
+                     f"counted in Raised")
+            elif r.get("round") in ("IPO", "SPAC", "Reverse Merger") and isinstance(r.get("amount_usd"), int):
+                warn(f"{who} / {label}: the listing has an amount but no "
+                     f"to_company_usd, so none of it is counted in Raised")
 
     # ── the same founder should look the same everywhere ──
     # A person appearing at two companies is one person; a photo or profile URL
