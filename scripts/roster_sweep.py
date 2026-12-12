@@ -1,0 +1,412 @@
+#!/usr/bin/env python3
+"""Roster sweep for founder programs that do not need a dedicated script.
+
+Most founder programs (residencies, fellowships, hacker houses) publish a short
+list of companies, or only announce cohorts in posts. One script covers them
+all: each program's roster is a list of companies, either fetched by a small
+fetcher registered in FETCHERS (for programs whose site carries the list in its
+HTML) or hand-built into a roster file from the program's announcements.
+
+Screening is the same as for Speedrun:
+  1. a company already in the database (by website, or by name when a founder
+     matches too) is in-db;
+  2. a Canadian signal in the location, one-liner, a founder's bio or schools
+     makes it pending, for a manual check;
+  3. founders whose company is also a YC company get their schools from YC;
+  4. the remaining founders are queued for a LinkedIn education check (--queue),
+     done in a browser on /in/<slug>/details/education/, imported with --edu.
+     LinkedIn checks follow the account-safety limits; queue, don't binge.
+
+    python3 scripts/roster_sweep.py --programs                 # known programs and log counts
+    python3 scripts/roster_sweep.py <program>                  # run its fetcher, screen new companies
+    python3 scripts/roster_sweep.py <program> --import r.json  # screen a hand-built roster
+    python3 scripts/roster_sweep.py <program> --dry-run        # report only
+    python3 scripts/roster_sweep.py <program> --queue 20       # founders needing a LinkedIn check
+    python3 scripts/roster_sweep.py <program> --edu results.json   # {"<linkedin url>": ["School", ...]}
+    python3 scripts/roster_sweep.py <program> --set <key> <outcome> "note"
+
+A roster file is a JSON list of companies:
+  {"name", "website", "cohort", "location", "one_liner", "source_url",
+   "founders": [{"name", "title", "linkedin", "bio", "schools": [...]}]}
+Only "name" is required. Re-importing merges: new companies are screened,
+known ones gain founders they did not list before. The log is
+research/<program>.json, keyed by website domain (or by name when there is no
+website). Outcomes: in-db, pending, no-founders, unchecked, no-canadian-link,
+out-of-scope (headquartered outside the US and Canada), plus the manual
+added/held/excluded.
+"""
+import html
+import json
+import os
+import re
+import sys
+import time
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from sweeplib import (add_yc_schools, bio_flags, domain, get, in_us,  # noqa: E402
+                      li_key, linkedin_url, load_db, load_log, log_path,
+                      name_key, outcome_counts, save, school_flags, today,
+                      yc_index)
+
+MANUAL = {"added", "held", "excluded"}
+NOT_A_SITE = {"linkedin.com", "x.com", "twitter.com", "docs.google.com", "notion.so", ""}
+
+# Program key -> display name and where its roster lives. "fetcher" names a
+# function in FETCHERS; programs without one are imported from roster files.
+# Triaged in December 2026 from a list of founder programs VCs were discussing
+# (YC, Thiel, Speedrun, Neo and SPC have their own scripts). Not listed, with
+# the reason: Z Fellows (first names only), Null Fellows and FR8 (European
+# individuals, no roster), The Residency, Pareto and Accelr8 (no roster), EWOR
+# (European fellowship, few US companies) and AGI House (25-company portfolio
+# hard-coded in a JS bundle; everything else needs a login).
+PROGRAMS = {
+    "discipulus": {"name": "Discipulus Ventures", "source": "https://www.discipulusventures.com/cohort",
+                   "fetcher": "discipulus"},
+    "founders-inc": {"name": "Founders, Inc.", "source": "https://f.inc/llms-full.txt", "fetcher": "founders_inc"},
+    "ef": {"name": "Entrepreneurs First", "source": "https://www.joinef.com/portfolio/", "fetcher": "ef"},
+    "afore": {"name": "Afore Capital", "source": "https://www.afore.vc/portfolio", "fetcher": "afore"},
+    "founders-embassy": {"name": "Founders Embassy", "source": "https://www.foundersembassy.com/alumni",
+                         "fetcher": "founders_embassy"},
+    "conviction-embed": {"name": "Conviction Embed", "source": "https://embed.conviction.com"},
+    "hf0": {"name": "HF0", "source": "https://www.hf0.com"},
+}
+
+
+# ── fetchers: each returns a roster list, or [] when the page could not be read ──
+
+def text_of(fragment):
+    t = re.sub(r"(?s)<(script|style)\b.*?</\1>", " ", fragment)
+    return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", t))).strip()
+
+
+def fetch_discipulus():
+    """discipulusventures.com/cohort is server-rendered: one carousel card per
+    company, whose first image is the founder (alt = name), second the company
+    logo (alt = "<Company> logo"), with a blurb or quote and a "Visit" link to
+    the company's site. One founder per card; no cohort split is published."""
+    src = PROGRAMS["discipulus"]["source"]
+    page = get(src)
+    roster = []
+    for card in page.split('aria-roledescription="slide"')[1:]:
+        alts = re.findall(r'<img alt="([^"]*)"', card)
+        site = re.search(r'<a href="([^"]+)"[^>]*>Visit', card)
+        if len(alts) < 2 or not alts[1].endswith(" logo") or not site:
+            continue
+        person, company = html.unescape(alts[0]), html.unescape(alts[1][:-5])
+        body = text_of(card[:card.find(">Visit")])
+        body = body.split(person, 1)[-1].rsplit(f"{person} \u00b7 {company}", 1)[0]
+        roster.append({"name": company, "website": site.group(1), "one_liner": body.strip(" \u201c\u201d\"")[:300],
+                       "source_url": src, "founders": [{"name": person}],
+                       "status": "Acquired" if re.search(r">\s*Acquired\s*<", card) else ""})
+    return roster
+
+
+def fetch_founders_inc():
+    """f.inc publishes its whole portfolio as a plain-text export for LLMs:
+    "- **Name** (portfolio url)" then "Description:", "Founders: A (url), B (url)"
+    and "Website:" lines. The /portfolio page itself embeds only 20 companies.
+    No locations, schools or LinkedIn links; the companies are SF-based."""
+    src = PROGRAMS["founders-inc"]["source"]
+    roster, cur = [], None
+    for line in get(src).splitlines():
+        m = re.match(r"- \*\*(.+?)\*\* \((https://f\.inc/portfolio/[^)]+)\)", line)
+        if m:
+            cur = {"name": m.group(1).strip(), "source_url": m.group(2), "founders": []}
+            roster.append(cur)
+            continue
+        m = re.match(r"\s+- (Description|Founders|Website): (.*)", line)
+        if cur and m:
+            k, v = m.groups()
+            if k == "Description":
+                cur["one_liner"] = v.strip()
+            elif k == "Website":
+                cur["website"] = v.strip()
+            else:
+                cur["founders"] = [{"name": n.strip()} for n in re.findall(r"([^,(]+?) \(https://f\.inc/founders/", v)]
+    return roster
+
+
+EF_CITY = {"San Francisco": "San Francisco, California", "New York": "New York, New York",
+           "Toronto": "Toronto, Ontario"}
+
+
+def post(url, data):
+    import urllib.parse
+    import urllib.request
+    from sweeplib import UA
+    req = urllib.request.Request(url, data=urllib.parse.urlencode(data).encode(), headers=UA)
+    try:
+        with urllib.request.urlopen(req, timeout=30) as r:
+            return r.read().decode("utf-8", "ignore")
+    except Exception as e:  # noqa: BLE001
+        print(f"  ! {url}: {e}", file=sys.stderr)
+        return ""
+
+
+def fetch_ef():
+    """joinef.com/portfolio is WordPress: the page renders the first tiles and its
+    own "Load more" button posts action=loadmore to admin-ajax.php for the rest,
+    24 at a time. Each tile has a location tag (a city, not where the company is
+    incorporated), founders with roles and LinkedIn links, and the founding year;
+    no website. About 90% are outside North America and come out as out-of-scope."""
+    src = PROGRAMS["ef"]["source"]
+    page = get(src)
+    m = re.search(r"var php_variables = (\{.*?\});", page)
+    if not m:
+        return []
+    pv = json.loads(m.group(1))
+    chunks, n = [page], 1
+    while n < 60:
+        more = post(pv["ajax_url"], {"action": "loadmore", "query": pv["posts"], "page": n, "format": "row"})
+        if "tile--company" not in more:
+            break
+        chunks.append(more)
+        n += 1
+        time.sleep(0.5)
+    roster, seen = [], set()
+    for tile in "".join(chunks).split("tile--company")[1:]:
+        name = re.search(r'data-companyname="([^"]+)"', tile)
+        slug = re.search(r'data-companyslug="([^"]+)"', tile)
+        if not name or not slug or slug.group(1) in seen:
+            continue
+        seen.add(slug.group(1))
+        city = re.search(r"class='locationtag'[^>]*>([^<]+)<", tile)
+        city = html.unescape(city.group(1).strip()) if city else ""
+        desc = re.search(r'tile__description[^>]*>(.*?)</div>', tile, re.S)
+        founded = re.search(r"Founded\s*</div>.*?(\d{4})", tile, re.S)
+        founders = [{"name": html.unescape(nm.strip()), "linkedin": href.strip(), "title": role.strip()}
+                    for role, href, nm in re.findall(
+                        r'meta__row__role[^>]*>([^<]*)<.*?<a class="text-link" href="([^"]+)"[^>]*>([^<]+)</a>',
+                        tile, re.S)]
+        roster.append({"name": html.unescape(name.group(1)), "location": EF_CITY.get(city, city),
+                       "one_liner": text_of(desc.group(1)) if desc else "",
+                       "cohort": f"founded {founded.group(1)}" if founded else "",
+                       "source_url": f"https://www.joinef.com/companies/{slug.group(1)}/", "founders": founders})
+    return roster
+
+
+def fetch_afore():
+    """afore.vc/portfolio is a server-rendered Webflow list: website link, name,
+    one-liner and an HQ region ("Bay Area", "NYC", "Canada"...). No founders.
+    Webflow caps a list at 100 items, so a longer portfolio would be cut off."""
+    src = PROGRAMS["afore"]["source"]
+    roster, seen = [], set()
+    for item in get(src).split('role="listitem" class="w-dyn-item"')[1:]:
+        site = re.search(r'<a href="(https?://[^"]+)"', item)
+        name = re.search(r'<h3 class="t-48">([^<]+)</h3>', item)
+        if not site or not name or name.group(1) in seen:
+            continue
+        seen.add(name.group(1))
+        blurb = re.search(r'<p class="t-16">(.*?)</p>', item, re.S)
+        region = re.search(r'text-all-caps">([^<]+)<', item)
+        region = html.unescape(region.group(1).strip()) if region else ""
+        loc = {"Bay Area": "San Francisco, California", "NYC": "New York, New York",
+               "LA": "Los Angeles, California", "Remote": ""}.get(region, region)
+        roster.append({"name": html.unescape(name.group(1).strip()), "website": site.group(1), "location": loc,
+                       "one_liner": text_of(blurb.group(1)) if blurb else "", "source_url": src, "founders": []})
+    if len(roster) >= 100:
+        print(f"  ! Afore lists {len(roster)} companies; Webflow caps lists at 100, so some may be missing",
+              file=sys.stderr)
+    return roster
+
+
+def fetch_founders_embassy():
+    """foundersembassy.com (Squarespace) lists alumni as text blocks: a linked
+    name, a one-liner and "<Country> | <Cohort> Class". It brings international
+    startups to Silicon Valley, so only the Canadian and US rows are kept."""
+    roster, seen = [], set()
+    # The 2020 Borderless class is one paragraph per company instead:
+    # <a>Name</a> (Country) <strong>one-liner</strong>
+    src20 = "https://www.foundersembassy.com/borderless-series-summer-2020-class"
+    for para in re.findall(r"<p[^>]*>(.*?)</p>", get(src20), re.S):
+        link = re.search(r'<a href="([^"]+)"[^>]*>(.*?)</a>(.*)', para, re.S)
+        if not link:
+            continue
+        rest = text_of(link.group(3))
+        tag = re.match(r"\(?\s*\(?([^)]+)\)\s*(.*)", rest)
+        name = text_of(link.group(2))
+        if not tag or not re.search(r"canada|\bus\b|usa|united states", tag.group(1), re.I) or name.lower() in seen:
+            continue
+        seen.add(name.lower())
+        country = tag.group(1).strip()
+        roster.append({"name": name, "website": link.group(1),
+                       "location": "United States" if re.search(r"\bUS\b", country) else country,
+                       "cohort": "Borderless Summer 2020", "one_liner": tag.group(2).strip(),
+                       "source_url": src20, "founders": []})
+    for src in [PROGRAMS["founders-embassy"]["source"]]:
+        for block in get(src).split("sqs-html-content")[1:]:
+            link = re.search(r'<a href="([^"]+)"[^>]*>(.*?)</a>', block, re.S)
+            tag = re.search(r"<em>([^<|]+)\|([^<]+)</em>", block)
+            if not link or not tag:
+                continue
+            country, cohort = tag.group(1).strip(), tag.group(2).strip()
+            name = text_of(link.group(2))
+            if not re.search(r"canada|\bus\b|usa|united states", country, re.I) or name.lower() in seen:
+                continue
+            seen.add(name.lower())
+            paras = [text_of(x) for x in re.findall(r"<p[^>]*>(.*?)</p>", block, re.S)]
+            blurb = next((x for x in paras[1:] if x and "|" not in x), "")
+            roster.append({"name": name, "website": link.group(1), "location": country, "cohort": cohort,
+                           "one_liner": blurb, "source_url": src, "founders": []})
+    return roster
+
+
+FETCHERS = {"discipulus": fetch_discipulus, "founders_inc": fetch_founders_inc, "ef": fetch_ef,
+            "afore": fetch_afore, "founders_embassy": fetch_founders_embassy}
+
+
+# ── screening ──
+
+def founder(f, source):
+    schools = [s for s in (f.get("schools") or []) if s]
+    return {"name": f["name"].strip(), "title": (f.get("title") or "").strip(),
+            "linkedin": linkedin_url(f.get("linkedin")) if f.get("linkedin") else "",
+            "schools": schools, "edu": source if schools else "unchecked",
+            "bio_flags": bio_flags(f.get("bio") or ""), "flags": []}
+
+
+def rescore(entry, people):
+    for f in entry["founders"]:
+        f["flags"] = (school_flags(f["schools"]) + f.get("bio_flags", [])
+                      + (["in DB as " + ", ".join(people[f["name"].lower()])] if f["name"].lower() in people else []))
+    if entry.get("outcome") in MANUAL or entry.get("decided"):  # a decision made with --set stands
+        return
+    if entry.get("db_id"):
+        entry["outcome"] = "in-db"
+    elif not in_us(entry.get("location")) and not entry["page_flags"]:
+        entry["outcome"] = "out-of-scope"
+    elif entry["page_flags"] or any(f["flags"] for f in entry["founders"]):
+        entry["outcome"] = "pending"
+    elif not entry["founders"]:
+        entry["outcome"] = "no-founders"
+    elif any(f["edu"] == "unchecked" for f in entry["founders"]):
+        entry["outcome"] = "unchecked"
+    else:
+        entry["outcome"] = "no-canadian-link"
+
+
+def entry_key(c):
+    d = domain(c.get("website"))
+    return d if d and d not in NOT_A_SITE else name_key(c["name"])
+
+
+def screen_roster(log, roster, db, label):
+    _, by_dom, by_name, people = db
+    by_key = {name_key(n): i for n, i in by_name.items()}
+    yc, new, grown = None, [], []
+    for c in roster:
+        k = entry_key(c)
+        founders = [founder(f, label) for f in c.get("founders") or [] if f.get("name")]
+        e = log["companies"].get(k)
+        if e:  # known company: add only founders not logged before, fill gaps
+            known = {f["name"].lower() for f in e["founders"]}
+            added = [f for f in founders if f["name"].lower() not in known]
+            e["founders"] += added
+            for fld in ("website", "location", "one_liner", "cohort"):
+                if not e.get(fld) and c.get(fld):
+                    e[fld] = c[fld]
+            if added:
+                rescore(e, people)
+                grown.append((e, added))
+            continue
+        dom = domain(c.get("website"))
+        dom = "" if dom in NOT_A_SITE else dom
+        # Same name is not enough (two different "Weave"s): match a name only
+        # when one of its founders is also in that database entry.
+        named = by_name.get(c["name"].lower()) or by_key.get(name_key(c["name"]))
+        if named and not any(named in people.get(f["name"].lower(), []) for f in founders):
+            named = None
+        e = {"key": k, "name": c["name"], "website": c.get("website") or "", "cohort": c.get("cohort") or "",
+             "location": c.get("location") or "", "one_liner": c.get("one_liner") or "",
+             "sources": [u for u in [c.get("source_url")] if u], "first_seen": today(),
+             "founders": founders, "outcome": None,
+             "db_id": (by_dom.get(dom) if dom else None) or named,
+             "page_flags": bio_flags(c.get("location") or "") + bio_flags(c.get("one_liner") or "")}
+        if dom and not e["db_id"] and any(f["edu"] == "unchecked" for f in founders):
+            if yc is None:
+                yc = yc_index()
+            if dom in yc:
+                add_yc_schools(e, yc[dom])
+        rescore(e, people)
+        log["companies"][k] = e
+        new.append(e)
+    return new, grown
+
+
+def main(argv):
+    if not argv or argv[0] == "--programs":
+        for p, cfg in PROGRAMS.items():
+            path = log_path(p)
+            counts = outcome_counts(load_log(path, {"companies": {}})["companies"].values()) if os.path.exists(path) else "no log yet"
+            how = "fetcher" if cfg.get("fetcher") else "roster file"
+            print(f"{p:18} {cfg['name']:22} {how:11} {counts}")
+        return
+    prog, argv = argv[0], argv[1:]
+    if prog not in PROGRAMS:
+        return print(f"unknown program {prog!r}; add it to PROGRAMS. Known: {', '.join(PROGRAMS)}", file=sys.stderr)
+    cfg, path = PROGRAMS[prog], log_path(prog)
+    log = load_log(path, {"program": cfg["name"], "source": cfg["source"], "sweeps": [], "companies": {}})
+    db = load_db()
+
+    if "--set" in argv:
+        i = argv.index("--set")
+        e = log["companies"][argv[i + 1]]
+        e.update(outcome=argv[i + 2], decided=today())
+        if len(argv) > i + 3:
+            e["note"] = argv[i + 3]
+        save(log, path)
+        return print(f"{argv[i + 1]}: {argv[i + 2]}")
+
+    if "--queue" in argv:
+        i = argv.index("--queue")
+        n = int(argv[i + 1]) if len(argv) > i + 1 and argv[i + 1].isdigit() else 20
+        todo = [e for e in log["companies"].values() if e["outcome"] == "unchecked"]
+        q = [f["linkedin"] for e in todo for f in e["founders"] if f["edu"] == "unchecked" and f["linkedin"]]
+        nolink = [f"{e['key']}: {f['name']}" for e in todo for f in e["founders"]
+                  if f["edu"] == "unchecked" and not f["linkedin"]]
+        print(json.dumps(q[:n]))
+        print(f"{len(q)} founders queued for LinkedIn; {len(nolink)} unchecked with no LinkedIn link"
+              + (f": {', '.join(nolink[:10])}" if nolink else ""), file=sys.stderr)
+        return
+
+    if "--edu" in argv:
+        res = {li_key(u): v for u, v in json.load(open(argv[argv.index("--edu") + 1])).items()}
+        n = 0
+        for e in log["companies"].values():
+            for f in e["founders"]:
+                v = res.get(li_key(f["linkedin"])) if f["linkedin"] else None
+                if v is not None and f["edu"] == "unchecked":
+                    f["schools"], f["edu"] = v, "linkedin"
+                    n += 1
+            rescore(e, db[3])
+        save(log, path)
+        return print(f"imported education for {n} founders; outcomes: {outcome_counts(log['companies'].values())}")
+
+    if "--import" in argv:
+        src = argv[argv.index("--import") + 1]
+        roster, how = json.load(open(src)), f"import {os.path.basename(src)}"
+    elif cfg.get("fetcher"):
+        roster, how = FETCHERS[cfg["fetcher"]](), "fetch"
+        if not roster:
+            return print(f"could not read {cfg['source']}; the page may have changed", file=sys.stderr)
+    else:
+        return print(f"{prog} has no fetcher; build a roster file and use --import", file=sys.stderr)
+
+    new, grown = screen_roster(log, roster, db, "roster")
+    log["sweeps"].append({"date": today(), "how": how, "listed": len(roster), "new": len(new),
+                          "new_founders": sum(len(a) for _, a in grown)})
+    print(f"{cfg['name']}: {len(roster)} listed, {len(new)} new, {len(grown)} with new founders; "
+          f"outcomes: {outcome_counts(log['companies'].values())}")
+    for e in new:
+        if e["outcome"] in ("pending", "in-db"):
+            print(f"  {e['outcome'].upper()} {e['key']} ({e['location']}) db={e['db_id']} page: {e['page_flags']} "
+                  f"founders: {[(f['name'], f['flags']) for f in e['founders'] if f['flags']]}")
+    for e, added in grown:
+        print(f"  NEW FOUNDERS {e['key']}: {[f['name'] for f in added]} -> {e['outcome']}")
+    if "--dry-run" not in argv:
+        save(log, path)
+        print(f"log: research/{prog}.json  (next: check PENDING, then --queue for LinkedIn checks)")
+
+
+if __name__ == "__main__":
+    main(sys.argv[1:])

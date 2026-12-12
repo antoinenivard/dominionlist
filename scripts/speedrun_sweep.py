@@ -34,21 +34,12 @@ import time
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from sweeplib import (ROOT, add_yc_schools, bio_flags, domain, get,  # noqa: E402
-                      load_db, load_log, log_path, outcome_counts, save,
-                      school_flags, today, yc_index)
+                      in_us, li_key, linkedin_url, load_db, load_log, log_path,
+                      name_key, outcome_counts, save, school_flags, today, yc_index)
 
 SR = "https://speedrun.a16z.com"
 LOG = log_path("speedrun")
 MANUAL = {"added", "held", "excluded"}
-# Speedrun writes US locations as "City, State" and the rest as "City, Country".
-US = {s.lower() for s in (
-    "Alabama Alaska Arizona Arkansas California Colorado Connecticut Delaware Florida Georgia "
-    "Hawaii Idaho Illinois Indiana Iowa Kansas Kentucky Louisiana Maine Maryland Massachusetts "
-    "Michigan Minnesota Mississippi Missouri Montana Nebraska Nevada Ohio Oklahoma Oregon "
-    "Pennsylvania Tennessee Texas Utah Vermont Virginia Washington Wisconsin Wyoming").split()} | {
-    "new hampshire", "new jersey", "new mexico", "new york", "north carolina", "north dakota",
-    "rhode island", "south carolina", "south dakota", "west virginia", "district of columbia",
-    "dc", "washington dc", "washington, dc", "united states", "usa", "us"}
 # Website fields that are not the company's own domain.
 NOT_A_SITE = {"linkedin.com", "x.com", "twitter.com", "docs.google.com", "notion.so", "speedrun.a16z.com", ""}
 
@@ -57,25 +48,6 @@ def page_props(path):
     t = get(SR + path)
     m = re.search(r'<script id="__NEXT_DATA__" type="application/json">(.*?)</script>', t, re.S)
     return json.loads(m.group(1)).get("props", {}).get("pageProps", {}) if m else {}
-
-
-def in_us(location):
-    return not location or location.rsplit(",", 1)[-1].strip().lower() in US
-
-
-def linkedin_url(u):
-    m = re.search(r"linkedin\.com/in/([^/?#\s]+)", u or "", re.I)
-    return f"https://www.linkedin.com/in/{m.group(1)}" if m else (u or "").strip()
-
-
-def li_key(u):
-    return linkedin_url(u).rstrip("/").lower()
-
-
-def name_key(name):
-    """'Moescape AI', 'moescape.ai' and 'Moescape' all give 'moescape'."""
-    n = re.sub(r"(\.ai|\.com|,? inc\.?|\s+(ai|labs|hq|app|games|technologies))+$", "", name.lower().strip())
-    return re.sub(r"[^a-z0-9]", "", n)
 
 
 def speedrun_refs():

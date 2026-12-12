@@ -1,0 +1,7033 @@
+{
+ "program": "Founders, Inc.",
+ "source": "https://f.inc/llms-full.txt",
+ "sweeps": [
+  {
+   "date": "2026-12-11",
+   "how": "fetch",
+   "listed": 201,
+   "new": 200,
+   "new_founders": 0
+  }
+ ],
+ "companies": {
+  "livekit.com": {
+   "key": "livekit.com",
+   "name": "LiveKit",
+   "website": "https://livekit.com/",
+   "cohort": "",
+   "location": "",
+   "one_liner": "Open-source real-time communication platform and SDK.",
+   "sources": [
+    "https://f.inc/portfolio/livekit"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [
+    {
+     "name": "David Zhao",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    },
+    {
+     "name": "Donald Huh",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    },
+    {
+     "name": "Noah Tye",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    },
+    {
+     "name": "Russ Dsa",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    }
+   ],
+   "outcome": "unchecked",
+   "db_id": null,
+   "page_flags": []
+  },
+  "paraform.com": {
+   "key": "paraform.com",
+   "name": "Paraform",
+   "website": "https://paraform.com/",
+   "cohort": "",
+   "location": "",
+   "one_liner": "Match with expert recruiters and fill your hardest roles.",
+   "sources": [
+    "https://f.inc/portfolio/paraform"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [
+    {
+     "name": "Jeffrey Li",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": [
+      "in DB as induction-labs"
+     ]
+    },
+    {
+     "name": "John Kim",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    }
+   ],
+   "outcome": "pending",
+   "db_id": null,
+   "page_flags": []
+  },
+  "rork.com": {
+   "key": "rork.com",
+   "name": "Rork",
+   "website": "https://rork.com/",
+   "cohort": "",
+   "location": "",
+   "one_liner": "Build mobile apps with AI, no code.",
+   "sources": [
+    "https://f.inc/portfolio/rork"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [
+    {
+     "name": "Daniel Dhawan",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    },
+    {
+     "name": "Levan Kvirkveliia",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    }
+   ],
+   "outcome": "unchecked",
+   "db_id": null,
+   "page_flags": []
+  },
+  "aureliussystems.com": {
+   "key": "aureliussystems.com",
+   "name": "Aurelius Systems",
+   "website": "https://aureliussystems.com/",
+   "cohort": "",
+   "location": "",
+   "one_liner": "Advancing C-UAS through Directed Energy.",
+   "sources": [
+    "https://f.inc/portfolio/aurelius-systems"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [
+    {
+     "name": "John Marm",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    },
+    {
+     "name": "Michael LaFramboise",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    }
+   ],
+   "outcome": "unchecked",
+   "db_id": null,
+   "page_flags": []
+  },
+  "anara.com": {
+   "key": "anara.com",
+   "name": "Anara",
+   "website": "https://anara.com/",
+   "cohort": "",
+   "location": "",
+   "one_liner": "AI for researchers.",
+   "sources": [
+    "https://f.inc/portfolio/anara"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [
+    {
+     "name": "Naveed Janmo",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    }
+   ],
+   "outcome": "unchecked",
+   "db_id": null,
+   "page_flags": [],
+   "yc_slug": "anara"
+  },
+  "sync.so": {
+   "key": "sync.so",
+   "name": "Sync Labs",
+   "website": "https://sync.so/",
+   "cohort": "",
+   "location": "",
+   "one_liner": "API for real-time lip sync.",
+   "sources": [
+    "https://f.inc/portfolio/sync-labs"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [
+    {
+     "name": "Pavan Reddy",
+     "title": "",
+     "linkedin": "",
+     "schools": [
+      "IIT Madras",
+      "Jawaharlal Nehru Technological University"
+     ],
+     "edu": "yc",
+     "bio_flags": [],
+     "flags": []
+    },
+    {
+     "name": "Prady Modukuru",
+     "title": "",
+     "linkedin": "",
+     "schools": [
+      "Stanford University",
+      "Purdue University",
+      "Graduate Certificate Studies, Artificial Intelligence",
+      "Detroit Country Day School"
+     ],
+     "edu": "yc",
+     "bio_flags": [],
+     "flags": []
+    },
+    {
+     "name": "Prajwal",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    },
+    {
+     "name": "Rudrabha Mukhopadhyay",
+     "title": "",
+     "linkedin": "",
+     "schools": [
+      "IIIT Hyderabad",
+      "Heritage Institute of Technology"
+     ],
+     "edu": "yc",
+     "bio_flags": [],
+     "flags": []
+    }
+   ],
+   "outcome": "unchecked",
+   "db_id": null,
+   "page_flags": [],
+   "yc_slug": "sync-2"
+  },
+  "womp.com": {
+   "key": "womp.com",
+   "name": "Womp",
+   "website": "https://womp.com/",
+   "cohort": "",
+   "location": "",
+   "one_liner": "Concept To Render In Minutes.",
+   "sources": [
+    "https://f.inc/portfolio/womp"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [
+    {
+     "name": "Gaby Trueba",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    }
+   ],
+   "outcome": "unchecked",
+   "db_id": null,
+   "page_flags": []
+  },
+  "syncereai.com": {
+   "key": "syncereai.com",
+   "name": "Syncere",
+   "website": "https://syncereai.com/",
+   "cohort": "",
+   "location": "",
+   "one_liner": "Robots that blend in to your home.",
+   "sources": [
+    "https://f.inc/portfolio/syncere"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [
+    {
+     "name": "Aaron Tan",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": [
+      "in DB as syncere"
+     ]
+    },
+    {
+     "name": "Angus Fung",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": [
+      "in DB as syncere"
+     ]
+    }
+   ],
+   "outcome": "in-db",
+   "db_id": "syncere",
+   "page_flags": []
+  },
+  "yeeps.com": {
+   "key": "yeeps.com",
+   "name": "Trass Games",
+   "website": "https://yeeps.com/",
+   "cohort": "",
+   "location": "",
+   "one_liner": "VR game studio.",
+   "sources": [
+    "https://f.inc/portfolio/trass-games"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [
+    {
+     "name": "Jack Southard",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    }
+   ],
+   "outcome": "unchecked",
+   "db_id": null,
+   "page_flags": []
+  },
+  "catalyx.space": {
+   "key": "catalyx.space",
+   "name": "Catalyx Space",
+   "website": "https://catalyx.space/",
+   "cohort": "",
+   "location": "",
+   "one_liner": "Autonomous labs in space.",
+   "sources": [
+    "https://f.inc/portfolio/catalyx-space"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [
+    {
+     "name": "Clinton Antony",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    },
+    {
+     "name": "Keerthan Chand",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    },
+    {
+     "name": "Niharika Naveen",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    },
+    {
+     "name": "Rif Shaarook",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    },
+    {
+     "name": "Saqib Hussain",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    }
+   ],
+   "outcome": "unchecked",
+   "db_id": null,
+   "page_flags": []
+  },
+  "nebula.gg": {
+   "key": "nebula.gg",
+   "name": "Nebula",
+   "website": "https://www.nebula.gg/",
+   "cohort": "",
+   "location": "",
+   "one_liner": "Your Super Agent is ready to work.",
+   "sources": [
+    "https://f.inc/portfolio/nebula"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [
+    {
+     "name": "Furqan Rydhan",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    }
+   ],
+   "outcome": "unchecked",
+   "db_id": null,
+   "page_flags": []
+  },
+  "microfactory.com": {
+   "key": "microfactory.com",
+   "name": "MicroFactory",
+   "website": "https://microfactory.com/",
+   "cohort": "",
+   "location": "",
+   "one_liner": "Agent-first robot for high-mix production",
+   "sources": [
+    "https://f.inc/portfolio/microfactory"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [
+    {
+     "name": "Igor Kulakov",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    },
+    {
+     "name": "Viktor Petrenko",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    }
+   ],
+   "outcome": "unchecked",
+   "db_id": null,
+   "page_flags": []
+  },
+  "inference.net": {
+   "key": "inference.net",
+   "name": "Inference",
+   "website": "https://inference.net/",
+   "cohort": "",
+   "location": "",
+   "one_liner": "AI model training and hosting platform.",
+   "sources": [
+    "https://f.inc/portfolio/inference"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [
+    {
+     "name": "Ibrahim Ahmed",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    },
+    {
+     "name": "Amar Singh",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    },
+    {
+     "name": "Sam Hogan",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    }
+   ],
+   "outcome": "unchecked",
+   "db_id": null,
+   "page_flags": []
+  },
+  "tangiblerobots.ai": {
+   "key": "tangiblerobots.ai",
+   "name": "Tangible",
+   "website": "https://tangiblerobots.ai/",
+   "cohort": "",
+   "location": "",
+   "one_liner": "Tangible is building general-purpose robot intelligence that learns new tasks with orders of magnitude less training data.",
+   "sources": [
+    "https://f.inc/portfolio/tangible"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [
+    {
+     "name": "Benjamin Soria",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    },
+    {
+     "name": "Bipasha Sen",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    },
+    {
+     "name": "Shankara Vaidyanathan",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    }
+   ],
+   "outcome": "unchecked",
+   "db_id": null,
+   "page_flags": []
+  },
+  "heyclicky.com": {
+   "key": "heyclicky.com",
+   "name": "heyclicky",
+   "website": "https://heyclicky.com/",
+   "cohort": "",
+   "location": "",
+   "one_liner": "an ai buddy that lives on your mac",
+   "sources": [
+    "https://f.inc/portfolio/heyclicky"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [
+    {
+     "name": "Farza Majeed",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    }
+   ],
+   "outcome": "unchecked",
+   "db_id": null,
+   "page_flags": [],
+   "yc_slug": "heyclicky"
+  },
+  "rek.com": {
+   "key": "rek.com",
+   "name": "Rek",
+   "website": "https://rek.com/",
+   "cohort": "",
+   "location": "",
+   "one_liner": "Full-contact combat robot sports league.",
+   "sources": [
+    "https://f.inc/portfolio/rek"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [
+    {
+     "name": "Cix Liv",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    }
+   ],
+   "outcome": "unchecked",
+   "db_id": null,
+   "page_flags": []
+  },
+  "radifymetals.com": {
+   "key": "radifymetals.com",
+   "name": "Radify Metals",
+   "website": "https://radifymetals.com/",
+   "cohort": "",
+   "location": "",
+   "one_liner": "On-site metal production anywhere on Earth.",
+   "sources": [
+    "https://f.inc/portfolio/radify-metals"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [
+    {
+     "name": "Dan Bullard",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    },
+    {
+     "name": "Zach Detweiler",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    }
+   ],
+   "outcome": "unchecked",
+   "db_id": null,
+   "page_flags": []
+  },
+  "ukisai.com": {
+   "key": "ukisai.com",
+   "name": "UkisAI",
+   "website": "https://www.ukisai.com",
+   "cohort": "",
+   "location": "",
+   "one_liner": "Tiny Frontier Foundation Models for Consumer Hardware",
+   "sources": [
+    "https://f.inc/portfolio/ukisai"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [
+    {
+     "name": "Jovan Kis",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    },
+    {
+     "name": "Filip Urosevic",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    },
+    {
+     "name": "Danilo Todorovic",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    }
+   ],
+   "outcome": "unchecked",
+   "db_id": null,
+   "page_flags": []
+  },
+  "thalassainc.com": {
+   "key": "thalassainc.com",
+   "name": "Thalassa Robotics",
+   "website": "https://www.thalassainc.com/",
+   "cohort": "",
+   "location": "",
+   "one_liner": "True subsea autonomy.",
+   "sources": [
+    "https://f.inc/portfolio/thalassa-robotics"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [
+    {
+     "name": "Arjun Prabhakar",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    },
+    {
+     "name": "Bryan Tan",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    },
+    {
+     "name": "Vatsal Varma",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    }
+   ],
+   "outcome": "unchecked",
+   "db_id": null,
+   "page_flags": []
+  },
+  "boat.dev": {
+   "key": "boat.dev",
+   "name": "Boat",
+   "website": "https://boat.dev/",
+   "cohort": "",
+   "location": "",
+   "one_liner": "Get more quality work done out of Claude Code.",
+   "sources": [
+    "https://f.inc/portfolio/boat"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [
+    {
+     "name": "Anicet Nougaret",
+     "title": "",
+     "linkedin": "",
+     "schools": [
+      "INSA Lyon - Institut National des Sciences Appliquées de Lyon",
+      "UPC School (Universitat Politècnica de Catalunya)",
+      "Université Paris Descartes"
+     ],
+     "edu": "yc",
+     "bio_flags": [],
+     "flags": []
+    },
+    {
+     "name": "Kirill Makarov",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    }
+   ],
+   "outcome": "unchecked",
+   "db_id": null,
+   "page_flags": [],
+   "yc_slug": "boat"
+  },
+  "shapes.inc": {
+   "key": "shapes.inc",
+   "name": "Shapes",
+   "website": "https://shapes.inc/",
+   "cohort": "",
+   "location": "",
+   "one_liner": "AI with friends.",
+   "sources": [
+    "https://f.inc/portfolio/shapes"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [
+    {
+     "name": "Anushk Mittal",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    },
+    {
+     "name": "Noorie Dhingra",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    }
+   ],
+   "outcome": "unchecked",
+   "db_id": null,
+   "page_flags": []
+  },
+  "pamir.ai": {
+   "key": "pamir.ai",
+   "name": "Pamir",
+   "website": "https://pamir.ai/",
+   "cohort": "",
+   "location": "",
+   "one_liner": "Your Pocket AI Agent.",
+   "sources": [
+    "https://f.inc/portfolio/pamir"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [
+    {
+     "name": "Kevin Zhang",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    },
+    {
+     "name": "Tianqi Ye",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    }
+   ],
+   "outcome": "unchecked",
+   "db_id": null,
+   "page_flags": []
+  },
+  "thirdweb.com": {
+   "key": "thirdweb.com",
+   "name": "thirdweb",
+   "website": "https://thirdweb.com/",
+   "cohort": "",
+   "location": "",
+   "one_liner": "Full-stack, open-source web3 development platform.",
+   "sources": [
+    "https://f.inc/portfolio/thirdweb"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [
+    {
+     "name": "Furqan Rydhan",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    },
+    {
+     "name": "Jake Loo",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    },
+    {
+     "name": "Steven Bartlett",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    }
+   ],
+   "outcome": "unchecked",
+   "db_id": null,
+   "page_flags": []
+  },
+  "matrixbio.tech": {
+   "key": "matrixbio.tech",
+   "name": "Matrix",
+   "website": "https://www.matrixbio.tech/",
+   "cohort": "",
+   "location": "",
+   "one_liner": "True at-home biological testing.",
+   "sources": [
+    "https://f.inc/portfolio/matrixbio"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [
+    {
+     "name": "Liam McNamara",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    },
+    {
+     "name": "Krish Mendapara",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    }
+   ],
+   "outcome": "unchecked",
+   "db_id": null,
+   "page_flags": []
+  },
+  "digitalmetal.io": {
+   "key": "digitalmetal.io",
+   "name": "Digital Metal",
+   "website": "https://digitalmetal.io/",
+   "cohort": "",
+   "location": "",
+   "one_liner": "A metal casting foundry and digital manufacturing platform.",
+   "sources": [
+    "https://f.inc/portfolio/digital-metal"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [
+    {
+     "name": "Connor Kapoor",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    }
+   ],
+   "outcome": "unchecked",
+   "db_id": null,
+   "page_flags": []
+  },
+  "bondu.com": {
+   "key": "bondu.com",
+   "name": "Magical Toys",
+   "website": "https://bondu.com/",
+   "cohort": "",
+   "location": "",
+   "one_liner": "AI plush toys for screen-free kids’ play.",
+   "sources": [
+    "https://f.inc/portfolio/magical-toys"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [
+    {
+     "name": "Fateen Anam Rafid",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    }
+   ],
+   "outcome": "unchecked",
+   "db_id": null,
+   "page_flags": []
+  },
+  "atombodies.com": {
+   "key": "atombodies.com",
+   "name": "Atom Limbs",
+   "website": "https://atombodies.com/",
+   "cohort": "",
+   "location": "",
+   "one_liner": "The world’s first mind-controlled bionic arm.",
+   "sources": [
+    "https://f.inc/portfolio/atom-limbs"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [
+    {
+     "name": "Tyler Hayes",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    }
+   ],
+   "outcome": "unchecked",
+   "db_id": null,
+   "page_flags": []
+  },
+  "cavalla.ai": {
+   "key": "cavalla.ai",
+   "name": "Cavalla",
+   "website": "https://cavalla.ai/",
+   "cohort": "",
+   "location": "",
+   "one_liner": "Waymo for forklifts.",
+   "sources": [
+    "https://f.inc/portfolio/cavalla"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [
+    {
+     "name": "Mo Nafisi",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    },
+    {
+     "name": "Victor Boyd",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    }
+   ],
+   "outcome": "unchecked",
+   "db_id": null,
+   "page_flags": []
+  },
+  "parse.bot": {
+   "key": "parse.bot",
+   "name": "Parse",
+   "website": "https://parse.bot/",
+   "cohort": "",
+   "location": "",
+   "one_liner": "Turn any website into an API.",
+   "sources": [
+    "https://f.inc/portfolio/parse"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [
+    {
+     "name": "Alexander Forman",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    }
+   ],
+   "outcome": "unchecked",
+   "db_id": null,
+   "page_flags": [],
+   "yc_slug": "parse-bot"
+  },
+  "withsam.com": {
+   "key": "withsam.com",
+   "name": "Quo Labs",
+   "website": "https://withsam.com/",
+   "cohort": "",
+   "location": "",
+   "one_liner": "AI caretakers for the elderly.",
+   "sources": [
+    "https://f.inc/portfolio/quo-labs"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [
+    {
+     "name": "Audrey Lo",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    },
+    {
+     "name": "Jenny Wen",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    },
+    {
+     "name": "Kai Leviyang",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    }
+   ],
+   "outcome": "unchecked",
+   "db_id": null,
+   "page_flags": []
+  },
+  "blueprint.io": {
+   "key": "blueprint.io",
+   "name": "Blueprint.io",
+   "website": "https://blueprint.io/",
+   "cohort": "",
+   "location": "",
+   "one_liner": "AI-powered hardware design tool",
+   "sources": [
+    "https://f.inc/portfolio/blueprint-io"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [
+    {
+     "name": "Ari Wasch",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    },
+    {
+     "name": "David Feldt",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    },
+    {
+     "name": "Pranav Seelam",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    },
+    {
+     "name": "Sajeel Purewal",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": [
+      "in DB as 3e8"
+     ]
+    }
+   ],
+   "outcome": "in-db",
+   "db_id": "3e8",
+   "page_flags": []
+  },
+  "othership.us": {
+   "key": "othership.us",
+   "name": "Othership",
+   "website": "https://othership.us/",
+   "cohort": "",
+   "location": "",
+   "one_liner": "Immersive wellness experiences.",
+   "sources": [
+    "https://f.inc/portfolio/othership"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [
+    {
+     "name": "Robbie Bent",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    }
+   ],
+   "outcome": "unchecked",
+   "db_id": null,
+   "page_flags": []
+  },
+  "monid.ai": {
+   "key": "monid.ai",
+   "name": "Monid",
+   "website": "https://monid.ai/",
+   "cohort": "",
+   "location": "",
+   "one_liner": "OpenRouter for agent tools",
+   "sources": [
+    "https://f.inc/portfolio/monid"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [
+    {
+     "name": "Feiyou Guo",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    },
+    {
+     "name": "Shengkun Ye",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    }
+   ],
+   "outcome": "unchecked",
+   "db_id": null,
+   "page_flags": []
+  },
+  "mecagent.com": {
+   "key": "mecagent.com",
+   "name": "MecAgent",
+   "website": "https://mecagent.com/",
+   "cohort": "",
+   "location": "",
+   "one_liner": "AI copilot for mechanical CAD software.",
+   "sources": [
+    "https://f.inc/portfolio/mecagent"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [
+    {
+     "name": "Alexandre Senet",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    },
+    {
+     "name": "Guillaume Debregeas",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    },
+    {
+     "name": "Owein Dourneau",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    }
+   ],
+   "outcome": "unchecked",
+   "db_id": null,
+   "page_flags": []
+  },
+  "silicamachines.com": {
+   "key": "silicamachines.com",
+   "name": "Silica",
+   "website": "https://www.silicamachines.com/",
+   "cohort": "",
+   "location": "",
+   "one_liner": "Actuators for Physical AI",
+   "sources": [
+    "https://f.inc/portfolio/silica"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [
+    {
+     "name": "Enrico Milletti",
+     "title": "",
+     "linkedin": "",
+     "schools": [
+      "University of California, Berkeley",
+      "Washington University in St. Louis",
+      "Oberlin College"
+     ],
+     "edu": "yc",
+     "bio_flags": [],
+     "flags": []
+    }
+   ],
+   "outcome": "no-canadian-link",
+   "db_id": null,
+   "page_flags": [],
+   "yc_slug": "silica"
+  },
+  "proteusbio.ai": {
+   "key": "proteusbio.ai",
+   "name": "Proteus Bio",
+   "website": "https://www.proteusbio.ai/",
+   "cohort": "",
+   "location": "",
+   "one_liner": "AI Native biologics for N-of-1 Medicines",
+   "sources": [
+    "https://f.inc/portfolio/proteus-bio"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [
+    {
+     "name": "Arvaan",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    },
+    {
+     "name": "Tristan Farmer",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    }
+   ],
+   "outcome": "unchecked",
+   "db_id": null,
+   "page_flags": []
+  },
+  "configai.co": {
+   "key": "configai.co",
+   "name": "ConfigAI",
+   "website": "https://www.configai.co",
+   "cohort": "",
+   "location": "",
+   "one_liner": "Deploying frontier AI models on FPGAs",
+   "sources": [
+    "https://f.inc/portfolio/configai"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [
+    {
+     "name": "Ayush Kumar",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    },
+    {
+     "name": "Sagnik Dutta",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    },
+    {
+     "name": "Tejas Harith",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    }
+   ],
+   "outcome": "unchecked",
+   "db_id": null,
+   "page_flags": []
+  },
+  "pivectorlabs.com": {
+   "key": "pivectorlabs.com",
+   "name": "Pivector Labs",
+   "website": "https://www.pivectorlabs.com/",
+   "cohort": "",
+   "location": "",
+   "one_liner": "Fast atomic-scale 3D metrology for semiconductor wafers.",
+   "sources": [
+    "https://f.inc/portfolio/pivector"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [
+    {
+     "name": "Akshay Harlalka",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    },
+    {
+     "name": "Annirudh KP",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    }
+   ],
+   "outcome": "unchecked",
+   "db_id": null,
+   "page_flags": []
+  },
+  "verrosrobotics.com": {
+   "key": "verrosrobotics.com",
+   "name": "Verros Robotics",
+   "website": "https://verrosrobotics.com/",
+   "cohort": "",
+   "location": "",
+   "one_liner": "Metal 3D-Printing Humanoid Acuators",
+   "sources": [
+    "https://f.inc/portfolio/verros"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [
+    {
+     "name": "Chiming Wang",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    },
+    {
+     "name": "Tarun Malarvasan",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    }
+   ],
+   "outcome": "unchecked",
+   "db_id": null,
+   "page_flags": []
+  },
+  "viscousrobotics.com": {
+   "key": "viscousrobotics.com",
+   "name": "Viscous Robotics",
+   "website": "https://viscousrobotics.com",
+   "cohort": "",
+   "location": "",
+   "one_liner": "Eliminating all hazardous underwater jobs",
+   "sources": [
+    "https://f.inc/portfolio/viscous"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [
+    {
+     "name": "Gavin Chan",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    }
+   ],
+   "outcome": "unchecked",
+   "db_id": null,
+   "page_flags": []
+  },
+  "exsilico.ai": {
+   "key": "exsilico.ai",
+   "name": "Exsilico",
+   "website": "https://www.exsilico.ai/",
+   "cohort": "",
+   "location": "",
+   "one_liner": "Autonomous chemistry labs for materials discovery",
+   "sources": [
+    "https://f.inc/portfolio/exsilico"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [
+    {
+     "name": "John Dagdelen",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    },
+    {
+     "name": "Hugo Hernández",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    }
+   ],
+   "outcome": "unchecked",
+   "db_id": null,
+   "page_flags": []
+  },
+  "souslabs.ai": {
+   "key": "souslabs.ai",
+   "name": "Sous Labs",
+   "website": "https://souslabs.ai/",
+   "cohort": "",
+   "location": "",
+   "one_liner": "We build visionary machines, not merely predictive ones",
+   "sources": [
+    "https://f.inc/portfolio/sous"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [
+    {
+     "name": "Oliver Wang",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    },
+    {
+     "name": "Frank Wu",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    },
+    {
+     "name": "Jixuan Wang",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    }
+   ],
+   "outcome": "unchecked",
+   "db_id": null,
+   "page_flags": []
+  },
+  "everydaydevices.io": {
+   "key": "everydaydevices.io",
+   "name": "Everyday Devices",
+   "website": "https://everydaydevices.io/",
+   "cohort": "",
+   "location": "",
+   "one_liner": "AI computers that grow up with you.",
+   "sources": [
+    "https://f.inc/portfolio/everyday"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [
+    {
+     "name": "Michael Markman",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    },
+    {
+     "name": "Ming Lin",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    }
+   ],
+   "outcome": "unchecked",
+   "db_id": null,
+   "page_flags": []
+  },
+  "lucenrobotics.com": {
+   "key": "lucenrobotics.com",
+   "name": "Lucen Robotics",
+   "website": "https://www.lucenrobotics.com/",
+   "cohort": "",
+   "location": "",
+   "one_liner": "Capable robotics hardware for physical AI deployment",
+   "sources": [
+    "https://f.inc/portfolio/lucen"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [
+    {
+     "name": "Linyan Fu",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    },
+    {
+     "name": "Apheth D Almeida",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    }
+   ],
+   "outcome": "unchecked",
+   "db_id": null,
+   "page_flags": []
+  },
+  "sorce.jobs": {
+   "key": "sorce.jobs",
+   "name": "Sorce",
+   "website": "https://sorce.jobs/",
+   "cohort": "",
+   "location": "",
+   "one_liner": "AI Talent Marketplace.",
+   "sources": [
+    "https://f.inc/portfolio/sorce"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [
+    {
+     "name": "Daniel Ajayi",
+     "title": "",
+     "linkedin": "",
+     "schools": [
+      "Massachusetts Institute of Technology"
+     ],
+     "edu": "yc",
+     "bio_flags": [],
+     "flags": []
+    },
+    {
+     "name": "David Alade",
+     "title": "",
+     "linkedin": "",
+     "schools": [
+      "Northeastern University",
+      "Brewster High School"
+     ],
+     "edu": "yc",
+     "bio_flags": [],
+     "flags": []
+    },
+    {
+     "name": "Oluwapelumi Dada",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    }
+   ],
+   "outcome": "unchecked",
+   "db_id": null,
+   "page_flags": [],
+   "yc_slug": "sorce"
+  },
+  "millwright.sh": {
+   "key": "millwright.sh",
+   "name": "Millwright",
+   "website": "https://millwright.sh/",
+   "cohort": "",
+   "location": "",
+   "one_liner": "AI-native plant ops for the mission-critical industries",
+   "sources": [
+    "https://f.inc/portfolio/millwright"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [
+    {
+     "name": "Wassim Gharbi",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    }
+   ],
+   "outcome": "unchecked",
+   "db_id": null,
+   "page_flags": []
+  },
+  "us.trexorobotics.com": {
+   "key": "us.trexorobotics.com",
+   "name": "Trexo Robotics",
+   "website": "https://us.trexorobotics.com/",
+   "cohort": "",
+   "location": "",
+   "one_liner": "Crafts exoskeletons aiding kids with cerebral palsy to walk.",
+   "sources": [
+    "https://f.inc/portfolio/trexo-robotics"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [
+    {
+     "name": "Manmeet Maggu",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    },
+    {
+     "name": "Rahul Udasi",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    }
+   ],
+   "outcome": "unchecked",
+   "db_id": null,
+   "page_flags": []
+  },
+  "maticslabs.com": {
+   "key": "maticslabs.com",
+   "name": "Matics Labs",
+   "website": "https://maticslabs.com/",
+   "cohort": "",
+   "location": "",
+   "one_liner": "Counter-storm systems for extreme weather protection",
+   "sources": [
+    "https://f.inc/portfolio/matics"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [
+    {
+     "name": "Max Aragon",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    },
+    {
+     "name": "Quentin Paletta",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    },
+    {
+     "name": "Paul Matteschk",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    },
+    {
+     "name": "Jose Gomez",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    }
+   ],
+   "outcome": "unchecked",
+   "db_id": null,
+   "page_flags": []
+  },
+  "mirdainsystems.com": {
+   "key": "mirdainsystems.com",
+   "name": "Mirdain Systems",
+   "website": "https://mirdainsystems.com/",
+   "cohort": "",
+   "location": "",
+   "one_liner": "Autonomous 3D printer cells, made in America",
+   "sources": [
+    "https://f.inc/portfolio/mirdain"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [
+    {
+     "name": "Hasnain Baig",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    },
+    {
+     "name": "Jared Henderson",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    },
+    {
+     "name": "Ryan Pineda",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    }
+   ],
+   "outcome": "unchecked",
+   "db_id": null,
+   "page_flags": []
+  },
+  "factoryintelligence.com": {
+   "key": "factoryintelligence.com",
+   "name": "Factory Intelligence",
+   "website": "https://www.factoryintelligence.com/",
+   "cohort": "",
+   "location": "",
+   "one_liner": "Building autonomous factories that build factories",
+   "sources": [
+    "https://f.inc/portfolio/factory"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [
+    {
+     "name": "Arjun Subramaniam",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    }
+   ],
+   "outcome": "unchecked",
+   "db_id": null,
+   "page_flags": []
+  },
+  "utopialabs.com": {
+   "key": "utopialabs.com",
+   "name": "Utopia Labs",
+   "website": "https://www.utopialabs.com/",
+   "cohort": "",
+   "location": "",
+   "one_liner": "A personal flying car. No pilot's license needed.",
+   "sources": [
+    "https://f.inc/portfolio/utopia"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [
+    {
+     "name": "Gustau Lange",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    },
+    {
+     "name": "Rasmus Hauschild",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    }
+   ],
+   "outcome": "unchecked",
+   "db_id": null,
+   "page_flags": []
+  },
+  "artificialbrains.ai": {
+   "key": "artificialbrains.ai",
+   "name": "Artificial Brains",
+   "website": "https://artificialbrains.ai/",
+   "cohort": "",
+   "location": "",
+   "one_liner": "Synthetic neurons for robots",
+   "sources": [
+    "https://f.inc/portfolio/brains"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [
+    {
+     "name": "Alexander A. Wolf",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    },
+    {
+     "name": "Alexander Wolf",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    }
+   ],
+   "outcome": "unchecked",
+   "db_id": null,
+   "page_flags": []
+  },
+  "dreckoning.com": {
+   "key": "dreckoning.com",
+   "name": "Dead Reckoning",
+   "website": "https://www.dreckoning.com/",
+   "cohort": "",
+   "location": "",
+   "one_liner": "The skin for robots to feel",
+   "sources": [
+    "https://f.inc/portfolio/deadreckoning"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [
+    {
+     "name": "Param Nayar",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    },
+    {
+     "name": "Leo Liu",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    }
+   ],
+   "outcome": "unchecked",
+   "db_id": null,
+   "page_flags": []
+  },
+  "withhup.com": {
+   "key": "withhup.com",
+   "name": "Hup",
+   "website": "https://withhup.com/",
+   "cohort": "",
+   "location": "",
+   "one_liner": "An in-home Al assistant with vision & voice",
+   "sources": [
+    "https://f.inc/portfolio/hup"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [
+    {
+     "name": "Stan Mattingly",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    }
+   ],
+   "outcome": "unchecked",
+   "db_id": null,
+   "page_flags": []
+  },
+  "makermods.ai": {
+   "key": "makermods.ai",
+   "name": "MakerMods",
+   "website": "https://www.makermods.ai/",
+   "cohort": "",
+   "location": "",
+   "one_liner": "Robots and deployment software for physical AI",
+   "sources": [
+    "https://f.inc/portfolio/makermods"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [
+    {
+     "name": "Ryan Chan",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    },
+    {
+     "name": "Isaac Sin",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    }
+   ],
+   "outcome": "unchecked",
+   "db_id": null,
+   "page_flags": []
+  },
+  "sume.com": {
+   "key": "sume.com",
+   "name": "Sume",
+   "website": "https://sume.com/",
+   "cohort": "",
+   "location": "",
+   "one_liner": "Video API/MCP/Platform",
+   "sources": [
+    "https://f.inc/portfolio/sume"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [
+    {
+     "name": "Chase Huh",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    },
+    {
+     "name": "David Im",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    }
+   ],
+   "outcome": "unchecked",
+   "db_id": null,
+   "page_flags": []
+  },
+  "makoti.build": {
+   "key": "makoti.build",
+   "name": "Makoti",
+   "website": "https://makoti.build/",
+   "cohort": "",
+   "location": "",
+   "one_liner": "Bespoke Homebuilder bringing the American Dream to life",
+   "sources": [
+    "https://f.inc/portfolio/makoti"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [
+    {
+     "name": "JD Keller",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    },
+    {
+     "name": "Zak Keller",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    }
+   ],
+   "outcome": "unchecked",
+   "db_id": null,
+   "page_flags": []
+  },
+  "lightcompany.ai": {
+   "key": "lightcompany.ai",
+   "name": "The Light Company",
+   "website": "https://lightcompany.ai/robotics",
+   "cohort": "",
+   "location": "",
+   "one_liner": "Intelligent projected AR for teams testing and deploying robots",
+   "sources": [
+    "https://f.inc/portfolio/lightco"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [
+    {
+     "name": "Jon Solomon",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    }
+   ],
+   "outcome": "unchecked",
+   "db_id": null,
+   "page_flags": []
+  },
+  "twentyfour26.com": {
+   "key": "twentyfour26.com",
+   "name": "twentyfour26",
+   "website": "https://twentyfour26.com/",
+   "cohort": "",
+   "location": "",
+   "one_liner": "Autonomous factories making hardware on demand",
+   "sources": [
+    "https://f.inc/portfolio/twentyfour26"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [
+    {
+     "name": "Hemant Mahendru",
+     "title": "",
+     "linkedin": "",
+     "schools": [
+      "University of Illinois Urbana-Champaign",
+      "Maharaja Agrasen Institute Of Technology"
+     ],
+     "edu": "yc",
+     "bio_flags": [],
+     "flags": []
+    },
+    {
+     "name": "sam mathew",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "yc",
+     "bio_flags": [],
+     "flags": []
+    }
+   ],
+   "outcome": "no-canadian-link",
+   "db_id": null,
+   "page_flags": [],
+   "yc_slug": "twentyfour26"
+  },
+  "unlayered3d.com": {
+   "key": "unlayered3d.com",
+   "name": "Unlayered 3D",
+   "website": "https://unlayered3d.com/",
+   "cohort": "",
+   "location": "",
+   "one_liner": "Prototype how you manufacture with 5-axis 3D printing",
+   "sources": [
+    "https://f.inc/portfolio/unlayered"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [
+    {
+     "name": "Philip Pounds",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    },
+    {
+     "name": "Alex Stedman",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    }
+   ],
+   "outcome": "unchecked",
+   "db_id": null,
+   "page_flags": []
+  },
+  "nazartechnology.com": {
+   "key": "nazartechnology.com",
+   "name": "Nazar Technology",
+   "website": "https://nazartechnology.com",
+   "cohort": "",
+   "location": "",
+   "one_liner": "Autonomous Multi-meter-scale Metal Manufacturing System",
+   "sources": [
+    "https://f.inc/portfolio/nazar"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [
+    {
+     "name": "Hoa Nguyen",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    },
+    {
+     "name": "Pheng Sin",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    }
+   ],
+   "outcome": "unchecked",
+   "db_id": null,
+   "page_flags": []
+  },
+  "faradayloop.com": {
+   "key": "faradayloop.com",
+   "name": "Faraday Loop",
+   "website": "https://www.faradayloop.com/",
+   "cohort": "",
+   "location": "",
+   "one_liner": "A physics foundation model for electromagnetic design",
+   "sources": [
+    "https://f.inc/portfolio/faraday"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [
+    {
+     "name": "Anurag Mundhada",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    }
+   ],
+   "outcome": "unchecked",
+   "db_id": null,
+   "page_flags": []
+  },
+  "budbreakinnovations.com": {
+   "key": "budbreakinnovations.com",
+   "name": "Budbreak",
+   "website": "https://www.budbreakinnovations.com/",
+   "cohort": "",
+   "location": "",
+   "one_liner": "THE ROBOT FARMER",
+   "sources": [
+    "https://f.inc/portfolio/budbreak"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [
+    {
+     "name": "Jonathan Moon",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    },
+    {
+     "name": "Ertai Liu",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    },
+    {
+     "name": "J Moon",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    }
+   ],
+   "outcome": "unchecked",
+   "db_id": null,
+   "page_flags": []
+  },
+  "orbai.ai": {
+   "key": "orbai.ai",
+   "name": "Orb",
+   "website": "https://www.orbai.ai/touch",
+   "cohort": "",
+   "location": "",
+   "one_liner": "We built an AI watch that runs agents on your wrist.",
+   "sources": [
+    "https://f.inc/portfolio/orb"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [
+    {
+     "name": "Alireza Beig",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    }
+   ],
+   "outcome": "unchecked",
+   "db_id": null,
+   "page_flags": []
+  },
+  "polysynth.io": {
+   "key": "polysynth.io",
+   "name": "Polysynth",
+   "website": "https://www.polysynth.io/",
+   "cohort": "",
+   "location": "",
+   "one_liner": "An automated factory for advanced ceramic parts.",
+   "sources": [
+    "https://f.inc/portfolio/polysynth"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [
+    {
+     "name": "Eric Potempa",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    },
+    {
+     "name": "Bahij Nemeh",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    }
+   ],
+   "outcome": "unchecked",
+   "db_id": null,
+   "page_flags": []
+  },
+  "clusy.io": {
+   "key": "clusy.io",
+   "name": "Clusy",
+   "website": "https://www.clusy.io/",
+   "cohort": "",
+   "location": "",
+   "one_liner": "Portable, stateful compute for AI training",
+   "sources": [
+    "https://f.inc/portfolio/clusy"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [
+    {
+     "name": "Ju Lin",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    },
+    {
+     "name": "Eldar Hasanov",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    },
+    {
+     "name": "Fouzil Ali",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    }
+   ],
+   "outcome": "unchecked",
+   "db_id": null,
+   "page_flags": []
+  },
+  "rhiaskin.com": {
+   "key": "rhiaskin.com",
+   "name": "Rhia Skin",
+   "website": "https://rhiaskin.com/",
+   "cohort": "",
+   "location": "",
+   "one_liner": "A skin scanner that shows which skincare works for you.",
+   "sources": [
+    "https://f.inc/portfolio/rhia"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [
+    {
+     "name": "Goda Šmulkštytė",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    },
+    {
+     "name": "Rugilė Stanevičiūtė",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    },
+    {
+     "name": "Aleksas",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    }
+   ],
+   "outcome": "unchecked",
+   "db_id": null,
+   "page_flags": []
+  },
+  "structis.ai": {
+   "key": "structis.ai",
+   "name": "Structis",
+   "website": "https://www.structis.ai/",
+   "cohort": "",
+   "location": "",
+   "one_liner": "The unit of universal production.",
+   "sources": [
+    "https://f.inc/portfolio/structis"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [
+    {
+     "name": "Roberto",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    },
+    {
+     "name": "Roberto De la Cruz Gonzalez",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    }
+   ],
+   "outcome": "unchecked",
+   "db_id": null,
+   "page_flags": []
+  },
+  "superworker.ai": {
+   "key": "superworker.ai",
+   "name": "Superworker",
+   "website": "https://superworker.ai/",
+   "cohort": "",
+   "location": "",
+   "one_liner": "Your spreadsheet powered by AI.",
+   "sources": [
+    "https://f.inc/portfolio/superworker"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [
+    {
+     "name": "JC Garza Rodriguez",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    },
+    {
+     "name": "Oscar Rojas",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    }
+   ],
+   "outcome": "unchecked",
+   "db_id": null,
+   "page_flags": []
+  },
+  "lexica.art": {
+   "key": "lexica.art",
+   "name": "Lexica",
+   "website": "https://lexica.art/",
+   "cohort": "",
+   "location": "",
+   "one_liner": "A search engine for AI-generated images.",
+   "sources": [
+    "https://f.inc/portfolio/lexica"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [
+    {
+     "name": "Sharif Shameem",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    }
+   ],
+   "outcome": "unchecked",
+   "db_id": null,
+   "page_flags": []
+  },
+  "kontigo.lat": {
+   "key": "kontigo.lat",
+   "name": "Kontigo",
+   "website": "https://kontigo.lat/",
+   "cohort": "",
+   "location": "",
+   "one_liner": "USDC-Smart Neobank for Latinos.",
+   "sources": [
+    "https://f.inc/portfolio/kontigo"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [
+    {
+     "name": "Gino Guatavita",
+     "title": "",
+     "linkedin": "",
+     "schools": [
+      "Buildspace",
+      "Pontificia Universidad Javeriana",
+      "Universidad de Los Andes"
+     ],
+     "edu": "yc",
+     "bio_flags": [],
+     "flags": []
+    },
+    {
+     "name": "Jesus Castillo",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    }
+   ],
+   "outcome": "unchecked",
+   "db_id": null,
+   "page_flags": [],
+   "yc_slug": "kontigo"
+  },
+  "heyato.ai": {
+   "key": "heyato.ai",
+   "name": "Ato",
+   "website": "https://heyato.ai/",
+   "cohort": "",
+   "location": "",
+   "one_liner": "AI companion device for older adults.",
+   "sources": [
+    "https://f.inc/portfolio/ato"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [
+    {
+     "name": "Gaspar Habif",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    },
+    {
+     "name": "Juan Pedro Cereigido",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    }
+   ],
+   "outcome": "unchecked",
+   "db_id": null,
+   "page_flags": []
+  },
+  "fluid.so": {
+   "key": "fluid.so",
+   "name": "Fluid",
+   "website": "https://fluid.so/",
+   "cohort": "",
+   "location": "",
+   "one_liner": "The best way to be together when you can’t be together.",
+   "sources": [
+    "https://f.inc/portfolio/fluid"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [
+    {
+     "name": "John Dagdelen",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    },
+    {
+     "name": "Kai Kau",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    },
+    {
+     "name": "Rob Coomber",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    }
+   ],
+   "outcome": "unchecked",
+   "db_id": null,
+   "page_flags": []
+  },
+  "orangewood.co": {
+   "key": "orangewood.co",
+   "name": "Orangewood Labs",
+   "website": "https://orangewood.co/",
+   "cohort": "",
+   "location": "",
+   "one_liner": "Building NLP-powered home robotics systems.",
+   "sources": [
+    "https://f.inc/portfolio/orangewood-labs"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [
+    {
+     "name": "Abhinav Das",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    }
+   ],
+   "outcome": "unchecked",
+   "db_id": null,
+   "page_flags": [],
+   "yc_slug": "orangewood-labs"
+  },
+  "gather.town": {
+   "key": "gather.town",
+   "name": "Gather",
+   "website": "https://gather.town/",
+   "cohort": "",
+   "location": "",
+   "one_liner": "People + knowledge. All in one place.",
+   "sources": [
+    "https://f.inc/portfolio/gather"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [
+    {
+     "name": "Kumail Jaffer",
+     "title": "",
+     "linkedin": "",
+     "schools": [
+      "Carnegie Mellon University",
+      "West Windsor Plainsboro High School South"
+     ],
+     "edu": "yc",
+     "bio_flags": [],
+     "flags": []
+    }
+   ],
+   "outcome": "no-canadian-link",
+   "db_id": null,
+   "page_flags": [],
+   "yc_slug": "gather-2"
+  },
+  "gymclass.com": {
+   "key": "gymclass.com",
+   "name": "Gym Class",
+   "website": "https://gymclass.com/",
+   "cohort": "",
+   "location": "",
+   "one_liner": "Immersive VR sports platform.",
+   "sources": [
+    "https://f.inc/portfolio/gym-class"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [
+    {
+     "name": "Justin Hubert",
+     "title": "",
+     "linkedin": "",
+     "schools": [
+      "Loyola Marymount University"
+     ],
+     "edu": "yc",
+     "bio_flags": [],
+     "flags": []
+    },
+    {
+     "name": "Matthew Harris",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    },
+    {
+     "name": "Paul Katsen",
+     "title": "",
+     "linkedin": "",
+     "schools": [
+      "University of Illinois Urbana-Champaign"
+     ],
+     "edu": "yc",
+     "bio_flags": [],
+     "flags": []
+    }
+   ],
+   "outcome": "unchecked",
+   "db_id": null,
+   "page_flags": [],
+   "yc_slug": "gym-class"
+  },
+  "levels.fyi": {
+   "key": "levels.fyi",
+   "name": "Levels.fyi",
+   "website": "https://levels.fyi/",
+   "cohort": "",
+   "location": "",
+   "one_liner": "Insights on companies, salaries, jobs and more.",
+   "sources": [
+    "https://f.inc/portfolio/levels-fyi"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [
+    {
+     "name": "Zaheer Mohiuddin",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    },
+    {
+     "name": "Zuhayeer Musa",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    }
+   ],
+   "outcome": "unchecked",
+   "db_id": null,
+   "page_flags": []
+  },
+  "buildspace.so": {
+   "key": "buildspace.so",
+   "name": "buildspace",
+   "website": "https://buildspace.so/",
+   "cohort": "",
+   "location": "",
+   "one_liner": "the place where people build cool stuff.",
+   "sources": [
+    "https://f.inc/portfolio/buildspace"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [
+    {
+     "name": "Farza Majeed",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    }
+   ],
+   "outcome": "unchecked",
+   "db_id": null,
+   "page_flags": [],
+   "yc_slug": "buildspace"
+  },
+  "getstratus.ai": {
+   "key": "getstratus.ai",
+   "name": "Stratus",
+   "website": "https://getstratus.ai/",
+   "cohort": "",
+   "location": "",
+   "one_liner": "Safer airports begin with intelligence.",
+   "sources": [
+    "https://f.inc/portfolio/stratus"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [
+    {
+     "name": "Hunter Nguyen",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    },
+    {
+     "name": "Mizan Tompkins",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    }
+   ],
+   "outcome": "unchecked",
+   "db_id": null,
+   "page_flags": []
+  },
+  "dreampark.app": {
+   "key": "dreampark.app",
+   "name": "DreamPark",
+   "website": "https://dreampark.app/",
+   "cohort": "",
+   "location": "",
+   "one_liner": "Mixed reality theme parks in your backyard.",
+   "sources": [
+    "https://f.inc/portfolio/dreampark"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [
+    {
+     "name": "Aidan Wolf",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    },
+    {
+     "name": "Brent Bushnell",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    },
+    {
+     "name": "Kevin Habich",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    }
+   ],
+   "outcome": "unchecked",
+   "db_id": null,
+   "page_flags": []
+  },
+  "thermopylaespace.com": {
+   "key": "thermopylaespace.com",
+   "name": "Thermopylae Aerospace",
+   "website": "https://thermopylaespace.com/",
+   "cohort": "",
+   "location": "",
+   "one_liner": "Autonomous, affordable air defense platforms.",
+   "sources": [
+    "https://f.inc/portfolio/thermopylae-aerospace"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [
+    {
+     "name": "Carter Scherer",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    },
+    {
+     "name": "Yehor Balytskyi",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    }
+   ],
+   "outcome": "unchecked",
+   "db_id": null,
+   "page_flags": []
+  },
+  "ateliermissor.com": {
+   "key": "ateliermissor.com",
+   "name": "Atelier Missor",
+   "website": "https://ateliermissor.com/",
+   "cohort": "",
+   "location": "",
+   "one_liner": "A classical foundry turned modern in Paris.",
+   "sources": [
+    "https://f.inc/portfolio/atelier-missor"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [
+    {
+     "name": "Massoud Movahhed Ghaleh Nouri",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    },
+    {
+     "name": "Missor Movahhed Ghaleh Nouri",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    }
+   ],
+   "outcome": "unchecked",
+   "db_id": null,
+   "page_flags": []
+  },
+  "adaptyvbio.com": {
+   "key": "adaptyvbio.com",
+   "name": "Adaptyv Bio",
+   "website": "https://adaptyvbio.com/",
+   "cohort": "",
+   "location": "",
+   "one_liner": "The cloud lab for protein designers.",
+   "sources": [
+    "https://f.inc/portfolio/adaptyv-bio"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [
+    {
+     "name": "Julian Englert",
+     "title": "",
+     "linkedin": "",
+     "schools": [
+      "Ecole polytechnique fédérale de Lausanne",
+      "Karlsruher Institut für Technologie (KIT)"
+     ],
+     "edu": "yc",
+     "bio_flags": [],
+     "flags": []
+    }
+   ],
+   "outcome": "no-canadian-link",
+   "db_id": null,
+   "page_flags": [],
+   "yc_slug": "adaptyv"
+  },
+  "nolimit.pro": {
+   "key": "nolimit.pro",
+   "name": "Argos",
+   "website": "https://www.nolimit.pro/",
+   "cohort": "",
+   "location": "",
+   "one_liner": "AI sportswear that tracks your muscles",
+   "sources": [
+    "https://f.inc/portfolio/argos"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [
+    {
+     "name": "Fernando",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    },
+    {
+     "name": "Khaled Ahmed",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    },
+    {
+     "name": "Sadri Dridi",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    }
+   ],
+   "outcome": "unchecked",
+   "db_id": null,
+   "page_flags": []
+  },
+  "astral.now": {
+   "key": "astral.now",
+   "name": "Astral",
+   "website": "https://astral.now/",
+   "cohort": "",
+   "location": "",
+   "one_liner": "Work alongside AI agents.",
+   "sources": [
+    "https://f.inc/portfolio/astral"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [
+    {
+     "name": "Savannah Feder",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    }
+   ],
+   "outcome": "unchecked",
+   "db_id": null,
+   "page_flags": []
+  },
+  "benchflow.ai": {
+   "key": "benchflow.ai",
+   "name": "BenchFlow",
+   "website": "https://benchflow.ai/",
+   "cohort": "",
+   "location": "",
+   "one_liner": "Eval and environment lab",
+   "sources": [
+    "https://f.inc/portfolio/benchflow"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [
+    {
+     "name": "Xiangyi Li",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    }
+   ],
+   "outcome": "unchecked",
+   "db_id": null,
+   "page_flags": []
+  },
+  "blueberry.ai": {
+   "key": "blueberry.ai",
+   "name": "Blueberry",
+   "website": "https://blueberry.ai/",
+   "cohort": "",
+   "location": "",
+   "one_liner": "1:1 AI marketer for ecommerce brands.",
+   "sources": [
+    "https://f.inc/portfolio/blueberry"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [
+    {
+     "name": "Nima Mozhgani",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    },
+    {
+     "name": "Sean Rich",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    }
+   ],
+   "outcome": "unchecked",
+   "db_id": null,
+   "page_flags": []
+  },
+  "buoyant.aero": {
+   "key": "buoyant.aero",
+   "name": "Buoyant",
+   "website": "https://buoyant.aero/",
+   "cohort": "",
+   "location": "",
+   "one_liner": "Autonomous airships for low-cost cargo delivery.",
+   "sources": [
+    "https://f.inc/portfolio/buoyant"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [
+    {
+     "name": "Benjamin Claman",
+     "title": "",
+     "linkedin": "",
+     "schools": [
+      "Massachusetts Institute of Technology",
+      "Y Combinator"
+     ],
+     "edu": "yc",
+     "bio_flags": [],
+     "flags": []
+    }
+   ],
+   "outcome": "no-canadian-link",
+   "db_id": null,
+   "page_flags": [],
+   "yc_slug": "buoyant-aero"
+  },
+  "claytonfarms.com": {
+   "key": "claytonfarms.com",
+   "name": "Clayton Farms",
+   "website": "https://claytonfarms.com/",
+   "cohort": "",
+   "location": "",
+   "one_liner": "Putting farms inside restaurants.",
+   "sources": [
+    "https://f.inc/portfolio/clayton-farms"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [
+    {
+     "name": "Clayton Mooney",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    },
+    {
+     "name": "Danen Pool",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    }
+   ],
+   "outcome": "unchecked",
+   "db_id": null,
+   "page_flags": [],
+   "yc_slug": "nebullam-dba-clayton-farms"
+  },
+  "cleargene.com": {
+   "key": "cleargene.com",
+   "name": "Clear Gene",
+   "website": "https://cleargene.com/",
+   "cohort": "",
+   "location": "",
+   "one_liner": "RNA Diagnostics.",
+   "sources": [
+    "https://f.inc/portfolio/clear-gene"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [
+    {
+     "name": "Brandon Steelman",
+     "title": "",
+     "linkedin": "",
+     "schools": [
+      "Stanford University School of Medicine",
+      "University of South Carolina Upstate",
+      "University of South Carolina School of Medicine"
+     ],
+     "edu": "yc",
+     "bio_flags": [],
+     "flags": []
+    }
+   ],
+   "outcome": "no-canadian-link",
+   "db_id": null,
+   "page_flags": [],
+   "yc_slug": "clear-gene"
+  },
+  "joinclova.com": {
+   "key": "joinclova.com",
+   "name": "Clova",
+   "website": "https://joinclova.com/",
+   "cohort": "",
+   "location": "",
+   "one_liner": "AI assistant for filmmakers.",
+   "sources": [
+    "https://f.inc/portfolio/clova"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [
+    {
+     "name": "Gyan Prakash",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    },
+    {
+     "name": "Ryan Bailey",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    },
+    {
+     "name": "Will Wang",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    },
+    {
+     "name": "Habias Wang",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    }
+   ],
+   "outcome": "unchecked",
+   "db_id": null,
+   "page_flags": []
+  },
+  "colossus.credit": {
+   "key": "colossus.credit",
+   "name": "Colossus",
+   "website": "https://colossus.credit/",
+   "cohort": "",
+   "location": "",
+   "one_liner": "Stablecoin credit card network for payments.",
+   "sources": [
+    "https://f.inc/portfolio/colossus"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [
+    {
+     "name": "Joseph Delong",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    }
+   ],
+   "outcome": "unchecked",
+   "db_id": null,
+   "page_flags": []
+  },
+  "deeptrust.ai": {
+   "key": "deeptrust.ai",
+   "name": "DeepTrust",
+   "website": "https://deeptrust.ai/",
+   "cohort": "",
+   "location": "",
+   "one_liner": "Combat vishing. Identify deepfakes.",
+   "sources": [
+    "https://f.inc/portfolio/deeptrust"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [
+    {
+     "name": "Aman Ibrahim",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    },
+    {
+     "name": "Noah Kjos",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    }
+   ],
+   "outcome": "unchecked",
+   "db_id": null,
+   "page_flags": []
+  },
+  "deftai.co": {
+   "key": "deftai.co",
+   "name": "Deft Robotics",
+   "website": "https://www.deftai.co/",
+   "cohort": "",
+   "location": "",
+   "one_liner": "Drop-in wheeled humanoid robot work cells for Tier 1 automotive manufacturers.",
+   "sources": [
+    "https://f.inc/portfolio/deft-robotics"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [
+    {
+     "name": "Jason Shin",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    },
+    {
+     "name": "Shane) Lee",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    }
+   ],
+   "outcome": "unchecked",
+   "db_id": null,
+   "page_flags": []
+  },
+  "doradomotorsports.com": {
+   "key": "doradomotorsports.com",
+   "name": "Dorado",
+   "website": "https://www.doradomotorsports.com/",
+   "cohort": "",
+   "location": "",
+   "one_liner": "American Full-Size Electric Dirt Bikes.",
+   "sources": [
+    "https://f.inc/portfolio/dorado"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [
+    {
+     "name": "Erez Frank",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    },
+    {
+     "name": "Nick Kluger",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    }
+   ],
+   "outcome": "unchecked",
+   "db_id": null,
+   "page_flags": []
+  },
+  "enjamb.ai": {
+   "key": "enjamb.ai",
+   "name": "Enjamb",
+   "website": "https://www.enjamb.ai/",
+   "cohort": "",
+   "location": "",
+   "one_liner": "Earned Intelligence. Data, RL environments and custom models",
+   "sources": [
+    "https://f.inc/portfolio/enjamb"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [
+    {
+     "name": "Maadhav Deekshitha",
+     "title": "",
+     "linkedin": "",
+     "schools": [
+      "Georgia Institute of Technology",
+      "Cypress Bay Highschool"
+     ],
+     "edu": "yc",
+     "bio_flags": [],
+     "flags": []
+    },
+    {
+     "name": "Rayan Mubarak",
+     "title": "",
+     "linkedin": "",
+     "schools": [
+      "University of Florida",
+      "Cypress Bay High School"
+     ],
+     "edu": "yc",
+     "bio_flags": [],
+     "flags": []
+    },
+    {
+     "name": "Gregory Roudenko",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    }
+   ],
+   "outcome": "unchecked",
+   "db_id": null,
+   "page_flags": [],
+   "yc_slug": "enjamb-labs"
+  },
+  "entelexo.com": {
+   "key": "entelexo.com",
+   "name": "Entelexo Biotherapeutics",
+   "website": "https://entelexo.com/",
+   "cohort": "",
+   "location": "",
+   "one_liner": "Novel methods of engineering therapeutic exosomes.",
+   "sources": [
+    "https://f.inc/portfolio/entelexo-biotherapeutics"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [
+    {
+     "name": "Cameron Taylor",
+     "title": "",
+     "linkedin": "",
+     "schools": [
+      "University of Michigan"
+     ],
+     "edu": "yc",
+     "bio_flags": [],
+     "flags": []
+    },
+    {
+     "name": "Milad Riazifar",
+     "title": "",
+     "linkedin": "",
+     "schools": [
+      "University of California, Irvine"
+     ],
+     "edu": "yc",
+     "bio_flags": [],
+     "flags": []
+    },
+    {
+     "name": "Todd Schurr",
+     "title": "",
+     "linkedin": "",
+     "schools": [
+      "Cal State Long Beach",
+      "Universal Technical Institute"
+     ],
+     "edu": "yc",
+     "bio_flags": [],
+     "flags": []
+    }
+   ],
+   "outcome": "no-canadian-link",
+   "db_id": null,
+   "page_flags": [],
+   "yc_slug": "entelexo-biotherapeutics"
+  },
+  "inhabitable.co": {
+   "key": "inhabitable.co",
+   "name": "Inhabitable",
+   "website": "https://inhabitable.co/",
+   "cohort": "",
+   "location": "",
+   "one_liner": "Interactive object models for games and robots",
+   "sources": [
+    "https://f.inc/portfolio/episode-intelligence"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [
+    {
+     "name": "Eldaniz Babayev",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    }
+   ],
+   "outcome": "unchecked",
+   "db_id": null,
+   "page_flags": []
+  },
+  "evokoa.com": {
+   "key": "evokoa.com",
+   "name": "Evokoa",
+   "website": "https://evokoa.com/",
+   "cohort": "",
+   "location": "",
+   "one_liner": "Turn your entire database into a context window",
+   "sources": [
+    "https://f.inc/portfolio/evokoa"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [
+    {
+     "name": "Damien",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    },
+    {
+     "name": "Dale Everett",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    },
+    {
+     "name": "Ng Wen Jie Dalton Prescott",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    }
+   ],
+   "outcome": "unchecked",
+   "db_id": null,
+   "page_flags": []
+  },
+  "eyecandyrobotics.com": {
+   "key": "eyecandyrobotics.com",
+   "name": "Eyecandy Robotics",
+   "website": "https://eyecandyrobotics.com/",
+   "cohort": "",
+   "location": "",
+   "one_liner": "The Blip teaches a robot a new task from one human demo",
+   "sources": [
+    "https://f.inc/portfolio/eyecandy-robotics"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [
+    {
+     "name": "Alqama Shaikh",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    },
+    {
+     "name": "Mankaran Singh",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    },
+    {
+     "name": "Raghuvamsi Velagala",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    },
+    {
+     "name": "Mohd Alqama Shaikh",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    }
+   ],
+   "outcome": "unchecked",
+   "db_id": null,
+   "page_flags": []
+  },
+  "geniemobility.ai": {
+   "key": "geniemobility.ai",
+   "name": "Genie Mobility",
+   "website": "https://geniemobility.ai/",
+   "cohort": "",
+   "location": "",
+   "one_liner": "Autonomous delivery e-bikes.",
+   "sources": [
+    "https://f.inc/portfolio/genie-mobility"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [
+    {
+     "name": "Andrew Hughes",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    }
+   ],
+   "outcome": "unchecked",
+   "db_id": null,
+   "page_flags": []
+  },
+  "hayla.ai": {
+   "key": "hayla.ai",
+   "name": "Hayla",
+   "website": "https://hayla.ai/",
+   "cohort": "",
+   "location": "",
+   "one_liner": "Direct current network for AI centers.",
+   "sources": [
+    "https://f.inc/portfolio/hayla"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [
+    {
+     "name": "Don Tappan",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    }
+   ],
+   "outcome": "unchecked",
+   "db_id": null,
+   "page_flags": []
+  },
+  "heliosintel.ai": {
+   "key": "heliosintel.ai",
+   "name": "Helios",
+   "website": "https://heliosintel.ai/",
+   "cohort": "",
+   "location": "",
+   "one_liner": "The first AI-powered government affairs agent.",
+   "sources": [
+    "https://f.inc/portfolio/helios"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [
+    {
+     "name": "Brandon Smith",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    },
+    {
+     "name": "Joe Scheidler",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    },
+    {
+     "name": "Joseph Farsakh",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    }
+   ],
+   "outcome": "unchecked",
+   "db_id": null,
+   "page_flags": []
+  },
+  "hurupay.com": {
+   "key": "hurupay.com",
+   "name": "Hurupay",
+   "website": "https://hurupay.com/",
+   "cohort": "",
+   "location": "",
+   "one_liner": "Global USD banking powered by stablecoins.",
+   "sources": [
+    "https://f.inc/portfolio/hurupay"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [
+    {
+     "name": "Allan Okoth",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    },
+    {
+     "name": "James Mugambi",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    },
+    {
+     "name": "Philip Mburu",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    }
+   ],
+   "outcome": "unchecked",
+   "db_id": null,
+   "page_flags": []
+  },
+  "ongolamp.com": {
+   "key": "ongolamp.com",
+   "name": "InteractionLabs",
+   "website": "https://ongolamp.com/",
+   "cohort": "",
+   "location": "",
+   "one_liner": "Lamp robots with vision and voice.",
+   "sources": [
+    "https://f.inc/portfolio/interactionlabs"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [
+    {
+     "name": "Julien Ajdenbaum",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    },
+    {
+     "name": "Karim Rkha Chaham",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    }
+   ],
+   "outcome": "unchecked",
+   "db_id": null,
+   "page_flags": []
+  },
+  "jungleai.com": {
+   "key": "jungleai.com",
+   "name": "Jungle",
+   "website": "https://jungleai.com/",
+   "cohort": "",
+   "location": "",
+   "one_liner": "Create practice questions in seconds.",
+   "sources": [
+    "https://f.inc/portfolio/jungle"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [
+    {
+     "name": "David Glass",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    },
+    {
+     "name": "Julian Alvarez",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    }
+   ],
+   "outcome": "unchecked",
+   "db_id": null,
+   "page_flags": []
+  },
+  "kisuke.dev": {
+   "key": "kisuke.dev",
+   "name": "kisuke",
+   "website": "https://kisuke.dev/",
+   "cohort": "",
+   "location": "",
+   "one_liner": "A native iOS IDE.",
+   "sources": [
+    "https://f.inc/portfolio/kisuke"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [
+    {
+     "name": "Kyon",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    }
+   ],
+   "outcome": "unchecked",
+   "db_id": null,
+   "page_flags": []
+  },
+  "tryleap.ai": {
+   "key": "tryleap.ai",
+   "name": "Leap",
+   "website": "https://www.tryleap.ai/",
+   "cohort": "",
+   "location": "",
+   "one_liner": "Automate any workflow with AI.",
+   "sources": [
+    "https://f.inc/portfolio/leap"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [
+    {
+     "name": "Claudio Fuentes",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    },
+    {
+     "name": "Mariano Fuentes",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    }
+   ],
+   "outcome": "unchecked",
+   "db_id": null,
+   "page_flags": []
+  },
+  "lifesim.com": {
+   "key": "lifesim.com",
+   "name": "LifeSim",
+   "website": "https://lifesim.com/",
+   "cohort": "",
+   "location": "",
+   "one_liner": "Experience any life. Anytime. Anywhere.",
+   "sources": [
+    "https://f.inc/portfolio/lifesim"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [
+    {
+     "name": "Cris Lenta",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    }
+   ],
+   "outcome": "unchecked",
+   "db_id": null,
+   "page_flags": []
+  },
+  "lucidbots.com": {
+   "key": "lucidbots.com",
+   "name": "Lucid Bots",
+   "website": "https://lucidbots.com/",
+   "cohort": "",
+   "location": "",
+   "one_liner": "Robots That Work. Literally.",
+   "sources": [
+    "https://f.inc/portfolio/lucid-bots"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [
+    {
+     "name": "Andrew Ashur",
+     "title": "",
+     "linkedin": "",
+     "schools": [
+      "Davidson College",
+      "Georgetown Prep"
+     ],
+     "edu": "yc",
+     "bio_flags": [],
+     "flags": []
+    }
+   ],
+   "outcome": "no-canadian-link",
+   "db_id": null,
+   "page_flags": [],
+   "yc_slug": "lucid-bots"
+  },
+  "lunabill.com": {
+   "key": "lunabill.com",
+   "name": "LunaBill",
+   "website": "https://lunabill.com/",
+   "cohort": "",
+   "location": "",
+   "one_liner": "Automate Your AR Calls.",
+   "sources": [
+    "https://f.inc/portfolio/lunabill"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [
+    {
+     "name": "David Day",
+     "title": "",
+     "linkedin": "",
+     "schools": [
+      "University of California, San Francisco",
+      "National Central University"
+     ],
+     "edu": "yc",
+     "bio_flags": [],
+     "flags": []
+    },
+    {
+     "name": "Suhail Parry",
+     "title": "",
+     "linkedin": "",
+     "schools": [
+      "McGill University",
+      "Concordia University, Montreal"
+     ],
+     "edu": "yc",
+     "bio_flags": [],
+     "flags": [
+      "McGill University",
+      "Concordia University, Montreal"
+     ]
+    },
+    {
+     "name": "Yash Raj Singh Thakur",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    }
+   ],
+   "outcome": "pending",
+   "db_id": null,
+   "page_flags": [],
+   "yc_slug": "lunabill"
+  },
+  "screenpipe.com": {
+   "key": "screenpipe.com",
+   "name": "Negentropy Labs, Inc.",
+   "website": "https://screenpipe.com/",
+   "cohort": "",
+   "location": "",
+   "one_liner": "Your computer history, any model, owned by you",
+   "sources": [
+    "https://f.inc/portfolio/mediar"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [
+    {
+     "name": "Louis Beaumont",
+     "title": "",
+     "linkedin": "",
+     "schools": [
+      "Buildspace",
+      "Techstars",
+      "AIX YNOV CAMPUS",
+      "Université Grenoble Alpes"
+     ],
+     "edu": "yc",
+     "bio_flags": [],
+     "flags": []
+    }
+   ],
+   "outcome": "no-canadian-link",
+   "db_id": null,
+   "page_flags": [],
+   "yc_slug": "screenpipe"
+  },
+  "memonetworks.com": {
+   "key": "memonetworks.com",
+   "name": "Memo",
+   "website": "https://memonetworks.com/",
+   "cohort": "",
+   "location": "",
+   "one_liner": "AI agents for radios.",
+   "sources": [
+    "https://f.inc/portfolio/memo"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [
+    {
+     "name": "Andrew Mikhail",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    },
+    {
+     "name": "Oliver",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    },
+    {
+     "name": "Ramsey King",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    }
+   ],
+   "outcome": "unchecked",
+   "db_id": null,
+   "page_flags": []
+  },
+  "murobotics.ai": {
+   "key": "murobotics.ai",
+   "name": "Mu Robotics",
+   "website": "https://murobotics.ai/",
+   "cohort": "",
+   "location": "",
+   "one_liner": "Bringing robots into the real world through high-quality data.",
+   "sources": [
+    "https://f.inc/portfolio/mu-robotics"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [
+    {
+     "name": "Alvaro",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    },
+    {
+     "name": "Brik Henrry Meza Pinedo",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    }
+   ],
+   "outcome": "unchecked",
+   "db_id": null,
+   "page_flags": []
+  },
+  "neurosity.co": {
+   "key": "neurosity.co",
+   "name": "Neurosity",
+   "website": "https://neurosity.co/",
+   "cohort": "",
+   "location": "",
+   "one_liner": "Next generation BCI headset.",
+   "sources": [
+    "https://f.inc/portfolio/neurosity"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [
+    {
+     "name": "AJ Keller",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    },
+    {
+     "name": "Alex Castillo",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    }
+   ],
+   "outcome": "unchecked",
+   "db_id": null,
+   "page_flags": []
+  },
+  "pally.com": {
+   "key": "pally.com",
+   "name": "Pally",
+   "website": "https://pally.com/",
+   "cohort": "",
+   "location": "",
+   "one_liner": "AI for your professional relationships.",
+   "sources": [
+    "https://f.inc/portfolio/pally"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [
+    {
+     "name": "Haz Hubble",
+     "title": "",
+     "linkedin": "",
+     "schools": [
+      "London School of Economics and Political Science",
+      "University of Oxford - Said Business School",
+      "The Chartered Institute of Management Accountants"
+     ],
+     "edu": "yc",
+     "bio_flags": [],
+     "flags": []
+    },
+    {
+     "name": "Wyatt Lansford",
+     "title": "",
+     "linkedin": "",
+     "schools": [
+      "Georgia Institute of Technology",
+      "Virginia Tech"
+     ],
+     "edu": "yc",
+     "bio_flags": [],
+     "flags": []
+    }
+   ],
+   "outcome": "no-canadian-link",
+   "db_id": null,
+   "page_flags": [],
+   "yc_slug": "pally"
+  },
+  "getpieline.com": {
+   "key": "getpieline.com",
+   "name": "PieLine",
+   "website": "https://getpieline.com/",
+   "cohort": "",
+   "location": "",
+   "one_liner": "24/7 AI Phone Answering",
+   "sources": [
+    "https://f.inc/portfolio/pieline"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [
+    {
+     "name": "Aridam Kumar",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    },
+    {
+     "name": "Gurbaz Dhillon",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    }
+   ],
+   "outcome": "unchecked",
+   "db_id": null,
+   "page_flags": []
+  },
+  "ploid.com": {
+   "key": "ploid.com",
+   "name": "Ploid",
+   "website": "https://ploid.com/",
+   "cohort": "",
+   "location": "",
+   "one_liner": "The people data platform",
+   "sources": [
+    "https://f.inc/portfolio/ploid"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [
+    {
+     "name": "Kamran",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    },
+    {
+     "name": "Manny Hernandez",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    }
+   ],
+   "outcome": "unchecked",
+   "db_id": null,
+   "page_flags": [],
+   "yc_slug": "ploid"
+  },
+  "promakhos.com": {
+   "key": "promakhos.com",
+   "name": "Promakhos Therapeutics",
+   "website": "https://promakhos.com/",
+   "cohort": "",
+   "location": "",
+   "one_liner": "Innate immunity small-molecule drugs.",
+   "sources": [
+    "https://f.inc/portfolio/promakhos-therapeutics"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [
+    {
+     "name": "Jasper Edgar Neggers",
+     "title": "",
+     "linkedin": "",
+     "schools": [
+      "KU Leuven"
+     ],
+     "edu": "yc",
+     "bio_flags": [],
+     "flags": []
+    },
+    {
+     "name": "Katerina Chatzi",
+     "title": "",
+     "linkedin": "",
+     "schools": [
+      "Harvard University",
+      "Institute of Molecular Biology and Biotechnology (IMBB)",
+      "University of Crete",
+      "FORTH-IMBB Institute of Molecular Biology and Biotechnology",
+      "FORTH IMBB and University of Crete"
+     ],
+     "edu": "yc",
+     "bio_flags": [],
+     "flags": []
+    }
+   ],
+   "outcome": "no-canadian-link",
+   "db_id": null,
+   "page_flags": [],
+   "yc_slug": "promakhos-therapeutics"
+  },
+  "psview.ai": {
+   "key": "psview.ai",
+   "name": "PSVIEW",
+   "website": "https://psview.ai/",
+   "cohort": "",
+   "location": "",
+   "one_liner": "AI that",
+   "sources": [
+    "https://f.inc/portfolio/psview"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [
+    {
+     "name": "Benjamin Siboni",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    },
+    {
+     "name": "Mikael Sourati",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    }
+   ],
+   "outcome": "unchecked",
+   "db_id": null,
+   "page_flags": []
+  },
+  "remstersleep.com": {
+   "key": "remstersleep.com",
+   "name": "Remster Sleep",
+   "website": "https://remstersleep.com/",
+   "cohort": "",
+   "location": "",
+   "one_liner": "Intelligent sleep system for health & longevity",
+   "sources": [
+    "https://f.inc/portfolio/remster-sleep"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [
+    {
+     "name": "Shubham",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    },
+    {
+     "name": "Sum",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    },
+    {
+     "name": "Sumukha nadig",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    }
+   ],
+   "outcome": "unchecked",
+   "db_id": null,
+   "page_flags": []
+  },
+  "roots.homes": {
+   "key": "roots.homes",
+   "name": "Roots Homes",
+   "website": "https://roots.homes/",
+   "cohort": "",
+   "location": "",
+   "one_liner": "Shop homes with assumable mortgage rates as low as 3%.",
+   "sources": [
+    "https://f.inc/portfolio/roots-homes"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [
+    {
+     "name": "Lauren Self",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    }
+   ],
+   "outcome": "unchecked",
+   "db_id": null,
+   "page_flags": []
+  },
+  "smashsend.com": {
+   "key": "smashsend.com",
+   "name": "SMASHSEND",
+   "website": "https://smashsend.com/",
+   "cohort": "",
+   "location": "",
+   "one_liner": "Turns emails into revenue via AI-driven marketing.",
+   "sources": [
+    "https://f.inc/portfolio/smashsend"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [
+    {
+     "name": "Jorge Ferreiro",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    }
+   ],
+   "outcome": "unchecked",
+   "db_id": null,
+   "page_flags": []
+  },
+  "buildwithtrace.com": {
+   "key": "buildwithtrace.com",
+   "name": "Trace",
+   "website": "https://buildwithtrace.com/",
+   "cohort": "",
+   "location": "",
+   "one_liner": "AI-native design-to-manufacturing layer for hardware",
+   "sources": [
+    "https://f.inc/portfolio/trace"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [
+    {
+     "name": "Ayo",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    },
+    {
+     "name": "Jeff Allo",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    },
+    {
+     "name": "Olu Afolabi",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    }
+   ],
+   "outcome": "unchecked",
+   "db_id": null,
+   "page_flags": []
+  },
+  "hellotrepo.com": {
+   "key": "hellotrepo.com",
+   "name": "Trepo",
+   "website": "https://hellotrepo.com/",
+   "cohort": "",
+   "location": "",
+   "one_liner": "Fridge OS that auto-orders your groceries.",
+   "sources": [
+    "https://f.inc/portfolio/trepo"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [
+    {
+     "name": "Matt Taylor",
+     "title": "",
+     "linkedin": "",
+     "schools": [
+      "The George Washington University - School of Engineering & Applied Science",
+      "Rangitoto College"
+     ],
+     "edu": "yc",
+     "bio_flags": [],
+     "flags": []
+    },
+    {
+     "name": "Zach Slaughter",
+     "title": "",
+     "linkedin": "",
+     "schools": [
+      "The George Washington University"
+     ],
+     "edu": "yc",
+     "bio_flags": [],
+     "flags": []
+    }
+   ],
+   "outcome": "no-canadian-link",
+   "db_id": null,
+   "page_flags": [],
+   "yc_slug": "trepo"
+  },
+  "wematics.com": {
+   "key": "wematics.com",
+   "name": "Wematics",
+   "website": "https://www.wematics.com/",
+   "cohort": "",
+   "location": "",
+   "one_liner": "Sky-camera networks for solar forecasting.",
+   "sources": [
+    "https://f.inc/portfolio/wematics"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [
+    {
+     "name": "Jose Gomez",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    },
+    {
+     "name": "Max Aragon",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    },
+    {
+     "name": "Paul Matteschk",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    },
+    {
+     "name": "Quentin Paletta",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    }
+   ],
+   "outcome": "unchecked",
+   "db_id": null,
+   "page_flags": []
+  },
+  "scenario.com": {
+   "key": "scenario.com",
+   "name": "Scenario",
+   "website": "https://scenario.com/",
+   "cohort": "",
+   "location": "",
+   "one_liner": "Game art generator for studios.",
+   "sources": [
+    "https://f.inc/portfolio/scenario"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [
+    {
+     "name": "Emmanuel de Maistre",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    },
+    {
+     "name": "Hervé Nivon",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    }
+   ],
+   "outcome": "unchecked",
+   "db_id": null,
+   "page_flags": []
+  },
+  "zeet.co": {
+   "key": "zeet.co",
+   "name": "Zeet",
+   "website": "https://zeet.co/",
+   "cohort": "",
+   "location": "",
+   "one_liner": "The Cloud Companion for Kubernetes & Terraform.",
+   "sources": [
+    "https://f.inc/portfolio/zeet"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [
+    {
+     "name": "Johnny Dallas",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    },
+    {
+     "name": "Zihao Zhang",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": [
+      "in DB as zeet"
+     ]
+    }
+   ],
+   "outcome": "in-db",
+   "db_id": "zeet",
+   "page_flags": []
+  },
+  "zeitmedical.com": {
+   "key": "zeitmedical.com",
+   "name": "Zeit Medical",
+   "website": "https://zeitmedical.com/",
+   "cohort": "",
+   "location": "",
+   "one_liner": "Safety for the brain.",
+   "sources": [
+    "https://f.inc/portfolio/zeit-medical"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [
+    {
+     "name": "Orestis Vardoulis",
+     "title": "",
+     "linkedin": "",
+     "schools": [
+      "Stanford University",
+      "Ecole polytechnique fédérale de Lausanne",
+      "Aristotle University Thessaloniki"
+     ],
+     "edu": "yc",
+     "bio_flags": [],
+     "flags": []
+    },
+    {
+     "name": "Urs Naber",
+     "title": "",
+     "linkedin": "",
+     "schools": [
+      "Stanford University",
+      "Dartmouth Hitchcock Medical Center",
+      "Universität Hamburg"
+     ],
+     "edu": "yc",
+     "bio_flags": [],
+     "flags": []
+    }
+   ],
+   "outcome": "no-canadian-link",
+   "db_id": null,
+   "page_flags": [],
+   "yc_slug": "zeit-medical"
+  },
+  "yummy-future.com": {
+   "key": "yummy-future.com",
+   "name": "Yummy Future",
+   "website": "https://yummy-future.com/",
+   "cohort": "",
+   "location": "",
+   "one_liner": "Robotic Coffee That Scales.",
+   "sources": [
+    "https://f.inc/portfolio/yummy-future"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [
+    {
+     "name": "Garrett Yan",
+     "title": "",
+     "linkedin": "",
+     "schools": [
+      "University of Illinois",
+      "University of Illinois Urbana-Champaign"
+     ],
+     "edu": "yc",
+     "bio_flags": [],
+     "flags": []
+    },
+    {
+     "name": "Jack Cui",
+     "title": "",
+     "linkedin": "",
+     "schools": [
+      "University of Illinois Urbana-Champaign"
+     ],
+     "edu": "yc",
+     "bio_flags": [],
+     "flags": []
+    }
+   ],
+   "outcome": "no-canadian-link",
+   "db_id": null,
+   "page_flags": [],
+   "yc_slug": "yummy-future"
+  },
+  "worldintelligence.company": {
+   "key": "worldintelligence.company",
+   "name": "World Intelligence",
+   "website": "https://worldintelligence.company/",
+   "cohort": "",
+   "location": "",
+   "one_liner": "Data Infrastructure for Physical AI.",
+   "sources": [
+    "https://f.inc/portfolio/world-intelligence"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [
+    {
+     "name": "Grace Zhang",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    },
+    {
+     "name": "Kyle Jiang",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    }
+   ],
+   "outcome": "unchecked",
+   "db_id": null,
+   "page_flags": []
+  },
+  "w.ai": {
+   "key": "w.ai",
+   "name": "Wombo",
+   "website": "https://w.ai/",
+   "cohort": "",
+   "location": "",
+   "one_liner": "AI entertainment apps for images, video and songs.",
+   "sources": [
+    "https://f.inc/portfolio/wombo"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [
+    {
+     "name": "Ben-Zion Benkhin",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    },
+    {
+     "name": "Parshant Utam",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    },
+    {
+     "name": "Vivek Bhakta",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    }
+   ],
+   "outcome": "unchecked",
+   "db_id": null,
+   "page_flags": []
+  },
+  "vendo.run": {
+   "key": "vendo.run",
+   "name": "Vendo",
+   "website": "https://vendo.run/",
+   "cohort": "",
+   "location": "",
+   "one_liner": "Let your users build their own features on top of your product",
+   "sources": [
+    "https://f.inc/portfolio/vendo"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [
+    {
+     "name": "Nour Zahzah",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    },
+    {
+     "name": "Yousef Helal",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    }
+   ],
+   "outcome": "unchecked",
+   "db_id": null,
+   "page_flags": []
+  },
+  "venavitals.com": {
+   "key": "venavitals.com",
+   "name": "Vena Vitals",
+   "website": "https://venavitals.com/",
+   "cohort": "",
+   "location": "",
+   "one_liner": "Wear your health, monitor your pressure continuously.",
+   "sources": [
+    "https://f.inc/portfolio/vena-vitals"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [
+    {
+     "name": "Josh Kim",
+     "title": "",
+     "linkedin": "",
+     "schools": [
+      "University of California, Irvine",
+      "University of Illinois Urbana-Champaign"
+     ],
+     "edu": "yc",
+     "bio_flags": [],
+     "flags": []
+    },
+    {
+     "name": "Michelle Khine",
+     "title": "",
+     "linkedin": "",
+     "schools": [
+      "UC Berkeley and UCSF"
+     ],
+     "edu": "yc",
+     "bio_flags": [],
+     "flags": []
+    },
+    {
+     "name": "Ray Liu",
+     "title": "",
+     "linkedin": "",
+     "schools": [
+      "Harvard Business School",
+      "University of California, Berkeley",
+      "University of Illinois Urbana-Champaign"
+     ],
+     "edu": "yc",
+     "bio_flags": [],
+     "flags": []
+    }
+   ],
+   "outcome": "no-canadian-link",
+   "db_id": null,
+   "page_flags": [],
+   "yc_slug": "vena-vitals"
+  },
+  "unweave.io": {
+   "key": "unweave.io",
+   "name": "Unweave",
+   "website": "https://unweave.io/",
+   "cohort": "",
+   "location": "",
+   "one_liner": "ML infra to train/deploy models fast.",
+   "sources": [
+    "https://f.inc/portfolio/unweave"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [
+    {
+     "name": "Noorvir Aulakh",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    }
+   ],
+   "outcome": "unchecked",
+   "db_id": null,
+   "page_flags": []
+  },
+  "unbrkn.app": {
+   "key": "unbrkn.app",
+   "name": "UNBRKN",
+   "website": "https://unbrkn.app/",
+   "cohort": "",
+   "location": "",
+   "one_liner": "AI Coach to help you quit Nicotine.",
+   "sources": [
+    "https://f.inc/portfolio/unbrkn"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [
+    {
+     "name": "Kobi Kelemen",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    },
+    {
+     "name": "Vaishak Vasanth Kumar",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    }
+   ],
+   "outcome": "unchecked",
+   "db_id": null,
+   "page_flags": []
+  },
+  "ultramail.ai": {
+   "key": "ultramail.ai",
+   "name": "Ultramail",
+   "website": "https://ultramail.ai/",
+   "cohort": "",
+   "location": "",
+   "one_liner": "The Future of Email Is Here.",
+   "sources": [
+    "https://f.inc/portfolio/ultramail"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [
+    {
+     "name": "Ibrahim Ahmed",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    },
+    {
+     "name": "Ian Laffey",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    }
+   ],
+   "outcome": "unchecked",
+   "db_id": null,
+   "page_flags": []
+  },
+  "privsov.com": {
+   "key": "privsov.com",
+   "name": "The Privacy and Sovereignty Company",
+   "website": "https://privsov.com/",
+   "cohort": "",
+   "location": "",
+   "one_liner": "Tools to protect individual privacy and freedom.",
+   "sources": [
+    "https://f.inc/portfolio/the-privacy-and-sovereignty-company"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [
+    {
+     "name": "Adam Cohen Hillel",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    }
+   ],
+   "outcome": "unchecked",
+   "db_id": null,
+   "page_flags": []
+  },
+  "tarteel.ai": {
+   "key": "tarteel.ai",
+   "name": "Tarteel",
+   "website": "https://tarteel.ai/",
+   "cohort": "",
+   "location": "",
+   "one_liner": "AI Quran recitation app.",
+   "sources": [
+    "https://f.inc/portfolio/tarteel"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [
+    {
+     "name": "Anas Abou Allaban",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    },
+    {
+     "name": "Aqeel Mohammad",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    }
+   ],
+   "outcome": "unchecked",
+   "db_id": null,
+   "page_flags": []
+  },
+  "spindl.xyz": {
+   "key": "spindl.xyz",
+   "name": "Spindl",
+   "website": "https://spindl.xyz/",
+   "cohort": "",
+   "location": "",
+   "one_liner": "Attribution and user-acquisition measurement for Web 3.",
+   "sources": [
+    "https://f.inc/portfolio/spindl"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [
+    {
+     "name": "Antonio Garcia-Martinez",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    }
+   ],
+   "outcome": "unchecked",
+   "db_id": null,
+   "page_flags": []
+  },
+  "sobrief.com": {
+   "key": "sobrief.com",
+   "name": "SoBrief",
+   "website": "https://sobrief.com/",
+   "cohort": "",
+   "location": "",
+   "one_liner": "AI book summaries and audio narrations for quick learning.​",
+   "sources": [
+    "https://f.inc/portfolio/sobrief"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [
+    {
+     "name": "Eric Jung",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    }
+   ],
+   "outcome": "unchecked",
+   "db_id": null,
+   "page_flags": []
+  },
+  "simonsaysai.com": {
+   "key": "simonsaysai.com",
+   "name": "Simon Says",
+   "website": "https://simonsaysai.com/",
+   "cohort": "",
+   "location": "",
+   "one_liner": "Figma for video editing.",
+   "sources": [
+    "https://f.inc/portfolio/simon-says"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [
+    {
+     "name": "Shamir Allibhai",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": [
+      "in DB as eddie-ai"
+     ]
+    }
+   ],
+   "outcome": "pending",
+   "db_id": null,
+   "page_flags": []
+  },
+  "siliconmania.tv": {
+   "key": "siliconmania.tv",
+   "name": "Silicon Mania",
+   "website": "https://siliconmania.tv/",
+   "cohort": "",
+   "location": "",
+   "one_liner": "the most entertaining tech media company",
+   "sources": [
+    "https://f.inc/portfolio/silicon-mania"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [
+    {
+     "name": "Adil",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    },
+    {
+     "name": "Gabriel Ramans",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    }
+   ],
+   "outcome": "unchecked",
+   "db_id": null,
+   "page_flags": []
+  },
+  "remotechess.co": {
+   "key": "remotechess.co",
+   "name": "RemoteChess",
+   "website": "https://remotechess.co/",
+   "cohort": "",
+   "location": "",
+   "one_liner": "A robotic chessboard that brings online chess IRL.",
+   "sources": [
+    "https://f.inc/portfolio/remotechess"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [
+    {
+     "name": "Jeremiah Woldabezgi",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    }
+   ],
+   "outcome": "unchecked",
+   "db_id": null,
+   "page_flags": []
+  },
+  "remoroo.com": {
+   "key": "remoroo.com",
+   "name": "Remoroo",
+   "website": "https://remoroo.com/",
+   "cohort": "",
+   "location": "",
+   "one_liner": "The skill engine for robots.",
+   "sources": [
+    "https://f.inc/portfolio/remoroo"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [
+    {
+     "name": "Adham Ghazali",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    },
+    {
+     "name": "Rawad Aboud",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    }
+   ],
+   "outcome": "unchecked",
+   "db_id": null,
+   "page_flags": []
+  },
+  "readyplayer.me": {
+   "key": "readyplayer.me",
+   "name": "Ready Player Me",
+   "website": "https://readyplayer.me/",
+   "cohort": "",
+   "location": "",
+   "one_liner": "Cross-game 3D avatars for virtual worlds.",
+   "sources": [
+    "https://f.inc/portfolio/ready-player-me"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [
+    {
+     "name": "Haver Järveoja",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    },
+    {
+     "name": "Kaspar Tiri",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    },
+    {
+     "name": "Rainer Selvet",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    },
+    {
+     "name": "Timmu Tõke",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    }
+   ],
+   "outcome": "unchecked",
+   "db_id": null,
+   "page_flags": []
+  },
+  "rally.video": {
+   "key": "rally.video",
+   "name": "Rally",
+   "website": "https://rally.video/",
+   "cohort": "",
+   "location": "",
+   "one_liner": "Transforming online meetings.",
+   "sources": [
+    "https://f.inc/portfolio/rally"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [
+    {
+     "name": "Ali Jiwani",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    }
+   ],
+   "outcome": "unchecked",
+   "db_id": null,
+   "page_flags": []
+  },
+  "pointer.gg": {
+   "key": "pointer.gg",
+   "name": "Pointer.gg",
+   "website": "https://pointer.gg/",
+   "cohort": "",
+   "location": "",
+   "one_liner": "Instant work opportunities for devs in crypto.",
+   "sources": [
+    "https://f.inc/portfolio/pointer-gg"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [
+    {
+     "name": "Kenneth Cassel",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    }
+   ],
+   "outcome": "unchecked",
+   "db_id": null,
+   "page_flags": []
+  },
+  "playscape.gg": {
+   "key": "playscape.gg",
+   "name": "playscape",
+   "website": "https://playscape.gg/",
+   "cohort": "",
+   "location": "",
+   "one_liner": "make a game without code.",
+   "sources": [
+    "https://f.inc/portfolio/playscape"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [
+    {
+     "name": "anish thite",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    }
+   ],
+   "outcome": "unchecked",
+   "db_id": null,
+   "page_flags": []
+  },
+  "pirouettepharma.com": {
+   "key": "pirouettepharma.com",
+   "name": "Pirouette Pharma",
+   "website": "https://pirouettepharma.com/",
+   "cohort": "",
+   "location": "",
+   "one_liner": "Easily administer a dose in seconds.",
+   "sources": [
+    "https://f.inc/portfolio/pirouette-pharma"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [
+    {
+     "name": "Conor Culllinane",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    }
+   ],
+   "outcome": "unchecked",
+   "db_id": null,
+   "page_flags": [],
+   "yc_slug": "pirouette-pharma"
+  },
+  "hyperwriteai.com": {
+   "key": "hyperwriteai.com",
+   "name": "Otherside AI",
+   "website": "https://www.hyperwriteai.com/",
+   "cohort": "",
+   "location": "",
+   "one_liner": "We're building you an AI Personal Assistant.",
+   "sources": [
+    "https://f.inc/portfolio/otherside-ai"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [
+    {
+     "name": "Jason Kuperberg",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    },
+    {
+     "name": "Matthew Shumer",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    }
+   ],
+   "outcome": "unchecked",
+   "db_id": null,
+   "page_flags": []
+  },
+  "operand.ai": {
+   "key": "operand.ai",
+   "name": "Operand",
+   "website": "https://operand.ai/",
+   "cohort": "",
+   "location": "",
+   "one_liner": "Pricing engine for retail brands.",
+   "sources": [
+    "https://f.inc/portfolio/operand"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [
+    {
+     "name": "Morgan Gallant",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    },
+    {
+     "name": "Xander Don-Wauchope",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    }
+   ],
+   "outcome": "unchecked",
+   "db_id": null,
+   "page_flags": []
+  },
+  "omnipilot.ai": {
+   "key": "omnipilot.ai",
+   "name": "Omnipilot",
+   "website": "https://omnipilot.ai/",
+   "cohort": "",
+   "location": "",
+   "one_liner": "Your AI copilot everywhere on macOS.",
+   "sources": [
+    "https://f.inc/portfolio/omnipilot"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [
+    {
+     "name": "Michael Jelly",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    }
+   ],
+   "outcome": "unchecked",
+   "db_id": null,
+   "page_flags": []
+  },
+  "omgrab.com": {
+   "key": "omgrab.com",
+   "name": "OMGrab",
+   "website": "https://www.omgrab.com/",
+   "cohort": "",
+   "location": "",
+   "one_liner": "Open-source multimodal annotation tools.",
+   "sources": [
+    "https://f.inc/portfolio/omgrab"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [
+    {
+     "name": "Antoine Jamme",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    },
+    {
+     "name": "Hendrik Chiche",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    },
+    {
+     "name": "Isaac Neal",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    }
+   ],
+   "outcome": "unchecked",
+   "db_id": null,
+   "page_flags": []
+  },
+  "nullhypothesis.inc": {
+   "key": "nullhypothesis.inc",
+   "name": "Null Hypothesis",
+   "website": "https://nullhypothesis.inc/",
+   "cohort": "",
+   "location": "",
+   "one_liner": "Embodied Gameplay AR/VR Platform.",
+   "sources": [
+    "https://f.inc/portfolio/null-hypothesis"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [
+    {
+     "name": "Matthew Harris",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    }
+   ],
+   "outcome": "unchecked",
+   "db_id": null,
+   "page_flags": []
+  },
+  "nexavision.ai": {
+   "key": "nexavision.ai",
+   "name": "Nexavision",
+   "website": "https://nexavision.ai/",
+   "cohort": "",
+   "location": "",
+   "one_liner": "Next Gen AI for Sports Analytics.",
+   "sources": [
+    "https://f.inc/portfolio/nexavision"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [
+    {
+     "name": "Amar Singh",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    }
+   ],
+   "outcome": "unchecked",
+   "db_id": null,
+   "page_flags": []
+  },
+  "myr.gg": {
+   "key": "myr.gg",
+   "name": "Myr",
+   "website": "https://myr.gg/",
+   "cohort": "",
+   "location": "",
+   "one_liner": "VR games studio.",
+   "sources": [
+    "https://f.inc/portfolio/myr"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [
+    {
+     "name": "Hamza Siddiqui",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    }
+   ],
+   "outcome": "unchecked",
+   "db_id": null,
+   "page_flags": []
+  },
+  "miniba.co": {
+   "key": "miniba.co",
+   "name": "Miniba",
+   "website": "https://miniba.co/",
+   "cohort": "",
+   "location": "",
+   "one_liner": "Supermarkets in your Airbnb.",
+   "sources": [
+    "https://f.inc/portfolio/miniba"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [
+    {
+     "name": "Qudus Quadri",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    },
+    {
+     "name": "Tunde Ademuyiwa",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    }
+   ],
+   "outcome": "unchecked",
+   "db_id": null,
+   "page_flags": []
+  },
+  "millionvictories.com": {
+   "key": "millionvictories.com",
+   "name": "Million Victories",
+   "website": "https://millionvictories.com/",
+   "cohort": "",
+   "location": "",
+   "one_liner": "Game Studio.",
+   "sources": [
+    "https://f.inc/portfolio/million-victories"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [
+    {
+     "name": "Benoît Ducrest",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    },
+    {
+     "name": "Celine Espiet-Allary",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    }
+   ],
+   "outcome": "unchecked",
+   "db_id": null,
+   "page_flags": []
+  },
+  "matchday.com": {
+   "key": "matchday.com",
+   "name": "Matchday",
+   "website": "https://matchday.com/",
+   "cohort": "",
+   "location": "",
+   "one_liner": "Building the game for the five billion soccer fans.",
+   "sources": [
+    "https://f.inc/portfolio/matchday"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [
+    {
+     "name": "Benny Wong",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    },
+    {
+     "name": "Derrick Ko",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    }
+   ],
+   "outcome": "unchecked",
+   "db_id": null,
+   "page_flags": []
+  },
+  "magicflow.com": {
+   "key": "magicflow.com",
+   "name": "Magic Flow",
+   "website": "https://magicflow.com/",
+   "cohort": "",
+   "location": "",
+   "one_liner": "AI productivity tracker.",
+   "sources": [
+    "https://f.inc/portfolio/magic-flow"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [
+    {
+     "name": "Michael Jelly",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    }
+   ],
+   "outcome": "unchecked",
+   "db_id": null,
+   "page_flags": []
+  },
+  "0xmacro.com": {
+   "key": "0xmacro.com",
+   "name": "Macro Audits",
+   "website": "https://0xmacro.com/",
+   "cohort": "",
+   "location": "",
+   "one_liner": "Secure your next web3 project.",
+   "sources": [
+    "https://f.inc/portfolio/macro-audits"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [
+    {
+     "name": "Harsh Patel",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    }
+   ],
+   "outcome": "unchecked",
+   "db_id": null,
+   "page_flags": []
+  },
+  "usenivel.com": {
+   "key": "usenivel.com",
+   "name": "Lumaa",
+   "website": "https://usenivel.com/",
+   "cohort": "",
+   "location": "",
+   "one_liner": "Vendor RFP search and response.",
+   "sources": [
+    "https://f.inc/portfolio/lumaa"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [
+    {
+     "name": "Luis F. M. Cerqueira",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    },
+    {
+     "name": "Madhumitha Dinakaran",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    }
+   ],
+   "outcome": "unchecked",
+   "db_id": null,
+   "page_flags": []
+  },
+  "uselayerup.com": {
+   "key": "uselayerup.com",
+   "name": "Layerup",
+   "website": "https://uselayerup.com/",
+   "cohort": "",
+   "location": "",
+   "one_liner": "AI Agents for Financial Institutions.",
+   "sources": [
+    "https://f.inc/portfolio/layerup"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [
+    {
+     "name": "Arnav Bathla",
+     "title": "",
+     "linkedin": "",
+     "schools": [
+      "University of Victoria",
+      "UWC Mahindra College"
+     ],
+     "edu": "yc",
+     "bio_flags": [],
+     "flags": [
+      "University of Victoria"
+     ]
+    }
+   ],
+   "outcome": "pending",
+   "db_id": null,
+   "page_flags": [],
+   "yc_slug": "layerup"
+  },
+  "kendal.ai": {
+   "key": "kendal.ai",
+   "name": "Kendal",
+   "website": "https://kendal.ai/",
+   "cohort": "",
+   "location": "",
+   "one_liner": "AI Assistant for Real Estate Brokerages.",
+   "sources": [
+    "https://f.inc/portfolio/kendal"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [
+    {
+     "name": "Joel Alexander",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    }
+   ],
+   "outcome": "unchecked",
+   "db_id": null,
+   "page_flags": []
+  },
+  "kayyo.co": {
+   "key": "kayyo.co",
+   "name": "Kayyo",
+   "website": "https://kayyo.co/",
+   "cohort": "",
+   "location": "",
+   "one_liner": "AI MMA trainer in your pocket.",
+   "sources": [
+    "https://f.inc/portfolio/kayyo"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [
+    {
+     "name": "Imran Muthuvappa",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    },
+    {
+     "name": "Labib Yasir",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    }
+   ],
+   "outcome": "unchecked",
+   "db_id": null,
+   "page_flags": []
+  },
+  "joonapp.io": {
+   "key": "joonapp.io",
+   "name": "Joon Health",
+   "website": "https://joonapp.io/",
+   "cohort": "",
+   "location": "",
+   "one_liner": "Video game that motivates ADHD kids in real-life.",
+   "sources": [
+    "https://f.inc/portfolio/joon-health"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [
+    {
+     "name": "Brad Brenner",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    },
+    {
+     "name": "Isaac Eaves",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    },
+    {
+     "name": "Kevin Bunarjo",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    }
+   ],
+   "outcome": "unchecked",
+   "db_id": null,
+   "page_flags": []
+  },
+  "ion.design": {
+   "key": "ion.design",
+   "name": "ION",
+   "website": "https://ion.design/",
+   "cohort": "",
+   "location": "",
+   "one_liner": "Autonomous AI Product Designer.",
+   "sources": [
+    "https://f.inc/portfolio/ion"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [
+    {
+     "name": "Samraaj Bath",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    },
+    {
+     "name": "Samuel Barnholdt",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    }
+   ],
+   "outcome": "unchecked",
+   "db_id": null,
+   "page_flags": []
+  },
+  "inerxia.ai": {
+   "key": "inerxia.ai",
+   "name": "Inerxia",
+   "website": "https://inerxia.ai/",
+   "cohort": "",
+   "location": "",
+   "one_liner": "Autonomous retention engine for subscription companies",
+   "sources": [
+    "https://f.inc/portfolio/inerxia"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [
+    {
+     "name": "David Norato",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    },
+    {
+     "name": "Sebas",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    }
+   ],
+   "outcome": "unchecked",
+   "db_id": null,
+   "page_flags": []
+  },
+  "huddle01.com": {
+   "key": "huddle01.com",
+   "name": "Huddle01",
+   "website": "https://huddle01.com/",
+   "cohort": "",
+   "location": "",
+   "one_liner": "DePIN for RTC.",
+   "sources": [
+    "https://f.inc/portfolio/huddle01"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [
+    {
+     "name": "Ayush Ranjan",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    },
+    {
+     "name": "Susmit Ranjan",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    }
+   ],
+   "outcome": "unchecked",
+   "db_id": null,
+   "page_flags": []
+  },
+  "heroicstory.com": {
+   "key": "heroicstory.com",
+   "name": "Heroic Story",
+   "website": "https://heroicstory.com/",
+   "cohort": "",
+   "location": "",
+   "one_liner": "Web3 storytelling hub for creators and collectors.",
+   "sources": [
+    "https://f.inc/portfolio/heroic-story"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [
+    {
+     "name": "Jay Rosenkrantz",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    },
+    {
+     "name": "Scott Rosenkrantz",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    }
+   ],
+   "outcome": "unchecked",
+   "db_id": null,
+   "page_flags": []
+  },
+  "herdcycle.com": {
+   "key": "herdcycle.com",
+   "name": "HerdCycle",
+   "website": "https://herdcycle.com/",
+   "cohort": "",
+   "location": "",
+   "one_liner": "Smart Cattle Ear Tag.",
+   "sources": [
+    "https://f.inc/portfolio/herdcycle"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [
+    {
+     "name": "Adan Guzman",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    }
+   ],
+   "outcome": "unchecked",
+   "db_id": null,
+   "page_flags": []
+  },
+  "guardianapp.com": {
+   "key": "guardianapp.com",
+   "name": "Guardian",
+   "website": "https://guardianapp.com/",
+   "cohort": "",
+   "location": "",
+   "one_liner": "Digital privacy simplified.",
+   "sources": [
+    "https://f.inc/portfolio/guardian"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [
+    {
+     "name": "Will Strafach",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    }
+   ],
+   "outcome": "unchecked",
+   "db_id": null,
+   "page_flags": []
+  },
+  "ggwp.com": {
+   "key": "ggwp.com",
+   "name": "GGWP",
+   "website": "https://ggwp.com/",
+   "cohort": "",
+   "location": "",
+   "one_liner": "AI moderation for holistic game community management.",
+   "sources": [
+    "https://f.inc/portfolio/ggwp"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [
+    {
+     "name": "Kun Gao",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    }
+   ],
+   "outcome": "unchecked",
+   "db_id": null,
+   "page_flags": []
+  },
+  "geppetto": {
+   "key": "geppetto",
+   "name": "Geppetto AI",
+   "website": "",
+   "cohort": "",
+   "location": "",
+   "one_liner": "",
+   "sources": [
+    "https://f.inc/portfolio/geppetto-ai"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [
+    {
+     "name": "Edward Saatchi",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    }
+   ],
+   "outcome": "unchecked",
+   "db_id": null,
+   "page_flags": []
+  },
+  "gabber.dev": {
+   "key": "gabber.dev",
+   "name": "Gabber",
+   "website": "https://gabber.dev/",
+   "cohort": "",
+   "location": "",
+   "one_liner": "Build realtime AI.",
+   "sources": [
+    "https://f.inc/portfolio/gabber"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [
+    {
+     "name": "Jack Dwyer",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    },
+    {
+     "name": "Neil Dwyer",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    }
+   ],
+   "outcome": "unchecked",
+   "db_id": null,
+   "page_flags": []
+  },
+  "ensohealth.ai": {
+   "key": "ensohealth.ai",
+   "name": "Enso Biosciences",
+   "website": "https://www.ensohealth.ai/",
+   "cohort": "",
+   "location": "",
+   "one_liner": "The frontier AI labs for precision oncology",
+   "sources": [
+    "https://f.inc/portfolio/enso-biosciences"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [
+    {
+     "name": "Luca Maria Menga",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    },
+    {
+     "name": "Mattia Faini",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    }
+   ],
+   "outcome": "unchecked",
+   "db_id": null,
+   "page_flags": []
+  },
+  "engold.io": {
+   "key": "engold.io",
+   "name": "Engold",
+   "website": "https://engold.io/",
+   "cohort": "",
+   "location": "",
+   "one_liner": "",
+   "sources": [
+    "https://f.inc/portfolio/engold"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [
+    {
+     "name": "Eva",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    }
+   ],
+   "outcome": "unchecked",
+   "db_id": null,
+   "page_flags": []
+  },
+  "dataleap.ai": {
+   "key": "dataleap.ai",
+   "name": "Dataleap",
+   "website": "https://dataleap.ai/",
+   "cohort": "",
+   "location": "",
+   "one_liner": "GenAI market-research platform.",
+   "sources": [
+    "https://f.inc/portfolio/dataleap"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [
+    {
+     "name": "Jan Damm",
+     "title": "",
+     "linkedin": "",
+     "schools": [
+      "Center for Digital Technology and Management",
+      "Technical University of Munich",
+      "National University of Singapore",
+      "Tsinghua University",
+      "RWTH Aachen University",
+      "The Wharton School, University of Pennsylvania"
+     ],
+     "edu": "yc",
+     "bio_flags": [],
+     "flags": []
+    },
+    {
+     "name": "Jan-Hendrik Ruettinger",
+     "title": "",
+     "linkedin": "",
+     "schools": [
+      "Technical University of Munich",
+      "Alexander University Erlangen",
+      "University of Oxford",
+      "University of Erlangen-Nuremberg"
+     ],
+     "edu": "yc",
+     "bio_flags": [],
+     "flags": []
+    }
+   ],
+   "outcome": "no-canadian-link",
+   "db_id": null,
+   "page_flags": [],
+   "yc_slug": "dataleap"
+  },
+  "cypherock.com": {
+   "key": "cypherock.com",
+   "name": "Cypherock",
+   "website": "https://cypherock.com/",
+   "cohort": "",
+   "location": "",
+   "one_liner": "Cypherock is building the World's safest web3 wallet.",
+   "sources": [
+    "https://f.inc/portfolio/cypherock"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [
+    {
+     "name": "Rohan Agarwal",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    },
+    {
+     "name": "Vipul Saini",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    }
+   ],
+   "outcome": "unchecked",
+   "db_id": null,
+   "page_flags": []
+  },
+  "coplay.dev": {
+   "key": "coplay.dev",
+   "name": "Coplay",
+   "website": "https://coplay.dev/",
+   "cohort": "",
+   "location": "",
+   "one_liner": "AI copilots for game engines.",
+   "sources": [
+    "https://f.inc/portfolio/coplay"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [
+    {
+     "name": "Joned Sarwar",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    },
+    {
+     "name": "Jos van der Westhuizen",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    },
+    {
+     "name": "Marcus Sanatan",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    }
+   ],
+   "outcome": "unchecked",
+   "db_id": null,
+   "page_flags": []
+  },
+  "compiler.inc": {
+   "key": "compiler.inc",
+   "name": "Compiler",
+   "website": "https://compiler.inc/",
+   "cohort": "",
+   "location": "",
+   "one_liner": "Add AI to your app in minutes.",
+   "sources": [
+    "https://f.inc/portfolio/compiler"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [
+    {
+     "name": "Atharva Vaidya",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    },
+    {
+     "name": "Aure Prochazka",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    },
+    {
+     "name": "Maximilian Maksutovic",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    }
+   ],
+   "outcome": "unchecked",
+   "db_id": null,
+   "page_flags": []
+  },
+  "causal.app": {
+   "key": "causal.app",
+   "name": "Causal",
+   "website": "https://causal.app/",
+   "cohort": "",
+   "location": "",
+   "one_liner": "Financial planning made simple.",
+   "sources": [
+    "https://f.inc/portfolio/causal"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [
+    {
+     "name": "Lukas Köbis",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    },
+    {
+     "name": "Taimur Abdaal",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    }
+   ],
+   "outcome": "unchecked",
+   "db_id": null,
+   "page_flags": []
+  },
+  "boxtree.gg": {
+   "key": "boxtree.gg",
+   "name": "Boxtree",
+   "website": "https://boxtree.gg/",
+   "cohort": "",
+   "location": "",
+   "one_liner": "Family games for spatial computing.",
+   "sources": [
+    "https://f.inc/portfolio/boxtree"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [
+    {
+     "name": "Braulio Chavez",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    },
+    {
+     "name": "Ethan Sherbondy",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    }
+   ],
+   "outcome": "unchecked",
+   "db_id": null,
+   "page_flags": []
+  },
+  "boondoggle.ai": {
+   "key": "boondoggle.ai",
+   "name": "Boondoggle",
+   "website": "https://boondoggle.ai/",
+   "cohort": "",
+   "location": "",
+   "one_liner": "Generate AI workflows from all your team's apps.",
+   "sources": [
+    "https://f.inc/portfolio/boondoggle"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [
+    {
+     "name": "Blake Faulkner",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    },
+    {
+     "name": "Raj Thaker",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    }
+   ],
+   "outcome": "unchecked",
+   "db_id": null,
+   "page_flags": []
+  },
+  "revelvr.com": {
+   "key": "revelvr.com",
+   "name": "Blobtown",
+   "website": "https://revelvr.com/",
+   "cohort": "",
+   "location": "",
+   "one_liner": "Creative social VR game experiences.",
+   "sources": [
+    "https://f.inc/portfolio/blobtown"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [
+    {
+     "name": "Mischa Winkler",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    }
+   ],
+   "outcome": "unchecked",
+   "db_id": null,
+   "page_flags": []
+  },
+  "bitscrypto.com": {
+   "key": "bitscrypto.com",
+   "name": "Bits",
+   "website": "https://bitscrypto.com/",
+   "cohort": "",
+   "location": "",
+   "one_liner": "Invest spare change from every purchase into crypto.",
+   "sources": [
+    "https://f.inc/portfolio/bits"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [
+    {
+     "name": "Jameson Rader",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    },
+    {
+     "name": "Nick Bembenek",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    }
+   ],
+   "outcome": "unchecked",
+   "db_id": null,
+   "page_flags": []
+  },
+  "betterbrain.ai": {
+   "key": "betterbrain.ai",
+   "name": "Betterbrain",
+   "website": "https://betterbrain.ai/",
+   "cohort": "",
+   "location": "",
+   "one_liner": "AI copilot for company data.",
+   "sources": [
+    "https://f.inc/portfolio/betterbrain"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [
+    {
+     "name": "Abhishek Bhargava",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    }
+   ],
+   "outcome": "unchecked",
+   "db_id": null,
+   "page_flags": []
+  },
+  "audioread.com": {
+   "key": "audioread.com",
+   "name": "Audioread",
+   "website": "https://audioread.com/",
+   "cohort": "",
+   "location": "",
+   "one_liner": "Turns any article/text into natural-sounding audio/podcasts.",
+   "sources": [
+    "https://f.inc/portfolio/audioread"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [
+    {
+     "name": "Eric Jung",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    }
+   ],
+   "outcome": "unchecked",
+   "db_id": null,
+   "page_flags": []
+  },
+  "alakazam.gg": {
+   "key": "alakazam.gg",
+   "name": "Alakazam",
+   "website": "https://alakazam.gg/",
+   "cohort": "",
+   "location": "",
+   "one_liner": "The World Model Game Engine.",
+   "sources": [
+    "https://f.inc/portfolio/alakazam"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [
+    {
+     "name": "Hugo Hernandez",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    }
+   ],
+   "outcome": "unchecked",
+   "db_id": null,
+   "page_flags": []
+  },
+  "agentspark.ai": {
+   "key": "agentspark.ai",
+   "name": "AgentSpark",
+   "website": "https://agentspark.ai/",
+   "cohort": "",
+   "location": "",
+   "one_liner": "AI-Native Compliance for Supply Finance.",
+   "sources": [
+    "https://f.inc/portfolio/agentspark"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [
+    {
+     "name": "Ethan Duong Lim",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    },
+    {
+     "name": "Ryan Hu",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    }
+   ],
+   "outcome": "unchecked",
+   "db_id": null,
+   "page_flags": []
+  },
+  "afriex.com": {
+   "key": "afriex.com",
+   "name": "Afriex",
+   "website": "https://afriex.com/",
+   "cohort": "",
+   "location": "",
+   "one_liner": "Send and receive money in minutes.",
+   "sources": [
+    "https://f.inc/portfolio/afriex"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [
+    {
+     "name": "John Obirije",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    },
+    {
+     "name": "Tope Alabi",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    }
+   ],
+   "outcome": "unchecked",
+   "db_id": null,
+   "page_flags": []
+  },
+  "welcome.adauris.ai": {
+   "key": "welcome.adauris.ai",
+   "name": "Adauris",
+   "website": "https://welcome.adauris.ai/",
+   "cohort": "",
+   "location": "",
+   "one_liner": "Create a branded podcast and identify high-intent leads.",
+   "sources": [
+    "https://f.inc/portfolio/adauris"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [
+    {
+     "name": "Logan Underwood",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    },
+    {
+     "name": "Tina Haertel",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    },
+    {
+     "name": "Ve Sharma",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    }
+   ],
+   "outcome": "unchecked",
+   "db_id": null,
+   "page_flags": []
+  },
+  "axialcomposite.com": {
+   "key": "axialcomposite.com",
+   "name": "Axial",
+   "website": "https://axialcomposite.com/",
+   "cohort": "",
+   "location": "",
+   "one_liner": "Automating thermoplastic composites manufacturing.",
+   "sources": [
+    "https://f.inc/portfolio/axial"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [
+    {
+     "name": "Peppe Rapisarda",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    }
+   ],
+   "outcome": "unchecked",
+   "db_id": null,
+   "page_flags": []
+  },
+  "chimingsteam": {
+   "key": "chimingsteam",
+   "name": "Chiming's team",
+   "website": "",
+   "cohort": "",
+   "location": "",
+   "one_liner": "",
+   "sources": [
+    "https://f.inc/portfolio/chiming-s-team"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [
+    {
+     "name": "Chiming Wang",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    }
+   ],
+   "outcome": "unchecked",
+   "db_id": null,
+   "page_flags": []
+  },
+  "egocentric.com": {
+   "key": "egocentric.com",
+   "name": "Egocentric",
+   "website": "https://egocentric.com/",
+   "cohort": "",
+   "location": "",
+   "one_liner": "Building physical general intelligence with real-world data.",
+   "sources": [
+    "https://f.inc/portfolio/egocentric"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [],
+   "outcome": "no-founders",
+   "db_id": null,
+   "page_flags": []
+  },
+  "haseabsteam": {
+   "key": "haseabsteam",
+   "name": "Haseab's team",
+   "website": "",
+   "cohort": "",
+   "location": "",
+   "one_liner": "building finc",
+   "sources": [
+    "https://f.inc/portfolio/haseab-s-team"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [
+    {
+     "name": "Haseab Ullah",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    }
+   ],
+   "outcome": "unchecked",
+   "db_id": null,
+   "page_flags": []
+  },
+  "hup": {
+   "key": "hup",
+   "name": "Hup AI, Inc.",
+   "website": "",
+   "cohort": "",
+   "location": "",
+   "one_liner": "An AI home assistant that sees, hears, and acts without a prompt.",
+   "sources": [
+    "https://f.inc/portfolio/hup-ai-inc"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [
+    {
+     "name": "Stan Mattingly",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    }
+   ],
+   "outcome": "unchecked",
+   "db_id": null,
+   "page_flags": []
+  },
+  "pivectorlabsycw27": {
+   "key": "pivectorlabsycw27",
+   "name": "Pivector Labs (YC W27)",
+   "website": "",
+   "cohort": "",
+   "location": "",
+   "one_liner": "Ultrafast Atomic Scale 3D Metrology for AI chips (YC W27)",
+   "sources": [
+    "https://f.inc/portfolio/pivector-labs-yc-w27"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [
+    {
+     "name": "Akshay Dipakkumar Harlalka",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    },
+    {
+     "name": "Anni K P",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    }
+   ],
+   "outcome": "unchecked",
+   "db_id": null,
+   "page_flags": []
+  },
+  "ukisaitest": {
+   "key": "ukisaitest",
+   "name": "UkisAI (test)",
+   "website": "",
+   "cohort": "",
+   "location": "",
+   "one_liner": "TEST team for Odin testing - not a real company",
+   "sources": [
+    "https://f.inc/portfolio/ukisai-test"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [
+    {
+     "name": "Odin test)",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    },
+    {
+     "name": "FCom QA Founder",
+     "title": "",
+     "linkedin": "",
+     "schools": [],
+     "edu": "unchecked",
+     "bio_flags": [],
+     "flags": []
+    }
+   ],
+   "outcome": "unchecked",
+   "db_id": null,
+   "page_flags": []
+  }
+ }
+}

@@ -1,0 +1,1624 @@
+{
+ "program": "Afore Capital",
+ "source": "https://www.afore.vc/portfolio",
+ "sweeps": [
+  {
+   "date": "2026-12-11",
+   "how": "fetch",
+   "listed": 100,
+   "new": 100,
+   "new_founders": 0
+  }
+ ],
+ "companies": {
+  "agentops.ai": {
+   "key": "agentops.ai",
+   "name": "AgentOps",
+   "website": "https://www.agentops.ai/",
+   "cohort": "",
+   "location": "San Francisco, California",
+   "one_liner": "A benchmarking, testing, and compliance developer platform for building reliable AI agents.",
+   "sources": [
+    "https://www.afore.vc/portfolio"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [],
+   "outcome": "in-db",
+   "db_id": "agentops",
+   "page_flags": []
+  },
+  "amicuslaw.ai": {
+   "key": "amicuslaw.ai",
+   "name": "Amicus Law",
+   "website": "https://amicuslaw.ai/",
+   "cohort": "",
+   "location": "",
+   "one_liner": "A vertical AI solution for the legal space.",
+   "sources": [
+    "https://www.afore.vc/portfolio"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [],
+   "outcome": "no-founders",
+   "db_id": null,
+   "page_flags": []
+  },
+  "andrena.com": {
+   "key": "andrena.com",
+   "name": "Andrena",
+   "website": "https://andrena.com/",
+   "cohort": "",
+   "location": "New York, New York",
+   "one_liner": "High speed wireless Internet at a fraction of the cost.",
+   "sources": [
+    "https://www.afore.vc/portfolio"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [],
+   "outcome": "no-founders",
+   "db_id": null,
+   "page_flags": []
+  },
+  "arrowhq.com": {
+   "key": "arrowhq.com",
+   "name": "Arrow",
+   "website": "https://arrowhq.com/",
+   "cohort": "",
+   "location": "New York, New York",
+   "one_liner": "Fast and accurate healthcare payments for health plans and providers.",
+   "sources": [
+    "https://www.afore.vc/portfolio"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [],
+   "outcome": "no-founders",
+   "db_id": null,
+   "page_flags": []
+  },
+  "baselayerhq.com": {
+   "key": "baselayerhq.com",
+   "name": "Baselayer",
+   "website": "https://baselayerhq.com/",
+   "cohort": "",
+   "location": "New York, New York",
+   "one_liner": "Business Credit Bureau & all related aspects (B2B Fraud Prevention, KYB, Credit Score).",
+   "sources": [
+    "https://www.afore.vc/portfolio"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [],
+   "outcome": "no-founders",
+   "db_id": null,
+   "page_flags": []
+  },
+  "basis.so": {
+   "key": "basis.so",
+   "name": "Basis",
+   "website": "https://basis.so/",
+   "cohort": "",
+   "location": "San Francisco, California",
+   "one_liner": "Empowers your finance team to provide nextgen insights to the rest of the organization.",
+   "sources": [
+    "https://www.afore.vc/portfolio"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [],
+   "outcome": "no-founders",
+   "db_id": null,
+   "page_flags": []
+  },
+  "beatbread.com": {
+   "key": "beatbread.com",
+   "name": "BeatBread",
+   "website": "https://beatbread.com/",
+   "cohort": "",
+   "location": "Los Angeles, California",
+   "one_liner": "Platform that provides funding to musicians while allowing them to choose their partners and retain complete ownership.",
+   "sources": [
+    "https://www.afore.vc/portfolio"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [],
+   "outcome": "no-founders",
+   "db_id": null,
+   "page_flags": []
+  },
+  "benchsci.com": {
+   "key": "benchsci.com",
+   "name": "Benchsci",
+   "website": "https://www.benchsci.com/",
+   "cohort": "",
+   "location": "Canada",
+   "one_liner": "Machine learning platform that empowers biomedical scientists to plan and execute more successful experiments.",
+   "sources": [
+    "https://www.afore.vc/portfolio"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [],
+   "outcome": "pending",
+   "db_id": null,
+   "page_flags": [
+    "bio: canad"
+   ]
+  },
+  "betterup.com": {
+   "key": "betterup.com",
+   "name": "BetterUp",
+   "website": "https://www.betterup.com/",
+   "cohort": "",
+   "location": "San Francisco, California",
+   "one_liner": "Executive coaching for everyone.",
+   "sources": [
+    "https://www.afore.vc/portfolio"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [],
+   "outcome": "no-founders",
+   "db_id": null,
+   "page_flags": []
+  },
+  "gobloominghealth.com": {
+   "key": "gobloominghealth.com",
+   "name": "Blooming Health",
+   "website": "https://gobloominghealth.com/",
+   "cohort": "",
+   "location": "New York, New York",
+   "one_liner": "Communications platform for social care organizations.",
+   "sources": [
+    "https://www.afore.vc/portfolio"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [],
+   "outcome": "no-founders",
+   "db_id": null,
+   "page_flags": []
+  },
+  "boxbot.io": {
+   "key": "boxbot.io",
+   "name": "BoxBot",
+   "website": "https://www.boxbot.io/",
+   "cohort": "",
+   "location": "San Francisco, California",
+   "one_liner": "Modular warehouse automation for package delivery networks",
+   "sources": [
+    "https://www.afore.vc/portfolio"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [],
+   "outcome": "no-founders",
+   "db_id": null,
+   "page_flags": []
+  },
+  "bulkmro.com": {
+   "key": "bulkmro.com",
+   "name": "Bulkmro",
+   "website": "https://bulkmro.com/",
+   "cohort": "",
+   "location": "India",
+   "one_liner": "Marketplace for Maintenance, Repair & Operations Products in emerging markets.",
+   "sources": [
+    "https://www.afore.vc/portfolio"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [],
+   "outcome": "out-of-scope",
+   "db_id": null,
+   "page_flags": []
+  },
+  "bulletin.co": {
+   "key": "bulletin.co",
+   "name": "Bulletin",
+   "website": "https://bulletin.co/",
+   "cohort": "",
+   "location": "New York, New York",
+   "one_liner": "Building brick and mortar stores for digital brands.",
+   "sources": [
+    "https://www.afore.vc/portfolio"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [],
+   "outcome": "no-founders",
+   "db_id": null,
+   "page_flags": []
+  },
+  "joincandor.com": {
+   "key": "joincandor.com",
+   "name": "Candor",
+   "website": "https://www.joincandor.com/",
+   "cohort": "",
+   "location": "",
+   "one_liner": "Candor is the tool for remote managers to track wins, feedback, and more, all in one place.",
+   "sources": [
+    "https://www.afore.vc/portfolio"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [],
+   "outcome": "no-founders",
+   "db_id": null,
+   "page_flags": []
+  },
+  "channelape.com": {
+   "key": "channelape.com",
+   "name": "Channelape",
+   "website": "https://www.channelape.com/",
+   "cohort": "",
+   "location": "New York, New York",
+   "one_liner": "Enterprise SaaS solution that combines a global fulfillment network with flexible FMS software to give enterprise D2C businesses the visibility and control they need.",
+   "sources": [
+    "https://www.afore.vc/portfolio"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [],
+   "outcome": "no-founders",
+   "db_id": null,
+   "page_flags": []
+  },
+  "civilgrid.com": {
+   "key": "civilgrid.com",
+   "name": "CivilGrid",
+   "website": "https://www.civilgrid.com/",
+   "cohort": "",
+   "location": "San Francisco, California",
+   "one_liner": "Construction intelligence platform combining layers of utility.",
+   "sources": [
+    "https://www.afore.vc/portfolio"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [],
+   "outcome": "no-founders",
+   "db_id": null,
+   "page_flags": []
+  },
+  "converzai.com": {
+   "key": "converzai.com",
+   "name": "ConverzAI",
+   "website": "https://www.converzai.com/",
+   "cohort": "",
+   "location": "Seattle",
+   "one_liner": "Harness the power of AI to help businesses scale, with near human engagement.",
+   "sources": [
+    "https://www.afore.vc/portfolio"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [],
+   "outcome": "out-of-scope",
+   "db_id": null,
+   "page_flags": []
+  },
+  "usedash.ai": {
+   "key": "usedash.ai",
+   "name": "Dash",
+   "website": "https://www.usedash.ai/",
+   "cohort": "",
+   "location": "San Francisco, California",
+   "one_liner": "AI agent for your daily tasks.",
+   "sources": [
+    "https://www.afore.vc/portfolio"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [],
+   "outcome": "no-founders",
+   "db_id": null,
+   "page_flags": []
+  },
+  "datacurve.ai": {
+   "key": "datacurve.ai",
+   "name": "Datacurve",
+   "website": "https://datacurve.ai/",
+   "cohort": "",
+   "location": "San Francisco, California",
+   "one_liner": "Premium curated coding data for applications and LLMs.",
+   "sources": [
+    "https://www.afore.vc/portfolio"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [],
+   "outcome": "in-db",
+   "db_id": "datacurve",
+   "page_flags": []
+  },
+  "daylight-health.com": {
+   "key": "daylight-health.com",
+   "name": "Daylight Health",
+   "website": "https://www.daylight-health.com/",
+   "cohort": "",
+   "location": "New York, New York",
+   "one_liner": "Delivering insurance-covered mental health services through primary care.",
+   "sources": [
+    "https://www.afore.vc/portfolio"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [],
+   "outcome": "no-founders",
+   "db_id": null,
+   "page_flags": []
+  },
+  "develophealth.io": {
+   "key": "develophealth.io",
+   "name": "Develop Health",
+   "website": "https://develophealth.io/",
+   "cohort": "",
+   "location": "San Francisco, California",
+   "one_liner": "Automated medication prior authorization.",
+   "sources": [
+    "https://www.afore.vc/portfolio"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [],
+   "outcome": "no-founders",
+   "db_id": null,
+   "page_flags": []
+  },
+  "instawork.com": {
+   "key": "instawork.com",
+   "name": "Drafted",
+   "website": "https://www.instawork.com/",
+   "cohort": "",
+   "location": "Boston",
+   "one_liner": "Company networks are underutilized for hiring.",
+   "sources": [
+    "https://www.afore.vc/portfolio"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [],
+   "outcome": "out-of-scope",
+   "db_id": null,
+   "page_flags": []
+  },
+  "fabric.so": {
+   "key": "fabric.so",
+   "name": "Fabric",
+   "website": "https://fabric.so/",
+   "cohort": "",
+   "location": "Europe",
+   "one_liner": "AI-native workspace and file explorer for your digital world.",
+   "sources": [
+    "https://www.afore.vc/portfolio"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [],
+   "outcome": "out-of-scope",
+   "db_id": null,
+   "page_flags": []
+  },
+  "factor.io": {
+   "key": "factor.io",
+   "name": "Factor",
+   "website": "https://www.factor.io/",
+   "cohort": "",
+   "location": "Boston",
+   "one_liner": "Global Supply Unchained.",
+   "sources": [
+    "https://www.afore.vc/portfolio"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [],
+   "outcome": "out-of-scope",
+   "db_id": null,
+   "page_flags": []
+  },
+  "flatfile.io": {
+   "key": "flatfile.io",
+   "name": "Flatfile",
+   "website": "https://www.flatfile.io/",
+   "cohort": "",
+   "location": "Denver",
+   "one_liner": "Making customer spreadsheets accessible to software products with a turnkey data importer.",
+   "sources": [
+    "https://www.afore.vc/portfolio"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [],
+   "outcome": "out-of-scope",
+   "db_id": null,
+   "page_flags": []
+  },
+  "fleetpanda.com": {
+   "key": "fleetpanda.com",
+   "name": "Fleetpanda",
+   "website": "https://www.fleetpanda.com/",
+   "cohort": "",
+   "location": "San Francisco, California",
+   "one_liner": "Managed marketplace for fleet services.",
+   "sources": [
+    "https://www.afore.vc/portfolio"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [],
+   "outcome": "no-founders",
+   "db_id": null,
+   "page_flags": []
+  },
+  "flintk12.com": {
+   "key": "flintk12.com",
+   "name": "Flint",
+   "website": "https://flintk12.com/",
+   "cohort": "",
+   "location": "New York, New York",
+   "one_liner": "Personalized learning, built for schools",
+   "sources": [
+    "https://www.afore.vc/portfolio"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [],
+   "outcome": "no-founders",
+   "db_id": null,
+   "page_flags": []
+  },
+  "floridastreet.xyz": {
+   "key": "floridastreet.xyz",
+   "name": "Florida St.",
+   "website": "https://www.floridastreet.xyz/",
+   "cohort": "",
+   "location": "",
+   "one_liner": "Decentralized P2P NFT lending platform with instant refinancing.",
+   "sources": [
+    "https://www.afore.vc/portfolio"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [],
+   "outcome": "no-founders",
+   "db_id": null,
+   "page_flags": []
+  },
+  "joinflyp.com": {
+   "key": "joinflyp.com",
+   "name": "FLYP",
+   "website": "https://www.joinflyp.com/",
+   "cohort": "",
+   "location": "San Francisco, California",
+   "one_liner": "Empowering the secondhand gig economy turning stuff into cash.",
+   "sources": [
+    "https://www.afore.vc/portfolio"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [],
+   "outcome": "no-founders",
+   "db_id": null,
+   "page_flags": []
+  },
+  "gamma.app": {
+   "key": "gamma.app",
+   "name": "Gamma",
+   "website": "http://gamma.app/",
+   "cohort": "",
+   "location": "San Francisco, California",
+   "one_liner": "Build beautiful presentations with generative AI.",
+   "sources": [
+    "https://www.afore.vc/portfolio"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [],
+   "outcome": "no-founders",
+   "db_id": null,
+   "page_flags": []
+  },
+  "gammanet.com": {
+   "key": "gammanet.com",
+   "name": "Gamma Networks",
+   "website": "https://gammanet.com/",
+   "cohort": "",
+   "location": "San Francisco, California",
+   "one_liner": "Federated Data Access Management Platform.",
+   "sources": [
+    "https://www.afore.vc/portfolio"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [],
+   "outcome": "no-founders",
+   "db_id": null,
+   "page_flags": []
+  },
+  "glyf.space": {
+   "key": "glyf.space",
+   "name": "Glyf",
+   "website": "https://glyf.space/",
+   "cohort": "",
+   "location": "San Francisco, California",
+   "one_liner": "AI tools for motion graphics.",
+   "sources": [
+    "https://www.afore.vc/portfolio"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [],
+   "outcome": "no-founders",
+   "db_id": null,
+   "page_flags": []
+  },
+  "goldcast.io": {
+   "key": "goldcast.io",
+   "name": "Goldcast",
+   "website": "https://goldcast.io/",
+   "cohort": "",
+   "location": "Boston",
+   "one_liner": "AI-first video content platform used by 400+ B2B brands to scale their video strategy.",
+   "sources": [
+    "https://www.afore.vc/portfolio"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [],
+   "outcome": "out-of-scope",
+   "db_id": null,
+   "page_flags": []
+  },
+  "hardfin.com": {
+   "key": "hardfin.com",
+   "name": "Hardfin",
+   "website": "https://www.hardfin.com/",
+   "cohort": "",
+   "location": "",
+   "one_liner": "Embedded fintech platform for equipment manufacturers to offer white-labeled subscription solutions to their customers.",
+   "sources": [
+    "https://www.afore.vc/portfolio"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [],
+   "outcome": "no-founders",
+   "db_id": null,
+   "page_flags": []
+  },
+  "healthnote.com": {
+   "key": "healthnote.com",
+   "name": "Healthnote",
+   "website": "https://www.healthnote.com/",
+   "cohort": "",
+   "location": "San Francisco, California",
+   "one_liner": "Automating patient data collection and provider documentation.",
+   "sources": [
+    "https://www.afore.vc/portfolio"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [],
+   "outcome": "no-founders",
+   "db_id": null,
+   "page_flags": []
+  },
+  "heraldapi.com": {
+   "key": "heraldapi.com",
+   "name": "Herald",
+   "website": "https://www.heraldapi.com/",
+   "cohort": "",
+   "location": "Boston",
+   "one_liner": "Digital infrastructure for commercial insurance.",
+   "sources": [
+    "https://www.afore.vc/portfolio"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [],
+   "outcome": "out-of-scope",
+   "db_id": null,
+   "page_flags": []
+  },
+  "heysam.ai": {
+   "key": "heysam.ai",
+   "name": "HeySam",
+   "website": "https://heysam.ai/",
+   "cohort": "",
+   "location": "San Francisco, California",
+   "one_liner": "Virtual sales engineer powered by AI.",
+   "sources": [
+    "https://www.afore.vc/portfolio"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [],
+   "outcome": "no-founders",
+   "db_id": null,
+   "page_flags": []
+  },
+  "highlight.run": {
+   "key": "highlight.run",
+   "name": "Highlight",
+   "website": "https://www.highlight.run/",
+   "cohort": "",
+   "location": "San Francisco, California",
+   "one_liner": "Highlight helps businesses understand their users, with clarity.",
+   "sources": [
+    "https://www.afore.vc/portfolio"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [],
+   "outcome": "no-founders",
+   "db_id": null,
+   "page_flags": []
+  },
+  "highnote.fm": {
+   "key": "highnote.fm",
+   "name": "Highnote",
+   "website": "https://www.highnote.fm/",
+   "cohort": "",
+   "location": "New York, New York",
+   "one_liner": "Discuss and collaborate on any audio file.",
+   "sources": [
+    "https://www.afore.vc/portfolio"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [],
+   "outcome": "no-founders",
+   "db_id": null,
+   "page_flags": []
+  },
+  "hightouch.io": {
+   "key": "hightouch.io",
+   "name": "Hightouch",
+   "website": "https://hightouch.io/",
+   "cohort": "",
+   "location": "San Francisco, California",
+   "one_liner": "Hightouch helps businesses sync their customer data across sales and marketing tools.",
+   "sources": [
+    "https://www.afore.vc/portfolio"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [],
+   "outcome": "no-founders",
+   "db_id": null,
+   "page_flags": []
+  },
+  "meethoneybee.com": {
+   "key": "meethoneybee.com",
+   "name": "Honeybee",
+   "website": "https://meethoneybee.com/",
+   "cohort": "",
+   "location": "Los Angeles, California",
+   "one_liner": "World's first PTO loan.",
+   "sources": [
+    "https://www.afore.vc/portfolio"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [],
+   "outcome": "no-founders",
+   "db_id": null,
+   "page_flags": []
+  },
+  "honeycomb.io": {
+   "key": "honeycomb.io",
+   "name": "Honeycomb",
+   "website": "https://honeycomb.io/",
+   "cohort": "",
+   "location": "San Francisco, California",
+   "one_liner": "Observability for a distributed world.",
+   "sources": [
+    "https://www.afore.vc/portfolio"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [],
+   "outcome": "no-founders",
+   "db_id": null,
+   "page_flags": []
+  },
+  "housable.com": {
+   "key": "housable.com",
+   "name": "Housable",
+   "website": "https://housable.com/",
+   "cohort": "",
+   "location": "San Francisco, California",
+   "one_liner": "The home construction marketplace that automates design.",
+   "sources": [
+    "https://www.afore.vc/portfolio"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [],
+   "outcome": "no-founders",
+   "db_id": null,
+   "page_flags": []
+  },
+  "inngest.com": {
+   "key": "inngest.com",
+   "name": "Inngest",
+   "website": "https://inngest.com/",
+   "cohort": "",
+   "location": "San Francisco, California",
+   "one_liner": "The best code-automation platform for event-driven systems.",
+   "sources": [
+    "https://www.afore.vc/portfolio"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [],
+   "outcome": "no-founders",
+   "db_id": null,
+   "page_flags": []
+  },
+  "iterative.ai": {
+   "key": "iterative.ai",
+   "name": "Iterative.ai",
+   "website": "http://Iterative.ai",
+   "cohort": "",
+   "location": "San Francisco, California",
+   "one_liner": "Open platform to operationalize AI",
+   "sources": [
+    "https://www.afore.vc/portfolio"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [],
+   "outcome": "no-founders",
+   "db_id": null,
+   "page_flags": []
+  },
+  "gojabu.com": {
+   "key": "gojabu.com",
+   "name": "Jabu",
+   "website": "https://gojabu.com/",
+   "cohort": "",
+   "location": "Africa",
+   "one_liner": "B2B last-mile distribution marketplace for the informal economy in Southern Africa.",
+   "sources": [
+    "https://www.afore.vc/portfolio"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [],
+   "outcome": "out-of-scope",
+   "db_id": null,
+   "page_flags": []
+  },
+  "jetsonhome.com": {
+   "key": "jetsonhome.com",
+   "name": "Jetson",
+   "website": "https://jetsonhome.com/",
+   "cohort": "",
+   "location": "Canada",
+   "one_liner": "Building the first fully vertically integrated home electrification company.",
+   "sources": [
+    "https://www.afore.vc/portfolio"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [],
+   "outcome": "pending",
+   "db_id": null,
+   "page_flags": [
+    "bio: canad"
+   ]
+  },
+  "askjo.ai": {
+   "key": "askjo.ai",
+   "name": "jo",
+   "website": "https://askjo.ai/",
+   "cohort": "",
+   "location": "",
+   "one_liner": "The private AI that runs your life before you ask.",
+   "sources": [
+    "https://www.afore.vc/portfolio"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [],
+   "outcome": "in-db",
+   "db_id": "jo",
+   "page_flags": []
+  },
+  "kairos.computer": {
+   "key": "kairos.computer",
+   "name": "Kairos",
+   "website": "https://www.kairos.computer/",
+   "cohort": "",
+   "location": "San Francisco, California",
+   "one_liner": "Turn repetitive tasks into automated workflows.",
+   "sources": [
+    "https://www.afore.vc/portfolio"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [],
+   "outcome": "in-db",
+   "db_id": "kairos-computer",
+   "page_flags": []
+  },
+  "keragon.com": {
+   "key": "keragon.com",
+   "name": "Keragon",
+   "website": "https://www.keragon.com/",
+   "cohort": "",
+   "location": "New York, New York",
+   "one_liner": "Automation platform for healthcare.",
+   "sources": [
+    "https://www.afore.vc/portfolio"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [],
+   "outcome": "no-founders",
+   "db_id": null,
+   "page_flags": []
+  },
+  "knock.app": {
+   "key": "knock.app",
+   "name": "Knock",
+   "website": "https://knock.app/",
+   "cohort": "",
+   "location": "New York, New York",
+   "one_liner": "Knock is an API and low-code rule builder that manages in-app and out-of-app notifications for engineering and product teams.",
+   "sources": [
+    "https://www.afore.vc/portfolio"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [],
+   "outcome": "no-founders",
+   "db_id": null,
+   "page_flags": []
+  },
+  "home.koala.live": {
+   "key": "home.koala.live",
+   "name": "Koala",
+   "website": "https://home.koala.live/",
+   "cohort": "",
+   "location": "San Francisco, California",
+   "one_liner": "Koala is the SDK for Growth. We help growth engineers and demand gen leaders turn visitors on their marketing site into customers.",
+   "sources": [
+    "https://www.afore.vc/portfolio"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [],
+   "outcome": "no-founders",
+   "db_id": null,
+   "page_flags": []
+  },
+  "getkroo.com": {
+   "key": "getkroo.com",
+   "name": "Kroo",
+   "website": "https://www.getkroo.com/",
+   "cohort": "",
+   "location": "San Francisco, California",
+   "one_liner": "Modern data management platform for the construction industry.",
+   "sources": [
+    "https://www.afore.vc/portfolio"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [],
+   "outcome": "no-founders",
+   "db_id": null,
+   "page_flags": []
+  },
+  "kubecost.com": {
+   "key": "kubecost.com",
+   "name": "Kubecost",
+   "website": "https://www.kubecost.com/",
+   "cohort": "",
+   "location": "San Francisco, California",
+   "one_liner": "Real-time cost visibility for teams using Kubernetes.",
+   "sources": [
+    "https://www.afore.vc/portfolio"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [],
+   "outcome": "no-founders",
+   "db_id": null,
+   "page_flags": []
+  },
+  "tryloop.ai": {
+   "key": "tryloop.ai",
+   "name": "Loop",
+   "website": "https://www.tryloop.ai/?ref=afore",
+   "cohort": "",
+   "location": "San Francisco, California",
+   "one_liner": "Fully automated delivery intelligence platform for modern food brands",
+   "sources": [
+    "https://www.afore.vc/portfolio"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [],
+   "outcome": "no-founders",
+   "db_id": null,
+   "page_flags": []
+  },
+  "try.ludio.gg": {
+   "key": "try.ludio.gg",
+   "name": "Ludio",
+   "website": "https://try.ludio.gg/",
+   "cohort": "",
+   "location": "San Francisco, California",
+   "one_liner": "One-stop shop for playing social deduction games over video chat in the browser.",
+   "sources": [
+    "https://www.afore.vc/portfolio"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [],
+   "outcome": "no-founders",
+   "db_id": null,
+   "page_flags": []
+  },
+  "mayhem.gg": {
+   "key": "mayhem.gg",
+   "name": "Mayhem",
+   "website": "https://mayhem.gg/",
+   "cohort": "",
+   "location": "San Francisco, California",
+   "one_liner": "Platform for Gaming Communities.",
+   "sources": [
+    "https://www.afore.vc/portfolio"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [],
+   "outcome": "no-founders",
+   "db_id": null,
+   "page_flags": []
+  },
+  "memo.ai": {
+   "key": "memo.ai",
+   "name": "Memo",
+   "website": "https://memo.ai/",
+   "cohort": "",
+   "location": "San Francisco, California",
+   "one_liner": "Your notes and team wiki in one place.",
+   "sources": [
+    "https://www.afore.vc/portfolio"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [],
+   "outcome": "no-founders",
+   "db_id": null,
+   "page_flags": []
+  },
+  "mesh.id": {
+   "key": "mesh.id",
+   "name": "Mesh",
+   "website": "https://www.mesh.id/",
+   "cohort": "",
+   "location": "Seattle",
+   "one_liner": "Instant, on-demand and scalable verification of professionals to power your business.",
+   "sources": [
+    "https://www.afore.vc/portfolio"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [],
+   "outcome": "out-of-scope",
+   "db_id": null,
+   "page_flags": []
+  },
+  "joinmodernhealth.com": {
+   "key": "joinmodernhealth.com",
+   "name": "Modern Health",
+   "website": "https://www.joinmodernhealth.com/",
+   "cohort": "",
+   "location": "San Francisco, California",
+   "one_liner": "Emotional well-being benefits platform for employers.",
+   "sources": [
+    "https://www.afore.vc/portfolio"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [],
+   "outcome": "no-founders",
+   "db_id": null,
+   "page_flags": []
+  },
+  "neofinancial.com": {
+   "key": "neofinancial.com",
+   "name": "Neo Financial",
+   "website": "https://www.neofinancial.com/",
+   "cohort": "",
+   "location": "Canada",
+   "one_liner": "Next-generation banking with spending, savings, and rewards built for Canadians.",
+   "sources": [
+    "https://www.afore.vc/portfolio"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [],
+   "outcome": "pending",
+   "db_id": null,
+   "page_flags": [
+    "bio: canad",
+    "bio: canad"
+   ]
+  },
+  "newlantern.ai": {
+   "key": "newlantern.ai",
+   "name": "New Lantern",
+   "website": "https://newlantern.ai/",
+   "cohort": "",
+   "location": "San Francisco, California",
+   "one_liner": "The Radiology + AI cloud for healthcare.",
+   "sources": [
+    "https://www.afore.vc/portfolio"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [],
+   "outcome": "no-founders",
+   "db_id": null,
+   "page_flags": []
+  },
+  "newme.asia": {
+   "key": "newme.asia",
+   "name": "Newme",
+   "website": "https://newme.asia",
+   "cohort": "",
+   "location": "India",
+   "one_liner": "Next generation fashion marketplace for India.",
+   "sources": [
+    "https://www.afore.vc/portfolio"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [],
+   "outcome": "out-of-scope",
+   "db_id": null,
+   "page_flags": []
+  },
+  "onyx.fit": {
+   "key": "onyx.fit",
+   "name": "ONYX",
+   "website": "https://onyx.fit/",
+   "cohort": "",
+   "location": "San Francisco, California",
+   "one_liner": "Lifelike fitness instructors and classes for everyone.",
+   "sources": [
+    "https://www.afore.vc/portfolio"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [],
+   "outcome": "no-founders",
+   "db_id": null,
+   "page_flags": []
+  },
+  "openmart.ai": {
+   "key": "openmart.ai",
+   "name": "Openmart",
+   "website": "https://openmart.ai/",
+   "cohort": "",
+   "location": "San Francisco, California",
+   "one_liner": "An AI alternative to Zoominfo. #1 most comprehensive and up-to-date local businesses data across the world, powered by AI.",
+   "sources": [
+    "https://www.afore.vc/portfolio"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [],
+   "outcome": "no-founders",
+   "db_id": null,
+   "page_flags": []
+  },
+  "opennote.com": {
+   "key": "opennote.com",
+   "name": "Opennote",
+   "website": "https://www.opennote.com/",
+   "cohort": "",
+   "location": "San Francisco, California",
+   "one_liner": "The AI tutor that lives in your notes.",
+   "sources": [
+    "https://www.afore.vc/portfolio"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [],
+   "outcome": "no-founders",
+   "db_id": null,
+   "page_flags": []
+  },
+  "osanasalud.com": {
+   "key": "osanasalud.com",
+   "name": "Osana Salud",
+   "website": "https://www.osanasalud.com/en/",
+   "cohort": "",
+   "location": "Latam",
+   "one_liner": "Osana is building the API-connected infrastructure for the healthcare industry in LATAM.",
+   "sources": [
+    "https://www.afore.vc/portfolio"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [],
+   "outcome": "out-of-scope",
+   "db_id": null,
+   "page_flags": []
+  },
+  "itsovertime.com": {
+   "key": "itsovertime.com",
+   "name": "Overtime",
+   "website": "https://itsovertime.com/",
+   "cohort": "",
+   "location": "New York, New York",
+   "one_liner": "This generation's sports network.",
+   "sources": [
+    "https://www.afore.vc/portfolio"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [],
+   "outcome": "no-founders",
+   "db_id": null,
+   "page_flags": []
+  },
+  "palette.dev": {
+   "key": "palette.dev",
+   "name": "Palette",
+   "website": "https://palette.dev/",
+   "cohort": "",
+   "location": "San Francisco, California",
+   "one_liner": "Web performance, made easy.",
+   "sources": [
+    "https://www.afore.vc/portfolio"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [],
+   "outcome": "no-founders",
+   "db_id": null,
+   "page_flags": []
+  },
+  "paperplane.ai": {
+   "key": "paperplane.ai",
+   "name": "Paperplane",
+   "website": "https://www.paperplane.ai/",
+   "cohort": "",
+   "location": "New York, New York",
+   "one_liner": "Generate reports from your video calls in a few clicks.",
+   "sources": [
+    "https://www.afore.vc/portfolio"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [],
+   "outcome": "no-founders",
+   "db_id": null,
+   "page_flags": []
+  },
+  "petalcard.com": {
+   "key": "petalcard.com",
+   "name": "Petal Card",
+   "website": "https://www.petalcard.com/",
+   "cohort": "",
+   "location": "New York, New York",
+   "one_liner": "Credit that's honest, simple, and accessible.",
+   "sources": [
+    "https://www.afore.vc/portfolio"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [],
+   "outcome": "no-founders",
+   "db_id": null,
+   "page_flags": []
+  },
+  "pinchrent.com": {
+   "key": "pinchrent.com",
+   "name": "Pinch",
+   "website": "https://pinchrent.com/",
+   "cohort": "",
+   "location": "San Francisco, California",
+   "one_liner": "Build credit through your rent.",
+   "sources": [
+    "https://www.afore.vc/portfolio"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [],
+   "outcome": "no-founders",
+   "db_id": null,
+   "page_flags": []
+  },
+  "pluto.health": {
+   "key": "pluto.health",
+   "name": "Pluto Health",
+   "website": "https://www.pluto.health/",
+   "cohort": "",
+   "location": "Los Angeles, California",
+   "one_liner": "Smart health assistant that bridges siloed health data.",
+   "sources": [
+    "https://www.afore.vc/portfolio"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [],
+   "outcome": "no-founders",
+   "db_id": null,
+   "page_flags": []
+  },
+  "podqi.com": {
+   "key": "podqi.com",
+   "name": "Podqi",
+   "website": "https://www.podqi.com/",
+   "cohort": "",
+   "location": "San Francisco, California",
+   "one_liner": "Monitoring, takedown, and retroactive compensation. One automated platform for IP protection.",
+   "sources": [
+    "https://www.afore.vc/portfolio"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [],
+   "outcome": "no-founders",
+   "db_id": null,
+   "page_flags": []
+  },
+  "prismdata.com": {
+   "key": "prismdata.com",
+   "name": "Prism Data",
+   "website": "https://www.prismdata.com/",
+   "cohort": "",
+   "location": "New York, New York",
+   "one_liner": "Leverage cash flow underwriting to better predict credit default risk and protect against fraud.",
+   "sources": [
+    "https://www.afore.vc/portfolio"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [],
+   "outcome": "no-founders",
+   "db_id": null,
+   "page_flags": []
+  },
+  "promptarmor.com": {
+   "key": "promptarmor.com",
+   "name": "PromptArmor",
+   "website": "https://promptarmor.com/",
+   "cohort": "",
+   "location": "San Francisco, California",
+   "one_liner": "Security and compliance for AI agents and applications.",
+   "sources": [
+    "https://www.afore.vc/portfolio"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [],
+   "outcome": "no-founders",
+   "db_id": null,
+   "page_flags": []
+  },
+  "pulseprotocol.com": {
+   "key": "pulseprotocol.com",
+   "name": "Pulse Protocol",
+   "website": "https://www.pulseprotocol.com/patients",
+   "cohort": "",
+   "location": "Los Angeles, California",
+   "one_liner": "A secure marketplace for medical travelers.",
+   "sources": [
+    "https://www.afore.vc/portfolio"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [],
+   "outcome": "no-founders",
+   "db_id": null,
+   "page_flags": []
+  },
+  "radixhealth.io": {
+   "key": "radixhealth.io",
+   "name": "Radix Health",
+   "website": "https://www.radixhealth.io/",
+   "cohort": "",
+   "location": "Los Angeles, California",
+   "one_liner": "Unlocking critical insights for healthcare services operators and investors.",
+   "sources": [
+    "https://www.afore.vc/portfolio"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [],
+   "outcome": "no-founders",
+   "db_id": null,
+   "page_flags": []
+  },
+  "retain.ai": {
+   "key": "retain.ai",
+   "name": "Retain",
+   "website": "https://www.retain.ai/",
+   "cohort": "",
+   "location": "San Francisco, California",
+   "one_liner": "Understanding time and cost of customer interactions across roles and tools.",
+   "sources": [
+    "https://www.afore.vc/portfolio"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [],
+   "outcome": "no-founders",
+   "db_id": null,
+   "page_flags": []
+  },
+  "heyrosie.com": {
+   "key": "heyrosie.com",
+   "name": "Rosie",
+   "website": "https://heyrosie.com/",
+   "cohort": "",
+   "location": "Portland",
+   "one_liner": "Never miss another call: AI answering service.",
+   "sources": [
+    "https://www.afore.vc/portfolio"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [],
+   "outcome": "out-of-scope",
+   "db_id": null,
+   "page_flags": []
+  },
+  "seel.com": {
+   "key": "seel.com",
+   "name": "Seel",
+   "website": "https://www.seel.com/",
+   "cohort": "",
+   "location": "San Francisco, California",
+   "one_liner": "Seel enables any business to create and distribute relevant coverage plans to their customers.",
+   "sources": [
+    "https://www.afore.vc/portfolio"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [],
+   "outcome": "no-founders",
+   "db_id": null,
+   "page_flags": []
+  },
+  "shortwave.com": {
+   "key": "shortwave.com",
+   "name": "Shortwave",
+   "website": "https://www.shortwave.com/",
+   "cohort": "",
+   "location": "San Francisco, California",
+   "one_liner": "Actually enjoy your inbox with a reinvented experience for email.",
+   "sources": [
+    "https://www.afore.vc/portfolio"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [],
+   "outcome": "no-founders",
+   "db_id": null,
+   "page_flags": []
+  },
+  "sinaitechnologies.com": {
+   "key": "sinaitechnologies.com",
+   "name": "Sinai",
+   "website": "https://www.sinaitechnologies.com/",
+   "cohort": "",
+   "location": "San Francisco, California",
+   "one_liner": "Enterprise software that helps to define a price on carbon emissions, manage carbon taxes and reduce emissions while having financial returns.",
+   "sources": [
+    "https://www.afore.vc/portfolio"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [],
+   "outcome": "no-founders",
+   "db_id": null,
+   "page_flags": []
+  },
+  "getsmileapi.com": {
+   "key": "getsmileapi.com",
+   "name": "Smile API",
+   "website": "https://www.getsmileapi.com/",
+   "cohort": "",
+   "location": "Southeast Asia",
+   "one_liner": "A unified API for employment, income, and financial data in Asia.",
+   "sources": [
+    "https://www.afore.vc/portfolio"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [],
+   "outcome": "out-of-scope",
+   "db_id": null,
+   "page_flags": []
+  },
+  "usestag.com": {
+   "key": "usestag.com",
+   "name": "Stag",
+   "website": "https://www.usestag.com/",
+   "cohort": "",
+   "location": "",
+   "one_liner": "Company brain for institutional real estate.",
+   "sources": [
+    "https://www.afore.vc/portfolio"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [],
+   "outcome": "no-founders",
+   "db_id": null,
+   "page_flags": []
+  },
+  "stormfreelabs.ai": {
+   "key": "stormfreelabs.ai",
+   "name": "StormFree Labs",
+   "website": "https://www.stormfreelabs.ai/",
+   "cohort": "",
+   "location": "San Francisco, California",
+   "one_liner": "Automating everyday work for family businesses so owners can get their time back.",
+   "sources": [
+    "https://www.afore.vc/portfolio"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [],
+   "outcome": "no-founders",
+   "db_id": null,
+   "page_flags": []
+  },
+  "stream.club": {
+   "key": "stream.club",
+   "name": "Stream",
+   "website": "https://stream.club/",
+   "cohort": "",
+   "location": "San Francisco, California",
+   "one_liner": "Where creators become entrepreneurs.",
+   "sources": [
+    "https://www.afore.vc/portfolio"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [],
+   "outcome": "no-founders",
+   "db_id": null,
+   "page_flags": []
+  },
+  "stressfree.com": {
+   "key": "stressfree.com",
+   "name": "Stress-Free",
+   "website": "https://www.stressfree.com/",
+   "cohort": "",
+   "location": "San Francisco, California",
+   "one_liner": "Managed marketplace for automotive services.",
+   "sources": [
+    "https://www.afore.vc/portfolio"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [],
+   "outcome": "no-founders",
+   "db_id": null,
+   "page_flags": []
+  },
+  "sweptworks.com": {
+   "key": "sweptworks.com",
+   "name": "Swept",
+   "website": "https://www.sweptworks.com/",
+   "cohort": "",
+   "location": "Canada",
+   "one_liner": "Helping office cleaning companies attract, manage and retain cleaning professionals.",
+   "sources": [
+    "https://www.afore.vc/portfolio"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [],
+   "outcome": "pending",
+   "db_id": null,
+   "page_flags": [
+    "bio: canad"
+   ]
+  },
+  "trytaketwo.com": {
+   "key": "trytaketwo.com",
+   "name": "TakeTwo",
+   "website": "https://www.trytaketwo.com/",
+   "cohort": "",
+   "location": "San Francisco, California",
+   "one_liner": "A creative, pro-grade partner for filmmakers",
+   "sources": [
+    "https://www.afore.vc/portfolio"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [],
+   "outcome": "no-founders",
+   "db_id": null,
+   "page_flags": []
+  },
+  "terminal49.com": {
+   "key": "terminal49.com",
+   "name": "Terminal 49",
+   "website": "https://www.terminal49.com/",
+   "cohort": "",
+   "location": "San Francisco, California",
+   "one_liner": "Hassle free container trucking.",
+   "sources": [
+    "https://www.afore.vc/portfolio"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [],
+   "outcome": "no-founders",
+   "db_id": null,
+   "page_flags": []
+  },
+  "thenewclub.fyi": {
+   "key": "thenewclub.fyi",
+   "name": "The New Club",
+   "website": "https://www.thenewclub.fyi/",
+   "cohort": "",
+   "location": "San Francisco, California",
+   "one_liner": "Members-only network for women in engineering.",
+   "sources": [
+    "https://www.afore.vc/portfolio"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [],
+   "outcome": "no-founders",
+   "db_id": null,
+   "page_flags": []
+  },
+  "thoughtly.net": {
+   "key": "thoughtly.net",
+   "name": "Thoughtly",
+   "website": "https://thoughtly.net/",
+   "cohort": "",
+   "location": "New York, New York",
+   "one_liner": "Build your AI call center in minutes, without code.",
+   "sources": [
+    "https://www.afore.vc/portfolio"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [],
+   "outcome": "no-founders",
+   "db_id": null,
+   "page_flags": []
+  },
+  "tillfinancial.io": {
+   "key": "tillfinancial.io",
+   "name": "Till Financial",
+   "website": "https://tillfinancial.io/",
+   "cohort": "",
+   "location": "New York, New York",
+   "one_liner": "Helping parents raise kids that are smarter about money.",
+   "sources": [
+    "https://www.afore.vc/portfolio"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [],
+   "outcome": "no-founders",
+   "db_id": null,
+   "page_flags": []
+  },
+  "intentomatic.com": {
+   "key": "intentomatic.com",
+   "name": "Ultrarev",
+   "website": "https://intentomatic.com/",
+   "cohort": "",
+   "location": "San Francisco, California",
+   "one_liner": "Intentomatic surfaces buyer intent to Sales teams.",
+   "sources": [
+    "https://www.afore.vc/portfolio"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [],
+   "outcome": "no-founders",
+   "db_id": null,
+   "page_flags": []
+  },
+  "unipe.money": {
+   "key": "unipe.money",
+   "name": "Unipe",
+   "website": "https://www.unipe.money/",
+   "cohort": "",
+   "location": "India",
+   "one_liner": "Payroll-backed credit for the Indian workforce.",
+   "sources": [
+    "https://www.afore.vc/portfolio"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [],
+   "outcome": "out-of-scope",
+   "db_id": null,
+   "page_flags": []
+  },
+  "userevidence.com": {
+   "key": "userevidence.com",
+   "name": "UserEvidence",
+   "website": "https://www.userevidence.com/",
+   "cohort": "",
+   "location": "",
+   "one_liner": "UserEvidence helps B2B companies unlock customer love at scale. Enabling them to bring credible evidence, data, and customer stories to the center of their pitch.",
+   "sources": [
+    "https://www.afore.vc/portfolio"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [],
+   "outcome": "no-founders",
+   "db_id": null,
+   "page_flags": []
+  },
+  "vibecodeapp.com": {
+   "key": "vibecodeapp.com",
+   "name": "VibeCode",
+   "website": "https://www.vibecodeapp.com/?utm_souce=aforevc",
+   "cohort": "",
+   "location": "San Francisco, California",
+   "one_liner": "The app that builds mobile apps",
+   "sources": [
+    "https://www.afore.vc/portfolio"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [],
+   "outcome": "no-founders",
+   "db_id": null,
+   "page_flags": []
+  },
+  "vibely.io": {
+   "key": "vibely.io",
+   "name": "Vibely",
+   "website": "https://vibely.io/",
+   "cohort": "",
+   "location": "San Francisco, California",
+   "one_liner": "Vibely powers next-gen communities led by creators.",
+   "sources": [
+    "https://www.afore.vc/portfolio"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [],
+   "outcome": "no-founders",
+   "db_id": null,
+   "page_flags": []
+  },
+  "winnie.com": {
+   "key": "winnie.com",
+   "name": "Winnie",
+   "website": "https://winnie.com/",
+   "cohort": "",
+   "location": "San Francisco, California",
+   "one_liner": "Inspiration & insight for modern parents.",
+   "sources": [
+    "https://www.afore.vc/portfolio"
+   ],
+   "first_seen": "2026-12-11",
+   "founders": [],
+   "outcome": "no-founders",
+   "db_id": null,
+   "page_flags": []
+  }
+ }
+}
