@@ -3141,19 +3141,42 @@
     ],
     "funding_rounds": [
       {
-        "amount_usd": 10000000,
-        "date": "2005-01",
-        "source_urls": [],
-        "notes": "",
+        "date": "2004-10",
         "round": "Series A",
         "kind": "funding",
+        "amount_usd": 6000000,
+        "amount_display": "$6M",
+        "valuation_usd": null,
+        "valuation_display": "",
         "lead_investors": [
-          "Sequoia Capital"
+          "Andy Bechtolsheim",
+          "David Cheriton"
         ],
         "other_investors": [],
-        "amount_display": "",
+        "source_urls": [
+          "https://fortune.com/2014/03/20/connected-jayshree-ullal-arista-networks/",
+          "https://s21.q4cdn.com/861911615/files/doc_financials/2014/02ecfc78-2a15-4d8a-a9b6-21f2ffef3018.pdf",
+          "https://blogs.arista.com/blog/happy-tenth-anniversary-arista-networks"
+        ],
+        "notes": "Founder-funded Series A preferred of Arastra, Arista's original name: 24,000,000 shares with a $6.0M aggregate liquidation preference ($0.25/share), converted 1:1 into common at the June 2014 IPO. The Series A purchase and investors' rights agreements are dated 16 Oct 2004. No VC took part."
+      },
+      {
+        "date": "2011-01",
+        "round": "Convertible Note",
+        "kind": "funding",
+        "amount_usd": 80000000,
+        "amount_display": "$80M",
         "valuation_usd": null,
-        "valuation_display": ""
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [
+          "Andy Bechtolsheim",
+          "David Cheriton"
+        ],
+        "source_urls": [
+          "https://s21.q4cdn.com/861911615/files/doc_financials/2014/02ecfc78-2a15-4d8a-a9b6-21f2ffef3018.pdf"
+        ],
+        "notes": "6% subordinated convertible notes: $55M to outside investors (not named) and $25M to trusts of co-founders Bechtolsheim and Cheriton. The proceeds repaid $81.5M of founder loans, and the trust notes were treated as a debt modification. All converted at the June 2014 IPO (about $96.5M of principal and interest into 2.2M shares at $43). A further $20M note sold in June 2011 was repaid in cash at the IPO and is not counted."
       },
       {
         "date": "2014-06-06",
@@ -3239,7 +3262,7 @@
         "https://www.crunchbase.com/organization/arista-networks",
         "https://finance.yahoo.com/quote/ANET/"
       ],
-      "last_verified": "2026-12-11T12:00:00-08:00",
+      "last_verified": "2026-12-11T20:45:00-08:00",
       "valuation_usd": 213340000000,
       "valuation_display": "$213.3B",
       "valuation_type": "market_cap",
@@ -3249,8 +3272,8 @@
       "notes": "Market cap at the 30 Sep 2026 close ($203.59 x shares outstanding), from the monthly sweep run on 1 Oct. Valuation source: public_market_data. October month-end mark: valuation refreshed to the close of Friday 30 October 2026, the last trading day of the month (31 October fell on a Saturday). Market cap derived from stockanalysis.com as shares outstanding times that day's close."
     },
     "ticker": "ANET",
-    "capital_raised_usd": 269612500,
-    "capital_raised_display": "$270M",
+    "capital_raised_usd": 345612500,
+    "capital_raised_display": "$346M",
     "icon_url": "https://www.arista.com/templates/arista_v2/favicon.ico"
   },
   {
@@ -3919,35 +3942,93 @@
     ],
     "funding_rounds": [
       {
-        "amount_usd": 90000000,
-        "date": "2018-02",
+        "date": "2017-04",
+        "round": "Seed",
+        "kind": "funding",
+        "amount_usd": 6639633,
+        "amount_display": "$6.6M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [],
+        "source_urls": [
+          "https://fortune.com/2017/04/28/aurora-innovation-startup",
+          "https://ir.aurora.tech/sec-filings/all-sec-filings/content/0001628280-22-005886/aur-20211231.htm",
+          "https://ir.aurora.tech/sec-filings/all-sec-filings/content/0001193125-21-328219/d230050d424b3.htm"
+        ],
+        "notes": "Seed 1 preferred (20,177,530 shares at $0.175, ~$3.53M) and Seed 2 preferred (9,653,930 shares at $0.322, ~$3.11M). Fortune (28 Apr 2017) described '$3 million in self-funding' by the founders plus '$3.1 million from a group of close advisors'. Seed 1 carried the founders' board-control director."
+      },
+      {
+        "date": "2018-02-28",
         "round": "Series A",
         "kind": "funding",
-        "source_urls": [],
-        "notes": "",
+        "amount_usd": 83127907,
+        "amount_display": "$83M",
+        "valuation_usd": null,
+        "valuation_display": "",
         "lead_investors": [
           "Greylock",
           "Index Ventures"
         ],
         "other_investors": [],
-        "amount_display": "",
-        "valuation_usd": null,
-        "valuation_display": ""
+        "source_urls": [
+          "https://ir.aurora.tech/sec-filings/all-sec-filings/content/0001193125-21-328219/d230050d424b3.htm",
+          "https://fortune.com/2018/02/28/aurora-self-driving-cars-investment",
+          "https://siliconangle.com/2018/02/28/self-driving-car-startup-aurora-raises-90m-work-not-big-automakers/"
+        ],
+        "notes": "29,948,750 Series A shares at $2.775672 ($83.1M). This includes 5,404,090 shares from converting an earlier $15M SAFE; Greylock and Index each paid $34.1M in new cash. The '$90M' headline is about this plus the ~$6.6M seed money."
       },
       {
-        "amount_usd": 530000000,
-        "date": "2019-02",
-        "valuation_display": "$2.5B",
-        "valuation_usd": 2500000000,
+        "date": "2019-02-07",
         "round": "Series B",
         "kind": "funding",
-        "source_urls": [],
-        "notes": "",
+        "amount_usd": 639093892,
+        "amount_display": "$639M",
+        "valuation_usd": 2500000000,
+        "valuation_display": "$2.5B",
         "lead_investors": [
           "Sequoia Capital"
         ],
+        "other_investors": [
+          "Amazon",
+          "T. Rowe Price",
+          "Shell Ventures",
+          "Lightspeed Venture Partners",
+          "Geodesic Partners",
+          "Reinvent Capital",
+          "Greylock",
+          "Index Ventures",
+          "Hyundai",
+          "Kia",
+          "CPPIB",
+          "Baillie Gifford"
+        ],
+        "source_urls": [
+          "https://ir.aurora.tech/sec-filings/all-sec-filings/content/0001193125-21-328219/d230050d424b3.htm",
+          "https://www.bloomberg.com/news/articles/2019-02-07/aurora-self-driving-startup-gets-funding-from-sequoia-amazon",
+          "https://globalventuring.com/blog/2019/06/17/hyundai-helps-hike-aurora-series-b-to-600m/",
+          "https://aurora.tech/blog/hyundai-and-kia-invest-in-aurora"
+        ],
+        "notes": "$530M first close announced 7 Feb 2019 at a valuation above $2.5B, led by Sequoia; follow-on closings through mid-2019 added Hyundai, Kia, CPPIB and Baillie Gifford. In total 69,163,760 shares were sold at $9.2403 (~$639.1M). Another 2,300,690 Series B shares and all Series B-1 went to Blackmore's owners as acquisition payment and are not counted."
+      },
+      {
+        "date": "2021-01-19",
+        "round": "Series U-2",
+        "kind": "funding",
+        "amount_usd": 400000000,
+        "amount_display": "$400M",
+        "valuation_usd": 10000000000,
+        "valuation_display": "$10B",
+        "lead_investors": [
+          "Uber"
+        ],
         "other_investors": [],
-        "amount_display": ""
+        "source_urls": [
+          "https://ir.aurora.tech/sec-filings/all-sec-filings/content/0001628280-22-005886/aur-20211231.htm",
+          "https://ir.aurora.tech/sec-filings/all-sec-filings/content/0001193125-21-328219/d230050d424b3.htm",
+          "https://techcrunch.com/2020/12/07/uber-sells-self-driving-unit-uber-atg-in-deal-that-will-push-auroras-valuation-to-10b"
+        ],
+        "notes": "Uber bought 20,349,230 Series U-2 shares at $19.66 ($400M; net $397.9M) when Aurora closed its acquisition of Uber ATG. The stock Aurora issued to ATG's holders (Series U-1 and common, ~$1.9B) paid for the acquisition and is not counted."
       },
       {
         "date": "2021-11-03",
@@ -4126,12 +4207,12 @@
       "valuation_type": "market_cap",
       "valuation_confidence": "high",
       "valuation_as_of": "2026-10-30",
-      "last_verified": "2026-12-11T12:00:00-08:00",
+      "last_verified": "2026-12-11T20:45:00-08:00",
       "notes": "Market cap at the 30 Sep 2026 close ($5.54 x shares outstanding), from the monthly sweep run on 1 Oct. Valuation source: public_market_data. October month-end mark: valuation refreshed to the close of Friday 30 October 2026, the last trading day of the month (31 October fell on a Saturday). Market cap derived from stockanalysis.com as shares outstanding times that day's close."
     },
     "ticker": "AUR",
-    "capital_raised_usd": 4353696014,
-    "capital_raised_display": "$4.4B"
+    "capital_raised_usd": 4862557446,
+    "capital_raised_display": "$4.9B"
   },
   {
     "id": "autocode",
@@ -5792,6 +5873,50 @@
     ],
     "funding_rounds": [
       {
+        "date": "2015",
+        "round": "Seed",
+        "kind": "funding",
+        "amount_usd": 3300000,
+        "amount_display": "$3.3M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [
+          "Pear VC"
+        ],
+        "source_urls": [
+          "https://pear.vc/pear-portfolio-company-bioage-labs-announces-oversubscribed-170m-series-d-financing-to-drive-development-of-obesity-and-metabolic-disease-therapeutics/",
+          "https://www.biospace.com/bioage-raises-90m-to-treat-aging-and-age-related-diseases",
+          "https://medcitynews.com/2024/09/bioage-labs-ipo-obesity-weight-loss-azelaprag-apelin-receptor-bioa/"
+        ],
+        "notes": "Seed round in 2015, the founding year; Pear VC says it took part. The amount was never announced: $3.3M is derived from BioAge's own totals ($37M after the Series B, $127M after the Series C, $320.7M before the IPO), which all imply about $3.1-3.3M."
+      },
+      {
+        "date": "2017-07-28",
+        "round": "Series A",
+        "kind": "funding",
+        "amount_usd": 10900000,
+        "amount_display": "$10.9M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Andreessen Horowitz"
+        ],
+        "other_investors": [
+          "Felicis Ventures",
+          "AME Cloud Ventures",
+          "Pear VC",
+          "Caffeinated Capital",
+          "Elad Gil"
+        ],
+        "source_urls": [
+          "https://medium.com/@BioAge/bioage-labs-raises-10-9m-in-series-a-financing-to-accelerate-drug-discovery-for-aging-31974fcb3229",
+          "https://a16z.com/2017/07/28/bioage/",
+          "https://globalventuring.com/bioage-reaches-series-c-stage-with-90m/"
+        ],
+        "notes": "About $10.9M Series A led by the a16z Bio Fund (Vijay Pande joined the board), announced 28 Jul 2017. CB Insights lists $14.9M, but the company's own figure is $10.9M."
+      },
+      {
         "date": "2019-01-24",
         "round": "Series B",
         "kind": "funding",
@@ -5805,10 +5930,15 @@
         "other_investors": [
           "Andreessen Horowitz",
           "Khosla Ventures",
-          "Redpoint Ventures"
+          "Redpoint Ventures",
+          "Caffeinated Capital",
+          "Pear VC",
+          "AME Cloud Ventures"
         ],
         "source_urls": [
-          "https://medium.com/@BioAge/bioage-raises-23m-to-scale-ai-driven-platform-to-discover-and-develop-drugs-that-treat-aging-176eaed36efa"
+          "https://medium.com/@BioAge/bioage-raises-23m-to-scale-ai-driven-platform-to-discover-and-develop-drugs-that-treat-aging-176eaed36efa",
+          "https://www.fenwick.com/insights/experience/fenwick-represents-bioage-in-23-million-series-b-financing",
+          "https://globalventuring.com/bioage-reaches-series-c-stage-with-90m/"
         ],
         "notes": ""
       },
@@ -5821,16 +5951,40 @@
         "valuation_usd": null,
         "valuation_display": "",
         "lead_investors": [
-          "Andreessen Horowitz"
+          "Andreessen Horowitz",
+          "Elad Gil"
         ],
         "other_investors": [
           "Kaiser Foundation Hospitals",
-          "AARP Foundation"
+          "AARP Foundation",
+          "Phi-X Capital",
+          "Caffeinated Capital",
+          "Redpoint Ventures",
+          "Pear VC",
+          "AME Cloud Ventures",
+          "Felicis Ventures"
         ],
         "source_urls": [
-          "https://www.globenewswire.com/news-release/2020/12/03/2139079/0/en/BioAge-Raises-90M-to-Treat-Aging-and-Age-related-Diseases.html"
+          "https://www.globenewswire.com/news-release/2020/12/03/2139079/0/en/BioAge-Raises-90M-to-Treat-Aging-and-Age-related-Diseases.html",
+          "https://www.biospace.com/bioage-raises-90m-to-treat-aging-and-age-related-diseases"
         ],
-        "notes": ""
+        "notes": "Oversubscribed $90M Series C co-led by Andreessen Horowitz and Elad Gil. BioAge said this brought its venture funding since 2015 to $127M."
+      },
+      {
+        "date": "2023-02",
+        "round": "Convertible Note",
+        "kind": "funding",
+        "amount_usd": 23500000,
+        "amount_display": "$23.5M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.stocktitan.net/sec-filings/BIOA/10-q-bio-age-labs-inc-quarterly-earnings-report-6de0cbbb99a6.html",
+          "https://medcitynews.com/2024/09/bioage-labs-ipo-obesity-weight-loss-azelaprag-apelin-receptor-bioa/"
+        ],
+        "notes": "Four 4% convertible promissory notes, $23.5M principal, issued in February 2023 as a bridge before the Series D. On 1 Feb 2024 they and accrued interest converted into 11,887,535 Series D-1 preferred shares at a discount to the Series D price. Holders were not named."
       },
       {
         "date": "2024-02-13",
@@ -5845,13 +5999,24 @@
         ],
         "other_investors": [
           "Andreessen Horowitz",
-          "Amgen Ventures",
-          "Lilly Ventures"
+          "Longitude Capital",
+          "RA Capital",
+          "Cormorant Asset Management",
+          "RTW Investments",
+          "SV Health Investors",
+          "OrbiMed",
+          "Sands Capital",
+          "Pivotal bioVenture Partners",
+          "Osage University Partners",
+          "Lilly Ventures",
+          "Amgen Ventures"
         ],
         "source_urls": [
-          "https://ir.bioagelabs.com/news-releases/news-release-details/bioage-announces-170-million-oversubscribed-series-d-financing"
+          "https://ir.bioagelabs.com/news-releases/news-release-details/bioage-announces-170-million-oversubscribed-series-d-financing",
+          "https://www.biospace.com/bioage-announces-170-million-oversubscribed-series-d-financing-to-accelerate-development-of-obesity-and-metabolic-disease-therapeutics",
+          "https://www.stocktitan.net/sec-filings/BIOA/10-q-bio-age-labs-inc-quarterly-earnings-report-6de0cbbb99a6.html"
         ],
-        "notes": "IPO September 2024"
+        "notes": "$170.0M in cash for 49,713,402 Series D shares under a 1 Feb 2024 purchase agreement; announced 13 Feb 2024. The 2023 convertible notes converted into Series D-1 at the same time and are a separate row. IPO in September 2024."
       },
       {
         "date": "2024-09-26",
@@ -5995,7 +6160,7 @@
         "https://bioagelabs.com",
         "https://www.felicis.com/portfolio"
       ],
-      "last_verified": "2026-12-11T12:00:00-08:00",
+      "last_verified": "2026-12-11T20:45:00-08:00",
       "valuation_usd": 269000000,
       "valuation_display": "$269M",
       "notes": "Market cap at the 30 Sep 2026 close ($7.09 x shares outstanding), from the monthly sweep run on 1 Oct. Close of $7.09 taken from a search summary; the quote page was stale. Lower confidence. Valuation source: public_market_data. October month-end mark: valuation refreshed to the close of Friday 30 October 2026, the last trading day of the month (31 October fell on a Saturday). Market cap derived from stockanalysis.com as shares outstanding times that day's close.",
@@ -6003,8 +6168,8 @@
       "valuation_type": "market_cap",
       "valuation_source_url": "https://stockanalysis.com/stocks/bioa/"
     },
-    "capital_raised_usd": 687449959,
-    "capital_raised_display": "$687M",
+    "capital_raised_usd": 725149959,
+    "capital_raised_display": "$725M",
     "ticker": "BIOA"
   },
   {
@@ -17787,6 +17952,21 @@
         "notes": ""
       },
       {
+        "date": "2022",
+        "round": "Convertible Note",
+        "kind": "funding",
+        "amount_usd": 37500000,
+        "amount_display": "$37.5M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.businesswire.com/news/home/20221209005329/en/Getaround-Announces-Closing-of-Business-Combination-with-InterPrivate-II-Acquisition-Corp"
+        ],
+        "notes": "Legacy Getaround bridge notes (2021 and 2022 subordinated convertible notes; the 2022 notes, $35.4M principal, were sold in a series of closings during 2022 under a $50M facility) that converted automatically into common stock at the SPAC closing on 8 Dec 2022. The company put the converted amount at about $37.5M, which may include accrued interest."
+      },
+      {
         "date": "2022-12-08",
         "round": "SPAC",
         "kind": "event",
@@ -17804,10 +17984,10 @@
           "https://www.stocktitan.net/sec-filings/GETR/def-14a-getaround-inc-definitive-proxy-statement-7a9f374d3ae7.html",
           "https://www.businesswire.com/news/home/20221209005329/en/Getaround-Announces-Closing-of-Business-Combination-with-InterPrivate-II-Acquisition-Corp"
         ],
-        "notes": "Merger with InterPrivate II closed 8 Dec 2022; NYSE: GETR from 9 Dec. About 94% of the trust was redeemed and there was no PIPE, leaving roughly $15.5M of new equity cash (implied from the redemption count; the exact figure is in filings not read). The $228M closing headline also counted Mudrick Capital's $175M of convertible notes and converted bridge notes, which are debt. Valuation is the pro forma figure at signing, before redemptions."
+        "notes": "Merger with InterPrivate II closed 8 Dec 2022; NYSE: GETR from 9 Dec. About 94% of the trust was redeemed and there was no PIPE, leaving roughly $15.5M of new equity cash (implied from the redemption count; the exact figure is in filings not read). The $228M closing headline also counted Mudrick Capital's $175M of convertible notes, which are debt of the listed company, and about $37.5M of pre-merger bridge notes that converted into shares (their own row). Valuation is the pro forma figure at signing, before redemptions."
       },
       {
-        "date": "2025-02-12",
+        "date": "2025-02-11",
         "round": "Wind Down",
         "kind": "event",
         "amount_usd": null,
@@ -17817,10 +17997,43 @@
         "lead_investors": [],
         "other_investors": [],
         "source_urls": [
+          "https://www.stocktitan.net/news/GETR/getaround-inc-announces-wind-down-of-u-s-e60dmgjihjph.html",
           "https://techcrunch.com/2025/02/12/getaround-abruptly-shuts-down-us-car-sharing-operations/",
           "https://www.nerdwallet.com/travel/news/getaround-shutdown"
         ],
-        "notes": "Board approved orderly wind-down of US operations on Feb 7, 2025; announced Feb 12. Cited ongoing lack of liquidity. European operations (France, Norway, Spain, Germany, Belgium, Austria) continued separately."
+        "notes": "Board approved an orderly wind-down of the US business (car-share and HyreCar) on 7 Feb 2025, citing an ongoing lack of liquidity; announced by press release on 11 Feb 2025 (8 pm ET), widely reported on 12 Feb. European operations continued until sold to GoMore in April 2026."
+      },
+      {
+        "date": "2026-04-30",
+        "round": "Restructuring",
+        "kind": "event",
+        "amount_usd": null,
+        "amount_display": "",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.stocktitan.net/sec-filings/GETR/def-14a-getaround-inc-definitive-proxy-statement-7a9f374d3ae7.html",
+          "https://tech.eu/2026/05/05/getaround-europe-and-gomore-merge-to-create-europes-largest-peer-to-peer-carsharing-network/"
+        ],
+        "notes": "Getaround sold its European business (Getaround Europe, built on the 2019 Drivy acquisition) to Denmark's GoMore ApS: letter agreement 8 Apr 2026, sale completed effective 30 Apr 2026, for about €31.5M in cash and a non-interest-bearing promissory note, plus up to €2.3M tied to French research tax credits. Mudrick Capital consented and treated its ~$121.7M super-priority note as satisfied. A divestiture by the parent, not a sale of Getaround Inc., so status is unchanged."
+      },
+      {
+        "date": "2026-07-29",
+        "round": "Wind Down",
+        "kind": "event",
+        "amount_usd": null,
+        "amount_display": "—",
+        "valuation_usd": null,
+        "valuation_display": "Inactive",
+        "lead_investors": [],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.stocktitan.net/sec-filings/GETR/8-k-getaround-inc-reports-material-event-bd63de9ab0be.html",
+          "https://www.tipranks.com/news/company-announcements/getaround-stockholders-approve-company-dissolution-and-liquidation"
+        ],
+        "notes": "Stockholders approved the dissolution and a plan of distribution at a special meeting on 29 Jul 2026 (108.4M for, 2.2M against). Getaround filed a certificate of dissolution in Delaware immediately afterwards, effective on filing, and closed its transfer books. The company does not expect any distribution to stockholders; proceeds go to creditors first."
       }
     ],
     "metadata": {
@@ -17835,11 +18048,11 @@
       "valuation_type": "post_bankruptcy",
       "valuation_confidence": "high",
       "valuation_as_of": "",
-      "last_verified": "2026-12-11T12:00:00-08:00",
+      "last_verified": "2026-12-11T20:45:00-08:00",
       "notes": "Valuation source: US wind-down Feb 2025."
     },
-    "capital_raised_usd": 541800000,
-    "capital_raised_display": "$542M"
+    "capital_raised_usd": 579300000,
+    "capital_raised_display": "$579M"
   },
   {
     "id": "glen",
@@ -20691,7 +20904,7 @@
     "hq_country": "US",
     "founding_year": 2012,
     "industry": "Consumer",
-    "stage": "Series F",
+    "stage": "Series I",
     "status": "Public",
     "yc_batch": "S'12",
     "founders": [
@@ -20712,112 +20925,287 @@
     ],
     "funding_rounds": [
       {
-        "amount_usd": 2300000,
         "date": "2012-10",
-        "other_investors": [
-          "Y Combinator"
-        ],
         "round": "Seed",
         "kind": "funding",
-        "source_urls": [],
-        "notes": "",
+        "amount_usd": 2300000,
+        "amount_display": "$2.3M",
+        "valuation_usd": null,
+        "valuation_display": "",
         "lead_investors": [
           "Khosla Ventures",
           "Canaan Partners"
         ],
-        "amount_display": "",
-        "valuation_usd": null,
-        "valuation_display": ""
+        "other_investors": [
+          "Alexis Ohanian",
+          "Y Combinator"
+        ],
+        "source_urls": [
+          "https://legacy.xconomy.com/?p=208376",
+          "https://www.ycombinator.com/blog/instacart-yc-s12-raises-44-dollars-million-series-b-from-andreessen-horowitz-and-others"
+        ],
+        "notes": "Seed round of about $2.3M from Khosla Ventures, Canaan Partners and angel Alexis Ohanian (Xconomy, Oct 2012). Instacart was in YC's Summer 2012 batch (S12, not W12); YC's own batch investment came separately in summer 2012."
       },
       {
-        "amount_usd": 8500000,
-        "date": "2013-07",
-        "valuation_display": "$25M",
-        "valuation_usd": 25000000,
+        "date": "2013-07-10",
         "round": "Series A",
         "kind": "funding",
-        "source_urls": [],
-        "notes": "",
+        "amount_usd": 8500000,
+        "amount_display": "$8.5M",
+        "valuation_usd": 25000000,
+        "valuation_display": "$25M",
         "lead_investors": [
           "Sequoia Capital"
         ],
-        "other_investors": [],
-        "amount_display": ""
+        "other_investors": [
+          "Khosla Ventures",
+          "Canaan Partners",
+          "SV Angel",
+          "Paul Buchheit"
+        ],
+        "source_urls": [
+          "https://www.vcpost.com/articles/10758/20130710/instacart-rakes-8-5m-series-financing.htm",
+          "https://www.globenewswire.com/press-release/same-day-grocery-delivery-service-instacart-partners-with-sequoia-raises-85m-series-1809907.htm"
+        ],
+        "notes": "$8.5M Series A led by Sequoia, announced 10 Jul 2013, with Khosla, Canaan, SV Angel and Paul Buchheit. No published valuation was found; the $25M valuation already on this row is unsourced (CNBC, citing the IPO prospectus, gives a price of 24 cents a share but no share count)."
       },
       {
-        "amount_usd": 44000000,
-        "date": "2014-06",
-        "valuation_display": "$380M",
-        "valuation_usd": 380000000,
+        "date": "2014-06-16",
         "round": "Series B",
         "kind": "funding",
-        "source_urls": [],
-        "notes": "",
+        "amount_usd": 44000000,
+        "amount_display": "$44M",
+        "valuation_usd": 380000000,
+        "valuation_display": "$380M",
         "lead_investors": [
           "Andreessen Horowitz"
         ],
-        "other_investors": [],
-        "amount_display": ""
+        "other_investors": [
+          "Sequoia Capital",
+          "Khosla Ventures",
+          "Canaan Partners"
+        ],
+        "source_urls": [
+          "https://www.ycombinator.com/blog/instacart-yc-s12-raises-44-dollars-million-series-b-from-andreessen-horowitz-and-others",
+          "https://venturebeat.com/business/andreessen-horowitz-bets-44m-on-instacart"
+        ],
+        "notes": "$44M Series B led by Andreessen Horowitz (Jeff Jordan joined the board), announced 16 Jun 2014, bringing the total to $55M. The valuation was only reported unofficially at around $400M (VentureBeat, TechCrunch sources); the $380M on this row is unsourced."
       },
       {
-        "amount_usd": 100000000,
-        "date": "2014-12",
-        "valuation_display": "$2B",
-        "valuation_usd": 2000000000,
+        "date": "2015-01-13",
         "round": "Series C",
         "kind": "funding",
-        "source_urls": [],
-        "notes": "",
+        "amount_usd": 220000000,
+        "amount_display": "$220M",
+        "valuation_usd": 2000000000,
+        "valuation_display": "$2B",
         "lead_investors": [
           "Kleiner Perkins"
         ],
-        "other_investors": [],
-        "amount_display": ""
+        "other_investors": [
+          "Comcast Ventures",
+          "Dragoneer",
+          "Thrive Capital",
+          "Valiant Capital",
+          "Andreessen Horowitz",
+          "Khosla Ventures",
+          "Sequoia Capital"
+        ],
+        "source_urls": [
+          "https://fortune.com/2015/01/13/instacart-grocery-delivery-startup-raises-220-million/",
+          "https://globalventuring.com/blog/2015/01/15/instacart-picks-up-speed-for-220m-series-c/?format=md",
+          "https://medium.com/news-at-instacart/weve-closed-220m-series-c-round-of-financing-led-by-kleiner-perkins-caufield-byers-bc6416d4b969"
+        ],
+        "notes": "$220M Series C led by Kleiner Perkins at a $2B valuation, confirmed by Instacart on 13 Jan 2015 (Re/code first reported it in late Dec 2014; TechCrunch's Dec 2014 'north of $100M' was a pre-close report). All primary; total raised reached $275M."
       },
       {
-        "amount_usd": 400000000,
-        "date": "2017-03",
-        "valuation_display": "$3.4B",
-        "valuation_usd": 3400000000,
+        "date": "2017-03-07",
         "round": "Series D",
         "kind": "funding",
-        "source_urls": [],
-        "notes": "",
+        "amount_usd": 413000000,
+        "amount_display": "$413M",
+        "valuation_usd": 3400000000,
+        "valuation_display": "$3.4B",
         "lead_investors": [
           "Sequoia Capital"
         ],
-        "other_investors": [],
-        "amount_display": ""
+        "other_investors": [
+          "Wellcome Trust",
+          "Y Combinator",
+          "Andreessen Horowitz",
+          "FundersClub",
+          "Khosla Ventures",
+          "Kleiner Perkins",
+          "Initialized Capital",
+          "Thrive Capital",
+          "Valiant Capital"
+        ],
+        "source_urls": [
+          "https://techcrunch.com/2017/03/07/instacart-raises-400-million-at-a-3-4-billion-valuation-to-deliver-groceries-on-demand",
+          "https://techcrunch.com/2018/10/16/instacart-raises-another-600m-at-a-7-6b-valuation/?sr_share=twitter"
+        ],
+        "notes": "Series D announced 7 Mar 2017 as $400M at $3.4B ($3B pre-money), led by Sequoia ($100M per WSJ). The final close was $413M: TechCrunch (Oct 2018) cites the Series D at $413M, and the FY2023 10-K's preferred table shows Series D at ~$413M liquidation value."
       },
       {
-        "amount_usd": 350000000,
-        "date": "2018-02",
-        "valuation_display": "$7.6B",
-        "valuation_usd": 7600000000,
+        "date": "2018-02-12",
         "round": "Series E",
         "kind": "funding",
-        "source_urls": [],
-        "notes": "",
+        "amount_usd": 200000000,
+        "amount_display": "$200M",
+        "valuation_usd": 4200000000,
+        "valuation_display": "$4.2B",
+        "lead_investors": [
+          "Coatue Management"
+        ],
+        "other_investors": [
+          "Glade Brook Capital"
+        ],
+        "source_urls": [
+          "https://techcrunch.com/2018/02/12/instacart-has-raised-another-200m-at-a-4-2b-valuation",
+          "https://globalventuring.com/blog/2018/02/13/instacart-carries-off-200m-in-series-e/?format=md"
+        ],
+        "notes": "First close of the Series E: $200M led by Coatue with Glade Brook and existing investors, at a $4.2B valuation (12 Feb 2018). A $150M second close followed in April (separate row); Series E total $350M."
+      },
+      {
+        "date": "2018-04-05",
+        "round": "Series E Extension",
+        "kind": "funding",
+        "amount_usd": 150000000,
+        "amount_display": "$150M",
+        "valuation_usd": 4350000000,
+        "valuation_display": "$4.35B",
         "lead_investors": [
           "Coatue Management"
         ],
         "other_investors": [],
-        "amount_display": ""
+        "source_urls": [
+          "https://techcrunch.com/2018/04/05/instacart-is-reportedly-raising-another-150-million/",
+          "https://www.bloomberg.com/news/articles/2018-04-05/instacart-adds-150-million-two-months-after-last-funding"
+        ],
+        "notes": "Second close of the Series E: $150M announced 5 Apr 2018, bringing the Series E to $350M at a $4.35B valuation (same share price as February; the 10-K shows Series E at ~$349M). No early investor or employee secondary sales were allowed."
       },
       {
-        "amount_usd": 600000000,
-        "date": "2018-10",
-        "valuation_display": "$13.7B",
-        "valuation_usd": 13700000000,
+        "date": "2018-10-16",
         "round": "Series F",
         "kind": "funding",
-        "source_urls": [],
-        "notes": "",
+        "amount_usd": 600000000,
+        "amount_display": "$600M",
+        "valuation_usd": 7600000000,
+        "valuation_display": "$7.6B",
         "lead_investors": [
           "D1 Capital Partners"
         ],
         "other_investors": [],
-        "amount_display": ""
+        "source_urls": [
+          "https://techcrunch.com/2018/10/16/instacart-raises-another-600m-at-a-7-6b-valuation/?sr_share=twitter",
+          "https://fortune.com/2018/10/16/instacart-funding-ipo/",
+          "https://company.instacart.com/pressreleases/instacart-announces-600-million-in-new-funding-led-by-d1-capital-partners"
+        ],
+        "notes": "$600M led by D1 Capital Partners at a $7.6B valuation ($7B pre-money), announced 16 Oct 2018. Extended by $271M in November (separate row)."
+      },
+      {
+        "date": "2018-11",
+        "round": "Series F Extension",
+        "kind": "funding",
+        "amount_usd": 271000000,
+        "amount_display": "$271M",
+        "valuation_usd": 7900000000,
+        "valuation_display": "$7.9B",
+        "lead_investors": [],
+        "other_investors": [
+          "Tiger Global",
+          "Coatue Management",
+          "Valiant Capital"
+        ],
+        "source_urls": [
+          "https://globalventuring.com/blog/2018/11/15/instacart-increases-series-f-funding-to-871m",
+          "https://pymnts.com/news/investment-tracker/2018/instacart-funding-valuation-grocery-delivery-pickup"
+        ],
+        "notes": "Tiger Global, Coatue and Valiant added $271M to the D1-led round in mid-November 2018 (Reuters, 14 Nov), taking the Series F to $871M and the valuation to almost $7.9B. The 10-K's Series F liquidation value is ~$897M, so ~$26M more Series F was sold later or not reported."
+      },
+      {
+        "date": "2020-06-11",
+        "round": "Series G",
+        "kind": "funding",
+        "amount_usd": 225000000,
+        "amount_display": "$225M",
+        "valuation_usd": 13700000000,
+        "valuation_display": "$13.7B",
+        "lead_investors": [
+          "DST Global",
+          "General Catalyst"
+        ],
+        "other_investors": [
+          "D1 Capital Partners"
+        ],
+        "source_urls": [
+          "https://techcrunch.com/2020/06/11/instacart-raises-225-million-at-13-7-billion-valuation",
+          "https://company.instacart.com/pressreleases/instacart-announces-225-million-in-new-funding-led-by-dst-global-general-catalyst-and-d1-capital-partners",
+          "https://www.cnbc.com/2020/06/11/instacart-raises-new-funding-now-valued-at-nearly-14-billion.html"
+        ],
+        "notes": "$225M led by DST Global and General Catalyst with D1, at $13.7B (11 Jun 2020). Instacart gave no series letter; 'Series G' is the 10-K preferred series (6.758M shares at $48.09 = $325M including the July extension)."
+      },
+      {
+        "date": "2020-07-03",
+        "round": "Series G Extension",
+        "kind": "funding",
+        "amount_usd": 100000000,
+        "amount_display": "$100M",
+        "valuation_usd": 13800000000,
+        "valuation_display": "$13.8B",
+        "lead_investors": [
+          "T. Rowe Price"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://siliconangle.com/2020/07/03/grocery-delivery-startup-instacart-picks-100m-13-8b-valuation/",
+          "https://globalventuring.com/blog/2020/07/06/instacart-increases-round-to-325m",
+          "https://www.cooley.com/news/coverage/2020/2020-07-15-instacart-raises-325-million-in-funding"
+        ],
+        "notes": "$100M from funds advised by T. Rowe Price, expanding the June round to $325M at a $13.8B valuation (Axios scoop, 3 Jul 2020). Matches the 10-K's $325M Series G."
+      },
+      {
+        "date": "2020-10-08",
+        "round": "Series H",
+        "kind": "funding",
+        "amount_usd": 200000000,
+        "amount_display": "$200M",
+        "valuation_usd": 17700000000,
+        "valuation_display": "$17.7B",
+        "lead_investors": [
+          "D1 Capital Partners",
+          "Valiant Peregrine Fund"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://techcrunch.com/2020/10/08/instacart-raises-200m-more-at-17-7b-valuation/?tpcc=ECTW2020",
+          "https://company.instacart.com/pressreleases/instacart-announces-200-million-in-new-funding-from-existing-investors-valiant-peregrine-fund-and-d1-capital-partners",
+          "https://forgeglobal.com/instacart_ipo"
+        ],
+        "notes": "$200M from existing investors D1 and Valiant Peregrine Fund at $17.7B post-money ($60.00 a share), announced 8 Oct 2020. Instacart's later preferred-stock table appears to show 5.0M Series H shares ($300M); that extra ~$100M close was never announced and is not counted until confirmed."
+      },
+      {
+        "date": "2021-03-02",
+        "round": "Series I",
+        "kind": "funding",
+        "amount_usd": 265000000,
+        "amount_display": "$265M",
+        "valuation_usd": 39000000000,
+        "valuation_display": "$39B",
+        "lead_investors": [
+          "Andreessen Horowitz",
+          "Sequoia Capital",
+          "D1 Capital Partners"
+        ],
+        "other_investors": [
+          "Fidelity",
+          "T. Rowe Price"
+        ],
+        "source_urls": [
+          "https://company.instacart.com/pressreleases/instacart-announces-265-million-in-new-funding-from-existing-investors",
+          "https://www.cnbc.com/2021/03/02/instacarts-valuation-doubles-to-39-billion.html"
+        ],
+        "notes": "$265M from existing investors at a $39B valuation (2 Mar 2021). Led by existing VCs a16z, Sequoia and D1, with Fidelity and T. Rowe Price (CNBC). 10-K: 2.12M Series I shares at $125.00 = $265M. Last private round."
       },
       {
         "date": "2023-09-19",
@@ -20922,7 +21310,7 @@
         "https://finance.yahoo.com/quote/CART/",
         "https://techcrunch.com/2017/03/07/instacart-raises-400-million-at-a-3-4-billion-valuation/"
       ],
-      "last_verified": "2026-12-11T12:00:00-08:00",
+      "last_verified": "2026-12-11T20:45:00-08:00",
       "valuation_usd": 13350000000,
       "valuation_display": "$13.35B",
       "valuation_type": "market_cap",
@@ -20932,8 +21320,8 @@
       "notes": "Market cap at the 30 Sep 2026 close ($43.12 x shares outstanding), from the monthly sweep run on 1 Oct. Valuation source: public_market_data. October month-end mark: valuation refreshed to the close of Friday 30 October 2026, the last trading day of the month (31 October fell on a Saturday). Market cap derived from stockanalysis.com as shares outstanding times that day's close."
     },
     "ticker": "CART",
-    "capital_raised_usd": 2102800000,
-    "capital_raised_display": "$2.1B",
+    "capital_raised_usd": 3296800000,
+    "capital_raised_display": "$3.3B",
     "icon_url": "https://d2guulkeunn7d8.cloudfront.net/assets/Icon-60@3x-73f80604373da67ef3fadbc54f4548b1.png"
   },
   {
@@ -23604,79 +23992,235 @@
         "valuation_display": ""
       },
       {
-        "amount_usd": 60000000,
-        "date": "2013-05",
-        "valuation_display": "$700M",
-        "valuation_usd": 700000000,
+        "date": "2013-05-23",
         "round": "Series C",
         "kind": "funding",
-        "source_urls": [],
-        "notes": "",
+        "amount_usd": 60000000,
+        "amount_display": "",
+        "valuation_usd": null,
+        "valuation_display": "",
         "lead_investors": [
           "Andreessen Horowitz"
         ],
         "other_investors": [],
-        "amount_display": ""
+        "source_urls": [
+          "https://techcrunch.com/2013/05/23/lyft-a16z",
+          "https://fortune.com/2013/05/23/why-andreessen-horowitz-gave-a-60-million-lyft/"
+        ],
+        "notes": "$60M led by Andreessen Horowitz, announced 23 May 2013. Valuation not disclosed; the $700M figure belongs to the April 2014 Series D (pre-money)."
       },
       {
-        "amount_usd": 250000000,
-        "date": "2014-04",
-        "valuation_display": "$2.5B",
-        "valuation_usd": 2500000000,
+        "date": "2014-04-02",
         "round": "Series D",
         "kind": "funding",
-        "source_urls": [],
-        "notes": "",
+        "amount_usd": 250000000,
+        "amount_display": "",
+        "valuation_usd": null,
+        "valuation_display": "",
         "lead_investors": [
           "Coatue Management"
         ],
-        "other_investors": [],
-        "amount_display": ""
+        "other_investors": [
+          "Alibaba",
+          "Third Point",
+          "Andreessen Horowitz",
+          "Founders Fund",
+          "Mayfield Fund"
+        ],
+        "source_urls": [
+          "https://fortune.com/2014/04/02/ride-sharing-service-lyft-raises-250-million/",
+          "https://techcrunch.com/?p=981697"
+        ],
+        "notes": "$250M led by Coatue with Alibaba and Third Point, announced 2 Apr 2014. Valuation not disclosed; Re/code reported a ~$700M pre-money (about $950M post), which CEO Logan Green called in the right ballpark."
       },
       {
-        "amount_usd": 530000000,
-        "date": "2015-03",
-        "valuation_display": "$5.5B",
-        "valuation_usd": 5500000000,
+        "date": "2015-03-11",
         "round": "Series E",
         "kind": "funding",
-        "source_urls": [],
-        "notes": "",
+        "amount_usd": 530000000,
+        "amount_display": "",
+        "valuation_usd": 2500000000,
+        "valuation_display": "$2.5B",
         "lead_investors": [
           "Rakuten"
         ],
-        "other_investors": [],
-        "amount_display": ""
+        "other_investors": [
+          "Alibaba",
+          "Tencent",
+          "Didi"
+        ],
+        "source_urls": [
+          "https://techcrunch.com/2015/03/11/lyft-530m-rakuten/",
+          "https://globalventuring.com/blog/2015/09/17/didi-kuaidi-confirms-100m-lyft-investment/"
+        ],
+        "notes": "$530M led by Rakuten ($300M), announced 11 Mar 2015 at a $2.5B valuation; Didi ($100M), Alibaba and Tencent are reported as backers of the $680M Series E."
       },
       {
-        "amount_usd": 1000000000,
-        "date": "2017-10",
-        "valuation_display": "$11B",
-        "valuation_usd": 11000000000,
+        "date": "2015-05-15",
+        "round": "Series E Extension",
+        "kind": "funding",
+        "amount_usd": 150000000,
+        "amount_display": "$150M",
+        "valuation_usd": 2500000000,
+        "valuation_display": "$2.5B",
+        "lead_investors": [
+          "Icahn Enterprises"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://techcrunch.com/?p=1158350",
+          "https://globalventuring.com/blog/2015/05/18/lyft-series-e-climbs-to-680m/?format=md"
+        ],
+        "notes": "$150M extension of the Series E, including $100M from Carl Icahn's Icahn Enterprises, announced 15 May 2015; brought the Series E to $680M."
+      },
+      {
+        "date": "2016-01-04",
+        "round": "Series F",
+        "kind": "funding",
+        "amount_usd": 998250000,
+        "amount_display": "$1B",
+        "valuation_usd": 5500000000,
+        "valuation_display": "$5.5B",
+        "lead_investors": [
+          "General Motors"
+        ],
+        "other_investors": [
+          "Kingdom Holding",
+          "Janus",
+          "Didi",
+          "Rakuten",
+          "Alibaba"
+        ],
+        "source_urls": [
+          "https://techcrunch.com/2016/01/04/lyft-now-worth-5-5-billion-plans-to-get-into-the-autonomous-car-race-with-general-motors/",
+          "https://globalventuring.com/blog/2015/12/30/lyft-receives-247m-by-royal-decree/",
+          "https://investor.lyft.com/financials/sec-filings/content/0001759509-20-000009/0001759509-20-000009.pdf"
+        ],
+        "notes": "$1B Series F at a $5.5B valuation, announced 4 Jan 2016; GM put in $500M. A first close of ~$248M (Kingdom Holding $105M) was reported in Dec 2015; the rest closed in Jan-Feb 2016. Recorded once."
+      },
+      {
+        "date": "2016-04",
+        "round": "Series E",
+        "kind": "funding",
+        "amount_usd": 49999985,
+        "amount_display": "$50M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [],
+        "source_urls": [
+          "https://investor.lyft.com/financials/sec-filings/content/0001193125-19-059849/d633517ds1.htm"
+        ],
+        "notes": "Late Series E sale at the Series E price ($19.45/share) to one undisclosed investor in April 2016, per the S-1."
+      },
+      {
+        "date": "2017-04-11",
+        "round": "Series G",
+        "kind": "funding",
+        "amount_usd": 600000000,
+        "amount_display": "$600M",
+        "valuation_usd": 7500000000,
+        "valuation_display": "$7.5B",
+        "lead_investors": [],
+        "other_investors": [
+          "KKR",
+          "AllianceBernstein",
+          "Baillie Gifford",
+          "PSP Investments",
+          "Janus",
+          "Rakuten"
+        ],
+        "source_urls": [
+          "https://globalventuring.com/blog/2017/04/12/lyfts-series-g-goes-up-to-600m/?format=md",
+          "https://fortune.com/2017/04/12/lyft-investors-kkr-alliancebernstein-uber/",
+          "https://investor.lyft.com/financials/sec-filings/content/0001759509-20-000009/0001759509-20-000009.pdf"
+        ],
+        "notes": "$600M at a $7.5B post-money valuation, reported 11 Apr 2017 (sales ran Apr-Jun 2017 per the S-1). No lead was named; KKR was the most prominent new investor."
+      },
+      {
+        "date": "2017-10-19",
         "round": "Series H",
         "kind": "funding",
-        "source_urls": [],
-        "notes": "",
+        "amount_usd": 1000000000,
+        "amount_display": "",
+        "valuation_usd": 11000000000,
+        "valuation_display": "$11B",
         "lead_investors": [
           "CapitalG"
         ],
         "other_investors": [],
-        "amount_display": ""
+        "source_urls": [
+          "https://wsgr.com/en/insights/lyft-announces-1-billion-series-h-financing-round.html",
+          "https://globalventuring.com/blog/2017/10/20/lyft-arrives-at-1bn-round/",
+          "https://investor.lyft.com/financials/sec-filings/content/0001759509-20-000009/0001759509-20-000009.pdf"
+        ],
+        "notes": "$1B led by Alphabet's CapitalG at an $11B post-money valuation, announced 19 Oct 2017. First part of a $1.7B Series H (10-K: 42.77M shares at $39.75); the Dec 2017 $500M add-on and Magna's $200M are separate rows."
       },
       {
-        "amount_usd": 600000000,
-        "date": "2018-06",
-        "valuation_display": "$15B",
-        "valuation_usd": 15000000000,
-        "round": "Series I",
+        "date": "2017-12-05",
+        "round": "Series H Extension",
         "kind": "funding",
-        "source_urls": [],
-        "notes": "",
+        "amount_usd": 500000000,
+        "amount_display": "$500M",
+        "valuation_usd": 11500000000,
+        "valuation_display": "$11.5B",
         "lead_investors": [
-          "Fidelity Investments"
+          "CapitalG"
+        ],
+        "other_investors": [
+          "Fidelity",
+          "Ontario Teachers'",
+          "AllianceBernstein",
+          "Baillie Gifford",
+          "KKR",
+          "Janus Henderson",
+          "Rakuten"
+        ],
+        "source_urls": [
+          "https://techcrunch.com/2017/12/05/lyft-increases-latest-funding-round-by-500m-to-1-5b",
+          "https://fortune.com/2017/12/05/lyft-gets-1-5-billion-funding-boost-thanks-to-google/"
+        ],
+        "notes": "Lyft added $500M to the Series H at the same $39.75/share price, announced 5 Dec 2017, taking it to $1.5B at an $11.5B post-money valuation; new investors Fidelity and Ontario Teachers'."
+      },
+      {
+        "date": "2018-03-14",
+        "round": "Series H",
+        "kind": "funding",
+        "amount_usd": 200000000,
+        "amount_display": "$200M",
+        "valuation_usd": 11700000000,
+        "valuation_display": "$11.7B",
+        "lead_investors": [
+          "Magna"
         ],
         "other_investors": [],
-        "amount_display": ""
+        "source_urls": [
+          "https://www.axios.com/2018/03/14/lyft-partners-with-auto-supplier",
+          "https://files.pitchbook.com/website/files/pdf/Lyft_PDF.pdf",
+          "https://investor.lyft.com/financials/sec-filings/content/0001759509-20-000009/0001759509-20-000009.pdf"
+        ],
+        "notes": "Magna International's $200M investment, announced 14 Mar 2018 with a self-driving partnership and closed in Q2 2018 after regulatory approval; it completed the $1.7B Series H (PitchBook: $11.7B post-money)."
+      },
+      {
+        "date": "2018-06-27",
+        "round": "Series I",
+        "kind": "funding",
+        "amount_usd": 588574693,
+        "amount_display": "$589M",
+        "valuation_usd": 15100000000,
+        "valuation_display": "$15.1B",
+        "lead_investors": [
+          "Fidelity"
+        ],
+        "other_investors": [
+          "Senator Investment Group"
+        ],
+        "source_urls": [
+          "https://techcrunch.com/2018/06/27/lyft-15-billion-600-million-funding-round/",
+          "https://www.axios.com/2018/06/27/lyft-raises-600-million-in-new-funding",
+          "https://investor.lyft.com/financials/sec-filings/content/0001759509-20-000009/0001759509-20-000009.pdf"
+        ],
+        "notes": "Announced 27 Jun 2018 as $600M led by Fidelity (with Senator Investment Group) at a $15.1B post-money valuation. Cash sales ran Jun-Sep 2018: 12,429,276 shares at $47.35 = $588.6M (S-1 and 10-K); another 535,117 Series I shares were issued to pay for an acquisition and are not counted."
       },
       {
         "date": "2019-03-29",
@@ -23771,12 +24315,12 @@
       "valuation_type": "market_cap",
       "valuation_confidence": "high",
       "valuation_as_of": "2026-10-30",
-      "last_verified": "2026-12-11T12:00:00-08:00",
+      "last_verified": "2026-12-11T20:45:00-08:00",
       "notes": "Market cap at the 30 Sep 2026 close ($15.01 x shares outstanding), from the monthly sweep run on 1 Oct. Valuation source: public_market_data. October month-end mark: valuation refreshed to the close of Friday 30 October 2026, the last trading day of the month (31 October fell on a Saturday). Market cap derived from stockanalysis.com as shares outstanding times that day's close."
     },
     "ticker": "LYFT",
-    "capital_raised_usd": 5017972840,
-    "capital_raised_display": "$5.0B"
+    "capital_raised_usd": 7504797518,
+    "capital_raised_display": "$7.5B"
   },
   {
     "id": "machina-labs",
@@ -26073,7 +26617,7 @@
     "hq_country": "US",
     "founding_year": 2010,
     "industry": "Health",
-    "stage": "Series G",
+    "stage": "Series H",
     "status": "Public",
     "yc_batch": "",
     "founders": [
@@ -26098,90 +26642,167 @@
     ],
     "funding_rounds": [
       {
-        "amount_usd": 40000000,
-        "date": "2012-12",
-        "round": "Series B",
+        "date": "2012-12-06",
+        "round": "Venture",
         "kind": "funding",
-        "source_urls": [],
-        "notes": "",
+        "amount_usd": 40000000,
+        "amount_display": "$40M",
+        "valuation_usd": null,
+        "valuation_display": "",
         "lead_investors": [
           "Flagship Pioneering"
         ],
         "other_investors": [],
-        "amount_display": "",
-        "valuation_usd": null,
-        "valuation_display": ""
+        "source_urls": [
+          "https://investors.modernatx.com/news/news-details/2012/moderna-announces-40-million-in-financing-to-advance-development-of-new-biotherapeutic-modality-messenger-rna-therapeutics",
+          "https://irp.cdn-website.com/f4bfabcc/files/uploaded/Chasen-Richter-Moderna-Annual-Report-2018.pdf"
+        ],
+        "notes": "Cumulative 'more than $40 million in financing to date', led by Flagship Ventures with private investors; announced when Moderna came out of stealth on 6 Dec 2012. Per the 2018 10-K the pre-2013 money was the Series A, B and C preferred units, so no single series label fits."
       },
       {
-        "amount_usd": 110000000,
-        "date": "2013-11",
-        "round": "Series C",
-        "kind": "funding",
-        "source_urls": [],
-        "notes": "",
-        "lead_investors": [],
-        "other_investors": [],
-        "amount_display": "",
-        "valuation_usd": null,
-        "valuation_display": ""
-      },
-      {
-        "amount_usd": 450000000,
-        "date": "2015-01",
-        "valuation_display": "$3.1B",
-        "valuation_usd": 3100000000,
+        "date": "2013-11-20",
         "round": "Series D",
         "kind": "funding",
-        "source_urls": [],
-        "notes": "",
+        "amount_usd": 110000000,
+        "amount_display": "$110M",
+        "valuation_usd": null,
+        "valuation_display": "",
         "lead_investors": [
-          "Viking Global"
+          "Flagship Pioneering"
         ],
         "other_investors": [],
-        "amount_display": ""
+        "source_urls": [
+          "https://investors.modernatx.com/news/news-details/2013/moderna-closes-new-financing-round-raising-110m-to-develop-messenger-rna-therapeutics",
+          "https://www.biocentury.com/article/268593/moderna-raises-110-million-in-venture-round",
+          "https://irp.cdn-website.com/f4bfabcc/files/uploaded/Chasen-Richter-Moderna-Annual-Report-2018.pdf"
+        ],
+        "notes": "Announced 20 Nov 2013; led by founding investor Flagship Ventures, other investors not named. Moderna gave no series letter; Series D is inferred from the 10-K, where Alexion's Jan 2014 $25M went into Series D 'at the same purchase price paid by other investors'."
       },
       {
-        "amount_usd": 600000000,
-        "date": "2016-08",
+        "date": "2014-01-13",
+        "round": "Strategic",
+        "kind": "funding",
+        "amount_usd": 25000000,
+        "amount_display": "$25M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Alexion"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://investors.modernatx.com/news/news-details/2014/alexion-pharmaceuticals-and-moderna-therapeutics-announce-exclusive-strategic-agreement-to-develop-messenger-rna-therapeutics-for-rare-diseases",
+          "https://irp.cdn-website.com/f4bfabcc/files/uploaded/Chasen-Richter-Moderna-Annual-Report-2018.pdf"
+        ],
+        "notes": "Alexion bought $25M of Series D preferred alongside its rare-disease option deal. The $100M upfront option payment is partnership money and is not counted."
+      },
+      {
+        "date": "2015-01-05",
         "round": "Series E",
         "kind": "funding",
-        "source_urls": [],
-        "notes": "",
+        "amount_usd": 450000000,
+        "amount_display": "$450M",
+        "valuation_usd": 3000000000,
+        "valuation_display": "$3B",
         "lead_investors": [],
-        "other_investors": [],
-        "amount_display": "",
-        "valuation_usd": null,
-        "valuation_display": ""
+        "other_investors": [
+          "Viking Global",
+          "Invus",
+          "RA Capital",
+          "Wellington Management",
+          "AstraZeneca",
+          "Alexion"
+        ],
+        "source_urls": [
+          "https://investors.modernatx.com/news/news-details/2015/moderna-closes-450-million-financing-to-support-growth-of-messenger-rna-therapeutics-platform-across-diverse-therapeutic-areas",
+          "https://fortune.com/2015/01/08/the-3-billion-startup-that-wants-to-help-you-to-make-medicines-in-your-own-cells/",
+          "https://irp.cdn-website.com/f4bfabcc/files/uploaded/Chasen-Richter-Moderna-Annual-Report-2018.pdf"
+        ],
+        "notes": "Announced 5 Jan 2015, then the largest private biotech round. New investors Viking Global, Invus, RA Capital and Wellington joined existing backers AstraZeneca and Alexion; no lead was named. Fortune put the valuation at about $3B. Merck's $50M a week later bought the same series (row below)."
       },
       {
-        "amount_usd": 474000000,
-        "date": "2016-09",
+        "date": "2015-01-13",
+        "round": "Strategic",
+        "kind": "funding",
+        "amount_usd": 50000000,
+        "amount_display": "$50M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Merck"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://investors.modernatx.com/news/news-details/2015/moderna-announces-license-and-collaboration-agreement-with-merck-to-develop-messenger-rna-based-antiviral-vaccines-and-passive-immunity-therapies",
+          "https://irp.cdn-website.com/f4bfabcc/files/uploaded/Chasen-Richter-Moderna-Annual-Report-2018.pdf"
+        ],
+        "notes": "Merck's $50M purchase of Series E preferred alongside the infectious-disease vaccine deal; Moderna said it was 'in addition to the $450 million financing'. The separate $50M upfront payment is not counted."
+      },
+      {
+        "date": "2016-09-07",
         "round": "Series F",
         "kind": "funding",
-        "source_urls": [],
-        "notes": "",
-        "lead_investors": [
-          "AstraZeneca"
-        ],
-        "other_investors": [],
-        "amount_display": "",
+        "amount_usd": 474130896,
+        "amount_display": "$474M",
         "valuation_usd": null,
-        "valuation_display": ""
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [
+          "AstraZeneca",
+          "Vertex"
+        ],
+        "source_urls": [
+          "https://investors.modernatx.com/news/news-details/2016/moderna-enters-new-growth-phase-with-closing-of-474-million-equity-financing-and-its-first-barda-grant-for-up-to-125-million-for-zika-mrna-vaccine",
+          "https://globalventuring.com/blog/2016/09/07/moderna-boosts-its-latest-round-to-474m/",
+          "https://irp.cdn-website.com/f4bfabcc/files/uploaded/Chasen-Richter-Moderna-Annual-Report-2018.pdf"
+        ],
+        "notes": "54,001,241 Series F shares at $8.78 ($474.1M gross), completed in August 2016 and announced 7 Sep 2016. Includes AstraZeneca's $140M (10 Aug 2016) and Vertex's $20M; Moderna named no lead. The BARDA Zika award announced the same day is a grant and is not counted."
       },
       {
-        "amount_usd": 500000000,
-        "date": "2018-02",
-        "valuation_display": "$7B",
-        "valuation_usd": 7000000000,
+        "date": "2018-02-01",
         "round": "Series G",
         "kind": "funding",
-        "source_urls": [],
-        "notes": "",
+        "amount_usd": 560000000,
+        "amount_display": "$560M",
+        "valuation_usd": 7000000000,
+        "valuation_display": "$7B",
+        "lead_investors": [],
+        "other_investors": [
+          "Abu Dhabi Investment Authority",
+          "BB Biotech",
+          "Julius Baer",
+          "EDBI",
+          "Sequoia Capital China",
+          "Fidelity",
+          "Pictet",
+          "Viking Global",
+          "ArrowMark Partners",
+          "Alexandria Venture Investments"
+        ],
+        "source_urls": [
+          "https://investors.modernatx.com/news/news-details/2018/moderna-closes-500-million-equity-financing",
+          "https://irp.cdn-website.com/f4bfabcc/files/uploaded/Chasen-Richter-Moderna-Annual-Report-2018.pdf",
+          "https://globalventuring.com/moderna-models-500m-ipo-filing"
+        ],
+        "notes": "55,666,004 Series G shares at $10.06 sold in closings on 30 Jan and 15 Feb 2018 for $560M in total. The 1 Feb 2018 announcement covered the first $500M. No lead was named; ADIA, BB Biotech, Julius Baer, EDBI and Sequoia China were the new investors. Valuation was about $7B (PitchBook); the FT reported $7.5B."
+      },
+      {
+        "date": "2018-05-07",
+        "round": "Series H",
+        "kind": "funding",
+        "amount_usd": 125000000,
+        "amount_display": "$125M",
+        "valuation_usd": null,
+        "valuation_display": "",
         "lead_investors": [
-          "Abu Dhabi Investment Authority"
+          "Merck"
         ],
         "other_investors": [],
-        "amount_display": ""
+        "source_urls": [
+          "https://irp.cdn-website.com/f4bfabcc/files/uploaded/Chasen-Richter-Moderna-Annual-Report-2018.pdf",
+          "https://globalventuring.com/blog/2018/05/08/merck-sends-125m-to-partner-moderna/"
+        ],
+        "notes": "5,000,000 Series H shares at $25.00 sold to Merck with the expanded personalized cancer vaccine deal. Moderna booked $13M of the $125M as a premium for the partnership (deferred revenue), but all $125M was paid for the shares."
       },
       {
         "date": "2018-12-07",
@@ -26307,7 +26928,7 @@
         "https://www.fiercebiotech.com/venture-capital/moderna-hauls-450m-to-push-its-pioneering-approach-to-mrna",
         "https://www.fiercebiotech.com/biotech/moderna-raises-500m-to-move-mrna-drugs-deeper-into-human-tests"
       ],
-      "last_verified": "2026-12-11T12:00:00-08:00",
+      "last_verified": "2026-12-11T20:45:00-08:00",
       "valuation_usd": 88520000000,
       "valuation_display": "$88.52B",
       "valuation_type": "market_cap",
@@ -26317,8 +26938,8 @@
       "notes": "Market cap at the 30 Sep 2026 close ($192.57 x shares outstanding), from the monthly sweep run on 1 Oct. Valuation source: public_market_data. October month-end mark: valuation refreshed to the close of Friday 30 October 2026, the last trading day of the month (31 October fell on a Saturday). Market cap derived from stockanalysis.com as shares outstanding times that day's close."
     },
     "ticker": "MRNA",
-    "capital_raised_usd": 4690947841,
-    "capital_raised_display": "$4.7B",
+    "capital_raised_usd": 4351078737,
+    "capital_raised_display": "$4.4B",
     "icon_url": "https://www.modernatx.com/assets/favicons/apple-touch-icon.png"
   },
   {
@@ -27979,9 +28600,10 @@
         ],
         "other_investors": [],
         "source_urls": [
-          "https://www.crunchbase.com/funding_round/new-relic-series-a--7f268ace"
+          "https://newrelic.com/press-releases/20080501",
+          "https://techcrunch.com/2008/11/12/new-relic-raises-6-million-for-rails-performance-monitoring/"
         ],
-        "notes": ""
+        "notes": "First-round venture financing from Benchmark Capital, announced 1 May 2008; Benchmark's Peter Fenton joined the board. S-1: 7.0M Series A shares at $0.50."
       },
       {
         "date": "2008-11-12",
@@ -27998,9 +28620,10 @@
           "Benchmark Capital"
         ],
         "source_urls": [
+          "https://newrelic.com/press-releases/20081112-0",
           "https://techcrunch.com/2008/11/12/new-relic-raises-6-million-for-rails-performance-monitoring/"
         ],
-        "notes": ""
+        "notes": "$6.0M Series B announced 12 Nov 2008, led by Trinity Ventures with Benchmark. The S-1/10-K preferred table shows 6.49M Series B shares at $1.2231 ($7.94M), so about $1.9M more Series B may have been sold in an undisclosed later closing."
       },
       {
         "date": "2010-10-14",
@@ -28019,16 +28642,40 @@
           "Trinity Ventures"
         ],
         "source_urls": [
-          "https://www.crunchbase.com/funding_round/new-relic-series-c--bab00b49"
+          "https://newrelic.com/press-releases/20101014"
         ],
-        "notes": ""
+        "notes": "$10M Series C announced 14 Oct 2010, led by Tenaya Capital, with new investor Allen & Co. and existing investors Benchmark and Trinity. S-1: 2.85M shares at $3.4861 ($9.94M)."
+      },
+      {
+        "date": "2011-11-16",
+        "round": "Series D",
+        "kind": "funding",
+        "amount_usd": 15000000,
+        "amount_display": "$15M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "DAG Ventures",
+          "Four Rivers Group"
+        ],
+        "other_investors": [
+          "Allen & Company",
+          "Benchmark",
+          "Tenaya Capital",
+          "Trinity Ventures"
+        ],
+        "source_urls": [
+          "https://newrelic.com/press-releases/20111116",
+          "https://techcrunch.com/2011/11/16/cloud-app-management-platform-new-relic-raises-15m-from-dag-benchmark"
+        ],
+        "notes": "Announced 16 Nov 2011 as a '$15 million expansion round'. The S-1 charter calls it Series D (1.57M shares at $9.5743 = $15.0M). TechCrunch put total funding at $35M after this round."
       },
       {
         "date": "2013-02-05",
-        "round": "Series D",
+        "round": "Series E",
         "kind": "funding",
-        "amount_usd": 80000000,
-        "amount_display": "$80M",
+        "amount_usd": 60000000,
+        "amount_display": "$60M",
         "valuation_usd": 750000000,
         "valuation_display": "$750M",
         "lead_investors": [
@@ -28036,19 +28683,23 @@
         ],
         "other_investors": [
           "T. Rowe Price",
+          "Dragoneer",
+          "Passport Capital",
+          "Allen & Company",
           "Benchmark",
           "Trinity Ventures",
-          "Tenaya Capital",
-          "Dragoneer"
+          "Tenaya Capital"
         ],
         "source_urls": [
-          "https://techcrunch.com/2013/02/05/another-big-enterprise-deal-as-new-relic-raises-80m-and-eyes-ipo-to-extend-app-monitoring-service/"
+          "https://newrelic.com/press-releases/20130205",
+          "https://techcrunch.com/2013/02/05/another-big-enterprise-deal-as-new-relic-raises-80m-and-eyes-ipo-to-extend-app-monitoring-service/",
+          "https://marketscreener.com/quote/stock/T-ROWE-PRICE-GROUP-INC-40311214/news/New-Relic-Inc-announced-that-it-expects-to-receive-65-million-in-funding-39176133"
         ],
-        "notes": ""
+        "notes": "Announced 5 Feb 2013 as $80M of mezzanine financing led by Insight Venture Partners, at a $750M valuation. Only about $60M was new Series E preferred sold by the company (3,446,511 shares at $17.4089 in the IPO filings; the Form D filed in January 2013 expected $65M). The rest of the headline was a tender offer and secondary purchases of existing shares, which are not counted."
       },
       {
         "date": "2014-04-28",
-        "round": "Series E",
+        "round": "Series F",
         "kind": "funding",
         "amount_usd": 100000000,
         "amount_display": "$100M",
@@ -28060,12 +28711,19 @@
         ],
         "other_investors": [
           "T. Rowe Price",
-          "Wellington Management"
+          "Wellington Management",
+          "Allen & Company",
+          "Benchmark",
+          "Dragoneer",
+          "Insight Partners",
+          "Tenaya Capital",
+          "Trinity Ventures"
         ],
         "source_urls": [
+          "https://newrelic.com/press-release/20140428",
           "https://techcrunch.com/2014/04/28/cloud-app-monitoring-company-new-relic-raises-100m/"
         ],
-        "notes": "Pre-IPO round"
+        "notes": "$100M announced 28 Apr 2014, led by BlackRock and Passport Capital: 3,456,140 Series F shares at $28.934 (net $97.2M per the S-1). TechCrunch's source put the valuation 'north of $1 billion' (unconfirmed). This was the last private round before the Dec 2014 IPO."
       },
       {
         "date": "2014-12-12",
@@ -28109,7 +28767,7 @@
         "https://www.insightpartners.com/ideas/on-the-heels-of-a-record-breaking-year-new-relic-raises-80-million/",
         "https://newrelic.com/blog/nerd-life/new-relic-private"
       ],
-      "last_verified": "2026-12-11T12:00:00-08:00",
+      "last_verified": "2026-12-11T20:45:00-08:00",
       "valuation_usd": 6500000000,
       "valuation_display": "$6.5B",
       "valuation_type": "ipo",
@@ -28118,8 +28776,8 @@
       "valuation_as_of": "2014-12",
       "notes": "Valuation source: TPG/F. Prime acquisition 2023."
     },
-    "capital_raised_usd": 331750000,
-    "capital_raised_display": "$332M",
+    "capital_raised_usd": 326750000,
+    "capital_raised_display": "$327M",
     "icon_url": "https://newrelic.com/themes/custom/erno/assets/images/metadata/apple-touch-icon.png"
   },
   {
@@ -33729,8 +34387,8 @@
         "date": "2010-08",
         "round": "Seed",
         "kind": "funding",
-        "amount_usd": null,
-        "amount_display": "",
+        "amount_usd": 1000000,
+        "amount_display": "$1M",
         "valuation_usd": null,
         "valuation_display": "",
         "lead_investors": [
@@ -33738,22 +34396,27 @@
         ],
         "other_investors": [
           "SV Angel",
-          "Lightbank",
+          "Dave McClure",
+          "Joshua Schachter",
+          "Roy Rodenstein",
+          "Skip Sack",
           "Drew Houston"
         ],
         "source_urls": [
-          "https://en.wikipedia.org/wiki/Presto_(restaurant_technology_platform)"
+          "https://techcrunch.com/?p=413378",
+          "https://techcrunch.com/2012/05/14/one-year-post-launch-e-la-carte-has-put-20000-of-its-tablets-in-600-restaurants-worldwide",
+          "https://globalventuring.com/corporate/presto-presents-1bn-reverse-merger/"
         ],
-        "notes": "YC S10 batch, as E la Carte"
+        "notes": "YC S10 as E la Carte, then 'more than $1 million' from angels including SV Angel, Dave McClure, Joshua Schachter, Roy Rodenstein and former Applebee's executive Skip Sack (TechCrunch, Aug 2011; 'around $1 million' per TechCrunch 2012). Drew Houston is listed as an early backer by Global Venturing. YC's own small S10 cheque is not itemised."
       },
       {
-        "date": "2011-08",
+        "date": "2011-08-30",
         "round": "Series A",
         "kind": "funding",
         "amount_usd": 4000000,
         "amount_display": "$4M",
-        "valuation_usd": 19470000,
-        "valuation_display": "$19.5M",
+        "valuation_usd": 23470000,
+        "valuation_display": "$23.5M",
         "lead_investors": [
           "Lightbank"
         ],
@@ -33762,12 +34425,14 @@
           "Gabor Cselle"
         ],
         "source_urls": [
+          "https://techcrunch.com/?p=413378",
+          "https://www.businesswire.com/news/home/20110830006370/en/Lightbank-Leads-4-Million-Investment-la-Carte",
           "https://pitchbook.com/profiles/company/52711-21"
         ],
-        "notes": "Pre-money valuation $19.47M per PitchBook"
+        "notes": "$4M led by Lightbank (Groupon co-founders' fund), announced 30 Aug 2011; TechCrunch (2012) calls it a Series A. Valuation is post-money derived from PitchBook's $19.47M pre-money."
       },
       {
-        "date": "2013-06",
+        "date": "2013-06-24",
         "round": "Series B",
         "kind": "funding",
         "amount_usd": 13500000,
@@ -33781,32 +34446,35 @@
           "Romulus Capital"
         ],
         "source_urls": [
+          "https://techcrunch.com/2013/06/24/customized-tablet-for-restaurants-e-la-carte-raises-13-5m-from-intel-capital-and-others",
           "https://www.ycombinator.com/blog/e-la-carte-yc-s10-raises-13-dollars-dot-5m-series-b-from-intel-capital-for-user-friendly-restaurant-tablets/"
         ],
         "notes": ""
       },
       {
-        "date": "2016",
+        "date": "2014-09-24",
         "round": "Series C",
         "kind": "funding",
         "amount_usd": 35000000,
         "amount_display": "$35M",
         "valuation_usd": null,
         "valuation_display": "",
-        "lead_investors": [],
-        "other_investors": [
+        "lead_investors": [
           "Intel Capital",
-          "Romulus Capital",
-          "TriplePoint Capital",
-          "Sam Altman"
+          "Romulus Capital"
+        ],
+        "other_investors": [
+          "Sam Altman",
+          "TriplePoint Capital"
         ],
         "source_urls": [
+          "https://techcrunch.com/2014/09/24/bringing-tablets-to-restaurant-tables-nationwide-nets-e-la-carte-35-million/",
           "https://globalventuring.com/e-la-carte-serves-up-35m-c-round/"
         ],
-        "notes": ""
+        "notes": "$35M announced 24 Sep 2014 after the Applebee's rollout; prior investors Intel Capital and Romulus Capital led, with Sam Altman and TriplePoint Capital. TriplePoint is mainly a venture lender, so part of the $35M may have been debt (not broken out). Total raised passed $50M."
       },
       {
-        "date": "2019-02",
+        "date": "2019-02-27",
         "round": "Series D",
         "kind": "funding",
         "amount_usd": 30000000,
@@ -33823,9 +34491,10 @@
           "Brainchild Holdings"
         ],
         "source_urls": [
+          "https://techcrunch.com/2019/02/27/presto-raises-30m-to-bring-its-ai-platform-and-tabletop-ordering-hardware-to-restaurant-chains",
           "https://globalventuring.com/blog/2019/02/28/presto-dishes-up-30m-round/"
         ],
-        "notes": ""
+        "notes": "$30M co-led by Recruit Holdings and Romulus Capital (press called it growth financing); total raised passed $80M."
       },
       {
         "date": "2022-09-21",
@@ -33959,7 +34628,7 @@
         "notes": "Registered offering of common stock alongside a $1.5M Remus convertible note, which is not counted."
       },
       {
-        "date": "2024-12",
+        "date": "2024-12-03",
         "round": "Restructuring",
         "kind": "event",
         "amount_usd": 18000000,
@@ -33974,15 +34643,16 @@
           "Metropolitan Partners Group"
         ],
         "source_urls": [
-          "https://investor.presto.com/news-releases/news-release-details/presto-automation-announces-sale-assets-consortium-led-remus"
+          "https://presto.com/presto-automation-announces-sale/",
+          "https://restaurantbusinessonline.com/technology/ai-supplier-presto-sold-group-including-lender-former-investor",
+          "https://www.tipranks.com/news/the-fly/presto-automation-announces-sale-process-backed-by-lender-financing"
         ],
-        "notes": "Asset acquisition from Presto Automation; reincorporated as Presto Phoenix, Inc."
+        "notes": "After Presto defaulted on its Metropolitan Partners loan, the lender ran a UCC Article 9 foreclosure sale (launched 24 Sep 2024, sale agent Rock Creek Advisors). A group led by Remus Capital, with Link Ventures and Metropolitan, won the auction on 3 Dec 2024. The winning group committed $18M of new capital to the new private company, Presto Phoenix, Inc.; the form (equity vs debt) and the purchase price were not disclosed. Not counted as capital raised."
       },
       {
         "date": "2025-01-07",
         "round": "Acquired",
         "kind": "event",
-        "acquirer": "Presto Phoenix (Remus Capital-led consortium)",
         "amount_usd": null,
         "amount_display": "Undisclosed",
         "valuation_usd": null,
@@ -33990,12 +34660,15 @@
         "lead_investors": [],
         "other_investors": [],
         "source_urls": [
-          "https://presto.com/presto-automation-announces-sale/"
+          "https://presto.com/presto-automation-announces-sale/",
+          "https://www.nrn.com/restaurant-technology/presto-automation-sold-to-group-of-venture-capital-investors-and-receives-18-million-investment",
+          "https://restaurantbusinessonline.com/technology/ai-supplier-presto-sold-group-including-lender-former-investor"
         ],
-        "notes": "Article 9 foreclosure sale, concluded at auction on 3 December 2024 and announced 7 January 2025. Remus Capital led a group including Link Ventures and PRST's prior lender Metropolitan Partners Group to acquire the assets of Presto Automation. The buyer injected $18M of new capital. Common shareholders of the public company were not expected to recover anything, so this was a change of control that wiped the prior cap table rather than a priced exit. No price disclosed."
+        "notes": "Conclusion of the Article 9 foreclosure sale announced 7 Jan 2025 (auction 3 Dec 2024): a Remus Capital-led group with Link Ventures and lender Metropolitan Partners Group bought Presto Automation's assets, technology, team and brand into a new private company, Presto Phoenix, Inc., with $18M of new capital. Price undisclosed. The listed company had been suspended from Nasdaq on 8 Aug 2024 (delisting effective 16 Sep 2024; Form 15 filed 19 Sep 2024); its shareholders were told in Sept 2024 they would receive nothing and that Presto Automation Inc. would be wound up.",
+        "acquirer": "Presto Phoenix (Remus Capital-led consortium)"
       },
       {
-        "date": "2026-01",
+        "date": "2026-01-08",
         "round": "Growth",
         "kind": "funding",
         "amount_usd": 10000000,
@@ -34007,12 +34680,15 @@
         ],
         "other_investors": [
           "Remus Capital",
-          "Link Ventures"
+          "Link Ventures",
+          "Mati Staniszewski"
         ],
         "source_urls": [
-          "https://www.businesswire.com/news/home/20260108472215/en/"
+          "https://presto.com/presto-adds-10m-to-accelerate-ai-leadership-for-enterprise-qsr-brands/",
+          "https://www.restaurantdive.com/news/presto-raises-10-million-funding/809128/",
+          "https://www.restaurantbusinessonline.com/technology/presto-raises-10m-fuel-its-ai-drive-thru-system"
         ],
-        "notes": "Strategic angels include CEO of ElevenLabs"
+        "notes": "Presto Phoenix, Inc. announced $10M on 8 Jan 2026, led by Metropolitan Partners Group with Remus Capital, Link Ventures and strategic angels including ElevenLabs CEO Mati Staniszewski. Structure not disclosed; Metropolitan is largely a structured-credit investor, so part could be debt."
       },
       {
         "date": "2026-09-28",
@@ -34027,7 +34703,9 @@
           "Remus Capital"
         ],
         "source_urls": [
-          "https://restauranttechnologynews.com/2026/10/presto-raises-10-million-to-expand-drive-thru-voice-ai-as-pos-integration-shapes-competition/"
+          "https://restauranttechnologynews.com/2026/10/presto-raises-10-million-to-expand-drive-thru-voice-ai-as-pos-integration-shapes-competition/",
+          "https://retailtechinnovationhub.com/home/2026/9/28/voice-ai-specialist-presto-raises-10-million-as-qsr-brands-ramp-up-their-digitalisation-efforts",
+          "https://secure.businesswire.com/news/home/20260928309796/en/Presto-Raises-%2410-Million-to-Accelerate-Voice-AI-Leadership"
         ],
         "notes": "Announced 28 September 2026, from investors affiliated with Remus Capital and other existing investors. No valuation and no structure disclosed, so it is not necessarily a priced equity round. Supports Presto Phoenix, Inc., which operates under the Presto name."
       }
@@ -34054,10 +34732,10 @@
       }
     ],
     "metadata": {
-      "last_verified": "2026-12-11T12:00:00-08:00",
+      "last_verified": "2026-12-11T20:45:00-08:00",
       "valuation_usd": null,
       "valuation_display": "",
-      "notes": "STATUS CORRECTED November 2026. This entry had been carrying status Public with a $525M valuation that had no valuation_type — a stale 2022 SPAC figure, not a market cap. What actually happened: Presto Automation's assets were sold in an Article 9 foreclosure auction on 3 December 2024, announced 7 January 2025, to a consortium led by Remus Capital with Link Ventures and the prior lender Metropolitan Partners Group. The buyer named the new private entity Presto Phoenix, Inc., which kept the Presto Voice platform, technology, team and brand, and injected $18M. Public shareholders were wiped; the listed shell PRST still trades OTC at $0.0001 for a market cap of about $41K on 411.69M shares, so the old $525M was wrong by four orders of magnitude and the company mark is now null. Recorded as Acquired rather than Inactive because the business did not wind down — status Acquired with stage Growth, which is what the orthogonal status/stage split is for. The post-sale financings of Presto Phoenix are kept as rounds, following the convention this entry already used for the December 2024 $18M restructuring and the January 2026 $10M: added the $10M announced 28 September 2026. Note capital_raised includes the $18M restructuring, which the validator's funding-only sum excludes, hence the standing gap warning. Presto Phoenix's CEO is Krishna Gupta; Gee Lefevre was CEO at the time of the sale. Rajat Suri, the Canadian founder this entry qualifies on, founded the original company and is no longer involved — founder history does not lapse, so the entry stays.",
+      "notes": "STATUS CORRECTED November 2026. This entry had been carrying status Public with a $525M valuation that had no valuation_type — a stale 2022 SPAC figure, not a market cap. What actually happened: Presto Automation's assets were sold in an Article 9 foreclosure auction on 3 December 2024, announced 7 January 2025, to a consortium led by Remus Capital with Link Ventures and the prior lender Metropolitan Partners Group. The buyer named the new private entity Presto Phoenix, Inc., which kept the Presto Voice platform, technology, team and brand, and injected $18M. Public shareholders were wiped; the listed shell PRST still trades OTC at $0.0001 for a market cap of about $41K on 411.69M shares, so the old $525M was wrong by four orders of magnitude and the company mark is now null. Recorded as Acquired rather than Inactive because the business did not wind down — status Acquired with stage Growth, which is what the orthogonal status/stage split is for. The post-sale financings of Presto Phoenix are kept as rounds, following the convention this entry already used for the December 2024 $18M restructuring and the January 2026 $10M: added the $10M announced 28 September 2026. The $18M is recorded as an uncounted event: no source says whether it was equity or debt, and the foreclosing lender was one of the buyers. The two 2026 $10M rounds are counted as funding, though neither disclosed its structure. Presto Phoenix's CEO is Krishna Gupta; Gee Lefevre was CEO at the time of the sale. Rajat Suri, the Canadian founder this entry qualifies on, founded the original company and is no longer involved — founder history does not lapse, so the entry stays.",
       "sources": [
         "https://en.wikipedia.org/wiki/Presto_(restaurant_technology_platform)",
         "https://en.wikipedia.org/wiki/Rajat_Suri",
@@ -34067,8 +34745,8 @@
         "https://stockanalysis.com/quote/otc/PRST/"
       ]
     },
-    "capital_raised_usd": 191779250,
-    "capital_raised_display": "$192M",
+    "capital_raised_usd": 192779250,
+    "capital_raised_display": "$193M",
     "yc_batch": "S'10",
     "hq_region": "CA",
     "status": "Acquired"
@@ -41633,6 +42311,25 @@
     ],
     "funding_rounds": [
       {
+        "date": "2015",
+        "round": "Seed",
+        "kind": "funding",
+        "amount_usd": 3000000,
+        "amount_display": "$3M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [
+          "FounderFuel",
+          "Real Ventures",
+          "BDC Capital"
+        ],
+        "source_urls": [
+          "https://www.cantechletter.com/2016/09/montreals-sonder-picks-10-million-investment-expand-hometel-network/"
+        ],
+        "notes": "Seed raised as Flatbook after Montreal's FounderFuel accelerator (fall 2014 cohort). Cantech Letter puts it at $3M; tracker listings say $7M in February 2015, so the true figure may be higher."
+      },
+      {
         "date": "2016-02-01",
         "round": "Series A",
         "kind": "funding",
@@ -41644,32 +42341,39 @@
           "Spark Capital"
         ],
         "other_investors": [
+          "Thayer Ventures",
           "Real Ventures",
           "BDC Capital"
         ],
         "source_urls": [
+          "https://betakit.com/flatbook-rebrands-to-sonder-after-10-million-funding-round/",
+          "https://www.cantechletter.com/2016/09/montreals-sonder-picks-10-million-investment-expand-hometel-network/",
           "https://www.finsmes.com/2016/09/sonder-raises-10m-in-series-a-funding.html"
         ],
-        "notes": ""
+        "notes": "Announced 21 Sep 2016 as a $10M round led by Spark Capital, when Flatbook rebranded to Sonder. The $11.05M and February 2016 date are the Crunchbase-style figures (likely the full close); press reported $10M."
       },
       {
-        "date": "2018-01-01",
+        "date": "2017-03",
         "round": "Series B",
         "kind": "funding",
-        "amount_usd": null,
-        "amount_display": "Undisclosed",
+        "amount_usd": 32000000,
+        "amount_display": "$32M",
         "valuation_usd": null,
         "valuation_display": "",
         "lead_investors": [
           "Greylock"
         ],
         "other_investors": [
-          "Greenoaks"
+          "Greenoaks",
+          "Spark Capital",
+          "Structure Capital"
         ],
         "source_urls": [
-          "https://www.crunchbase.com/funding_round/sonderstays-series-b--4a9edb97"
+          "https://greylock.com/blog/congrats-sonder/",
+          "https://skift.com/2018/08/23/rental-brand-sonder-raises-85-million-on-soft-brand-boom/",
+          "https://multiples.vc/public-comps/sonder-holdings-valuation-multiples"
         ],
-        "notes": ""
+        "notes": "Greylock says it led Sonder's Series B in 2017. No press release gives the amount: $32M and March 2017 come from Crunchbase-derived listings, and fit the $135M Sonder had raised by its 2018 Series C."
       },
       {
         "date": "2018-08-23",
@@ -41684,15 +42388,17 @@
         ],
         "other_investors": [
           "Greylock",
-          "Spark Capital"
+          "Spark Capital",
+          "Structure Capital",
+          "HarbourVest"
         ],
         "source_urls": [
           "https://skift.com/2018/08/23/rental-brand-sonder-raises-85-million-on-soft-brand-boom/"
         ],
-        "notes": ""
+        "notes": "$85M led by Greenoaks; brought total raised to $135M."
       },
       {
-        "date": "2019-07-09",
+        "date": "2019-07-11",
         "round": "Series D",
         "kind": "funding",
         "amount_usd": 225000000,
@@ -41700,15 +42406,25 @@
         "valuation_usd": 1000000000,
         "valuation_display": "$1B+",
         "lead_investors": [
-          "Valor Equity Partners"
+          "Valor Equity Partners",
+          "WestCap",
+          "Tao Capital Partners"
         ],
         "other_investors": [
-          "WestCap"
+          "Fidelity",
+          "Atreides",
+          "Spark Capital",
+          "Inovia Capital",
+          "Greenoaks",
+          "Greylock",
+          "ARod Corp"
         ],
         "source_urls": [
-          "https://betakit.com/sonder-raises-210-million-usd-surpassing-1-billion-valuation/"
+          "https://techcrunch.com/2019/07/11/airbnb-competitor-sonder-confirms-new-investment-1b-valuation/",
+          "https://skift.com/2019/07/11/boutique-rental-brand-sonder-raises-another-225-million/",
+          "https://news.crunchbase.com/business/sonder-raises-210m-becomes-hospitalitys-latest-unicorn/"
         ],
-        "notes": "Unicorn milestone"
+        "notes": "Announced 11 Jul 2019 as $210M of Series D led by Valor, WestCap and Nicholas Pritzker's Tao Capital, plus ~$15M from real-estate developer partners that brought the round to $225M; Sonder's counsel Fasken reported the close as a US$225M Series D. BetaKit's US$210M is the first figure. Valuation 'north of $1 billion'."
       },
       {
         "date": "2020-06-24",
@@ -41719,16 +42435,43 @@
         "valuation_usd": 1300000000,
         "valuation_display": "$1.3B",
         "lead_investors": [
-          "Fidelity"
-        ],
-        "other_investors": [
+          "Fidelity",
           "WestCap",
           "Inovia Capital"
         ],
+        "other_investors": [
+          "Spark Capital",
+          "Greenoaks",
+          "Valor Equity Partners",
+          "Greylock",
+          "Atreides",
+          "Tao Capital Partners",
+          "Lennar"
+        ],
         "source_urls": [
+          "https://www.breakingtravelnews.com/news/article/sonder-receives-vote-of-confidence-in-latest-funding-round/",
+          "https://therealdeal.com/2020/06/24/sonder-raises-170m-despite-hospitality-apocalypse",
           "https://shorttermrentalz.com/news/sonder-series-e-round-june/"
         ],
-        "notes": ""
+        "notes": "$170M first close led by Fidelity, WestCap and Inovia at a $1.3B valuation. Sonder said it expected another $25-30M from new and returning investors to bring the round to ~$200M; no report confirms that extension closed, so it is not recorded."
+      },
+      {
+        "date": "2021-03-12",
+        "round": "Convertible Note",
+        "kind": "funding",
+        "amount_usd": 165000000,
+        "amount_display": "$165M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Moore Strategic Ventures"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.hospitalitynet.org/news/4104194.html",
+          "https://www.businesswire.com/news/home/20210430005242/en/"
+        ],
+        "notes": "Convertible notes issued under a Note Purchase Agreement dated 12 Mar 2021, led by Louis Bacon's Moore Strategic Ventures. They converted into Legacy Sonder common stock just before the January 2022 SPAC merger. Distinct from the $165M Delayed Draw Notes (debt, Dec 2021 agreement) funded at the SPAC closing, which are not counted."
       },
       {
         "date": "2022-01-18",
@@ -41799,7 +42542,7 @@
         "notes": "Final closing of the Series A convertible preferred at $1.00 a share, alongside the Marriott licensing deal."
       },
       {
-        "date": "2025-11-01",
+        "date": "2025-11-14",
         "round": "Bankruptcy",
         "kind": "event",
         "amount_usd": null,
@@ -41808,8 +42551,12 @@
         "valuation_display": "Bankrupt",
         "lead_investors": [],
         "other_investors": [],
-        "source_urls": [],
-        "notes": "Delisted November 2025 — Chapter 7 bankruptcy."
+        "source_urls": [
+          "https://www.globenewswire.com/news-release/2025/11/10/3184900/0/en/Sonder-Holdings-Inc-To-Complete-Immediate-Wind-Down-of-Operations.html",
+          "https://news.bgov.com/bankruptcy-law/sonder-holdings-files-for-chapter-7-bankruptcy-proceedings",
+          "https://storage.courtlistener.com/recap/gov.uscourts.deb.199810/gov.uscourts.deb.199810.8.0.pdf"
+        ],
+        "notes": "Marriott terminated its licensing agreement (notice 7 Nov 2025); on 10 Nov Sonder announced an immediate wind-down and a planned Chapter 7 liquidation. Sonder Holdings Inc. and affiliates filed voluntary Chapter 7 petitions in the US Bankruptcy Court for the District of Delaware on 14 Nov 2025 (lead case 25-12040 (KBO)). Nasdaq suspended trading on 24 Nov 2025."
       }
     ],
     "metadata": {
@@ -41821,12 +42568,12 @@
       "valuation_display": "Bankrupt",
       "valuation_type": "post_bankruptcy",
       "valuation_confidence": "high",
-      "last_verified": "2026-12-11T12:00:00-08:00",
+      "last_verified": "2026-12-11T20:45:00-08:00",
       "notes": "Valuation source: Delisted Nov 2025 — Chapter 7 bankruptcy."
     },
     "ticker": "SOND",
-    "capital_raised_usd": 878288348,
-    "capital_raised_display": "$878M"
+    "capital_raised_usd": 1078288348,
+    "capital_raised_display": "$1.1B"
   },
   {
     "id": "sonibel-instruments",
@@ -42343,7 +43090,7 @@
     "hq_country": "US",
     "founding_year": 2002,
     "industry": "Industrial",
-    "stage": "Series L",
+    "stage": "Growth",
     "status": "Public",
     "yc_batch": "",
     "founders": [
@@ -42369,184 +43116,352 @@
     ],
     "funding_rounds": [
       {
-        "round": "Series A",
+        "date": "2002-03",
+        "round": "Founder",
         "kind": "funding",
-        "date": "2002-12",
-        "amount_usd": 6500000,
-        "amount_display": "$6.5M",
+        "amount_usd": 100000000,
+        "amount_display": "$100M",
+        "valuation_usd": null,
+        "valuation_display": "",
         "lead_investors": [
           "Elon Musk"
         ],
         "other_investors": [],
-        "valuation_usd": null,
-        "valuation_display": "",
-        "source_urls": [],
-        "notes": "Founder capital"
-      },
-      {
-        "round": "Series A",
-        "kind": "funding",
-        "date": "2004-08",
-        "amount_usd": 20000000,
-        "amount_display": "$20M",
-        "lead_investors": [
-          "Founders Fund"
+        "source_urls": [
+          "https://venturebeat.com/ai/private-rocket-company-spacex-gets-20m-from-the-founders-fund",
+          "https://content.spacex.com/cms-assets/FINAL_Documents%20and%20Updates/SpaceX%20-%20EU%20Prospectus%20(Approved%20by%20Bafin)%20-%20June%205,%202026.pdf"
         ],
-        "other_investors": [
-          "Draper Fisher Jurvetson"
-        ],
-        "valuation_usd": null,
-        "valuation_display": "",
-        "source_urls": [],
-        "notes": "First external round"
+        "notes": "Musk's own money, about $100M, put in between the March 2002 founding and the first outside round in Aug 2008 (WSJ via VentureBeat). It matches the IPO prospectus's Series A ($1.00/sh, ~60.6M sh), B ($2.00, ~5.2M) and C ($3.00, ~9.7M) preferred: ~$100M at original issue price. Dated at founding; the money went in over 2002-2008."
       },
       {
-        "round": "Series B",
-        "kind": "funding",
-        "date": "2005-02",
-        "amount_usd": 20000000,
-        "amount_display": "$20M",
-        "lead_investors": [],
-        "other_investors": [],
-        "valuation_usd": null,
-        "valuation_display": "",
-        "source_urls": [],
-        "notes": ""
-      },
-      {
-        "round": "Series C",
-        "kind": "funding",
-        "date": "2008-08",
-        "amount_usd": 20000000,
-        "amount_display": "$20M",
-        "lead_investors": [
-          "Founders Fund"
-        ],
-        "other_investors": [],
-        "valuation_usd": null,
-        "valuation_display": "",
-        "source_urls": [],
-        "notes": ""
-      },
-      {
+        "date": "2008-08-04",
         "round": "Series D",
         "kind": "funding",
-        "date": "2010-10",
-        "amount_usd": 50200000,
-        "amount_display": "$50.2M",
-        "lead_investors": [],
-        "other_investors": [],
+        "amount_usd": 20000000,
+        "amount_display": "$20M",
         "valuation_usd": null,
         "valuation_display": "",
-        "source_urls": [],
-        "notes": ""
+        "lead_investors": [
+          "Founders Fund"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.satellitetoday.com/telecom/2008/08/05/spacex-receives-20-million-investment/",
+          "https://venturebeat.com/ai/private-rocket-company-spacex-gets-20m-from-the-founders-fund"
+        ],
+        "notes": "$20M equity investment from Founders Fund, announced 4-5 Aug 2008; Luke Nosek joined the board. It was SpaceX's first outside funding. No series letter in press; by price it matches the prospectus's Series D ($3.88/sh, ~5.2M sh = $20.2M)."
       },
       {
+        "date": "2009-06",
         "round": "Series E",
         "kind": "funding",
-        "date": "2015-01",
+        "amount_usd": 46000000,
+        "amount_display": "$46M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Draper Fisher Jurvetson"
+        ],
+        "other_investors": [
+          "Founders Fund"
+        ],
+        "source_urls": [
+          "https://satnews.com/2009/06/29/new-round-of-financing-sallies-forth-for-spacex/",
+          "https://spacexstockinsights.com/spacex-regulation-d-history/",
+          "https://content.spacex.com/cms-assets/FINAL_Documents%20and%20Updates/SpaceX%20-%20EU%20Prospectus%20(Approved%20by%20Bafin)%20-%20June%205,%202026.pdf"
+        ],
+        "notes": "DFJ-led round (Steve Jurvetson joined the board in 2009) with Founders Fund. The Form D filed 31 Mar 2009 showed $15M sold toward a $60M offering; Jurvetson said in late June 2009 it would close within 14 days. No final amount was reported; $46M is the prospectus's Series E ($4.50/sh x ~10.2M sh), the series priced between the 2008 and 2010 rounds."
+      },
+      {
+        "date": "2010-11",
+        "round": "Series F",
+        "kind": "funding",
+        "amount_usd": 50200000,
+        "amount_display": "$50.2M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [
+          "Elon Musk",
+          "Founders Fund",
+          "Draper Fisher Jurvetson",
+          "Valor Equity Partners"
+        ],
+        "source_urls": [
+          "https://venturebeat.com/business/elon-musk-spacex-50-million",
+          "https://www.space.com/9511-spacex-raises-50-million-build-private-spacecraft.html",
+          "https://spacexstockinsights.com/spacex-regulation-d-history/"
+        ],
+        "notes": "$50.2M from 16 existing investors (Musk, Founders Fund, DFJ; Valor's Antonio Gracias joined the board around then), per a Form D dated 28 Oct 2010 and filed 9 Nov 2010. Matches the prospectus's Series F ($7.50/sh, ~6.7M sh)."
+      },
+      {
+        "date": "2015-01-20",
+        "round": "Series G",
+        "kind": "funding",
         "amount_usd": 1000000000,
         "amount_display": "$1B",
+        "valuation_usd": null,
+        "valuation_display": "",
         "lead_investors": [
           "Google",
           "Fidelity"
         ],
-        "other_investors": [],
-        "valuation_usd": null,
-        "valuation_display": "",
-        "source_urls": [],
-        "notes": "Google $900M + Fidelity $100M"
+        "other_investors": [
+          "Draper Fisher Jurvetson",
+          "Founders Fund",
+          "Valor Equity Partners",
+          "Capricorn"
+        ],
+        "source_urls": [
+          "https://fortune.com/2015/01/21/spacex-raises-1-billion-in-funding-from-google-fidelity/",
+          "https://globalventuring.com/blog/2015/01/20/spacex-confirms-1bn-google-backed-round/?format=md",
+          "https://www.cnbc.com/2017/07/27/spacex-is-now-one-of-the-worlds-most-valuable-privately-held-companies.html"
+        ],
+        "notes": "About $1B from Google (~$900M) and Fidelity for just under 10% of SpaceX, announced 20 Jan 2015, with existing investors DFJ, Founders Fund, Valor and Capricorn. Valuation reported variously as 'more than $10B' to ~$12B, so it is left blank. Prospectus Series G ($77.46/sh)."
       },
       {
-        "round": "Series F",
-        "kind": "funding",
-        "date": "2017-07",
-        "amount_usd": 350000000,
-        "amount_display": "$350M",
-        "lead_investors": [],
-        "other_investors": [],
-        "valuation_usd": null,
-        "valuation_display": "",
-        "source_urls": [],
-        "notes": ""
-      },
-      {
-        "round": "Series G",
-        "kind": "funding",
-        "date": "2019-03",
-        "amount_usd": 250000000,
-        "amount_display": "$250M",
-        "lead_investors": [],
-        "other_investors": [],
-        "valuation_usd": null,
-        "valuation_display": "",
-        "source_urls": [],
-        "notes": ""
-      },
-      {
+        "date": "2017-07-27",
         "round": "Series H",
         "kind": "funding",
-        "date": "2020-02",
-        "amount_usd": 346000000,
-        "amount_display": "$346M",
+        "amount_usd": 350000000,
+        "amount_display": "$350M",
+        "valuation_usd": 21000000000,
+        "valuation_display": "$21B",
         "lead_investors": [],
         "other_investors": [],
-        "valuation_usd": null,
-        "valuation_display": "",
-        "source_urls": [],
-        "notes": ""
+        "source_urls": [
+          "https://www.cnbc.com/2017/07/27/spacex-is-now-one-of-the-worlds-most-valuable-privately-held-companies.html",
+          "https://www.space.com/37685-new-funding-round-values-spacex-at-21-2-billion.html",
+          "https://spacexstockinsights.com/spacex-regulation-d-history/"
+        ],
+        "notes": "Up to $350M at ~$21B ($21.2B per Equidate; $135/sh), per filings reported 27 Jul 2017; the Form D filed 8 Aug 2017 showed $350M sold to 21 investors. Press called it Series H. Extended by $100M in November (separate row)."
       },
       {
+        "date": "2017-11-27",
+        "round": "Series H Extension",
+        "kind": "funding",
+        "amount_usd": 100000000,
+        "amount_display": "$100M",
+        "valuation_usd": 21000000000,
+        "valuation_display": "$21B",
+        "lead_investors": [],
+        "other_investors": [],
+        "source_urls": [
+          "https://fortune.com/2017/11/27/spacex-raises-more-cash/",
+          "https://fortune.com/2018/04/13/elon-musks-spacex-worth-25-billion/"
+        ],
+        "notes": "$100M added to the July round (Bloomberg/Fortune, 27 Nov 2017), taking it to $450M at about $21B ($20.8B per PitchBook). The amended Form D showed $450M sold to 25 investors."
+      },
+      {
+        "date": "2018-04",
         "round": "Series I",
         "kind": "funding",
-        "date": "2020-08",
-        "amount_usd": 1900000000,
-        "amount_display": "$1.9B",
+        "amount_usd": 499000000,
+        "amount_display": "$499M",
+        "valuation_usd": 25000000000,
+        "valuation_display": "$25B",
         "lead_investors": [],
         "other_investors": [],
-        "valuation_usd": null,
-        "valuation_display": "",
-        "source_urls": [],
-        "notes": ""
+        "source_urls": [
+          "https://fortune.com/2018/04/13/elon-musks-spacex-worth-25-billion/",
+          "https://spacexstockinsights.com/spacex-regulation-d-history/",
+          "https://content.spacex.com/cms-assets/FINAL_Documents%20and%20Updates/SpaceX%20-%20EU%20Prospectus%20(Approved%20by%20Bafin)%20-%20June%205,%202026.pdf"
+        ],
+        "notes": "SpaceX authorized $507M of Series I at $169/sh on 5 Apr 2018, valuing it at ~$25B (PitchBook; Reuters ~$26B). The Form D filed 18 Apr 2018 showed $214M sold to 15 investors. The IPO prospectus shows ~2.95M Series I shares ($499M at $169) outstanding, so the round ended near $499M."
       },
       {
+        "date": "2019-01-03",
         "round": "Series J",
         "kind": "funding",
-        "date": "2021-08",
-        "amount_usd": 850000000,
-        "amount_display": "$850M",
+        "amount_usd": 273200000,
+        "amount_display": "$273.2M",
+        "valuation_usd": 30500000000,
+        "valuation_display": "$30.5B",
         "lead_investors": [],
-        "other_investors": [],
-        "valuation_usd": 74000000000,
-        "valuation_display": "$74B",
-        "source_urls": [],
-        "notes": ""
+        "other_investors": [
+          "Baillie Gifford"
+        ],
+        "source_urls": [
+          "https://techcrunch.com/?p=1764669",
+          "https://fortune.com/2018/12/18/spacex-raising-500m-private-round-valuing-company-30b/"
+        ],
+        "notes": "First close of the $500M round agreed in Dec 2018 at $186/sh (~$30.5B, WSJ): a Form D published 3 Jan 2019 showed $273.2M from 8 investors. WSJ named Baillie Gifford alongside existing holders; the filing does not confirm it. Prospectus Series J."
       },
       {
+        "date": "2019-04",
         "round": "Series K",
         "kind": "funding",
-        "date": "2022-01",
-        "amount_usd": 750000000,
-        "amount_display": "$750M",
+        "amount_usd": 535700000,
+        "amount_display": "$535.7M",
+        "valuation_usd": 33300000000,
+        "valuation_display": "$33.3B",
         "lead_investors": [],
         "other_investors": [],
-        "valuation_usd": null,
-        "valuation_display": "",
-        "source_urls": [],
-        "notes": ""
+        "source_urls": [
+          "https://www.cnbc.com/2019/05/31/spacex-valuation-33point3-billion-after-starlink-satellites-fundraising.html",
+          "https://www.cnbc.com/2019/05/28/musks-spacex-raised-over-1-billion-in-six-months-filings.html",
+          "https://spacexstockinsights.com/spacex-regulation-d-history/"
+        ],
+        "notes": "Round opened in April 2019 at $204/sh (~$33.3B valuation). The first Form D (17 Apr) showed $44M; the amendment of 24 May 2019 showed $535.7M from 5 investors (amount as of that date). Prospectus Series K."
       },
       {
+        "date": "2019-05-24",
+        "round": "Series J",
+        "kind": "funding",
+        "amount_usd": 213000000,
+        "amount_display": "$213M",
+        "valuation_usd": 30500000000,
+        "valuation_display": "$30.5B",
+        "lead_investors": [],
+        "other_investors": [
+          "Baillie Gifford"
+        ],
+        "source_urls": [
+          "https://www.cnbc.com/2019/05/28/musks-spacex-raised-over-1-billion-in-six-months-filings.html",
+          "https://spacexstockinsights.com/spacex-regulation-d-history/"
+        ],
+        "notes": "Second close of the Series J round: the amended filing of 24 May 2019 put the round at $486.2M, i.e. $213.0M after the $273.2M first close. The amount is that difference."
+      },
+      {
+        "date": "2019-06",
         "round": "Series L",
         "kind": "funding",
-        "date": "2023-10",
-        "amount_usd": 750000000,
-        "amount_display": "$750M",
-        "lead_investors": [],
-        "other_investors": [],
+        "amount_usd": 295000000,
+        "amount_display": "$295M",
         "valuation_usd": null,
         "valuation_display": "",
-        "source_urls": [],
-        "notes": ""
+        "lead_investors": [],
+        "other_investors": [
+          "Ontario Teachers'"
+        ],
+        "source_urls": [
+          "https://socaltech.com/spacex_lands_3_4m_more_in_funding_says_report/s-0078394.html",
+          "https://globalventuring.com/blog/2019/06/28/spacex-spies-314m-close-for-next-round",
+          "https://spacexstockinsights.com/spacex-regulation-d-history/"
+        ],
+        "notes": "Third 2019 round, at $214 a share. A filing in late June 2019 sought $314.2M; Ontario Teachers' announced an undisclosed investment on 27 Jun 2019 and was reported as most or all of it. The amount is the ~1.38M Series L shares at $214 shown outstanding in SpaceX's IPO prospectus (about $295M)."
+      },
+      {
+        "date": "2020-03",
+        "round": "Series M",
+        "kind": "funding",
+        "amount_usd": 596000000,
+        "amount_display": "$596M",
+        "valuation_usd": 36000000000,
+        "valuation_display": "$36B",
+        "lead_investors": [],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.cnbc.com/2020/03/09/spacex-raising-500-million-in-new-funding-for-elon-musks-company.html",
+          "https://www.cnbc.com/2020/05/26/spacex-raised-over-567-million-in-first-2020-funding-round.html",
+          "https://content.spacex.com/cms-assets/FINAL_Documents%20and%20Updates/SpaceX%20-%20EU%20Prospectus%20(Approved%20by%20Bafin)%20-%20June%205,%202026.pdf"
+        ],
+        "notes": "SpaceX sought ~$250M at $220/sh in Feb 2020, then authorized $500.06M (CNBC, 9 Mar 2020), valuing it at ~$36B. An amended filing of 26 May 2020 showed $346.2M sold. The IPO prospectus shows 2.709M Series M shares ($596M at $220) outstanding, so later closes took the round to ~$596M."
+      },
+      {
+        "date": "2020-08-18",
+        "round": "Series N",
+        "kind": "funding",
+        "amount_usd": 2520000000,
+        "amount_display": "$2.52B",
+        "valuation_usd": 46000000000,
+        "valuation_display": "$46B",
+        "lead_investors": [],
+        "other_investors": [
+          "Fidelity"
+        ],
+        "source_urls": [
+          "https://news.crunchbase.com/news/spacex-valuation-rockets-higher-with-new-1-9b-funding-boost",
+          "https://fortune.com/2020/08/18/elon-musk-spacex-valuation-latest-funding/",
+          "https://content.spacex.com/cms-assets/FINAL_Documents%20and%20Updates/SpaceX%20-%20EU%20Prospectus%20(Approved%20by%20Bafin)%20-%20June%205,%202026.pdf"
+        ],
+        "notes": "Filing of 18 Aug 2020 showed $1.9B sold to 75 investors since 4 Aug, of a planned $2.07B, at $270/sh and a $46B valuation (Bloomberg). Fidelity was reported among the largest buyers. The IPO prospectus shows 9,332,635 Series N shares outstanding ($2.52B at $270), so later closes added ~$620M beyond the first filing."
+      },
+      {
+        "date": "2021-02-16",
+        "round": "Venture",
+        "kind": "funding",
+        "amount_usd": 850000000,
+        "amount_display": "$850M",
+        "valuation_usd": 74000000000,
+        "valuation_display": "$74B",
+        "lead_investors": [
+          "Sequoia Capital"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://techcrunch.com/2021/02/23/spacexs-new-850-million-raise-confirmed-in-sec-filing/?tpcc=ECTW2020",
+          "https://www.cnbc.com/amp/2021/04/14/elon-musks-spacex-amends-february-equity-raise-to-nearly-1point2-billion.html"
+        ],
+        "notes": "First close: $850M of new equity at $419.99/sh (~$74B), led by Sequoia (CNBC 16 Feb 2021; SEC filing 23 Feb). A concurrent ~$750M secondary sale of existing shares is not counted. Second close in April (separate row). The Aug 2021 date was wrong; the Oct 2021 $100B deal was a secondary. Sold as common stock, not a preferred series."
+      },
+      {
+        "date": "2021-04-14",
+        "round": "Venture",
+        "kind": "funding",
+        "amount_usd": 314000000,
+        "amount_display": "$314M",
+        "valuation_usd": 74000000000,
+        "valuation_display": "$74B",
+        "lead_investors": [],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.cnbc.com/amp/2021/04/14/elon-musks-spacex-amends-february-equity-raise-to-nearly-1point2-billion.html",
+          "https://spacenews.com/spacex-adds-to-latest-funding-round/"
+        ],
+        "notes": "Second close of the February round: the amended filing of 14 Apr 2021 raised the total to $1.164B (investors up from 69 to 99), at ~$74B. Sold as common stock, not a preferred series."
+      },
+      {
+        "date": "2022-06-13",
+        "round": "Venture",
+        "kind": "funding",
+        "amount_usd": 1680000000,
+        "amount_display": "$1.68B",
+        "valuation_usd": 127000000000,
+        "valuation_display": "$127B",
+        "lead_investors": [],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.nbcbayarea.com/news/business/money-report/spacex-looks-to-raise-1-7-billion-in-new-funding-boosting-its-valuation-to-127-billion/2897794/",
+          "https://www.bloomberg.com/news/articles/2022-06-13/spacex-1-68-billion-capital-raise-undershoots-financing-target",
+          "https://techstartups.com/2022/06/13/spacex-raises-1-68-billion-equity-financing-pushing-valuation-127-billion/"
+        ],
+        "notes": "Up to $1.725B of new capital at $70/sh (~$127B; CNBC, 22 May 2022). The filing reported on 13 Jun 2022 showed $1.68B from 74 investors. A concurrent secondary of up to $750M (where a16z bought ~$300M from employees, TechCrunch 2024) is not counted. Sold as common stock, not a preferred series."
+      },
+      {
+        "date": "2022-07",
+        "round": "Venture",
+        "kind": "funding",
+        "amount_usd": 250000000,
+        "amount_display": "$250M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.cnbc.com/2022/08/05/elon-musks-spacex-raises-250-million-in-equity.html",
+          "https://www.benzinga.com/news/22/08/28386997/elon-musks-spacex-raises-250m-through-fresh-equity-offering-as-its-valuation-soars"
+        ],
+        "notes": "$250M from 5 investors in July 2022 (first sale ~20 Jul), disclosed in a filing of 5 Aug 2022, bringing 2022 fundraising to ~$2B. No valuation change was disclosed. This is SpaceX's last Form D on EDGAR. Sold as common stock, not a preferred series."
+      },
+      {
+        "date": "2023-01-02",
+        "round": "Tender Offer",
+        "kind": "event",
+        "amount_usd": 750000000,
+        "amount_display": "$750M",
+        "valuation_usd": 137000000000,
+        "valuation_display": "$137B",
+        "lead_investors": [
+          "Andreessen Horowitz"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.cnbc.com/2023/01/02/spacex-raising-750-million-at-137-billion-valuation-a16z-investing.html",
+          "https://www.bloomberg.com/news/articles/2022-12-13/spacex-tender-offer-is-said-to-value-company-at-140-billion-lblj2e1f",
+          "https://content.spacex.com/cms-assets/FINAL_Documents%20and%20Updates/SpaceX%20-%20EU%20Prospectus%20(Approved%20by%20Bafin)%20-%20June%205,%202026.pdf"
+        ],
+        "notes": "CNBC (2 Jan 2023) reported a $750M round at $137B with a16z expected to lead. It coincided with the Dec 2022 insider tender at $77/sh (~$140B, Bloomberg). SpaceX's audited FY2023 statements in the IPO prospectus show no SpaceX share issuance for cash in 2023: the only 2023 preferred issuance is xAI's $750M Series A. EDGAR has no SpaceX Form D after Aug 2022. So this is treated as secondary and not counted."
       },
       {
         "date": "2026-06-12",
@@ -42635,7 +43550,7 @@
         "https://www.cnbc.com/2023/01/02/spacex-raising-750-million-at-137-billion-valuation-a16z-investing.html",
         "https://www.bloomberg.com/news/articles/2024-12-11/spacex-completes-record-tender-offer-at-350-billion-valuation"
       ],
-      "last_verified": "2026-12-11T12:00:00-08:00",
+      "last_verified": "2026-12-11T20:45:00-08:00",
       "valuation_usd": 1827600000000,
       "valuation_display": "$1.83T",
       "valuation_type": "market_cap",
@@ -42644,8 +43559,8 @@
       "valuation_as_of": "2026-10-30",
       "notes": "Market cap at the 30 Sep 2026 close ($150.86 x shares outstanding), from the monthly sweep run on 1 Oct. Valuation source: public_market_data. October month-end mark: valuation refreshed to the close of Friday 30 October 2026, the last trading day of the month (31 October fell on a Saturday). Market cap derived from stockanalysis.com as shares outstanding times that day's close."
     },
-    "capital_raised_usd": 92562699880,
-    "capital_raised_display": "$92.6B",
+    "capital_raised_usd": 95942099880,
+    "capital_raised_display": "$95.9B",
     "icon_url": "https://www.spacex.com/assets/favicon-spacex.ico",
     "ticker": "SPCX"
   },
@@ -48817,6 +49732,27 @@
     ],
     "funding_rounds": [
       {
+        "date": "2010-10-15",
+        "round": "Seed",
+        "kind": "funding",
+        "amount_usd": 1250000,
+        "amount_display": "$1.25M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "First Round Capital"
+        ],
+        "other_investors": [
+          "Lowercase Capital",
+          "Founder Collective"
+        ],
+        "source_urls": [
+          "https://techcrunch.com/2010/10/15/ubercab-closes-uber-angel-round/",
+          "https://globalventuring.com/blog/2019/04/12/big-deal-uber-finally-files-for-ipo/?format=md"
+        ],
+        "notes": "UberCab's $1.25M angel round (TechCrunch, 15 Oct 2010), led by First Round Capital with Lowercase Capital, Founder Collective and over a dozen angels, issued as Series Seed preferred. Reports put the valuation at about $4M without saying whether that was pre- or post-money."
+      },
+      {
         "amount_usd": 11000000,
         "date": "2011-02",
         "valuation_display": "$60M",
@@ -48832,90 +49768,312 @@
         "amount_display": ""
       },
       {
-        "amount_usd": 37000000,
         "date": "2011-12",
-        "valuation_display": "$330M",
-        "valuation_usd": 330000000,
         "round": "Series B",
         "kind": "funding",
-        "source_urls": [],
-        "notes": "",
+        "amount_usd": 37000000,
+        "amount_display": "",
+        "valuation_usd": 330000000,
+        "valuation_display": "$330M",
         "lead_investors": [
           "Menlo Ventures"
         ],
-        "other_investors": [],
-        "amount_display": ""
+        "other_investors": [
+          "Goldman Sachs",
+          "Bezos Expeditions",
+          "Benchmark",
+          "Lowercase Capital"
+        ],
+        "source_urls": [
+          "https://techcrunch.com/2011/12/07/uber-announces-32-million-in-funding",
+          "https://techcrunch.com/?p=649059",
+          "https://fortune.com/2014/06/06/these-are-the-venture-firms-celebrating-ubers-massive-17b-valuation/"
+        ],
+        "notes": "Announced Dec 2011 as $32M led by Menlo Ventures; Kalanick later said the round closed at $37M (tranche allowed up to $39M). The $330M valuation is from a 2014 Fortune retrospective. The S-1 shows about $43.5M of Series B preferred outstanding, so a few million more may have been sold later."
       },
       {
-        "amount_usd": 258000000,
-        "date": "2013-08",
-        "valuation_display": "$3.5B",
-        "valuation_usd": 3500000000,
+        "date": "2013-08-22",
         "round": "Series C",
         "kind": "funding",
-        "source_urls": [],
-        "notes": "",
+        "amount_usd": 361400000,
+        "amount_display": "$361M",
+        "valuation_usd": 3500000000,
+        "valuation_display": "$3.5B",
         "lead_investors": [
           "Google Ventures"
         ],
-        "other_investors": [],
-        "amount_display": ""
+        "other_investors": [
+          "TPG",
+          "Benchmark"
+        ],
+        "source_urls": [
+          "https://globalventuring.com/blog/2019/04/12/big-deal-uber-finally-files-for-ipo/?format=md",
+          "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001543151/f0dcd9ae-31ea-40c2-ac8b-36d85158c8a2.pdf"
+        ],
+        "notes": "Google Ventures $258M, TPG $88.4M and Benchmark $15M at a reported $3.5B valuation (announced 22 Aug 2013). The S-1 shows these as Series C-1 ($273M at $3.5635/sh) and C-2 (TPG, $88.4M at $2.8508/sh), plus a $3M Series C-3."
       },
       {
-        "amount_usd": 1200000000,
-        "date": "2014-06",
-        "valuation_display": "$17B",
-        "valuation_usd": 17000000000,
+        "date": "2014-06-06",
         "round": "Series D",
         "kind": "funding",
-        "source_urls": [],
-        "notes": "",
+        "amount_usd": 1200000000,
+        "amount_display": "",
+        "valuation_usd": 18200000000,
+        "valuation_display": "$18.2B",
         "lead_investors": [
           "Fidelity Investments"
         ],
-        "other_investors": [],
-        "amount_display": ""
+        "other_investors": [
+          "Wellington",
+          "BlackRock",
+          "Kleiner Perkins",
+          "Menlo Ventures",
+          "Google Ventures",
+          "Summit Partners"
+        ],
+        "source_urls": [
+          "https://techcrunch.com/2014/06/06/uber-1-2b/",
+          "https://globalventuring.com/blog/2014/06/09/uber-raises-gigantic-1-2bn-series-d/?format=md",
+          "https://globalventuring.com/blog/2019/04/12/big-deal-uber-finally-files-for-ipo/?format=md"
+        ],
+        "notes": "$1.2B led by Fidelity (~$425M) with Wellington and BlackRock, announced 6 Jun 2014. $17B was the pre-money valuation; $18.2B post-money. Uber said a second close of strategic investors could take it to ~$1.4B; the S-1 implies about $1.27B of Series D was sold in total, so a ~$66M second close is not separately recorded."
       },
       {
-        "amount_usd": 1150000000,
         "date": "2014-12",
-        "valuation_display": "$40B",
-        "valuation_usd": 40000000000,
         "round": "Series E",
         "kind": "funding",
-        "source_urls": [],
-        "notes": "",
-        "lead_investors": [],
+        "amount_usd": 600000000,
+        "amount_display": "$600M",
+        "valuation_usd": 40000000000,
+        "valuation_display": "$40B",
+        "lead_investors": [
+          "Baidu"
+        ],
         "other_investors": [],
-        "amount_display": ""
+        "source_urls": [
+          "https://globalventuring.com/blog/2015/02/19/uber-ups-series-e-to-2-8bn",
+          "https://globalventuring.com/blog/2019/04/12/big-deal-uber-finally-files-for-ipo/?format=md"
+        ],
+        "notes": "Baidu's strategic investment in the Series E, December 2014 (month only); amount was not officially disclosed but reported as $600M by the NYT and Global Venturing."
       },
       {
+        "date": "2014-12-04",
+        "round": "Series E",
+        "kind": "funding",
+        "amount_usd": 1200000000,
+        "amount_display": "$1.2B",
+        "valuation_usd": 40000000000,
+        "valuation_display": "$40B",
+        "lead_investors": [],
+        "other_investors": [
+          "Qatar Investment Authority",
+          "Valiant Capital",
+          "Lone Pine Capital"
+        ],
+        "source_urls": [
+          "https://techcrunch.com/2014/12/04/uber-confirms-new-1-2b-funding-round-looks-to-asia-for-expansion",
+          "https://globalventuring.com/blog/2015/02/19/uber-ups-series-e-to-2-8bn"
+        ],
+        "notes": "First close of the Series E, $1.2B at a $40B valuation, confirmed by Uber on 4 Dec 2014. Baidu (~$600M, Dec 2014) and a $1B extension (Feb 2015) are separate rows; the S-1 shows $2.8B of Series E preferred in total."
+      },
+      {
+        "date": "2015-01-21",
+        "round": "Convertible Note",
+        "kind": "funding",
+        "amount_usd": 1700000000,
+        "amount_display": "$1.7B",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [],
+        "source_urls": [
+          "https://fortune.com/2015/01/22/uber-raises-another-1-6-billion-with-convertible-debt-sale/",
+          "https://www.cnbc.com/2019/05/09/wealthy-goldman-sachs-clients-stand-to-rake-in-1-billion-on-uber-ipo.html",
+          "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001543151/f0dcd9ae-31ea-40c2-ac8b-36d85158c8a2.pdf"
+        ],
+        "notes": "PIK convertible notes ('2021 Convertible Notes') sold through Goldman Sachs to its wealth-management clients, reported 21 Jan 2015 as $1.6B; the S-1 says $1.7B initial principal was issued in Jan and Feb 2015. They converted into common stock at a 30.5% discount at the May 2019 IPO."
+      },
+      {
+        "date": "2015-02-18",
+        "round": "Series E Extension",
+        "kind": "funding",
         "amount_usd": 1000000000,
-        "date": "2015-07",
-        "valuation_display": "$51B",
-        "valuation_usd": 51000000000,
+        "amount_display": "$1B",
+        "valuation_usd": 40000000000,
+        "valuation_display": "$40B",
+        "lead_investors": [],
+        "other_investors": [],
+        "source_urls": [
+          "https://globalventuring.com/blog/2015/02/19/uber-ups-series-e-to-2-8bn",
+          "https://www.geekwire.com/2015/uber-raising-another-1-billion-pushing-total-funding-close-to-5-billion/"
+        ],
+        "notes": "Uber added $1B to its Series E, reported 18 Feb 2015 from a Delaware filing and confirmed by Uber, bringing the round to $2.8B; investors not disclosed. Same Series E price ($33.32/share), so about the $40B valuation (some outlets said $41B post-money)."
+      },
+      {
+        "date": "2015-06",
+        "round": "Convertible Note",
+        "kind": "funding",
+        "amount_usd": 949000000,
+        "amount_display": "$949M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [],
+        "source_urls": [
+          "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001543151/f0dcd9ae-31ea-40c2-ac8b-36d85158c8a2.pdf"
+        ],
+        "notes": "PIK convertible notes ('2022 Convertible Notes'), $949M initial principal issued from June to December 2015 (date is the first month); $667.5M of it went to five investors from Sep to Dec 2015. Holders converted into common stock at the May 2019 IPO. Buyers were not disclosed."
+      },
+      {
+        "date": "2015-07-31",
         "round": "Series F",
         "kind": "funding",
-        "source_urls": [],
-        "notes": "",
+        "amount_usd": 843000000,
+        "amount_display": "$843M",
+        "valuation_usd": 51000000000,
+        "valuation_display": "$51B",
         "lead_investors": [],
-        "other_investors": [],
-        "amount_display": ""
+        "other_investors": [
+          "Microsoft",
+          "Bennett Coleman"
+        ],
+        "source_urls": [
+          "https://fortune.com/2015/07/31/uber-valuation-funding-round/",
+          "https://globalventuring.com/blog/2015/08/03/uber-raises-1bn-to-take-on-india/?format=md",
+          "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001543151/f0dcd9ae-31ea-40c2-ac8b-36d85158c8a2.pdf"
+        ],
+        "notes": "Reported 31 Jul 2015 as nearly $1B at about $51B, with Microsoft and Bennett Coleman (Times Internet). The S-1 shows 21.26M Series F shares at $39.64 outstanding (= $843M), of which $371M was sold Sep-Nov 2015; the board authorized $1.0B but not all of it was sold."
       },
       {
-        "amount_usd": 3500000000,
-        "date": "2016-06",
-        "valuation_display": "$68B",
-        "valuation_usd": 68000000000,
+        "date": "2015-12",
         "round": "Series G",
         "kind": "funding",
-        "source_urls": [],
-        "notes": "",
+        "amount_usd": 947033908,
+        "amount_display": "$947M",
+        "valuation_usd": 62500000000,
+        "valuation_display": "$62.5B",
+        "lead_investors": [
+          "Tiger Global",
+          "T. Rowe Price"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://fortune.com/2015/12/03/uber-62-billion-valuation/",
+          "https://fortune.com/2016/01/13/uber-hits-up-wall-street-for-funding-again/",
+          "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001543151/f0dcd9ae-31ea-40c2-ac8b-36d85158c8a2.pdf"
+        ],
+        "notes": "First close of the Series G at $48.77/share, December 2015 (month from the S-1). Fortune reported a raise of up to $2.1B at a $62.5B (pre-money) valuation, led by Tiger Global and T. Rowe Price, also offered to Merrill Lynch and Morgan Stanley wealth clients."
+      },
+      {
+        "date": "2016-02-12",
+        "round": "Series G",
+        "kind": "funding",
+        "amount_usd": 905010635,
+        "amount_display": "$905M",
+        "valuation_usd": 62500000000,
+        "valuation_display": "$62.5B",
+        "lead_investors": [
+          "LetterOne"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://fortune.com/2016/02/12/uber-200-million-letterone/",
+          "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001543151/f0dcd9ae-31ea-40c2-ac8b-36d85158c8a2.pdf"
+        ],
+        "notes": "Series G close of February 2016 at $48.77/share (ten investors, per the S-1). It includes LetterOne's $200M, announced 12 Feb 2016; the other buyers were not disclosed."
+      },
+      {
+        "date": "2016-06-01",
+        "round": "Series G",
+        "kind": "funding",
+        "amount_usd": 3500000000,
+        "amount_display": "",
+        "valuation_usd": 62500000000,
+        "valuation_display": "$62.5B",
         "lead_investors": [
           "Saudi Arabia Public Investment Fund"
         ],
         "other_investors": [],
-        "amount_display": ""
+        "source_urls": [
+          "https://globalventuring.com/blog/2019/04/12/big-deal-uber-finally-files-for-ipo/?format=md",
+          "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001543151/f0dcd9ae-31ea-40c2-ac8b-36d85158c8a2.pdf"
+        ],
+        "notes": "Saudi Arabia's Public Investment Fund bought 71.76M Series G shares for $3.5B (S-1), announced 1 Jun 2016 at a $62.5B valuation. A second investor bought ~$100M in the same June 2016 close (in the 'other Series G closes' row)."
+      },
+      {
+        "date": "2016-08-01",
+        "round": "Series G",
+        "kind": "funding",
+        "amount_usd": 1000000000,
+        "amount_display": "$1B",
+        "valuation_usd": 68000000000,
+        "valuation_display": "$68B",
+        "lead_investors": [
+          "Didi"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://fortune.com/2016/08/01/uber-china-didi-chuxing-merger/",
+          "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001543151/f0dcd9ae-31ea-40c2-ac8b-36d85158c8a2.pdf"
+        ],
+        "notes": "Didi agreed to invest $1B in Uber at a reported $68B valuation when it bought Uber China (announced 1 Aug 2016). Per the S-1, Didi's affiliate Blissful Thousand bought 20.5M Series G shares for $1.0B when the deal closed in February 2017."
+      },
+      {
+        "date": "2016-09",
+        "round": "Series G",
+        "kind": "funding",
+        "amount_usd": 448724641,
+        "amount_display": "$449M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [],
+        "source_urls": [
+          "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001543151/f0dcd9ae-31ea-40c2-ac8b-36d85158c8a2.pdf"
+        ],
+        "notes": "Smaller Series G closes at $48.77/share, Jan 2016 to Feb 2017 (date is the largest one, $205M from two investors in Sep 2016). Also Jan $4.3M, Mar $0.1M, Apr $10.2M, May $85M, Jun ~$100M (the non-PIF investor), Aug $20M, Oct $10.1M, Nov $6M 2016, and Jan-Feb 2017 $8M; buyers not disclosed."
+      },
+      {
+        "date": "2018-01-18",
+        "round": "Series G-1",
+        "kind": "funding",
+        "amount_usd": 1250000000,
+        "amount_display": "$1.25B",
+        "valuation_usd": 68000000000,
+        "valuation_display": "$68B",
+        "lead_investors": [
+          "SoftBank"
+        ],
+        "other_investors": [
+          "Dragoneer",
+          "TPG",
+          "Sequoia Capital"
+        ],
+        "source_urls": [
+          "https://globalventuring.com/blog/2018/01/19/uber-closes-1-25bn-softbank-investment/?format=md",
+          "https://fortune.com/2018/01/18/softbank-uber-deal-closes/",
+          "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001543151/f0dcd9ae-31ea-40c2-ac8b-36d85158c8a2.pdf"
+        ],
+        "notes": "Primary purchase of Series G-1 at $48.77/share, closed 18 Jan 2018; SoftBank itself put in $1.046B. Valuation reported as $68B (Global Venturing said $69B). The same consortium bought existing shares in a tender at a $48B valuation; that secondary is not counted."
+      },
+      {
+        "date": "2018-08-27",
+        "round": "Series G-1",
+        "kind": "funding",
+        "amount_usd": 500000000,
+        "amount_display": "$500M",
+        "valuation_usd": 72000000000,
+        "valuation_display": "$72B",
+        "lead_investors": [
+          "Toyota"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://fortune.com/2018/08/27/toyota-investment-uber-worth/",
+          "https://globalventuring.com/blog/2018/08/31/analysis-toyota-adds-500m-to-uber/",
+          "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001543151/f0dcd9ae-31ea-40c2-ac8b-36d85158c8a2.pdf"
+        ],
+        "notes": "Toyota's $500M investment, announced 27 Aug 2018 at a WSJ-reported $72B valuation, alongside a self-driving partnership; it closed in Oct 2018 as Series G-1 at $48.77/share."
       },
       {
         "date": "2019-05-10",
@@ -49023,7 +50181,7 @@
         "https://fortune.com/2016/06/01/uber-funding-saudi-arabia/",
         "https://techcrunch.com/2013/08/22/google-ventures-puts-258m-into-uber-its-largest-deal-ever/"
       ],
-      "last_verified": "2026-12-11T12:00:00-08:00",
+      "last_verified": "2026-12-11T20:45:00-08:00",
       "valuation_usd": 133230000000,
       "valuation_display": "$133.2B",
       "valuation_type": "market_cap",
@@ -49033,8 +50191,8 @@
       "notes": "Market cap at the 30 Sep 2026 close ($68.51 x shares outstanding), from the monthly sweep run on 1 Oct. Valuation source: public_market_data. October month-end mark: valuation refreshed to the close of Friday 30 October 2026, the last trading day of the month (31 October fell on a Saturday). Market cap derived from stockanalysis.com as shares outstanding times that day's close."
     },
     "ticker": "UBER",
-    "capital_raised_usd": 15756000000,
-    "capital_raised_display": "$15.8B",
+    "capital_raised_usd": 25053419184,
+    "capital_raised_display": "$25.1B",
     "icon_url": "https://www.uber.com/favicon.ico"
   },
   {
