@@ -1,4 +1,4 @@
-"""Shared helpers for the research sweeps (yc, spc, thiel, neo, speedrun).
+"""Shared helpers for the research sweeps (yc, spc, thiel, neo, speedrun, roster).
 
 Each sweep keeps a log in research/<program>.json so a re-run only looks at
 people it has never seen. Outcomes used across logs: added, in-db, held,
@@ -42,6 +42,17 @@ CA_BIO = re.compile(
     r"winnipeg|halifax|ontario|qu[eé]bec|british columbia|alberta|mcgill|"
     r"\bubc\b|uoft|u of t|(?<!h\.r\. )mcmaster|queen['’]s|saskatoon|regina|victoria, bc|"
     r"kitchener|mississauga|brampton|markham|hamilton, on|london, on", re.I)
+
+
+# Rosters write US locations as "City, State" and the rest as "City, Country".
+US = {s.lower() for s in (
+    "Alabama Alaska Arizona Arkansas California Colorado Connecticut Delaware Florida Georgia "
+    "Hawaii Idaho Illinois Indiana Iowa Kansas Kentucky Louisiana Maine Maryland Massachusetts "
+    "Michigan Minnesota Mississippi Missouri Montana Nebraska Nevada Ohio Oklahoma Oregon "
+    "Pennsylvania Tennessee Texas Utah Vermont Virginia Washington Wisconsin Wyoming").split()} | {
+    "new hampshire", "new jersey", "new mexico", "new york", "north carolina", "north dakota",
+    "rhode island", "south carolina", "south dakota", "west virginia", "district of columbia",
+    "dc", "washington dc", "washington, dc", "united states", "usa", "us"}
 
 
 def today():
@@ -143,3 +154,22 @@ def outcome_counts(entries):
     for e in entries:
         counts[e.get("outcome")] = counts.get(e.get("outcome"), 0) + 1
     return counts
+
+
+def in_us(location):
+    return not location or location.rsplit(",", 1)[-1].strip().lower() in US
+
+
+def linkedin_url(u):
+    m = re.search(r"linkedin\.com/in/([^/?#\s]+)", u or "", re.I)
+    return f"https://www.linkedin.com/in/{m.group(1)}" if m else (u or "").strip()
+
+
+def li_key(u):
+    return linkedin_url(u).rstrip("/").lower()
+
+
+def name_key(name):
+    """'Moescape AI', 'moescape.ai' and 'Moescape' all give 'moescape'."""
+    n = re.sub(r"(\.ai|\.com|,? inc\.?|\s+(ai|labs|hq|app|games|technologies))+$", "", name.lower().strip())
+    return re.sub(r"[^a-z0-9]", "", n)
