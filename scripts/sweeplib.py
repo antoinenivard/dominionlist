@@ -21,7 +21,7 @@ YC = "https://www.ycombinator.com"
 
 CA_SCHOOL = re.compile(
     r"toronto|waterloo|mcgill|british columbia|\bubc\b|queen'?s university|"
-    r"\bwestern university|western ontario|mcmaster|alberta|calgary|ottawa|"
+    r"\bwestern university|western ontario|mcmaster(?!-carr)|alberta|calgary|ottawa|"
     r"carleton university|concordia university(?!,? ?(irvine|chicago|wisconsin|texas|portland|st|ann arbor|nebraska))|"
     r"montr[eé]al|laval|sherbrooke|dalhousie|manitoba|saskatchewan|regina|"
     r"university of victoria|simon fraser|(?<!new )york university|ryerson|"
@@ -40,7 +40,7 @@ CA_SCHOOL = re.compile(
 CA_BIO = re.compile(
     r"canad|toronto|waterloo|vancouver|montr[eé]al|ottawa|calgary|edmonton|"
     r"winnipeg|halifax|ontario|qu[eé]bec|british columbia|alberta|mcgill|"
-    r"\bubc\b|uoft|u of t|(?<!h\.r\. )mcmaster|queen['’]s|saskatoon|regina|victoria, bc|"
+    r"\bubc\b|uoft|u of t|(?<!h\.r\. )mcmaster(?!-carr)|queen['’]s|saskatoon|regina|victoria, bc|"
     r"kitchener|mississauga|brampton|markham|hamilton, on|london, on", re.I)
 
 

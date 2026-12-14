@@ -2487,88 +2487,6 @@
     "icon_url": "https://www.appdirect.com/shortcut-icon.ico"
   },
   {
-    "id": "approxima",
-    "legacy_id": "310",
-    "name": "Approxima",
-    "website": "https://approxima.ai",
-    "description": "AI coding agents that find bugs and fix them automatically in pull requests, integrating with CI/CD pipelines.",
-    "hq_city": "San Francisco",
-    "hq_region": "CA",
-    "hq_country": "US",
-    "founding_year": 2025,
-    "industry": "Enterprise",
-    "stage": "Seed",
-    "status": "Private",
-    "yc_batch": "W'26",
-    "icon_url": "https://approxima.ai/cats/wizard.png",
-    "founders": [
-      {
-        "id": "ethan-pronev",
-        "name": "Ethan Pronev",
-        "linkedin": "https://www.linkedin.com/in/ethan-pronev",
-        "role": "Co-Founder & CTO",
-        "bio": "Co-founder & CTO of Approxima. University of Waterloo CS graduate. Previously interned at Jane Street, Citadel Securities, and Squarepoint Capital.",
-        "canadian_connection_type": "education",
-        "canadian_institution": "University of Waterloo",
-        "canadian_city": "",
-        "canadian_institutions": [
-          "University of Waterloo"
-        ],
-        "wikipedia_url": "",
-        "x_url": "https://x.com/ethanpronev"
-      },
-      {
-        "id": "ashish-selvaraj",
-        "name": "Ashish Selvaraj",
-        "linkedin": "https://www.linkedin.com/in/ashish-selvaraj",
-        "role": "Co-Founder",
-        "bio": "Co-founder of Approxima. University of Waterloo CS and Wilfrid Laurier BBA graduate. Previously at Databricks, Microsoft, and theScore.",
-        "canadian_connection_type": "education",
-        "canadian_institution": "University of Waterloo",
-        "canadian_city": "",
-        "canadian_institutions": [
-          "University of Waterloo",
-          "Wilfrid Laurier University"
-        ],
-        "wikipedia_url": "",
-        "x_url": "https://x.com/asheeeeeshh"
-      }
-    ],
-    "funding_rounds": [
-      {
-        "date": "2026-01",
-        "round": "Seed",
-        "kind": "funding",
-        "amount_usd": 500000,
-        "amount_display": "$500K",
-        "valuation_usd": null,
-        "valuation_display": "",
-        "lead_investors": [
-          "Y Combinator"
-        ],
-        "other_investors": [
-          "Y Combinator"
-        ],
-        "source_urls": [
-          "https://www.crunchbase.com/organization/approxima"
-        ],
-        "notes": ""
-      }
-    ],
-    "metadata": {
-      "sources": [
-        "https://approxima.ai",
-        "https://www.ycombinator.com/companies/approxima"
-      ],
-      "valuation_usd": null,
-      "valuation_display": "",
-      "last_verified": "2026-03-25T00:00:00Z",
-      "notes": ""
-    },
-    "capital_raised_usd": 500000,
-    "capital_raised_display": "$500K"
-  },
-  {
     "id": "arc",
     "legacy_id": "390",
     "website": "https://www.joinarc.com",
@@ -20683,7 +20601,7 @@
     "name": "Induction Labs",
     "website": "https://inductionlabs.com",
     "icon_url": "https://www.inductionlabs.com/apple-icon.png?apple-icon.3v_ff3dwetam-.png?dpl=dpl_CM8P2qZfNekz3huW5yWEcWkseiZm",
-    "description": "Building next-generation foundation models for computer use, trained on the largest dataset of human-computer interactions. Flagship model Axiom 1 achieves SOTA on OSWorld. YC W26.",
+    "description": "AI research lab that builds open-ended environments in which foundation models learn to do research by doing it, and works with AI labs to turn their models into curious, capable researchers. It publishes FrontierML, a benchmark of end-to-end machine-learning work for agents. It started out training computer-use models (Axiom 1).",
     "industry": "AI",
     "hq_city": "San Francisco",
     "hq_region": "CA",
@@ -20691,7 +20609,7 @@
     "founding_year": 2025,
     "status": "Private",
     "stage": "Pre-Seed",
-    "yc_batch": "W'26",
+    "yc_batch": "S'26",
     "founders": [
       {
         "id": "jonathan-li",
@@ -20720,36 +20638,57 @@
         "canadian_institutions": [
           "Western University"
         ]
+      },
+      {
+        "id": "david-li",
+        "name": "David Li",
+        "role": "Co-Founder",
+        "linkedin": "https://www.linkedin.com/in/davidy-li",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Co-founder of Induction Labs with his brother Jonathan Li; earlier ran a web-design firm with him. Software engineering student at the University of Waterloo.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Waterloo",
+        "canadian_institutions": [
+          "University of Waterloo"
+        ],
+        "canadian_city": "Waterloo, ON"
       }
     ],
     "funding_rounds": [
       {
         "round": "Seed",
         "kind": "funding",
-        "date": "2025-09",
+        "date": "2026",
         "amount_usd": 500000,
         "amount_display": "$500K",
         "lead_investors": [
           "Y Combinator"
         ],
         "other_investors": [],
-        "source_urls": [],
+        "source_urls": [
+          "https://www.ycombinator.com/companies/induction-labs"
+        ],
         "valuation_usd": null,
         "valuation_display": "",
-        "notes": ""
+        "notes": "Standard YC deal. No other round disclosed."
       }
     ],
     "metadata": {
       "sources": [
-        "https://inductionlabs.com",
+        "https://www.inductionlabs.com/",
+        "https://www.ycombinator.com/companies/induction-labs",
+        "https://www.ycombinator.com/founders/david-li",
+        "https://www.jonat.li/",
         "https://www.linkedin.com/in/jonatli",
         "https://www.linkedin.com/in/jeffrey-dot-li",
-        "https://www.ycombinator.com/companies/induction-labs"
+        "https://www.linkedin.com/in/davidy-li",
+        "https://www.crunchbase.com/organization/induction-labs"
       ],
-      "last_verified": "2026-09-30T16:00:00-08:00",
+      "last_verified": "2026-12-14T14:51:00-08:00",
       "valuation_usd": null,
       "valuation_display": "",
-      "notes": ""
+      "notes": "14 Dec 2026: yc_batch W'26 -> S'26 to follow YC's directory and founder pages (Dealroom says S'25), YC round dated 2026 to match. YC now lists Jonathan Li and his brother David Li (Waterloo software engineering) as founders; Jeffrey Li is still listed as a co-founder on Crunchbase and is kept. Description updated after the lab's shift from computer-use models to research environments."
     },
     "capital_raised_usd": 500000,
     "capital_raised_display": "$500K"
@@ -40742,12 +40681,12 @@
     "legacy_id": "297",
     "name": "SideKit",
     "website": "https://appsidekit.com",
-    "description": "Lightweight SDK for mobile apps providing privacy-first analytics, feature flags, version management, and app monitoring.",
-    "hq_city": "San Francisco",
-    "hq_region": "CA",
+    "description": "Consumer app studio behind Island, a screen-time app for iPhone and Android that turns staying under daily app limits into a farming game, with friends, leaderboards and focus sessions. The company went through YC as Approxima, building AI agents that fixed bugs in pull requests, then pivoted to consumer apps.",
+    "hq_city": "",
+    "hq_region": "",
     "hq_country": "US",
     "founding_year": 2025,
-    "industry": "Enterprise",
+    "industry": "Consumer",
     "stage": "Seed",
     "status": "Private",
     "yc_batch": "W'26",
@@ -40756,18 +40695,33 @@
       {
         "id": "ashish-selvaraj",
         "name": "Ashish Selvaraj",
+        "role": "Co-Founder & CEO",
         "linkedin": "https://www.linkedin.com/in/ashish-selvaraj",
-        "role": "Founder",
-        "bio": "Founder of SideKit. University of Waterloo and Wilfrid Laurier University graduate.",
+        "x_url": "https://x.com/asheeeeeshh",
+        "wikipedia_url": "",
+        "bio": "Co-founder and CEO of SideKit. Graduated in 2025 with a double degree in computer science from the University of Waterloo and business from Wilfrid Laurier University. Previously worked on Delta Live Tables at Databricks, on an infrastructure testing engine at Microsoft, and at theScore.",
         "canadian_connection_type": "education",
         "canadian_institution": "University of Waterloo",
-        "canadian_city": "",
         "canadian_institutions": [
           "University of Waterloo",
           "Wilfrid Laurier University"
         ],
+        "canadian_city": "Waterloo, ON"
+      },
+      {
+        "id": "ethan-pronev",
+        "name": "Ethan Pronev",
+        "role": "Co-Founder & CTO",
+        "linkedin": "https://www.linkedin.com/in/ethan-pronev",
+        "x_url": "https://x.com/ethanpronev",
         "wikipedia_url": "",
-        "x_url": "https://x.com/asheeeeeshh"
+        "bio": "Co-founder and CTO of SideKit. Graduated in computer science from the University of Waterloo in 2025. Previously worked on trading systems at Jane Street and Citadel Securities and interned at Squarepoint Capital.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Waterloo",
+        "canadian_institutions": [
+          "University of Waterloo"
+        ],
+        "canadian_city": "Waterloo, ON"
       }
     ],
     "funding_rounds": [
@@ -40782,23 +40736,29 @@
         "lead_investors": [
           "Y Combinator"
         ],
-        "other_investors": [
-          "Y Combinator"
-        ],
+        "other_investors": [],
         "source_urls": [
-          "https://www.crunchbase.com/organization/sidekit"
+          "https://www.ycombinator.com/companies/sidekit",
+          "https://www.crunchbase.com/organization/sidekit",
+          "https://www.crunchbase.com/organization/approxima"
         ],
-        "notes": ""
+        "notes": "Standard YC deal (Winter 2026 batch, joined as Approxima). No other round disclosed."
       }
     ],
     "metadata": {
       "sources": [
-        "https://appsidekit.com"
+        "https://appsidekit.com",
+        "https://getisland.app/press/",
+        "https://www.ycombinator.com/companies/sidekit",
+        "https://techcrunch.com/2026/11/16/island-is-a-new-screen-time-app-that-turns-staying-off-your-phone-into-a-game/",
+        "https://www.fastcompany.com/91644063/this-farming-game-is-designed-to-keep-you-off-your-phone",
+        "https://play.google.com/store/apps/details?id=com.appsidekit.island",
+        "https://approxima.ai"
       ],
       "valuation_usd": null,
       "valuation_display": "",
-      "last_verified": "2026-03-25T00:00:00Z",
-      "notes": ""
+      "last_verified": "2026-12-14T14:51:00-08:00",
+      "notes": "MERGED 14 Dec 2026: the database listed this company twice, as Approxima (approxima.ai) and SideKit; YC's approxima page now resolves to SideKit with the same two founders, so the Approxima entry was folded in here. CAP TABLE: the developer of record on Google Play is SideKit, Inc., 136 Madison Ave FL 6, New York, NY (a Regus centre); press credits the app to SideKit, Inc. No legal page names a jurisdiction. HQ left empty: YC lists the team in Toronto and the only US address is that office-centre address (same treatment as Alpaca and Patent Watch)."
     },
     "capital_raised_usd": 500000,
     "capital_raised_display": "$500K"
@@ -43801,7 +43761,22 @@
         "canadian_institutions": [
           "University of Waterloo"
         ],
-        "role": ""
+        "role": "Co-Founder"
+      },
+      {
+        "id": "rishab-luthra",
+        "name": "Rishab Luthra",
+        "role": "Co-Founder",
+        "linkedin": "https://www.linkedin.com/in/rishabluthra",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Co-founder of Sponge. Previously a crypto engineer at Stripe and an engineer at Smartcar. Earned a BSc in computer science at the University of Toronto (2018–2022).",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Toronto",
+        "canadian_institutions": [
+          "University of Toronto"
+        ],
+        "canadian_city": "Toronto, ON"
       }
     ],
     "funding_rounds": [
@@ -43824,11 +43799,17 @@
       }
     ],
     "metadata": {
-      "sources": [],
+      "sources": [
+        "https://paysponge.com",
+        "https://www.ycombinator.com/companies/sponge",
+        "https://www.ycombinator.com/founders/rishab-luthra",
+        "https://www.linkedin.com/in/jaekyongchoi",
+        "https://www.linkedin.com/in/rishabluthra"
+      ],
       "valuation_usd": null,
       "valuation_display": "",
-      "last_verified": "2026-09-30T16:00:00-08:00",
-      "notes": ""
+      "last_verified": "2026-12-14T14:51:00-08:00",
+      "notes": "14 Dec 2026 (YC W26 sweep): added co-founder Rishab Luthra (U of T BSc CS 2018–22). The third co-founder, Eric Zhang (UC San Diego), has no Canadian connection found."
     },
     "capital_raised_usd": 500000,
     "capital_raised_display": "$500K"
@@ -47246,7 +47227,7 @@
     "id": "terranox-ai",
     "name": "Terranox AI",
     "website": "https://www.terranox.ai",
-    "description": "AI platform for uranium exploration and discovery.",
+    "description": "AI-powered uranium exploration company that trains models on 70+ years of exploration outcomes to find high-grade uranium deposits in North America.",
     "hq_city": "San Francisco",
     "hq_region": "CA",
     "hq_country": "US",
@@ -47257,11 +47238,26 @@
     "yc_batch": "W'26",
     "founders": [
       {
+        "id": "jade-checlair",
+        "name": "Jade Checlair",
+        "role": "Co-Founder & CEO",
+        "linkedin": "https://www.linkedin.com/in/jade-checlair",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Co-founder and CEO of Terranox AI. Born and raised in Brussels, Belgium; earned an Honours BSc in physics with high distinction at the University of Toronto, then a PhD in geophysical sciences at the University of Chicago. Previously at NASA Ames and in BCG's mining and energy practice.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Toronto",
+        "canadian_institutions": [
+          "University of Toronto"
+        ],
+        "canadian_city": "Toronto, ON"
+      },
+      {
         "id": "leeav-lipton",
         "name": "Leeav Lipton",
-        "linkedin": "https://www.linkedin.com/in/leeav",
-        "role": "Co-Founder & CEO",
-        "bio": "Studied at the University of Toronto.",
+        "linkedin": "https://www.linkedin.com/in/leeavlipton",
+        "role": "Co-Founder & CTO",
+        "bio": "Co-founder and CTO of Terranox AI. Previously spent eight years as an AI/ML scientist at Borealis AI and was a remote-sensing researcher at NASA JPL. Studied at the University of Toronto.",
         "canadian_connection_type": "education",
         "canadian_institution": "University of Toronto",
         "canadian_institutions": [
@@ -47294,8 +47290,15 @@
     "metadata": {
       "valuation_usd": null,
       "valuation_display": "",
-      "last_verified": "2026-12-01T10:30:00-08:00",
-      "notes": "Checked 2026-12-01 in monthly sweep: no new round/exit found."
+      "last_verified": "2026-12-14T14:51:00-08:00",
+      "notes": "14 Dec 2026 (YC W26 sweep): added co-founder and CEO Jade Checlair (U of T Honours BSc); Leeav Lipton is the CTO per YC, and his LinkedIn URL now follows YC's founder page.",
+      "sources": [
+        "https://terranox.ai",
+        "https://www.ycombinator.com/companies/terranox-ai",
+        "https://physicalsciences.uchicago.edu/news/article/meet-jade-checlair/",
+        "https://www.linkedin.com/in/jade-checlair",
+        "https://www.linkedin.com/in/leeavlipton"
+      ]
     }
   },
   {
@@ -61978,6 +61981,73 @@
       ],
       "last_verified": "2026-12-11T21:50:00-08:00",
       "notes": "Founders, Inc. portfolio sweep (YC slug layerup). Arnav Bathla is the sole founder and qualifies as a University of Victoria dropout. He enrolled in business and economics at UVic and left to build the company (JSWTV, Apr 2022; Forbes, May 2022, '21-year-old dropout'). His profile, as shown in search results, lists UVic 2019–2022 and a 2020–21 role on the UVic Economics Course Union; those dates come from an aggregator snippet, and LinkedIn was not opened. He is Indian-born and did his IB at UWC Mahindra College. CAP TABLE: the privacy policy (May 29, 2026) names DAOFRONT INC. (doing business as Layerup), 'headquartered in the United States'. YC lists San Francisco and links the Crunchbase profile 'daofront'. The state of incorporation is not stated but is presumably Delaware (YC S22). The company was founded as Coinbooks in 2021 and later rebranded, per the Forbes Councils profile and CB Insights. FUNDING: $700K pre-seed and $2.5M seed in Feb–Mar 2022 (The Block), plus YC's $500K note (CB Insights, Sep 2022), for $3.7M, which matches CB Insights' total. PitchBook shows $4.4M, and the f.inc and Pioneer Fund checks are undisclosed."
+    }
+  },
+  {
+    "id": "grade",
+    "name": "Grade",
+    "website": "https://usegrade.com",
+    "description": "AI agent for affiliate and creator programs: a company describes a program in plain words and Grade sets it up, tracks views, sales and installs across TikTok, Instagram, YouTube, Shopify and the app stores, and pays creators in 190+ countries as merchant of record, with identity checks and tax forms handled. Formerly Creator Check.",
+    "hq_city": "San Francisco",
+    "hq_region": "CA",
+    "hq_country": "US",
+    "industry": "Fintech",
+    "stage": "Pre-Seed",
+    "status": "Private",
+    "founding_year": 2025,
+    "yc_batch": "W'26",
+    "icon_url": "https://usegrade.com/apple-icon.png",
+    "founders": [
+      {
+        "id": "james-heaney",
+        "name": "James Heaney",
+        "role": "Co-Founder & CTO",
+        "linkedin": "https://www.linkedin.com/in/jvheaney",
+        "x_url": "https://x.com/jvheaney",
+        "wikipedia_url": "",
+        "bio": "Co-founder and CTO of Grade. Earned a mechanical engineering degree at Ryerson University (now Toronto Metropolitan University) in 2022. Previously a software engineer on Sunnybrook Health Sciences Centre's MyChart patient-records network (2019–2022); co-built FindMyVax, which helped Canadians find COVID-19 vaccine appointments, and RU Mine, a Ryerson student social app; and at Founders, Inc. built the screen-time app Pray Screen, which was sold.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "Ryerson University",
+        "canadian_institutions": [
+          "Ryerson University"
+        ],
+        "canadian_city": "Toronto, ON"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2026",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 500000,
+        "amount_display": "$500K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Y Combinator"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.ycombinator.com/companies/grade"
+        ],
+        "notes": "Standard YC deal (Winter 2026 batch). No other round disclosed and no valuation."
+      }
+    ],
+    "capital_raised_usd": 500000,
+    "capital_raised_display": "$500K",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://usegrade.com",
+        "https://usegrade.com/terms",
+        "https://www.ycombinator.com/companies/grade",
+        "https://jvheaney.com/",
+        "https://www.linkedin.com/in/jvheaney",
+        "https://www.crunchbase.com/organization/creator-check"
+      ],
+      "last_verified": "2026-12-14T14:51:00-08:00",
+      "notes": "FOUNDER: James Heaney (CTO) completed a mechanical engineering degree at Ryerson University, Toronto, in April 2022 (his own site). Co-founder and CEO Lotanna Ezeike studied at the University of Leicester; no Canadian connection found. CAP TABLE: the site footer reads \"Creator Check Technology, Inc., doing business as Grade\"; the terms name that entity but not its jurisdiction. HQ San Francisco per YC; jurisdiction unconfirmed, added under the same treatment as Proper Motion and Iterative Labs. Founding year 2025 from the CTO's site (Grade since June 2025); YC says 2026."
     }
   }
 ]
