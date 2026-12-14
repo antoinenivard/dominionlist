@@ -7,6 +7,7 @@ screened, so a re-run only reads founder profiles it has never seen.
     python3 scripts/yc_sweep.py "Winter 2027"            # sweep, update the log
     python3 scripts/yc_sweep.py "Winter 2027" --dry-run  # report only
     python3 scripts/yc_sweep.py "Winter 2027" --set colony held "No US entity"
+    python3 scripts/yc_sweep.py "Winter 2027" --form-d   # also query EDGAR (opt-in)
 
 How the batch list is built (no browser needed):
   1. yc-oss.github.io/api/batches/<batch>.json, a daily mirror of YC's directory;
@@ -18,8 +19,10 @@ founders or batch moves; founder pages are read only for unseen founders.
 
 Outcomes in the log: added, in-db, held, excluded, no-canadian-link,
 pending (flagged by the school/bio scan, waiting for a manual check),
-left-batch (YC no longer lists it in this batch). Held companies are searched
-on EDGAR for a new Form D each run, under `form_d_query` if the log gives one.
+left-batch (YC no longer lists it in this batch). Held companies are listed
+at the end of each run for a manual recheck. Only with --form-d are they also
+searched on EDGAR (efts.sec.gov) for a new Form D, under `form_d_query` if the
+log gives one; that lookup is off by default.
 """
 import datetime
 import json
@@ -84,6 +87,7 @@ def main(argv):
         return
 
     dry = "--dry-run" in argv
+    form_d = "--form-d" in argv  # opt-in: queries efts.sec.gov
     ids, by_dom, by_name, people = load_db()
     slugs, n_mirror, n_fresh = batch_slugs(batch)
     print(f"{batch}: {len(slugs)} companies (mirror {n_mirror}, {n_fresh} sitemap slugs newer than the mirror)")
@@ -123,7 +127,8 @@ def main(argv):
                 report["flagged"].append(f"{slug} | {r['name']} | {r['flags']} | in DB: {in_db} | {r['linkedin']}")
         if entry["outcome"] == "held":  # form_d_query: entity name to search, if known
             q = entry.get("form_d_query") or entry.get("name")
-            report["recheck"].append((f"{slug} ({q})", edgar_form_d(q, entry["first_seen"][:4] + "-01-01")))
+            hits = edgar_form_d(q, entry["first_seen"][:4] + "-01-01") if form_d else None
+            report["recheck"].append((f"{slug} ({q})", hits))
 
     log["sweeps"].append({"date": today, "companies": len(slugs), "new": len(report["new"])})
     counts = {}
@@ -135,7 +140,10 @@ def main(argv):
             print(f"\n{k.replace('_', ' ')}:")
             print("\n".join("  " + x for x in report[k]))
     for slug, hits in report["recheck"]:
-        print(f"\nheld {slug}: Form D filings since first seen: {hits or 'none'}")
+        if form_d:
+            print(f"\nheld {slug}: Form D filings since first seen: {hits or 'none'}")
+        else:
+            print(f"\nheld {slug}: recheck by hand (EDGAR not queried; --form-d to opt in)")
     pend = [s for s, e in log["companies"].items() if e["outcome"] == "pending"]
     if pend:
         print("\npending manual check:", ", ".join(pend))
