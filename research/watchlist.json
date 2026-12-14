@@ -1,0 +1,21 @@
+{
+ "about": "Rounds reported as in talks or not yet closed. They are NOT recorded in data/companies.json, because a round counts only once it has closed. Recheck each open item during sweeps. Once a round closes (company announcement, a credible report that it closed, or a Form D), add it to the company's funding_rounds, then set status to 'closed' with closed_note. Use 'dropped' if later reporting says the deal fell through, or if nothing has been heard after about six months.",
+ "items": [
+  {
+   "company_id": "blacksmith",
+   "reported": "2026-12-14",
+   "status": "open",
+   "round": "Series D (label unconfirmed)",
+   "reported_amount_usd": 500000000,
+   "reported_amount_note": "up to $500M",
+   "reported_valuation_usd": 5000000000,
+   "reported_lead": "DST Global",
+   "summary": "Newcomer (M. Sriram), citing two sources: DST Global is in advanced talks to lead a round of up to $500M at a $5B valuation, after Blacksmith passed a $100M revenue run-rate. It would be the third raise since August, after the $45M Series B at $550M (Peak XV) and the $66M Series C at $1B (Sequoia), both already in the database.",
+   "sources": [
+    "https://www.newcomer.co/p/scoop-dst-global-is-in-talks-to-back"
+   ],
+   "last_checked": "2026-12-14",
+   "closed_note": ""
+  }
+ ]
+}

@@ -10,6 +10,11 @@
    "date": "2026-12-08",
    "companies": 29,
    "new": 0
+  },
+  {
+   "date": "2026-12-14",
+   "companies": 30,
+   "new": 2
   }
  ],
  "companies": {
@@ -210,7 +215,7 @@
    "outcome": "in-db",
    "db_id": "definite-ai",
    "decided": "2026-12-08",
-   "note": "Already in the DB as definite-ai. 8 Dec 2026: added Mazin Al-Ani; yc_batch S'26 -> W'27 to follow the directory."
+   "note": "Already in the DB as definite-ai. 8 Dec 2026: added Mazin Al-Ani; yc_batch S'26 -> W'27 to follow the directory. 14 Dec 2026: YC page returns 404 and the company is gone from the W27 list; usedefinite.com now redirects to octile.com (\"the ontology layer for finance\", backed by Y Combinator, no founders or entity named). Probably renamed to Octile; unconfirmed."
   },
   "fluid": {
    "name": "Fluid",
@@ -902,6 +907,38 @@
      ],
      "flags": [],
      "linkedin": "https://linkedin.com/in/vivek-shukla-354977163"
+    }
+   },
+   "outcome": "no-canadian-link",
+   "db_id": null
+  },
+  "before-health": {
+   "name": "Before Health",
+   "website": "https://before.co",
+   "location": "San Francisco",
+   "first_seen": "2026-12-14",
+   "founders": {},
+   "outcome": "no-founders",
+   "db_id": null,
+   "decided": "2026-12-14",
+   "note": "YC lists no founders yet (team of 2, 'Building the last wearable'); recheck next sweep."
+  },
+  "sculpta": {
+   "name": "Sculpta",
+   "website": "https://sculpta.bio/",
+   "location": "San Francisco",
+   "first_seen": "2026-12-14",
+   "founders": {
+    "2566520": {
+     "name": "Neal Amin",
+     "title": "Founder/CEO",
+     "schools": [
+      "Stanford University",
+      "University of California, San Diego",
+      "Columbia University"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/nealamin/"
     }
    },
    "outcome": "no-canadian-link",
