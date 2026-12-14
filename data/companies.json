@@ -30697,68 +30697,6 @@
     "icon_url": "https://openai.com/apple-icon.png?apple-icon.3o0tf8iy4mx7y.png"
   },
   {
-    "id": "openbuilder",
-    "name": "OpenBuilder",
-    "website": "https://theopenbuilder.com",
-    "description": "An open-source alternative to Lovable providing a vibe coding platform where non-technical builders can turn ideas into production apps with unlimited build credits.",
-    "hq_city": "San Francisco",
-    "hq_region": "CA",
-    "hq_country": "US",
-    "founding_year": 2025,
-    "industry": "Enterprise",
-    "stage": "Seed",
-    "status": "Private",
-    "yc_batch": "F'25",
-    "founders": [
-      {
-        "id": "paul-li",
-        "name": "Paul Li",
-        "linkedin": "https://www.linkedin.com/in/hey-paul",
-        "role": "Founder",
-        "bio": "Co-founder, 10+ year friendship with co-founder, University of Waterloo CS graduate, previously built EasyCode used by 1.5M developers.",
-        "canadian_connection_type": "education",
-        "canadian_institution": "University of Waterloo",
-        "canadian_institutions": [
-          "University of Waterloo"
-        ],
-        "wikipedia_url": "",
-        "x_url": ""
-      }
-    ],
-    "funding_rounds": [
-      {
-        "date": "",
-        "round": "Seed",
-        "kind": "funding",
-        "amount_usd": null,
-        "amount_display": "",
-        "valuation_usd": null,
-        "valuation_display": "",
-        "lead_investors": [],
-        "other_investors": [
-          "Y Combinator"
-        ],
-        "source_urls": [
-          "https://www.crunchbase.com/organization/openbuilder"
-        ],
-        "notes": ""
-      }
-    ],
-    "metadata": {
-      "sources": [
-        "https://www.ycombinator.com/companies/openbuilder",
-        "https://www.linkedin.com/in/pauldli/"
-      ],
-      "last_verified": "2026-03-24T20:03:37Z",
-      "valuation_usd": null,
-      "valuation_display": "",
-      "notes": ""
-    },
-    "capital_raised_usd": 500000,
-    "capital_raised_display": "$500K",
-    "icon_url": "https://api.typedream.com/v0/document/public/929dfde1-a7c7-4ebf-bd78-6ab3608c36c4/3553kpZhSIP8hfuvUL7Qr8JSpEi_openbuilder_logo_white_on_black.png"
-  },
-  {
     "id": "openevidence",
     "name": "OpenEvidence",
     "website": "https://www.openevidence.com",
@@ -61467,6 +61405,579 @@
       ],
       "last_verified": "2026-12-09T15:40:00-08:00",
       "notes": "Suggested in GitHub issue #4. Both founders qualify on education: Peter Fitzpatrick (BCom, University of British Columbia) and Robyn Campbell (BASc and BA, University of Saskatchewan). CAP TABLE: the terms of service name Fawn Friends Inc. and Delaware governing law; both founders list San Francisco and the funding release is datelined San Francisco. No Form D found. Both founders' LinkedIn profiles also use the name Living Fiction, possibly a rebrand; the site still reads Fawn Friends."
+    }
+  },
+  {
+    "id": "locus",
+    "name": "Locus",
+    "website": "https://paywithlocus.com",
+    "description": "Payment infrastructure for AI agents: developers give agents access to funds under per-agent identities, budgets, permissions and spending limits, with every payment traceable, auditable and reconcilable with existing financial systems. It launched on USDC on Base, and later released Locus Founder, an agent stack that builds and runs an internet business from a text message.",
+    "hq_city": "San Francisco",
+    "hq_region": "CA",
+    "hq_country": "US",
+    "industry": "Fintech",
+    "stage": "Pre-Seed",
+    "status": "Private",
+    "founding_year": 2025,
+    "yc_batch": "F'25",
+    "icon_url": "https://paywithlocus.com/apple-touch-icon.png",
+    "founders": [
+      {
+        "id": "cole-dermott",
+        "name": "Cole Dermott",
+        "role": "Co-Founder & CEO",
+        "linkedin": "https://www.linkedin.com/in/coledermott",
+        "x_url": "https://x.com/coledermo",
+        "wikipedia_url": "",
+        "bio": "Co-founder and CEO of Locus. Previously interned at Coinbase, where he worked on B2B payment products for Coinbase Business, and earlier worked at EigenLayer, PointClickCare and Counting Opinions and was a founding engineer at the delivery startup Roadaroo. Was finance lead at Waterloo Blockchain and won the AVAX hackathon at MBC 2025. Studied in the University of Waterloo–Wilfrid Laurier double-degree program (computer science at Waterloo, business administration at Laurier).",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Waterloo",
+        "canadian_institutions": [
+          "University of Waterloo",
+          "Wilfrid Laurier University"
+        ],
+        "canadian_city": "Waterloo, ON"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2025",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 500000,
+        "amount_display": "$500K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Y Combinator"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.ycombinator.com/companies/locus",
+          "https://www.vcbacked.co/company/locus-technologies"
+        ],
+        "notes": "Standard YC deal (Fall 2025 batch). VCBacked lists a $500K pre-seed from Y Combinator announced December 2025; CB Insights (search snippet) records it as a $0.5M convertible note dated October 2025. No other round found (a StartupHub.ai figure of $8M is unsupported)."
+      }
+    ],
+    "capital_raised_usd": 500000,
+    "capital_raised_display": "$500K",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.ycombinator.com/companies/locus",
+        "https://www.ycombinator.com/founders/2656097-cole-dermott",
+        "https://www.ycombinator.com/launches/Oj6-locus-payment-infrastructure-for-ai-agents",
+        "https://paywithlocus.com/terms",
+        "https://paywithlocus.com/privacy",
+        "https://devfolio.co/@cdermott",
+        "https://tbpn-digest.vercel.app/story/2025-12-03/cole-dermott-on-locus-payment-infrastructure-for-ai-agents-processing-3500-transactions-across-80-developer-projects",
+        "https://www.crunchbase.com/person/cole-dermott",
+        "https://www.vcbacked.co/company/locus-technologies",
+        "https://www.linkedin.com/in/coledermott"
+      ],
+      "last_verified": "2026-12-11T21:50:00-08:00",
+      "notes": "Found by the YC F25 sweep. Cole Dermott qualifies on education: he is in the University of Waterloo–Wilfrid Laurier double-degree program (BCS at Waterloo, BBA at Laurier), a full degree program; Devfolio calls him a dual-degree student based in Burlington, Canada, and YC lists Ontario employers (PointClickCare, Counting Opinions, Blue Mountain Resort). Completion of the degree is unconfirmed; he appears to have left to run Locus. Co-founder Eliot Lee (ex-Scale AI; Northwestern per an aggregator) has no Canadian link found and is not listed. CAP TABLE: the Terms and Privacy Policy name 'Locus Technologies Inc, a Delaware corporation' (Delaware governing law, Dover DE notice address), HQ San Francisco."
+    }
+  },
+  {
+    "id": "lunabill",
+    "name": "LunaBill",
+    "website": "https://lunabill.com",
+    "description": "AI voice agents for healthcare billing teams and revenue-cycle-management firms that place insurance calls end to end: claim-status checks, denial appeals, EOB follow-ups and A/R recovery. The company reported $764K of contracted ARR and 50,000+ automated calls, with 100% pilot-to-paid conversion.",
+    "hq_city": "San Francisco",
+    "hq_region": "CA",
+    "hq_country": "US",
+    "industry": "Health",
+    "stage": "Pre-Seed",
+    "status": "Private",
+    "founding_year": 2025,
+    "yc_batch": "F'25",
+    "icon_url": "https://lunabill.com/wp-content/uploads/2026/09/web-app-manifest-512x512-1.png",
+    "founders": [
+      {
+        "id": "suhail-parry",
+        "name": "Suhail Parry",
+        "role": "Co-Founder & CEO",
+        "linkedin": "https://www.linkedin.com/in/suhailparry",
+        "x_url": "https://x.com/bitcoinbasha",
+        "wikipedia_url": "",
+        "bio": "Co-founder and CEO of LunaBill and a two-time founder. Previously a founding engineer at Knowext, building AI automation for hospital systems, then ran billing operations at Mediregi, a revenue-cycle-management company with 200+ healthcare clients. A McGill University graduate; also studied at Concordia University in Montreal.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "McGill University",
+        "canadian_institutions": [
+          "McGill University",
+          "Concordia University"
+        ],
+        "canadian_city": "Montreal, QC"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2025",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 500000,
+        "amount_display": "$500K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Y Combinator"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.ycombinator.com/companies/lunabill"
+        ],
+        "notes": "Standard YC deal (Fall 2025 batch)."
+      }
+    ],
+    "capital_raised_usd": 500000,
+    "capital_raised_display": "$500K",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.ycombinator.com/companies/lunabill",
+        "https://www.ycombinator.com/founders/2967362-suhail-parry",
+        "https://www.ycombinator.com/launches/Ooq-lunabill-ai-voice-callers-for-healthcare-billing-teams",
+        "https://lunabill.com/about/",
+        "https://lunabill.com/terms/",
+        "https://f.inc/portfolio/lunabill",
+        "https://www.linkedin.com/in/suhailparry"
+      ],
+      "last_verified": "2026-12-11T21:50:00-08:00",
+      "notes": "Found by the YC F25 and Founders, Inc. sweeps. Suhail Parry qualifies on education: LunaBill's About page calls him 'a McGill graduate', and YC lists McGill University and Concordia University, Montreal (degree name and year not found). Tracxn credits him as founder of CoinLevy, a Montreal crypto-tax startup (2018); unverified. CTO David Day (UCSF; National Central University, Taiwan) has no Canadian link. Third founder/COO Yash Raj Singh Thakur (per Founders, Inc. and the YC launch post) has no public education record; Canadian link unconfirmed, not listed. CAP TABLE: the Terms name LunaHealth Technologies, Inc. ('LunaHealth Technologies, Inc. · San Francisco, CA') with California governing law; state of incorporation not stated, no Canadian entity found; YC HQ San Francisco. YC's site says founded 2025; Founders, Inc. says 2024. FUNDING: YC's standard $500K only. A $100K seed (Mar 2026) appears on one aggregator (Signalbase) with no investors named, so it is not recorded."
+    }
+  },
+  {
+    "id": "miniswap",
+    "name": "Miniswap",
+    "website": "https://miniswap.gg",
+    "description": "A marketplace for tabletop wargaming miniatures, starting with Warhammer. Sellers match listings against a catalogue of 20,000+ unique miniatures for structured search, and the platform handles payments, shipping labels, sales tax, and buyer and seller protection. It launched in August 2025 in the US, UK and Canada and now supports sellers in 34 countries, with eBay and Shopify sync.",
+    "hq_city": "San Francisco",
+    "hq_region": "CA",
+    "hq_country": "US",
+    "industry": "Consumer",
+    "stage": "Seed",
+    "status": "Private",
+    "founding_year": 2025,
+    "yc_batch": "F'25",
+    "icon_url": "https://img.logo.dev/miniswap.gg?token=pk_TMPlbc0JR9SVBY_55sZSPQ&retina=true&fallback=404",
+    "founders": [
+      {
+        "id": "will-hanna",
+        "name": "Will Hanna",
+        "role": "Co-Founder & COO",
+        "linkedin": "https://www.linkedin.com/in/will-hanna-48a38bbb",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Co-founder and COO of Miniswap. Previously a strategy consultant advising the CEOs of large companies, including Bridgewater Associates and Pfizer, and worked at Laurel Strategies. Holds advanced degrees in economics and philosophy from McGill University and the University of Cambridge, where he met co-founder Zak Singh as a roommate, and left McGill's Faculty of Law to start Miniswap. Canadian.",
+        "canadian_connection_type": "education_citizenship",
+        "canadian_institution": "McGill University",
+        "canadian_institutions": [
+          "McGill University"
+        ],
+        "canadian_city": "Montreal, QC"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2025-12-16",
+        "round": "Seed",
+        "kind": "funding",
+        "amount_usd": 3500000,
+        "amount_display": "$3.5M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [
+          "Y Combinator"
+        ],
+        "source_urls": [
+          "https://techfundingnews.com/miniswap-the-non-ai-yc-startup-that-just-raised-3-5m/",
+          "https://www.startupmag.co.uk/funding/miniswap-2025-seed-funding/",
+          "https://www.startup.eu/investments/miniswap-3-5m-seed-12-2025"
+        ],
+        "notes": "Announced Dec 16, 2025 after the YC Fall 2025 batch: '$3.5 million' (TechFundingNews), '£2.6m ($3.5m)' (StartupMag, whose press release lists no lead). Startup.eu lists Y Combinator as lead. No other investors named. Treated as including the standard $500K YC deal to avoid double counting; if the $3.5M excludes it, the total is $4.0M."
+      }
+    ],
+    "capital_raised_usd": 3500000,
+    "capital_raised_display": "$3.5M",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.ycombinator.com/companies/miniswap",
+        "https://www.ycombinator.com/founders/2363018-will-hanna",
+        "https://www.ycombinator.com/launches/Ood-miniswap-the-marketplace-for-tabletop-games",
+        "https://web.archive.org/web/20260607064558/https://miniswap.gg/help-center/policies/privacy-policy",
+        "https://web.archive.org/web/20261209152226/https://miniswap.gg/about",
+        "https://www.bizprofile.net/ca/lafayette/miniswap-technologies-inc",
+        "https://techfundingnews.com/miniswap-the-non-ai-yc-startup-that-just-raised-3-5m/",
+        "https://www.startup.eu/investments/miniswap-3-5m-seed-12-2025",
+        "https://www.linkedin.com/in/will-hanna-48a38bbb"
+      ],
+      "last_verified": "2026-12-11T21:50:00-08:00",
+      "notes": "Found by the YC F25 sweep. Will Hanna qualifies on citizenship: his YC bio says 'Canadian'. He also has McGill education: the YC launch post credits him with advanced degrees in economics and philosophy from McGill and Cambridge, and says he left McGill law school to found Miniswap (YC lists McGill University and McGill Faculty of Law; exact degree and years not found). Co-founder and CEO Zak Singh is an East Bay native (Cambridge CS PhD dropout) with no Canadian link and is not listed. CAP TABLE: the Privacy Policy names Miniswap Technologies Inc. California Secretary of State data (via bizprofile.net) shows Miniswap Technologies, Inc. formed in Delaware and registered in California on Jan 5, 2026, with a Lafayette, CA principal office and a San Francisco mailing address. YC, Crunchbase and Preqin give HQ as San Francisco. The live Terms page was blocked to automated fetches and was not read. One TechFundingNews line calls it 'UK-based'; nothing else supports that."
+    }
+  },
+  {
+    "id": "parrot",
+    "name": "Parrot",
+    "website": "https://parrotapp.com",
+    "description": "A TikTok-style language-learning app that teaches Spanish through a feed of short native-speaker videos with tappable interactive subtitles, built on Stephen Krashen's comprehensible-input theory. Users average about six hours a week in the app, and the company reports more than 600,000 downloads.",
+    "hq_city": "San Francisco",
+    "hq_region": "CA",
+    "hq_country": "US",
+    "industry": "Consumer",
+    "stage": "Seed",
+    "status": "Private",
+    "founding_year": 2024,
+    "yc_batch": "F'25",
+    "icon_url": "https://parrotapp.com/favicon.webp",
+    "founders": [
+      {
+        "id": "amir-hanna",
+        "name": "Amir Hanna",
+        "role": "Co-Founder & CEO",
+        "linkedin": "https://www.linkedin.com/in/amirhanna1",
+        "x_url": "https://x.com/byAmirHanna",
+        "wikipedia_url": "",
+        "bio": "Co-founder and CEO of Parrot, where he leads strategy and growth. Previously a mechanical engineer at Shell, and earlier at Microsoft and Harvest Builders. At university he led the team behind Flora, a waste-collection optimization system that took first place out of 577 teams in Microsoft's Discover AI: Smarter Economies Challenge (2020). Holds a Bachelor of Applied Science in Integrated Engineering from the University of British Columbia, after Deira International School in Dubai.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of British Columbia",
+        "canadian_institutions": [
+          "University of British Columbia"
+        ],
+        "canadian_city": "Vancouver, BC"
+      },
+      {
+        "id": "julia-hudea",
+        "name": "Julia Hudea",
+        "role": "Co-Founder & CPO",
+        "linkedin": "https://www.linkedin.com/in/julia-hudea-aa582414a",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Co-founder and CPO of Parrot. Previously worked in product development at medical-device companies including Arbutus Medical, Verathon and Evasc Neurovascular. Holds dual bachelor's degrees in mechanical engineering and computer science from the University of British Columbia, where she won the Geyer Family Award in Biomedical Engineering (2020).",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of British Columbia",
+        "canadian_institutions": [
+          "University of British Columbia"
+        ],
+        "canadian_city": "Vancouver, BC"
+      },
+      {
+        "id": "erik-dahl",
+        "name": "Erik Dahl",
+        "role": "Co-Founder & CTO",
+        "linkedin": "https://www.linkedin.com/in/-erik-dahl-",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Co-founder and CTO of Parrot; taught himself Spanish, French and Italian in about a year, which led to the company. Previously worked at Delta Controls and Burrard Yacht Club. Studied at the University of British Columbia, where he competed in track and field (throws) for the Thunderbirds, after St. Thomas Aquinas Regional Secondary in North Vancouver.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of British Columbia",
+        "canadian_institutions": [
+          "University of British Columbia",
+          "St. Thomas Aquinas Regional Secondary"
+        ],
+        "canadian_city": "North Vancouver, BC"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2025-07",
+        "round": "Seed",
+        "kind": "funding",
+        "amount_usd": null,
+        "amount_display": "Undisclosed",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Pioneer Fund"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.preqin.com/data/profile/asset/parrot/787411"
+        ],
+        "notes": "Preqin: completed seed round, amount undisclosed, from Pioneer Fund (new investor), dated July 11, 2025. PitchBook (search snippet) also lists a seed round in November 2025 with no amount; YesPress (search snippet) mentions a '$130K YC seed'. Neither is confirmed."
+      },
+      {
+        "date": "2025",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 500000,
+        "amount_display": "$500K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Y Combinator"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.ycombinator.com/companies/parrot",
+          "https://pitchbook.com/profiles/company/693575-29"
+        ],
+        "notes": "Standard YC deal (Fall 2025 batch). PitchBook (search snippet) lists a $500K accelerator deal dated Dec 3, 2025."
+      }
+    ],
+    "capital_raised_usd": 500000,
+    "capital_raised_display": "$500K",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.ycombinator.com/companies/parrot",
+        "https://www.ycombinator.com/founders/2104132-amir-hanna",
+        "https://www.ycombinator.com/founders/2105983-julia-hudea",
+        "https://www.ycombinator.com/founders/2104174-erik-dahl",
+        "https://www.ycombinator.com/launches/Ogi-parrot-tiktok-for-language-learning",
+        "https://www.parrotapp.com/blog/author/amir-hanna",
+        "https://engineering.ubc.ca/news/2020/mech-student-receives-geyer-family-award-in-biomedical-engineering",
+        "https://gothunderbirds.ca/roster.aspx?rp_id=7260",
+        "https://apps.apple.com/us/app/id6736955121",
+        "https://parrotapp.com/terms",
+        "https://parrotapp.com/privacy",
+        "https://www.preqin.com/data/profile/asset/parrot/787411",
+        "https://www.linkedin.com/in/amirhanna1",
+        "https://www.linkedin.com/in/julia-hudea-aa582414a",
+        "https://www.linkedin.com/in/-erik-dahl-"
+      ],
+      "last_verified": "2026-12-11T21:50:00-08:00",
+      "notes": "Found by the YC F25 sweep. All three co-founders met in a UBC entrepreneurship class. Amir Hanna qualifies on a UBC BASc in Integrated Engineering (Parrot's author page); he went to school in Dubai, so citizenship is not established. Julia Hudea qualifies on UBC dual bachelor's degrees in mechanical engineering and CS (YC bio; UBC Engineering news, Mar 2020, as a fourth-year mech student). Erik Dahl lists UBC on YC; UBC Thunderbirds rosters (2018–20) show an Erik Dahl from North Vancouver who attended St. Thomas Aquinas Regional. That is the same name, with the same UBC and North Shore ties as his Burrard Yacht Club job, but the match is inferred and his degree program is not confirmed. If in doubt, drop him from founders. CAP TABLE: the App Store seller is Parrot Learning Inc. The Terms (effective Nov 2026) are governed by Delaware law with exclusive Delaware courts, and YC, Preqin and PitchBook place HQ in San Francisco. However, the Terms still reference compliance with 'applicable Canadian laws', the Privacy Policy (Sep 2026) says data is processed in Canada, and Tracxn lists Vancouver, so a Canadian origin entity is possible. Neither page states the entity's jurisdiction. Recheck if a Form D or a 'Parrot Learning Inc., a Delaware corporation' statement appears."
+    }
+  },
+  {
+    "id": "patent-watch",
+    "name": "Patent Watch",
+    "website": "https://www.patentwatch.ai",
+    "description": "AI software for patent owners that reads their patents, finds competing products that may infringe them and generates claim charts showing how, and also runs invalidity and prior-art searches, so companies can turn patent portfolios into licensing, enforcement and revenue.",
+    "hq_city": "",
+    "hq_region": "",
+    "hq_country": "US",
+    "industry": "AI",
+    "stage": "Seed",
+    "status": "Private",
+    "founding_year": 2025,
+    "yc_batch": "F'25",
+    "icon_url": "https://www.patentwatch.ai/favicon.png",
+    "founders": [
+      {
+        "id": "alexander-stroe",
+        "name": "Alexander Stroe",
+        "role": "Co-Founder & CEO",
+        "linkedin": "https://www.linkedin.com/in/alex-stroe/",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Co-founder and CEO of Patent Watch, which he started with his brother Andreas in late 2024. Earlier co-founded the startups OKIDA.io and SAT Online, ran his own ad agency, Stroe Media (spending more than $1M on ads), traded funded accounts, and worked at Curtiss-Wright as a buyer and then a business analyst (2024–25). Attended Erindale Secondary School in Mississauga (2021), then studied computer science at the University of Toronto and electrical and electronics engineering at Sheridan College; has also taken Harvard Business School Online courses.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Toronto",
+        "canadian_institutions": [
+          "University of Toronto",
+          "Sheridan College",
+          "Erindale Secondary School"
+        ],
+        "canadian_city": "Mississauga, ON"
+      },
+      {
+        "id": "andreas-stroe",
+        "name": "Andreas Stroe",
+        "role": "Co-Founder & CTO",
+        "linkedin": "https://www.linkedin.com/in/andreasstroe/",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Co-founder and CTO of Patent Watch. Previously a researcher at Philips (2024), where he applied for four patents, and a software engineer at SAT Online and Youni Choice. Earned a bachelor's degree in computer science from Queen's University (2025) after John Fraser Secondary School in Mississauga.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "Queen's University",
+        "canadian_institutions": [
+          "Queen's University",
+          "John Fraser Secondary School"
+        ],
+        "canadian_city": "Mississauga, ON"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2025",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 500000,
+        "amount_display": "$500K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Y Combinator"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.ycombinator.com/companies/patent-watch",
+          "https://sacra.com/c/patentwatch"
+        ],
+        "notes": "Standard YC deal (Fall 2025 batch). Sacra lists a $400K pre-seed, and the company says it has raised $3.2M in total ($2.8M seed + $400K). CB Insights and Stanford CodeX list $900K before the seed. The $100K gap against the company's own total is unexplained."
+      },
+      {
+        "date": "2026-04-01",
+        "round": "Seed",
+        "kind": "funding",
+        "amount_usd": 2800000,
+        "amount_display": "$2.8M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "FundersClub"
+        ],
+        "other_investors": [
+          "Y Combinator",
+          "Transpose Platform",
+          "Blast",
+          "MyAsiaVC",
+          "Asymmetry Ventures",
+          "Team Ignite Ventures",
+          "No Talking Capital"
+        ],
+        "source_urls": [
+          "https://www.patentwatch.ai/news/patentwatch-raises-2-8m-seed-round",
+          "https://sacra.com/c/patentwatch",
+          "https://legaltech.ca/2026/05/28/yc-toronto-startup-patents-revenue-ai-toolkit/"
+        ],
+        "notes": "Announced on the company's site, April 1, 2026, with FundersClub leading and YC, Transpose Platform and Blast participating. Sacra names the other participants. No valuation disclosed."
+      }
+    ],
+    "capital_raised_usd": 3300000,
+    "capital_raised_display": "$3.3M",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.ycombinator.com/companies/patent-watch",
+        "https://www.ycombinator.com/founders/1250636-alexander-stroe",
+        "https://www.ycombinator.com/founders/1595753-andreas-stroe",
+        "https://www.ycombinator.com/launches/Oeb-patent-watch-ai-for-patent-infringements",
+        "https://www.patentwatch.ai/",
+        "https://www.patentwatch.ai/news/patentwatch-raises-2-8m-seed-round",
+        "https://sacra.com/c/patentwatch",
+        "https://techindex.law.stanford.edu/companies/patent-watch",
+        "https://www.cbinsights.com/company/patentwatch",
+        "https://legaltech.ca/2026/05/28/yc-toronto-startup-patents-revenue-ai-toolkit/",
+        "https://foundertrace.com/founders/alexander-stroe/",
+        "https://foundertrace.com/founders/andreas-stroe/",
+        "https://www.linkedin.com/in/alex-stroe/",
+        "https://www.linkedin.com/in/andreasstroe/"
+      ],
+      "last_verified": "2026-12-11T21:50:00-08:00",
+      "notes": "YC Fall 2025 sweep. Both co-founders, brothers from Mississauga, qualify. Alexander Stroe attended Erindale Secondary School (OSSD 2021) and then studied computer science at the University of Toronto (listed to 2022) and electrical and electronics engineering at Sheridan College (listed to 2023); no degree is shown, so the high school is the firm connection. Andreas Stroe attended John Fraser Secondary School and earned a Queen's University BSc in computer science (2025). Sources: YC founder profiles and Foundertrace (Crustdata). LinkedIn was not opened. CAP TABLE: the team works from Toronto/Mississauga (YC lists Toronto). The site has no legal pages, and the footer says only '© 2026 PatentWatch'. Sacra (Dover, DE), Stanford CodeX TechIndex (Delaware, USA) and CB Insights (1111 South Governors Avenue, Dover) all give a Delaware registered address. That points to a Delaware corporation, consistent with YC's standard deal, but no document states the jurisdiction. Recheck for terms or a Form D naming the entity. FUNDING: the company's site says $3.2M raised; the itemised rounds here sum to $3.3M because the YC deal is recorded at the standard $500K, while Sacra shows a $400K pre-seed. HQ left empty: the team works from Toronto/Mississauga and the only US address on record is the Dover registered-agent address, so neither is an honest US HQ city (same treatment as Alpaca)."
+    }
+  },
+  {
+    "id": "layerup",
+    "name": "Layerup",
+    "website": "https://www.uselayerup.com",
+    "description": "An agentic AI operating system for insurance carriers, health insurers, banks, lenders and other financial institutions, deploying AI agents that work inside a company's existing systems on collections, loan servicing, claims, compliance and customer support. Began in 2021 as Coinbooks, accounting software for DAOs and crypto companies, before rebranding.",
+    "hq_city": "San Francisco",
+    "hq_region": "CA",
+    "hq_country": "US",
+    "industry": "AI",
+    "stage": "Seed",
+    "status": "Private",
+    "founding_year": 2021,
+    "yc_batch": "S'22",
+    "icon_url": "https://www.uselayerup.com/apple-icon.png",
+    "founders": [
+      {
+        "id": "arnav-bathla",
+        "name": "Arnav Bathla",
+        "role": "Founder & CEO",
+        "linkedin": "https://www.linkedin.com/in/arnav-bathla-he-him-6b49ab194/",
+        "x_url": "https://x.com/arnavbathla20",
+        "wikipedia_url": "",
+        "bio": "Founder and CEO of Layerup, which he started in 2021 as Coinbooks, a crypto accounting platform for DAOs that raised $3.2M in early 2022 before going through Y Combinator (Summer 2022) and rebranding. Studied business and economics at the University of Victoria from 2019 and left without finishing to build the company. Earlier earned an International Baccalaureate diploma at UWC Mahindra College in India. As a teenager he won the NSS international space settlement design contest three years in a row.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Victoria",
+        "canadian_institutions": [
+          "University of Victoria"
+        ],
+        "canadian_city": "Victoria, BC"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2022-02",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 700000,
+        "amount_display": "$700K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [],
+        "source_urls": [
+          "https://theblock.co/linked/138356/coinbooks-raises-3-2-million-to-build-accounting-software-for-daos"
+        ],
+        "notes": "Raised as Coinbooks in February 2022 (The Block). No lead named, and the investors are not split by round."
+      },
+      {
+        "date": "2022-03",
+        "round": "Seed",
+        "kind": "funding",
+        "amount_usd": 2500000,
+        "amount_display": "$2.5M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [
+          "Multicoin Capital",
+          "Lattice Capital",
+          "Seed Club Ventures",
+          "Orange DAO",
+          "Y Combinator"
+        ],
+        "source_urls": [
+          "https://theblock.co/linked/138356/coinbooks-raises-3-2-million-to-build-accounting-software-for-daos",
+          "https://www.forbes.com/sites/derickdavid/2022/05/31/meet-the-21-year-old-dropout-turned-web3-founder-and-raised-32-million-in-6-months/"
+        ],
+        "notes": "Raised as Coinbooks and announced March 18, 2022, for $3.2M in total with the pre-seed. The Block lists Y Combinator, Multicoin Capital, Lattice Capital, Polygon's founders, Seed Club Ventures and Orange DAO across the $3.2M without naming a lead."
+      },
+      {
+        "date": "2022-09-07",
+        "round": "Seed",
+        "kind": "funding",
+        "amount_usd": 500000,
+        "amount_display": "$500K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Y Combinator"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.ycombinator.com/companies/layerup",
+          "https://www.cbinsights.com/company/coinbooks/financials"
+        ],
+        "notes": "Standard YC deal (Summer 2022 batch). CB Insights records a $0.5M convertible note from Y Combinator dated September 7, 2022, and $3.7M raised in total over four rounds; PitchBook (per search result) shows $4.4M. Founders, Inc. (f.inc), Pioneer Fund and Multicoin Capital are listed as backers on the company's About page; the f.inc and Pioneer amounts are undisclosed."
+      }
+    ],
+    "capital_raised_usd": 3700000,
+    "capital_raised_display": "$3.7M",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.ycombinator.com/companies/layerup",
+        "https://www.ycombinator.com/founders/arnav-bathla",
+        "https://www.uselayerup.com/",
+        "https://www.uselayerup.com/privacy",
+        "https://www.uselayerup.com/about",
+        "https://f.inc/portfolio/layerup/",
+        "https://jswtv.tv/latest-news/nri-articles/us-based-indian-arnav-bathlas-startup-raises-3-2-million-in-3-months/",
+        "https://www.forbes.com/sites/derickdavid/2022/05/31/meet-the-21-year-old-dropout-turned-web3-founder-and-raised-32-million-in-6-months/",
+        "https://theblock.co/linked/138356/coinbooks-raises-3-2-million-to-build-accounting-software-for-daos",
+        "https://www.cbinsights.com/company/coinbooks/financials",
+        "https://councils.forbes.com/profile/Arnav-Bathla-Founder-CEO-Layerup-rebranded-from-Coinbooks/c42d6840-81ed-4b21-843c-27e5b0dfc840",
+        "https://rocketreach.co/arnav-bathla-email_127635570",
+        "https://foundertrace.com/founders/arnav-bathla/",
+        "https://x.com/arnavbathla20"
+      ],
+      "last_verified": "2026-12-11T21:50:00-08:00",
+      "notes": "Founders, Inc. portfolio sweep (YC slug layerup). Arnav Bathla is the sole founder and qualifies as a University of Victoria dropout. He enrolled in business and economics at UVic and left to build the company (JSWTV, Apr 2022; Forbes, May 2022, '21-year-old dropout'). His profile, as shown in search results, lists UVic 2019–2022 and a 2020–21 role on the UVic Economics Course Union; those dates come from an aggregator snippet, and LinkedIn was not opened. He is Indian-born and did his IB at UWC Mahindra College. CAP TABLE: the privacy policy (May 29, 2026) names DAOFRONT INC. (doing business as Layerup), 'headquartered in the United States'. YC lists San Francisco and links the Crunchbase profile 'daofront'. The state of incorporation is not stated but is presumably Delaware (YC S22). The company was founded as Coinbooks in 2021 and later rebranded, per the Forbes Councils profile and CB Insights. FUNDING: $700K pre-seed and $2.5M seed in Feb–Mar 2022 (The Block), plus YC's $500K note (CB Insights, Sep 2022), for $3.7M, which matches CB Insights' total. PitchBook shows $4.4M, and the f.inc and Pioneer Fund checks are undisclosed."
     }
   }
 ]
