@@ -26,7 +26,7 @@ CA_SCHOOL = re.compile(
     r"montr[eé]al|laval|sherbrooke|dalhousie|manitoba|saskatchewan|regina|"
     r"university of victoria|simon fraser|(?<!new )york university|ryerson|"
     r"toronto metropolitan|guelph|university of windsor|lakehead|laurier|"
-    r"brock university|memorial university|new brunswick|acadia|"
+    r"brock university|memorial university|(?<!rutgers university.)(?<!rutgers.)(?<!new jersey.)new brunswick|acadia|"
     r"st\.? francis xavier|mount allison|trent university|bishop'?s university|"
     r"thompson rivers|ontario(?! christian)|qu[eé]bec|uqam|polytechnique montr|"
     r"[eé]cole de technologie sup|c[eé]gep|coll[eè]ge (jean|de |brébeuf|notre(?!-dame de jamhour))|"

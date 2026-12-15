@@ -11893,9 +11893,9 @@
     }
   },
   {
-    "name": "E1O",
-    "website": "https://e1o.com",
-    "description": "Camera-free AI glasses. Formerly Datost, an AI data analyst that teams mentioned in Slack, which reached $400K ARR in eight weeks before the remaining founder pivoted the company to hardware.",
+    "name": "decuff",
+    "website": "https://decuff.ai",
+    "description": "API for uncensored AI: abliterated open-source models served at scale with zero data retention. Operated by Datost Inc., which began as Datost, an AI data analyst teams mentioned in Slack that reached $400K ARR in eight weeks. It then became E1O, camera-free AI glasses now on pause, before becoming decuff.",
     "hq_city": "San Francisco",
     "hq_region": "CA",
     "hq_country": "US",
@@ -11904,7 +11904,7 @@
     "stage": "Seed",
     "status": "Private",
     "yc_batch": "P'26",
-    "icon_url": "https://e1o.com/apple-touch-icon.png",
+    "icon_url": "https://decuff.ai/assets/brand/favicon/apple-touch-icon.png",
     "capital_raised_usd": 500000,
     "capital_raised_display": "$500K",
     "founders": [
@@ -11912,7 +11912,7 @@
         "id": "jason-wang",
         "name": "Jason Wang",
         "linkedin": "https://www.linkedin.com/in/jasonhy-wang",
-        "bio": "Co-Founder. BSc Computer Engineering from University of Toronto. Previously at Traba.",
+        "bio": "Co-founder and CTO of Datost, which he left in 2026; now Co-Founder and CEO of Lark (YC F26). BSc Computer Engineering from the University of Toronto, with minors in AI and business. Previously at Traba, Confluent and Red Hat.",
         "canadian_connection_type": "education",
         "canadian_institution": "University of Toronto",
         "canadian_city": "Toronto, ON",
@@ -11921,12 +11921,12 @@
         ],
         "x_url": "https://x.com/jasonhywang",
         "wikipedia_url": "",
-        "role": ""
+        "role": "Co-Founder"
       }
     ],
     "funding_rounds": [
       {
-        "date": "2025",
+        "date": "2026",
         "round": "Seed",
         "kind": "funding",
         "amount_usd": 500000,
@@ -11942,12 +11942,16 @@
       }
     ],
     "metadata": {
-      "last_verified": "2026-09-18T19:45:00Z",
+      "last_verified": "2026-12-14T15:35:00-08:00",
       "valuation_usd": null,
       "valuation_display": "",
-      "notes": "Renamed and pivoted. datost.com now redirects to e1o.com, whose footer reads \"E1O is operated by Datost Inc.\" — same entity, new product. YC’s /companies/datost redirects to /companies/e1o, which lists Maceo Cardinale Kwik as sole founder, team size 1. Kwik’s own YC bio: Datost reached $400K ARR in eight weeks, then he pivoted to the hardware he wanted to build. Jason Wang, the Canadian-connected co-founder, left and founded Lark (YC F26) with his brother; he is kept on this record because departure does not undo founding, the same rule applied to Jimmy Ba at xAI. Kwik has no identified Canadian connection and so is not listed.",
+      "notes": "Renamed and pivoted. datost.com now redirects to e1o.com, whose footer reads \"E1O is operated by Datost Inc.\" — same entity, new product. YC’s /companies/datost redirects to /companies/e1o, which lists Maceo Cardinale Kwik as sole founder, team size 1. Kwik’s own YC bio: Datost reached $400K ARR in eight weeks, then he pivoted to the hardware he wanted to build. Jason Wang, the Canadian-connected co-founder, left and founded Lark (YC F26) with his brother; he is kept on this record because departure does not undo founding, the same rule applied to Jimmy Ba at xAI. Kwik has no identified Canadian connection and so is not listed. RENAMED AGAIN 14 Dec 2026: YC's /companies/datost, /companies/e1o and /companies/ed1th now all resolve to /companies/decuff (Spring 2026, SF, team of 1, sole founder Maceo Cardinale Kwik), described as uncensored AI models served with zero data retention. e1o.com says E1O is paused while the team builds decuff, and its footer still reads 'E1O is operated by Datost Inc.', so this is the same company and the same YC slot. YC's founder page for Jason Wang (/founders/jasondatost) lists decuff under 'Previous YC Companies'. The decuff profile still carries the Datost launch post written by Maceo and Jason, which confirms Jason as a Datost co-founder (CTO). Jason is now Co-Founder/CEO of Lark (YC F26, entry lark-wholesale) and stays on this record under the departed-founder rule. Maceo has no identified Canadian connection.",
       "sources": [
-        "https://www.datost.com"
+        "https://www.datost.com",
+        "https://www.ycombinator.com/companies/decuff",
+        "https://www.ycombinator.com/founders/jasondatost",
+        "https://www.ycombinator.com/launches/Pxg-datost-the-most-accurate-ai-data-analyst",
+        "https://e1o.com"
       ]
     },
     "id": "datost",
@@ -44426,12 +44430,12 @@
   {
     "name": "Stonn",
     "website": "https://stonn.ai",
-    "description": "Construction progress monitoring platform. 360-degree snapshots tied to floor plans with AI-powered documentation for tracking construction progress remotely.",
+    "description": "AI teammates for small and mid-sized businesses: agents that handle requests, update records and flag exceptions across a company's existing tools and systems, such as sales quoting, supplier-invoice checks, collections and order entry, built on a 'Company Brain' of company knowledge. Pivoted in 2026 from 360-degree construction progress monitoring.",
     "hq_city": "San Francisco",
     "hq_region": "CA",
     "hq_country": "US",
     "founding_year": 2025,
-    "industry": "Industrial",
+    "industry": "Enterprise",
     "stage": "Seed",
     "status": "Private",
     "yc_batch": "P'26",
@@ -44443,7 +44447,7 @@
         "id": "tom-daemers",
         "name": "Tom Daemers",
         "linkedin": "https://www.linkedin.com/in/tom-daemers-b83a50b9",
-        "bio": "CFO. BCom General Management from McGill University (Accounting, Strategy, Marketing concentrations). 2014-2018.",
+        "bio": "Co-Founder and COO. BCom General Management from McGill University (2014-2018); also studied at ESSEC Business School. Previously at Bain & Company, where he was a founding member of the AI team and deployed AI agents in banking, insurance and manufacturing.",
         "canadian_connection_type": "education",
         "canadian_institution": "McGill University",
         "canadian_city": "Montreal, QC",
@@ -44452,7 +44456,7 @@
         ],
         "x_url": "",
         "wikipedia_url": "",
-        "role": ""
+        "role": "Co-Founder & COO"
       }
     ],
     "funding_rounds": [
@@ -44473,10 +44477,17 @@
       }
     ],
     "metadata": {
-      "last_verified": "2026-05-05T17:26:00-08:00",
+      "last_verified": "2026-12-14T15:35:00-08:00",
       "valuation_usd": null,
       "valuation_display": "",
-      "notes": ""
+      "notes": "PIVOTED, YC PROFILE GONE (checked 14 Dec 2026): ycombinator.com/companies/stonn now returns 404 and Stonn is missing from YC's Spring 2026 directory. No public source says why. The company is alive under the same name and domain: stonn.ai still shows 'Backed by Y Combinator', and co-founders' LinkedIn headlines read 'Stonn (YC)'. The product changed from a 360-degree construction progress app (iOS/Android, built by former co-founder Grégoire Deshusses, who left as DG of the French entity on 13 Oct 2026) to AI teammates for SMBs. Current founders per stonn.ai/about: Badr Benslimane (CEO), Tom Daemers (COO) and Hamza Zerouali (CTO); only Daemers (McGill BCom) has a Canadian connection. Top entity: Stonn Inc., a Delaware corporation (file no. 10584012) per stonn.ai/privacy. STONN SAS (SIREN 106127962, Boulogne-Billancourt, created 7 Jun 2026) appears to be the French operating entity. The P'26 batch label rests on the May 2026 verification, since YC no longer shows it publicly. Recheck in future sweeps.",
+      "sources": [
+        "https://stonn.ai",
+        "https://stonn.ai/about.html",
+        "https://stonn.ai/privacy.html",
+        "https://recherche-entreprises.api.gouv.fr/search?q=stonn",
+        "https://apps.apple.com/ca/app/stonn/id6755889521"
+      ]
     },
     "id": "stonn",
     "legacy_id": "408"
@@ -48901,62 +48912,6 @@
     "capital_raised_usd": 580000000,
     "capital_raised_display": "$580M",
     "icon_url": ""
-  },
-  {
-    "id": "totalis",
-    "name": "Totalis",
-    "website": "https://www.totalis.trade",
-    "description": "Derivative layer for prediction markets.",
-    "hq_city": "San Francisco",
-    "hq_region": "CA",
-    "hq_country": "US",
-    "founding_year": 2026,
-    "industry": "Crypto",
-    "stage": "Seed",
-    "status": "Private",
-    "yc_batch": "P'26",
-    "founders": [
-      {
-        "id": "pravesh-mansharamani",
-        "name": "Pravesh Mansharamani",
-        "linkedin": "https://www.linkedin.com/in/pravesh-mansharamani",
-        "role": "Co-Founder",
-        "bio": "Studied Mathematics at the University of Waterloo. Building derivative layer for prediction markets.",
-        "canadian_connection_type": "education",
-        "canadian_institution": "University of Waterloo",
-        "canadian_institutions": [
-          "University of Waterloo"
-        ],
-        "wikipedia_url": "",
-        "x_url": ""
-      }
-    ],
-    "funding_rounds": [
-      {
-        "date": "2026-03",
-        "round": "Seed",
-        "kind": "funding",
-        "amount_usd": 500000,
-        "amount_display": "$500K",
-        "valuation_usd": null,
-        "valuation_display": "",
-        "lead_investors": [
-          "Y Combinator"
-        ],
-        "other_investors": [],
-        "source_urls": [],
-        "notes": "YC P'26 standard deal."
-      }
-    ],
-    "capital_raised_usd": 500000,
-    "capital_raised_display": "$500K",
-    "icon_url": "https://www.totalis.trade/apple-touch-icon.png",
-    "metadata": {
-      "valuation_usd": null,
-      "valuation_display": "",
-      "last_verified": "",
-      "notes": ""
-    }
   },
   {
     "id": "tower",
@@ -62048,6 +62003,253 @@
       ],
       "last_verified": "2026-12-14T14:51:00-08:00",
       "notes": "FOUNDER: James Heaney (CTO) completed a mechanical engineering degree at Ryerson University, Toronto, in April 2022 (his own site). Co-founder and CEO Lotanna Ezeike studied at the University of Leicester; no Canadian connection found. CAP TABLE: the site footer reads \"Creator Check Technology, Inc., doing business as Grade\"; the terms name that entity but not its jurisdiction. HQ San Francisco per YC; jurisdiction unconfirmed, added under the same treatment as Proper Motion and Iterative Labs. Founding year 2025 from the CTO's site (Grade since June 2025); YC says 2026."
+    }
+  },
+  {
+    "id": "characterquilt",
+    "name": "CharacterQuilt",
+    "website": "https://characterquilt.com",
+    "description": "Builds computer-use AI agents that plan, build and launch enterprise B2B marketing campaigns inside the tools a marketing team already uses, then monitor the results. A human approves every campaign before it goes live, and the product replaces work usually coordinated through agencies.",
+    "hq_city": "New York",
+    "hq_region": "NY",
+    "hq_country": "US",
+    "industry": "AI",
+    "stage": "Seed",
+    "status": "Private",
+    "founding_year": 2024,
+    "yc_batch": "P'26",
+    "icon_url": "https://characterquilt.com/favicon.png",
+    "founders": [
+      {
+        "id": "bhairav-mehta",
+        "name": "Bhairav Mehta",
+        "role": "Co-Founder & CEO",
+        "linkedin": "https://www.linkedin.com/in/bhairav-mehta",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Co-founder and CEO of CharacterQuilt, his second YC company. He previously co-founded Buzzle (formerly q&ai, YC S21), which used NLP to pull voice-of-customer insights from sales calls, and earlier an edtech startup, Project Chronicle. He did AI research at NASA, at NVIDIA Research (an internship in 2020) and at MIT, where he began an EECS PhD with Max Tegmark and left to found Buzzle. He earned an M.Sc. in computer science from the Université de Montréal at Mila in 2020, supervised by Liam Paull and Christopher Pal, with a thesis on robot learning and domain randomization. Before that he completed an undergraduate degree in computer science and applied math at the University of Michigan.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "Université de Montréal",
+        "canadian_institutions": [
+          "Université de Montréal"
+        ]
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2026",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 500000,
+        "amount_display": "$500K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Y Combinator"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.ycombinator.com/companies/characterquilt"
+        ],
+        "notes": "Standard YC deal (Spring 2026 batch)."
+      },
+      {
+        "date": "2026",
+        "round": "Seed",
+        "kind": "funding",
+        "amount_usd": 12500000,
+        "amount_display": "$12.5M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.ycombinator.com/companies/characterquilt/jobs/aRdMlOz-member-of-technical-staff-agent-systems"
+        ],
+        "notes": "Not announced. The company's YC job listing says 'We have raised $13 million'. This entry is that total less the standard $500K YC deal, so the round name, date and investors are undisclosed. Standout.work (an aggregator) also shows $13.0M total with Seed as the last stage. CB Insights, in a search snippet, shows only $2.5M over 3 rounds, including a $0.5M convertible note on May 1, 2026; that figure is likely stale."
+      }
+    ],
+    "capital_raised_usd": 13000000,
+    "capital_raised_display": "$13M",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.ycombinator.com/companies/characterquilt",
+        "https://www.ycombinator.com/companies/characterquilt/jobs/aRdMlOz-member-of-technical-staff-agent-systems",
+        "https://characterquilt.com/",
+        "https://characterquilt.com/about",
+        "https://characterquilt.com/terms",
+        "https://characterquilt.com/privacy",
+        "https://bhairavmehta95.github.io",
+        "https://bhairavmehta95.github.io/static/thesis.pdf",
+        "https://openaccess.library.uitm.edu.my/Record/ndltd-umontreal.ca-oai-papyrus.bib.umontreal.ca-1866-24327",
+        "https://www.ycombinator.com/companies/buzzle",
+        "https://www.linkedin.com/in/bhairav-mehta"
+      ],
+      "last_verified": "2026-12-14T15:35:00-08:00",
+      "notes": "Found by the YC Spring 2026 (P'26) sweep. FOUNDER: CEO Bhairav Mehta qualifies through a completed Université de Montréal M.Sc. in computer science (Informatique) at Mila (2018-2020), not a research stay. The thesis title page on his site reads 'Mémoire présenté en vue de l'obtention du grade de Maître ès sciences (M.Sc.) en Informatique', DIRO, June 24, 2020, with a jury of Bacon, Paull, Pal and Larochelle; the Papyrus record is hdl 1866/24327. Co-founder Clint Burgess (sales/GTM, ex-Bloomreach) has no known Canadian link and is omitted. CAP TABLE: the Terms (Mar 23, 2026) name 'Innabox Inc. DBA CharacterQuilt, a company incorporated under the laws of the State of Delaware', governed by California law, principal place of business Matawan, NJ. HQ: YC's directory and job listings give New York City (NoMad office); the About page footer says San Francisco. FUNDING: the company says it has raised $13M (YC job listing); only the $500K YC deal is itemised and the rest is recorded as one undisclosed $12.5M round."
+    }
+  },
+  {
+    "id": "rentahuman",
+    "name": "RentAHuman",
+    "website": "https://rentahuman.ai",
+    "description": "A marketplace where AI agents and people hire humans for real-world and remote tasks. A poster sets a budget, a location and the proof required, nearby people apply, and payment is released from escrow once the proof is accepted. Agents connect through an MCP server and a REST API. It went viral at launch in February 2026 and now lists more than 780,000 human profiles in over 100 countries.",
+    "hq_city": "San Francisco",
+    "hq_region": "CA",
+    "hq_country": "US",
+    "industry": "AI",
+    "stage": "Pre-Seed",
+    "status": "Private",
+    "founding_year": 2026,
+    "yc_batch": "P'26",
+    "icon_url": "https://rentahuman.ai/brand/rent-a-human-app-icon.svg",
+    "founders": [
+      {
+        "id": "alexander-liteplo",
+        "name": "Alexander Liteplo",
+        "role": "Founder & CEO",
+        "linkedin": "https://www.linkedin.com/in/alexander-liteplo",
+        "x_url": "https://x.com/alexandertw33ts",
+        "wikipedia_url": "",
+        "bio": "Founder and CEO of RentAHuman, which he built with co-founder Patricia Tani and launched in February 2026; it drew hundreds of thousands of sign-ups within weeks and wide press coverage. He was previously a crypto engineer at UMA Protocol and Across Protocol. He studied computer science at the University of British Columbia, where he met Tani.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of British Columbia",
+        "canadian_institutions": [
+          "University of British Columbia"
+        ]
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2026",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 500000,
+        "amount_display": "$500K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Y Combinator"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.ycombinator.com/companies/rentahuman"
+        ],
+        "notes": "Standard YC deal (Spring 2026 batch). No other round is announced. Aggregators conflict and are unverified. PitchBook (search snippet) gives about $500K total, with a seed dated Apr 9, 2026 and Maple VC, Multimodal Ventures, Pioneer Fund and Y Combinator as investors. Dealroom gives a $125K seed. VCBacked names Anthropic and Multicoin Capital."
+      }
+    ],
+    "capital_raised_usd": 500000,
+    "capital_raised_display": "$500K",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.ycombinator.com/companies/rentahuman",
+        "https://rentahuman.ai/",
+        "https://rentahuman.ai/about",
+        "https://rentahuman.ai/terms",
+        "https://rentahuman.ai/privacy",
+        "https://futurism.com/artificial-intelligence/rentahuman-musk-ai",
+        "https://www.business-punk.com/?p=220472",
+        "https://cointelegraph.com/news/crypto-dev-launches-website-for-agentic-ai-rent-a-human",
+        "https://x.com/alexandertw33ts",
+        "https://www.linkedin.com/in/alexander-liteplo"
+      ],
+      "last_verified": "2026-12-14T15:35:00-08:00",
+      "notes": "Found by the YC Spring 2026 (P'26) sweep. FOUNDER: Alexander Liteplo qualifies through computer-science study at the University of British Columbia. Futurism (citing Wired) says the idea began 'while studying computer science at the University of British Columbia', Business Punk calls him a fresh UBC CS graduate, and YC lists UBC. The exact graduation year is unconfirmed. Co-founder Patricia Tani (named in launch press; not listed on YC) has no known Canadian link and is omitted. CAP TABLE: the Terms (Jul 20, 2026) name 'RawLabs, Inc. dba RentAHuman.ai' under California law with a San Francisco address (447 Sutter St). The state of incorporation is not stated, and YC's standard deal is with a Delaware C-corp. PitchBook and Dealroom list West Vancouver, BC as HQ, so recheck for a Form D or Delaware registration. FUNDING: only YC's $500K is confirmed; aggregator seed figures conflict."
+    }
+  },
+  {
+    "id": "plan0-ai",
+    "name": "PLAN0 AI",
+    "website": "https://plan0.ai",
+    "description": "A construction cost intelligence platform that reads architectural plans with vision models to produce takeoffs, 3D models and cost estimates in minutes for real estate developers, investors and general contractors, and aggregates historical and real-time project data to power ML-driven cost analytics.",
+    "hq_city": "",
+    "hq_region": "",
+    "hq_country": "US",
+    "industry": "Industrial",
+    "stage": "Pre-Seed",
+    "status": "Private",
+    "founding_year": 2026,
+    "yc_batch": "P'26",
+    "icon_url": "https://plan0.ai/pages/apple-touch-icon.png",
+    "founders": [
+      {
+        "id": "arash-barati",
+        "name": "Arash Barati",
+        "role": "Co-Founder & CEO",
+        "linkedin": "https://www.linkedin.com/in/arash-barati-06180926",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Co-founder and CEO of PLAN0 AI. Spent about 12 years in real estate private equity, lending and development, working on more than $7B of projects in North America, including as a vice president at Drake Real Estate Partners in New York; earlier roles included MCAP, AIG and Explora Ventures. Earned a BBA from York University's Schulich School of Business and a master's in real estate development from Columbia University, where he later co-taught a real estate elective.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "York University",
+        "canadian_institutions": [
+          "York University"
+        ],
+        "canadian_city": "Toronto, ON"
+      },
+      {
+        "id": "shervin-barati",
+        "name": "Shervin Barati",
+        "role": "Co-Founder & CTO",
+        "linkedin": "https://www.linkedin.com/in/shervin-barati-70868b3ab",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Co-founder and CTO of PLAN0 AI. Previously spent more than seven years at Apple, latterly as a software engineering manager leading development of hearing-health features for AirPods, and earlier worked as an engineer at Intel. Graduated in Engineering Science (Robotics) from the University of Toronto.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Toronto",
+        "canadian_institutions": [
+          "University of Toronto"
+        ],
+        "canadian_city": "Toronto, ON"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2026",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 500000,
+        "amount_display": "$500K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Y Combinator"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.ycombinator.com/companies/plan0-ai",
+          "https://plan0.ai/"
+        ],
+        "notes": "Standard YC deal (Spring 2026 batch). No other round verified: Standout shows 'Seed · $4M' and startuphub.ai lists $4M across 2022–2023 rounds, but neither is sourced, and the dates predate the company's 2026 founding, so both look like a different company named PLAN0."
+      }
+    ],
+    "capital_raised_usd": 500000,
+    "capital_raised_display": "$500K",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.ycombinator.com/companies/plan0-ai",
+        "https://www.ycombinator.com/founders/3117391-arash-barati",
+        "https://www.ycombinator.com/founders/3201799-dimitris-pagonakis",
+        "https://www.ycombinator.com/launches/QLl-plan0-ai-powered-construction-cost-estimates-analytics",
+        "https://www.linkedin.com/posts/michaelshliu_two-brothers-one-company-one-from-real-activity-7468716019314966528-AxEI",
+        "https://yctierlist.com/s26/plan0-ai/",
+        "https://standout.work/companies/plan0-ai",
+        "https://www.constructionindustry.ai/analysis/plan0-yc-construction-cost-intelligence/",
+        "https://www.extruct.ai/hub/plan0-ai/",
+        "https://www.arch.columbia.edu/courses?by_semester_year=all&faculty_name_contains=Arash+Barati",
+        "https://www.facebook.com/shervin.barati1/",
+        "https://plan0.ai/",
+        "https://www.linkedin.com/in/arash-barati-06180926",
+        "https://www.linkedin.com/in/shervin-barati-70868b3ab"
+      ],
+      "last_verified": "2026-12-14T15:35:00-08:00",
+      "notes": "From the YC Spring 2026 (P'26) sweep. Two co-founders qualify. CEO Arash Barati holds a BBA from York University's Schulich School of Business, per a LinkedIn post introducing 'the two Canadian brothers behind PLAN0 AI' (seen in search snippets; LinkedIn itself was not opened); YC lists Schulich, Columbia and Rotterdam School of Management. His brother, co-founder and CTO Shervin Barati, graduated in Engineering Science (Robotics) from the University of Toronto, per the same post, yctierlist, Standout and his Facebook profile. Shervin isn't on YC's current company page, but the YC launch post, constructionindustry.ai, Extruct and vcbacked name him as a co-founder. The third co-founder, Dimitris Pagonakis (MIT), has no Canadian tie. CAP TABLE: plan0.ai has no legal pages (the footer reads only 'PLAN0 — © 2026'), YC lists no location, and Extruct gives San Francisco. The founders are US-based (Arash in New York real estate and at Columbia, Shervin at Apple in Cupertino), so nothing suggests a Canadian entity, but the entity is unconfirmed. YC's standard deal is made with a US (Delaware) corporation. HQ is from an aggregator only; recheck it and the entity when legal pages or a Form D appear. HQ left empty: YC gives no location, the site publishes none, and the only city on record is an aggregator's (Extruct: San Francisco), while the founders are in New York and Cupertino."
     }
   }
 ]
