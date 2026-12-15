@@ -70,7 +70,9 @@ def main(argv):
         sys.exit(__doc__)
     batch = argv[0]
     season, year = batch.split()
-    log_path = os.path.join(ROOT, "research", f"yc-{season[0].lower()}{year[-2:]}.json")
+    # Spring is P, as in the database's yc_batch ("P'26"), so it does not share a log with Summer.
+    code = {"winter": "w", "spring": "p", "summer": "s", "fall": "f"}[season.lower()]
+    log_path = os.path.join(ROOT, "research", f"yc-{code}{year[-2:]}.json")
     log = json.load(open(log_path)) if os.path.exists(log_path) else {"batch": batch, "sweeps": [], "companies": {}}
     today = datetime.date.today().isoformat()
 
