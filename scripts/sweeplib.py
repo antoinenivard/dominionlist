@@ -33,7 +33,7 @@ CA_SCHOOL = re.compile(
     r"marianopolis|dawson college|vanier college|john abbott|"
     r"vancouver|nova scotia|canada|canadian|ivey|rotman|schulich|desautels|"
     r"sauder|(?<!h\. )smith school|haskayne|telfer|uvic|\bsfu\b|sheridan|seneca|humber|"
-    r"\bbcit\b|upper canada college|brebeuf|collegiate(?! school| academy)|"
+    r"\bbcit\b|upper canada college|brebeuf|collegiate(?! school| academy| high school)|"
     r"(?<!senior )secondary school|st\.? lawrence college|algonquin college|"
     r"conestoga|fanshawe|george brown|mohawk college|niagara college|"
     r"vector institute|\bmila\b", re.I)
