@@ -127,7 +127,8 @@ def main(argv):
                 report["new_founders"].append(f"{slug}: {f['full_name']}")
         flagged = [r for r in entry["founders"].values() if r["flags"]]
         if entry["outcome"] is None or (unseen and flagged and entry["outcome"] == "no-canadian-link"):
-            entry["outcome"] = ("in-db" if entry["db_id"] else "pending") if flagged else "no-canadian-link"
+            # A DB match is in-db even when YC shows no Canadian school (e.g. Nox Metals: Windsor-raised, Michigan grad).
+            entry["outcome"] = "in-db" if entry["db_id"] else ("pending" if flagged else "no-canadian-link")
         if unseen and flagged:
             for r in flagged:
                 in_db = people.get(r["name"].lower())
