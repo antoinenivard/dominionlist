@@ -13210,7 +13210,7 @@
         "id": "nishant-hooda",
         "name": "Nishant Hooda",
         "linkedin": "https://www.linkedin.com/in/nishant-h",
-        "role": "Founder",
+        "role": "Co-Founder & CEO",
         "bio": "Founder of Docket. University of Waterloo graduate.",
         "canadian_connection_type": "education",
         "canadian_institution": "University of Waterloo",
@@ -13220,6 +13220,21 @@
         ],
         "wikipedia_url": "",
         "x_url": ""
+      },
+      {
+        "id": "boris-skurikhin",
+        "name": "Boris Skurikhin",
+        "role": "Co-Founder & CTO",
+        "linkedin": "https://www.linkedin.com/in/boris-skurikhin",
+        "x_url": "https://x.com/boriskurikhin",
+        "wikipedia_url": "",
+        "bio": "Co-founder and CTO of Docket. Studied computer science at the University of Guelph; his published coursework runs from the second-year CIS*2750 software systems course (2019) to a C- compiler built for the fourth-year compilers course taught by Fei Song (2022). Previously a quant developer on Citadel's fixed-income team (2024–2025), a growth engineer at Patreon (2023–2024) and a billing intern at AWS (2021).",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Guelph",
+        "canadian_institutions": [
+          "University of Guelph"
+        ],
+        "canadian_city": "Guelph, ON"
       }
     ],
     "funding_rounds": [
@@ -13234,23 +13249,26 @@
         "lead_investors": [
           "Y Combinator"
         ],
-        "other_investors": [
-          "Y Combinator"
-        ],
+        "other_investors": [],
         "source_urls": [
           "https://www.crunchbase.com/organization/docket"
         ],
-        "notes": ""
+        "notes": "Standard YC deal (Spring 2025 batch); YC was listed as both lead and other investor, cleaned 16 Dec 2026."
       }
     ],
     "metadata": {
       "sources": [
-        "https://docketqa.com"
+        "https://docketqa.com",
+        "https://www.ycombinator.com/companies/docket",
+        "https://skurikh.in/",
+        "https://github.com/boriskurikhin/CIS2750",
+        "https://github.com/boriskurikhin/c-minus-compiler",
+        "https://www.cis.uoguelph.ca/~fsong/courses/4650_outline.htm"
       ],
       "valuation_usd": null,
       "valuation_display": "",
-      "last_verified": "2026-03-25T00:00:00Z",
-      "notes": ""
+      "last_verified": "2026-12-16T10:19:00-08:00",
+      "notes": "Rechecked in the YC Spring 2025 (P'25) sweep. FOUNDER: Nishant Hooda (CEO), University of Waterloo. Boris Skurikhin (CTO) studied at the University of Guelph: his GitHub holds his project for Guelph's second-year CIS*2750 (2019) and a 2022 C- compiler built on starter code from Fei Song, who teaches Guelph's CIS*4650 Compilers; degree not confirmed. CAP TABLE: the site footer reads \"© 2026 Docket Technologies Inc.\"; jurisdiction not stated (the terms render in-app and could not be read). HQ: San Francisco per YC; Skurikhin's GitHub also gives San Francisco."
     },
     "capital_raised_usd": 500000,
     "capital_raised_display": "$500K"
@@ -30929,62 +30947,6 @@
         "https://www.axios.com/pro/health-tech-deals/2026/09/25/openevidence-250m-raise-15b-valuation-a16z",
         "https://www.openevidence.com/announcements/memorial-sloan-kettering-cancer-center-msk-and-openevidence-partner-to-advance-precision-oncology-at-the-point-of-care"
       ]
-    }
-  },
-  {
-    "id": "opusense-ai",
-    "name": "Opusense AI",
-    "website": "https://opusense.com",
-    "description": "AI for field inspection reports in construction and infrastructure.",
-    "hq_city": "San Francisco",
-    "hq_region": "CA",
-    "hq_country": "US",
-    "founding_year": 2024,
-    "industry": "AI",
-    "stage": "Seed",
-    "status": "Private",
-    "yc_batch": "P'25",
-    "founders": [
-      {
-        "id": "roya-cody",
-        "name": "Roya Cody",
-        "linkedin": "https://www.linkedin.com/in/royacody",
-        "role": "Co-Founder & CEO",
-        "bio": "PhD and M.Sc. in Civil Engineering from the University of Waterloo.",
-        "canadian_connection_type": "education",
-        "canadian_institution": "University of Waterloo",
-        "canadian_institutions": [
-          "University of Waterloo"
-        ],
-        "wikipedia_url": "",
-        "x_url": ""
-      }
-    ],
-    "funding_rounds": [
-      {
-        "date": "2025-03",
-        "round": "Seed",
-        "kind": "funding",
-        "amount_usd": 500000,
-        "amount_display": "$500K",
-        "valuation_usd": null,
-        "valuation_display": "",
-        "lead_investors": [
-          "Y Combinator"
-        ],
-        "other_investors": [],
-        "source_urls": [],
-        "notes": "YC P'25 standard deal."
-      }
-    ],
-    "capital_raised_usd": 500000,
-    "capital_raised_display": "$500K",
-    "icon_url": "https://www.opusense.com/favicon.ico",
-    "metadata": {
-      "valuation_usd": null,
-      "valuation_display": "",
-      "last_verified": "",
-      "notes": ""
     }
   },
   {
@@ -52045,7 +52007,7 @@
     "name": "Willow AI",
     "website": "https://willowvoice.com",
     "description": "AI-powered voice-first interfaces and workflow agents for software productivity and automation.",
-    "hq_city": "Palo Alto",
+    "hq_city": "San Francisco",
     "hq_region": "CA",
     "hq_country": "US",
     "founding_year": 2024,
@@ -52058,17 +52020,17 @@
       {
         "id": "allan-guo",
         "name": "Allan Guo",
+        "role": "Co-Founder & CEO",
         "linkedin": "https://www.linkedin.com/in/allan-guo",
-        "wikipedia_url": "",
         "x_url": "",
-        "bio": "Canadian citizen, McGill University graduate building AI voice-first interfaces.",
+        "wikipedia_url": "",
+        "bio": "Co-founder and CEO of Willow. Went to high school at University of Toronto Schools in Toronto, then studied computer science at Stanford, which he left to start a company; he also did machine-learning and neuroscience research at Stanford Medicine.",
         "canadian_connection_type": "education",
-        "canadian_institution": "McGill University",
-        "canadian_city": "Montreal, QC",
+        "canadian_institution": "University of Toronto Schools",
         "canadian_institutions": [
-          "McGill University"
+          "University of Toronto Schools"
         ],
-        "role": ""
+        "canadian_city": "Toronto, ON"
       }
     ],
     "funding_rounds": [
@@ -52121,12 +52083,15 @@
     "metadata": {
       "sources": [
         "https://willowvoice.com",
-        "https://techcrunch.com/2025/11/12/willows-voice-keyboard-lets-you-type-across-all-your-ios-apps-and-actually-edit-what-you-said/"
+        "https://techcrunch.com/2025/11/12/willows-voice-keyboard-lets-you-type-across-all-your-ios-apps-and-actually-edit-what-you-said/",
+        "https://www.ycombinator.com/companies/willow",
+        "https://willowvoice.com/careers",
+        "https://www.stackforce.co/talent/allan-guo-ceo-69d4a38a26285b1c1ae789b6"
       ],
       "valuation_usd": null,
       "valuation_display": "",
-      "last_verified": "2026-09-30T16:00:00-08:00",
-      "notes": ""
+      "last_verified": "2026-12-16T10:19:00-08:00",
+      "notes": "Dec 2026 YC Spring 2025 sweep: HQ changed from Palo Alto to San Francisco (careers page roles are on-site in San Francisco; YC agrees; the footer entity is Willow Care, Inc. under California law). Allan Guo's founder record was corrected: the earlier 'Canadian citizen, McGill University graduate' had no source. YC lists University of Toronto Schools (a Toronto high school), Stanford (left to found a company) and Z Fellows, so he qualifies on the Toronto high school; graduation inferred from his going on to Stanford. His LinkedIn URL is unverified."
     },
     "capital_raised_usd": 5200000,
     "capital_raised_display": "$5.2M"
@@ -62898,78 +62863,6 @@
     }
   },
   {
-    "id": "sona8",
-    "name": "Sona8",
-    "website": "https://sona8.com",
-    "description": "Runs AI voice interviews with employees, by phone or in the browser and in their own language, to learn how work actually gets done. Consulting, transformation and corporate-development teams use the resulting themes and process maps to compare problems across sites and departments and decide what to improve or automate. AI agents can read the maps through an MCP connector.",
-    "hq_city": "San Francisco",
-    "hq_region": "CA",
-    "hq_country": "US",
-    "industry": "AI",
-    "stage": "Pre-Seed",
-    "status": "Private",
-    "founding_year": 2026,
-    "yc_batch": "F'26",
-    "icon_url": "https://sona8.com/apple-icon.png",
-    "founders": [
-      {
-        "id": "thilo-tamme",
-        "name": "Thilo Tamme",
-        "role": "Co-Founder & CPO",
-        "linkedin": "https://www.linkedin.com/in/ttamme/",
-        "x_url": "",
-        "wikipedia_url": "",
-        "bio": "Co-founder and CPO of Sona8. He holds a Master of Global Business (2019) from the University of Victoria's Gustavson School of Business, earned in a cohort program that ran across Victoria, Maastricht University and CENTRUM PUCP in Lima. He also holds an M.Sc. in International Business from Maastricht, an M.Sc. in International Business Development from ESB Business School and bachelor's degrees in economics and business from Leuphana University. Before Sona8 he was a project lead at BCG X and a growth architect at BCG Digital Ventures, and did PhD research on conversational AI at the Technical University of Munich.",
-        "canadian_connection_type": "education",
-        "canadian_institution": "University of Victoria",
-        "canadian_institutions": [
-          "University of Victoria"
-        ],
-        "canadian_city": "Victoria, BC"
-      }
-    ],
-    "funding_rounds": [
-      {
-        "date": "2026",
-        "round": "Pre-Seed",
-        "kind": "funding",
-        "amount_usd": 500000,
-        "amount_display": "$500K",
-        "valuation_usd": null,
-        "valuation_display": "",
-        "lead_investors": [
-          "Y Combinator"
-        ],
-        "other_investors": [],
-        "source_urls": [
-          "https://www.ycombinator.com/companies/sona8"
-        ],
-        "notes": "Standard YC deal (Fall 2026 batch)."
-      }
-    ],
-    "capital_raised_usd": 500000,
-    "capital_raised_display": "$500K",
-    "metadata": {
-      "valuation_usd": null,
-      "valuation_display": "",
-      "sources": [
-        "https://www.ycombinator.com/companies/sona8",
-        "https://sona8.com/",
-        "https://sona8.com/imprint",
-        "https://orcid.org/0009-0002-4786-4917",
-        "https://www.xing.com/profile/Thilo_Tamme3",
-        "https://www.tumcso.com/team/thilo-tamme",
-        "https://www.uvic.ca/gustavson/gill/mgb/index.php",
-        "https://www.uvic.ca/gustavson/gill/mgb/paths",
-        "https://www.maastrichtuniversity.nl/file/mod18doubledegreeandnetworkprogrammespdf",
-        "https://www.implicator.ai/sona8-employee-interviews-workflow-maps/",
-        "https://www.linkedin.com/in/ttamme/"
-      ],
-      "last_verified": "2026-12-15T16:36:00-08:00",
-      "notes": "Found by the YC Fall 2026 (F'26) sweep. FOUNDER: CPO Thilo Tamme qualifies through a completed University of Victoria degree, the Gustavson School's Master of Global Business (2019). His ORCID record lists 'MGB (Master of Global Business)' at the University of Victoria, and its biography says he holds 'a MGB Degree from University of Victoria (UVic)'. His Xing profile says he 'Graduated in the top 5%' in a 'Program across three continents: University of Victoria (Canada), Maastricht University (Netherlands) and CENTRUM PUCP (Peru)'. The TUM CSO team page lists 'MBA in Global Business (University of Victoria, Canada)' as a degree and lists Hong Kong and Lima separately as exchanges. Caveat: UVic says MGB students spend 'approximately 3 months at each MGB partner university', and Maastricht lists the MGB as a one-year, three-university network programme with UVic and Centrum Peru. His time physically in Victoria was therefore probably one module. Because UVic awarded the degree, it counts as a completed degree under the rule, not an exchange term. CEO Anton Hantel (left MIT MBA; Bocconi, Goethe Frankfurt, UC Davis) and CTO Madeleine Malmsten (ex-McKinsey/QuantumBlack, Berlin) have no known Canadian link and are omitted. CAP TABLE: the imprint reads 'Sona8 Inc., a Delaware corporation, 1875 Mission St Ste 103 #813, San Francisco, CA 94103', represented by CEO Anton Hantel, with an EU contact c/o Madeleine Malmsten in Berlin. The site's structured data gives legalName 'Sona8 Inc.'. HQ: San Francisco per YC and the site. The imprint address is a suite with a box number, but the founders are based in San Francisco. Customers are mostly in Germany, Austria and the Nordics (Implicator). FUNDING: standard YC deal. The homepage also shows OpenAI under 'Backed by', with no amount or round disclosed, so no round is recorded. JUDGEMENT CALL: Thilo Tamme's University of Victoria Master of Global Business is a UVic-awarded degree, but the cohort ran across Victoria, Maastricht and Lima, so he likely spent about one term in Canada. Revisit if the owner treats such joint degrees like an exchange term."
-    }
-  },
-  {
     "id": "blue",
     "name": "Blue",
     "website": "https://heyblue.com",
@@ -63301,6 +63194,701 @@
       ],
       "last_verified": "2026-12-16T09:47:00-08:00",
       "notes": "Found by the YC Summer 2025 (S'25) sweep. FOUNDER: Vedant Vyas (co-founder and COO) completed a software engineering degree at the University of Guelph. A U of G News feature (Nov 18, 2026) calls him 'a recent software engineering graduate', with the photo caption 'Software engineering graduate Vedant Vyas at his 2026 convocation ceremony'. BetaKit (July 2025) described him as a 'University of Guelph engineering student', and YC lists the school. His hometown and citizenship were not found and are not claimed. Co-founders Rishi Srihari (CEO; UC Irvine, Singapore American School) and Abhi Arya (CTO; UC Irvine, Fairmont Preparatory Academy) have no known Canadian tie and are not listed. BetaKit headlined the acquisition as 'Canadian-founded Opennote'; the company was originally Guelph, Ont.- and Irvine, Calif.-based. CAP TABLE: the privacy policy reads 'Opennote, Inc. is a Delaware company that is headquartered in San Francisco, California.' HQ: San Francisco per the privacy policy and YC. FUNDING: $850K pre-YC SAFE round led by Afore Capital (closed April 2025), the standard $500K YC deal, and a $3.3M USD seed round in November 2025 disclosed by Vyas to BetaKit (no investors named). Total is $4.65M, which matches PitchBook's total. Reducto acquired Opennote on May 7, 2026 (Reducto blog); terms were not disclosed. YC now lists the company as Acquired. BetaKit said the standalone education product would be sunset, but opennote.com was still live on 2026-12-16."
+    }
+  },
+  {
+    "id": "blueshoe",
+    "name": "Blueshoe",
+    "website": "https://blueshoe.com",
+    "description": "Runs an AI-supported law firm for people with employment, personal injury, consumer and other civil claims: a client describes the problem in plain words, software gathers records, drafts documents and tracks deadlines, and a licensed Arizona attorney reviews the work. The legal services come from Blueshoe Legal Services PLLC, an Arizona law firm owned by its lawyers; Blueshoe Inc. builds the platform and licenses it to that firm and other law firms for a fixed fee.",
+    "hq_city": "San Francisco",
+    "hq_region": "CA",
+    "hq_country": "US",
+    "industry": "Enterprise",
+    "stage": "Pre-Seed",
+    "status": "Private",
+    "founding_year": 2025,
+    "yc_batch": "P'25",
+    "icon_url": "https://www.blueshoe.com/apple-touch-icon.png",
+    "founders": [
+      {
+        "id": "kai-yee-wan",
+        "name": "Kai Yee Wan",
+        "role": "Co-Founder & CTO",
+        "linkedin": "https://www.linkedin.com/in/kywan",
+        "x_url": "https://x.com/kaiyeewan",
+        "wikipedia_url": "",
+        "bio": "Co-founder and CTO of Blueshoe. Completed a bachelor's degree in electrical engineering at the University of Toronto, then an MS in EECS at MIT, with research on wireless localization in the Computer Science and Artificial Intelligence Laboratory (CSAIL), where Wan was also a teaching assistant in computer science and deep learning. Previously an embedded software engineer at Google on the Chrome and Nest teams and a lecturer in computer science at Northeastern University.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Toronto",
+        "canadian_institutions": [
+          "University of Toronto"
+        ],
+        "canadian_city": "Toronto, ON"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2025",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 500000,
+        "amount_display": "$500K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Y Combinator"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.ycombinator.com/companies/blueshoe"
+        ],
+        "notes": "Standard YC deal (Spring 2025 batch)."
+      }
+    ],
+    "capital_raised_usd": 500000,
+    "capital_raised_display": "$500K",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.ycombinator.com/companies/blueshoe",
+        "https://www.ycombinator.com/launches/R2F-blueshoe-elite-legal-service-for-everyone",
+        "https://blueshoe.com",
+        "https://www.blueshoe.com/about",
+        "https://www.blueshoe.com/terms",
+        "https://www.blueshoe.com/privacy",
+        "https://people.csail.mit.edu/kyw",
+        "https://www.linkedin.com/in/kywan",
+        "https://www.artificiallawyer.com/2025/09/10/meet-blueshoe-the-yc-backed-legal-research-challenger/"
+      ],
+      "last_verified": "2026-12-16T10:19:00-08:00",
+      "notes": "Found by the YC Spring 2025 (P'25) sweep. FOUNDER: CTO Kai Yee Wan completed a bachelor's in electrical engineering at the University of Toronto, per Wan's MIT CSAIL page (people.csail.mit.edu/kyw), which also records an MIT MS in EECS; graduation year not given. The CSAIL page, YC's bio (MIT CSAIL, Google Chrome and Nest, Northeastern) and the YC launch's link to linkedin.com/in/kywan describe the same person. CEO Casey O'Grady (Rice, Harvard Law) has no known Canadian link and is omitted. CAP TABLE: the YC-backed company is Blueshoe Inc. (site JSON-LD legalName 'Blueshoe Inc.', founded 2025); its platform terms are governed by Delaware law with exclusive jurisdiction in New Castle County, Delaware, but the state of incorporation is not stated, so the entity is unconfirmed (Delaware likely). Legal services are provided by Blueshoe Legal Services PLLC, an Arizona law firm owned by its lawyers (managing partner Catherine O'Grady); the site says Blueshoe Inc. has no ownership interest in the firm and serves it under a fixed-fee management services agreement. HQ: San Francisco per YC; the site lists a Blueshoe Inc. 'technology office' at 2261 Market Street Suite 68384, San Francisco (a mailbox-style suite) and a law office at 5227 N 7th St #94743, Phoenix, AZ. FUNDING: only the standard YC deal; no other round announced. Aggregators (StartupHub, VCBacked) show about $500K, which matches the YC deal. Formerly positioned as a legal research platform (Artificial Lawyer, Sep 2025)."
+    }
+  },
+  {
+    "id": "groundcontrol",
+    "name": "GroundControl",
+    "website": "https://gndctl.com",
+    "description": "Quality software for aerospace, defense and other regulated manufacturers. Its main product balloons engineering drawings, extracts the characteristics and builds AS9102 first article inspection reports and PPAPs; it also checks purchase orders against quotes, helps buyers review supplier inspection packages, and offers visitor check-in. A government-cloud deployment for ITAR and controlled unclassified data runs in AWS GovCloud.",
+    "hq_city": "San Francisco",
+    "hq_region": "CA",
+    "hq_country": "US",
+    "industry": "Industrial",
+    "stage": "Seed",
+    "status": "Private",
+    "founding_year": 2024,
+    "yc_batch": "P'25",
+    "icon_url": "https://gndctl.com/apple-touch-icon.png",
+    "founders": [
+      {
+        "id": "matthew-noseworthy",
+        "name": "Matthew Noseworthy",
+        "role": "Co-Founder & CTO",
+        "linkedin": "https://www.linkedin.com/in/matthew-noseworthy-218167106/",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Co-founder and CTO of GroundControl. Earned an electrical engineering degree at Memorial University of Newfoundland, graduating at the spring 2019 convocation in St. John's. With classmates he turned their senior capstone project into InspectAR, augmented-reality software that overlays schematics on circuit boards, which Cadence Design Systems acquired in 2020. Earlier he worked at Wind River.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "Memorial University of Newfoundland",
+        "canadian_institutions": [
+          "Memorial University of Newfoundland"
+        ],
+        "canadian_city": "St. John's, NL"
+      },
+      {
+        "id": "nick-warren",
+        "name": "Nick Warren",
+        "role": "Co-Founder & COO",
+        "linkedin": "https://www.linkedin.com/in/nickcw/",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Co-founder and COO of GroundControl. A computer engineering graduate of Memorial University of Newfoundland, where he and three classmates began InspectAR as their senior capstone project; the St. John's company was acquired by Cadence Design Systems in 2020. Earlier he interned at Apple for about a year.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "Memorial University of Newfoundland",
+        "canadian_institutions": [
+          "Memorial University of Newfoundland"
+        ],
+        "canadian_city": "St. John's, NL"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2025",
+        "round": "Seed",
+        "kind": "funding",
+        "amount_usd": 3000000,
+        "amount_display": "$3M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [
+          "Y Combinator"
+        ],
+        "source_urls": [
+          "https://www.aeroxplorer.com/articles/how-groundcontrol-is-racing-to-untangle-aerospaces-paperwork-bottleneck.php"
+        ],
+        "notes": "Not formally announced by the company. AeroXplorer (July 2026, after interviewing co-founder Nick Warren) gives 'roughly $3 million in seed funding' alongside the YC backing; treated as the total including the standard $500K YC deal (Spring 2025 batch). Crunchbase, as shown on LinkedIn, lists a $2.5M seed. No investors or valuation disclosed."
+      }
+    ],
+    "capital_raised_usd": 3000000,
+    "capital_raised_display": "$3M",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.ycombinator.com/companies/groundcontrol",
+        "https://www.ycombinator.com/launches/NWA-groundcontrol-vertical-ai-for-highly-regulated-manufacturing",
+        "https://gndctl.com/",
+        "https://gndctl.com/about-us",
+        "https://gndctl.com/terms",
+        "https://gndctl.com/privacy",
+        "https://gazette.mun.ca/student-life/engineering-dreams/",
+        "https://embedded.fm/transcripts/384",
+        "https://web.archive.org/web/20211209100314/https://community.cadence.com/cadence_blogs_8/b/breakfast-bytes/posts/inspectar",
+        "https://www.cbc.ca/news/canada/newfoundland-labrador/inspectar-growth-1.5444383",
+        "https://www.mun.ca/mce/success-stories/",
+        "https://www.aeroxplorer.com/articles/how-groundcontrol-is-racing-to-untangle-aerospaces-paperwork-bottleneck.php",
+        "https://www.roundfunded.com/en/yc-startup/groundcontrol",
+        "https://standout.work/companies/de69016e-b445-46fe-b8f0-e388fc74b947",
+        "https://www.linkedin.com/company/groundcontrol-software",
+        "https://www.linkedin.com/in/matthew-noseworthy-218167106/",
+        "https://www.linkedin.com/in/nickcw/"
+      ],
+      "last_verified": "2026-12-16T10:19:00-08:00",
+      "notes": "Found by the YC Spring 2025 (P'25) sweep. FOUNDER: CTO Matthew Noseworthy enrolled in Memorial University of Newfoundland's electrical engineering program and graduated at the May 30, 2019 convocation (Memorial Gazette, 'Engineering dreams'). COO Nick Warren did computer engineering at Memorial; InspectAR co-founder Liam Cadigan told the Embedded podcast (ep. 384) that the four founders started InspectAR as their capstone while finishing engineering degrees at Memorial, and Cadence's blog calls them all 'CS and EE grads'. Warren's graduation year is not confirmed. Both co-founded InspectAR (St. John's; Cadence acquired it in 2020). YC's company page now lists only CEO Mehul Shah and Noseworthy, but YC's May 2025 launch post names Shah, Warren and Noseworthy as co-founders and AeroXplorer (July 2026) quotes 'co-founder and COO Nick Warren'. Shah (UC San Diego; family PCB business) has no known Canadian link and is omitted. CAP TABLE: the terms say 'We are Ground Control Software, Inc. ... a company registered in California, United States', 2869 Lowell Ct, San Jose, CA, with California governing law; the company is ITAR-registered and also registered in Canada's Controlled Goods Program (to serve Canadian customers). HQ: San Francisco per YC and the About page ('Based in San Francisco'); the terms' registered address is in San Jose and AeroXplorer lists San Jose. YC's listed site rungroundcontrol.com redirects to gndctl.com. FUNDING: standard YC deal plus a seed that was reported but not formally announced (see round notes). HQ NOTE: AeroXplorer's fact box gives San Jose, CA; San Francisco is kept per YC. FUNDING NOTE (16 Dec 2026): recorded as a single ~$3M seed including the YC deal rather than YC + $2.5M."
+    }
+  },
+  {
+    "id": "kaelio",
+    "name": "Kaelio",
+    "website": "https://kaelio.com",
+    "description": "Builds ktx, an open-source (Apache 2.0) context layer for AI data agents. ktx reads a company's warehouse, dbt and BI definitions and documents, turns them into reviewable metric definitions and wiki pages, and compiles SQL that agents such as Claude Code, Codex or in-house agents can query. Kaelio also sells a hosted team version, ktx Cloud, and a managed data agent for business users.",
+    "hq_city": "",
+    "hq_region": "",
+    "hq_country": "US",
+    "industry": "AI",
+    "stage": "Pre-Seed",
+    "status": "Private",
+    "founding_year": 2024,
+    "yc_batch": "P'25",
+    "icon_url": "https://www.kaelio.com/icon.svg",
+    "founders": [
+      {
+        "id": "luca-martial",
+        "name": "Luca Martial",
+        "role": "Co-Founder & CEO",
+        "linkedin": "https://www.linkedin.com/in/luca-martial-330776119/",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Co-founder and CEO of Kaelio. Studied sport science at Concordia University in Montreal, then the MSc in Public Health at McGill University, where he was a biostatistics research assistant; in 2020 he was a visiting scientist with the MRC Epidemiology Unit at the University of Cambridge. He then worked as a data scientist at John Snow Labs on Spark NLP for healthcare and led development of the LangTest evaluation library, and later was product lead at Giskard in Paris, working on LLM safety and red-teaming products.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "McGill University",
+        "canadian_institutions": [
+          "Concordia University",
+          "McGill University"
+        ],
+        "canadian_city": "Montreal, QC"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2025",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 500000,
+        "amount_display": "$500K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Y Combinator"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.ycombinator.com/companies/kaelio"
+        ],
+        "notes": "Standard YC deal (Spring 2025 batch)."
+      }
+    ],
+    "capital_raised_usd": 500000,
+    "capital_raised_display": "$500K",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.ycombinator.com/companies/kaelio",
+        "https://www.ycombinator.com/launches/QYZ-kaelio-open-source-context-layer-for-data-agents",
+        "https://kaelio.com/",
+        "https://www.kaelio.com/about",
+        "https://www.kaelio.com/terms",
+        "https://www.kaelio.com/privacy",
+        "https://github.com/luca-martial",
+        "https://github.com/andreybavt",
+        "https://web.archive.org/web/20201107115522/https://luca-martial.github.io/",
+        "https://web.archive.org/web/20230609080336/https://www.mrc-epid.cam.ac.uk/people/luca-martial/",
+        "https://doi.org/10.1080/23748834.2022.2027710",
+        "https://yespress.io/luca-martial",
+        "https://www.coursera.org/instructor/~152570418",
+        "https://www.johnsnowlabs.com/author/luca-martial/",
+        "https://nordic9.com/companies/kaelio/",
+        "https://www.extruct.ai/hub/kaelio-com",
+        "https://www.promptloop.com/directory/what-does-kaelio-com-do",
+        "https://www.crunchbase.com/organization/kaelio",
+        "https://www.linkedin.com/in/luca-martial-330776119/"
+      ],
+      "last_verified": "2026-12-16T10:19:00-08:00",
+      "notes": "Found by the YC Spring 2025 (P'25) sweep. FOUNDER: CEO Luca Martial lived and studied in Montreal. His own 2020 site (luca-martial.github.io, archived) reads 'MSc. Public Health student – McGill University (Canada)', gives Montreal as his location and a mail.mcgill.ca address, and says he worked on adaptive treatment strategies under Erica Moodie at McGill. His MRC Epidemiology Unit page (Cambridge, archived) says he was 'currently completing his MSc in Public Health at McGill University', and a 2022 Cities & Health paper lists him at McGill. A YesPress profile (search snippet; the page returns 403) says he studied sport science at Concordia before McGill. YC lists McGill and Concordia. Completion of the McGill MSc is not explicitly confirmed; he qualifies in any case through several years in Canadian degree programs. Same person: GitHub luca-martial (company Kaelio, San Francisco), whose repos include a Montreal temperature project and John Snow Labs work. CTO Andrey Avtomonov (MEPhI Moscow; Giskard co-founder, CERN, Dataiku; GitHub location Paris) has no known Canadian link and is omitted. CAP TABLE: the site footer reads 'Kaelio, Inc.'; the terms are governed by Delaware law and the privacy policy's postal address is 1111B S Governors Ave STE 34014, Dover, DE 19904 (a registered-agent address). The state of incorporation is not stated, so the entity is unconfirmed (Delaware likely). No Canadian or Quebec entity was found. The privacy policy lists PIPEDA and Quebec Law 25 among the laws it follows, and Nordic9 says the founders started the company in France with a Paris office, so a French operating subsidiary may exist. HQ: YC gives no location. San Francisco comes from the CEO's GitHub profile and directories (Extruct, Promptloop, YesPress), and the CTO is in Paris. FUNDING: only the standard YC deal. Crunchbase lists Rebel Fund as an investor alongside YC, with no amount or round announced. Earlier directory profiles describe a healthcare analytics copilot, which the company has since replaced with ktx. HQ NOTE (16 Dec 2026): left empty. YC publishes no location and the site gives none; the only US address is a Dover, DE registered-agent address. The CEO's GitHub and some directories say San Francisco, and the CTO is in Paris."
+    }
+  },
+  {
+    "id": "keiki",
+    "name": "Keiki",
+    "website": "https://onkeiki.com",
+    "description": "Lets companies put their product or AI agent on iMessage, WhatsApp, SMS, Slack and other messaging channels, so customers can text it without downloading an app or logging in. Keiki handles phone numbers, delivery, rich message components, hand-off to a person and payments inside the thread. The company began as Zero (Mail0), an open-source AI email client, and then Orchid, an assistant people could text.",
+    "hq_city": "San Francisco",
+    "hq_region": "CA",
+    "hq_country": "US",
+    "industry": "AI",
+    "stage": "Seed",
+    "status": "Private",
+    "founding_year": 2025,
+    "yc_batch": "P'25",
+    "icon_url": "https://onkeiki.com/apple-touch-icon.png",
+    "founders": [
+      {
+        "id": "nizar-abi-zaher",
+        "name": "Nizar Abi Zaher",
+        "role": "Co-Founder",
+        "linkedin": "https://www.linkedin.com/in/nizar-abi-zaher-801462272",
+        "x_url": "https://x.com/NizzyABI",
+        "wikipedia_url": "",
+        "bio": "Co-founder of Keiki, which began as the open-source AI email client Zero (Mail0). Studied law, with a focus on business law, at Carleton University in Ottawa from 2019 to 2022. He then taught himself software development, worked as an engineer at Cal.com, and in 2025 co-founded Zero with Adam Wazzan.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "Carleton University",
+        "canadian_institutions": [
+          "Carleton University"
+        ],
+        "canadian_city": "Ottawa, ON"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2025-07-18",
+        "round": "Seed",
+        "kind": "funding",
+        "amount_usd": 2000000,
+        "amount_display": "$2M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "1984 Ventures"
+        ],
+        "other_investors": [
+          "Pioneer Fund",
+          "Y Combinator"
+        ],
+        "source_urls": [
+          "https://x.com/mail0dotcom/status/1946254170132025423"
+        ],
+        "notes": "Announced by the company (then Zero/Mail0) on X on July 18, 2025: a $2M seed led by 1984 Ventures, with Pioneer Fund, Y Combinator and angels. Treated as including the standard $500K YC deal (Spring 2025 batch), as for Miniswap. No valuation disclosed."
+      }
+    ],
+    "capital_raised_usd": 2000000,
+    "capital_raised_display": "$2M",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.ycombinator.com/companies/keiki",
+        "https://www.ycombinator.com/founders/nizar-abi-zaher",
+        "https://www.ycombinator.com/founders/adam-wazzan",
+        "https://www.ycombinator.com/launches/NTI-zero-ai-native-email",
+        "https://onkeiki.com",
+        "https://onkeiki.com/about",
+        "https://onkeiki.com/terms",
+        "https://onkeiki.com/privacy",
+        "https://www.linkedin.com/in/nizar-abi-zaher-801462272",
+        "https://www.crunchbase.com/person/nizar-abi-zaher",
+        "https://www.torc.dev/blog/standing-out-to-founders-nizar-zaher-s-guide-to-job-search-success",
+        "https://github.com/nizzyabi",
+        "https://x.com/mail0dotcom/status/1946254170132025423"
+      ],
+      "last_verified": "2026-12-16T10:19:00-08:00",
+      "notes": "Found by the YC Spring 2025 (P'25) sweep. FOUNDER: Nizar Abi Zaher studied law at Carleton University, Ottawa. YC's founder profile lists Carleton with graduation year 2022 and Sacred Heart High School with 2019. A LinkedIn search snippet reads 'Bachelor of Arts - BA Business law 2019 - 2022', while Crunchbase and TheNetwork show an 'Associate of Arts' in business law from Sept/Oct 2019 to Apr/May 2023; Carleton does not award associate degrees, so the credential label is unreliable. A torc.dev podcast write-up (July 2025) says he studied law in Canada before teaching himself to code. With three to four years of study, he qualifies even if the degree is unconfirmed. Sacred Heart High School is probably the one in Stittsville, Ottawa (YC also lists Gabriel Pizza, an Ottawa chain, as a past employer), but that is unconfirmed and is not relied on. YC lists his title as 'Founder', so the CEO title is unconfirmed. CTO Adam Wazzan lists only Al Maarif Secondary School, Dubai (2013), and was flagged by mistake; no Canadian tie found, so he is omitted. CAP TABLE: the terms read 'Zero Email, Inc., a Delaware corporation'; JSON-LD gives addressCountry US. HQ: San Francisco per YC; no street address published. FUNDING: standard YC deal plus a $2M seed led by 1984 Ventures, announced July 18, 2025. HISTORY: Zero (Mail0, 0.email) became Orchid and then Keiki; YC's orchid-ai URL redirects to keiki."
+    }
+  },
+  {
+    "id": "pgdog",
+    "name": "PgDog",
+    "website": "https://pgdog.dev",
+    "description": "Open-source proxy for PostgreSQL that pools connections, load-balances queries across replicas and shards databases horizontally, without changes to application code or schema. Written in Rust, it runs in front of managed databases such as AWS RDS as well as on-prem, and an Enterprise edition adds AWS deployment tooling and SLA-backed support.",
+    "hq_city": "San Francisco",
+    "hq_region": "CA",
+    "hq_country": "US",
+    "industry": "Enterprise",
+    "stage": "Seed",
+    "status": "Private",
+    "founding_year": 2025,
+    "yc_batch": "P'25",
+    "icon_url": "https://pgdog.dev/assets/images/favicon2.png",
+    "founders": [
+      {
+        "id": "lev-kokotov",
+        "name": "Lev Kokotov",
+        "role": "Founder & CEO",
+        "linkedin": "https://www.linkedin.com/in/levkk",
+        "x_url": "https://x.com/levpgdog",
+        "wikipedia_url": "",
+        "bio": "Founder and CEO of PgDog. Earned a bachelor's degree in computer science at Concordia University in Montreal (2015–2017), where he was also a teaching assistant, after a DEC at Dawson College and two years of political science and computer science at McGill University. He later started the storage infrastructure team at Instacart, where he sharded its Postgres databases during the 2020 growth surge, wrote the PgCat pooler, and co-founded PostgresML before starting PgDog.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "Concordia University",
+        "canadian_institutions": [
+          "Concordia University",
+          "McGill University",
+          "Dawson College"
+        ],
+        "canadian_city": "Montreal, QC"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2026-06-10",
+        "round": "Seed",
+        "kind": "funding",
+        "amount_usd": 5500000,
+        "amount_display": "$5.5M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Basis Set Ventures"
+        ],
+        "other_investors": [
+          "Y Combinator",
+          "Pioneer Fund"
+        ],
+        "source_urls": [
+          "https://pgdog.dev/blog/our-funding-announcement/",
+          "https://svpost.com/articles/pgdog-5-5m-seed/"
+        ],
+        "notes": "Announced on the company blog on June 10, 2026: 'With $5.5M from Basis Set, YC, Pioneer Fund and other great investors'. The SV Post reports a $5.5M seed led by Basis Set Ventures. Treated as including the standard $500K YC deal (Spring 2025 batch), as for Miniswap. No valuation disclosed."
+      }
+    ],
+    "capital_raised_usd": 5500000,
+    "capital_raised_display": "$5.5M",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.ycombinator.com/companies/pgdog",
+        "https://www.ycombinator.com/launches/NZE-pgdog-scaling-postgresql",
+        "https://pgdog.dev",
+        "https://pgdog.dev/tos",
+        "https://pgdog.dev/privacy",
+        "https://pgdog.dev/blog/our-funding-announcement/",
+        "https://svpost.com/articles/pgdog-5-5m-seed/",
+        "https://fondo.com/blog/pgdog-launches",
+        "https://github.com/levkk",
+        "https://www.crunchbase.com/person/lev-kokotov",
+        "https://www.stackforce.co/talent/6a36675beea8620eee927f60",
+        "https://contactout.com/Lev-Kokotov-15999503",
+        "https://www.linkedin.com/in/levkk"
+      ],
+      "last_verified": "2026-12-16T10:19:00-08:00",
+      "notes": "Found by the YC Spring 2025 (P'25) sweep. FOUNDER: Lev Kokotov (sole founder) studied in Montreal. LinkedIn-derived profiles agree on 'Concordia University Bachelor's degree Computer Science 2015 2017' and 'McGill University Bachelor of Arts (B.A.) Political Science, Computer Science 2012 2014' (Crunchbase, search snippets). ContactOut and StackForce add a Dawson College DEC in Law & Society (2010–2012), a Concordia teaching-assistant role (Jan 2016–Apr 2017) and a developer job at BEEM HQ in Montreal (2016–2017). YC lists 'Concordia University, Montreal'. No primary university record was found, but the dated profiles are consistent. The Dawson DEC is itself a Quebec college diploma. Later: started Instacart's storage infrastructure team, wrote PgCat, co-founded PostgresML (2022–2024). GitHub levkk gives San Francisco. CAP TABLE: the terms and privacy notice name 'PgDog, Inc.', 1215 Arguello, San Francisco, CA 94122, with California governing law and San Francisco venue; the state of incorporation is not stated, so the entity is unconfirmed, but it is a US Inc. with no foreign parent mentioned. HQ: San Francisco per YC and the terms. FUNDING: standard YC deal plus a $5.5M seed led by Basis Set Ventures (Pioneer Fund and YC participating), announced June 10, 2026."
+    }
+  },
+  {
+    "id": "probo",
+    "name": "Probo",
+    "website": "https://www.probo.com",
+    "description": "Open-source compliance platform that helps startups and growing companies get SOC 2, ISO 27001, GDPR and HIPAA compliant. The software is MIT-licensed and can be self-hosted or used as Probo Cloud. Probo also sells an expert-led compliance officer service that sets the requirements, prepares documents and evidence, runs the audit and keeps controls up to date afterward.",
+    "hq_city": "San Francisco",
+    "hq_region": "CA",
+    "hq_country": "US",
+    "industry": "Enterprise",
+    "stage": "Pre-Seed",
+    "status": "Private",
+    "founding_year": 2024,
+    "yc_batch": "P'25",
+    "icon_url": "https://www.probo.com/apple-touch-icon.png",
+    "founders": [
+      {
+        "id": "antoine-bouchardy",
+        "name": "Antoine Bouchardy",
+        "role": "Co-Founder & CEO",
+        "linkedin": "https://www.linkedin.com/in/antoinebouchardy/",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Co-founder and CEO of Probo. He earned a research master's in industrial engineering (Maîtrise ès sciences appliquées) at Polytechnique Montréal in 2018, with a thesis on open innovation in the French and Canadian automotive industries supervised by Fabiano Armellini; YC also lists École des Ponts ParisTech. Before Probo he worked as a cybersecurity and ISO 27001 auditor and held corporate data and software product management roles.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "Polytechnique Montréal",
+        "canadian_institutions": [
+          "Polytechnique Montréal"
+        ],
+        "canadian_city": "Montréal, QC"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2025",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 500000,
+        "amount_display": "$500K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Y Combinator"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.ycombinator.com/companies/probo"
+        ],
+        "notes": "Standard YC deal (Spring 2025 batch). No other round announced and no valuation."
+      }
+    ],
+    "capital_raised_usd": 500000,
+    "capital_raised_display": "$500K",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.ycombinator.com/companies/probo",
+        "https://www.probo.com/",
+        "https://www.probo.com/about",
+        "https://www.probo.com/privacy",
+        "https://www.probo.com/terms",
+        "https://www.probo.com/careers",
+        "https://github.com/getprobo/probo/blob/main/LICENSE",
+        "https://publications.polymtl.ca/3003/",
+        "https://publications.polymtl.ca/3003/1/2018_AntoineBouchardy.pdf",
+        "https://publications.polymtl.ca/41661/",
+        "https://startupintros.com/people/antoine-bouchardy",
+        "https://frimin.fr/",
+        "https://www.linkedin.com/in/antoinebouchardy/"
+      ],
+      "last_verified": "2026-12-16T10:19:00-08:00",
+      "notes": "Found by the YC Spring 2025 (P'25) sweep. FOUNDER: CEO Antoine Bouchardy completed a research master's at Polytechnique Montréal: PolyPublie record 3003 is his 2018 mémoire 'L'innovation ouverte dans l'industrie automobile en France et au Canada' (program 'Maîtrise recherche en génie industriel', supervisor Fabiano Armellini; the cover page reads 'maîtrise ès sciences appliquées (génie industriel)', February 2018). A deposited thesis is a completed degree, so this is not an exchange term; it fits the École des Ponts–Polytechnique Montréal double-degree route YC's school list suggests. PolyPublie sits behind an Incapsula bot check, so the record details come from search-engine snippets and the PDF filename (2018_AntoineBouchardy.pdf), not a direct read. The About page misspells his name as 'Bourchardy'. Co-founder and CTO Bryan Frimin is a Paris-based French engineer (frimin.fr); no Canadian link found, omitted. CAP TABLE: the privacy policy names 'Probo Inc.' at 490 Post St, STE 640, San Francisco; the GitHub LICENSE has read 'Copyright 2025 Probo Inc' since January 2025. Jurisdiction is not stated. The French registry (recherche-entreprises.api.gouv.fr) shows no Probo SAS tied to the founders; Bouchardy is président of a personal Paris holding, AB Gestion Conseil (created July 2025). Added as a US entity, jurisdiction unconfirmed. HQ: San Francisco per YC and the privacy policy. Much of the team is French, the only open role is a Paris internship, and Crunchbase puts Frimin in Paris, so the operating team may be largely in Paris. FUNDING: only the standard YC deal. Aggregators list a $500K 'seed' (the YC deal); StartupHub claims a $31M Series A, but nothing corroborates it and it is ignored."
+    }
+  },
+  {
+    "id": "runrl",
+    "name": "RunRL",
+    "website": "https://runrl.com",
+    "description": "AI research lab that now calls itself The Aligned Model Lab, working on aligned model architectures and real-time preference models for drug design, legal drafting and oversight research. It launched as a reinforcement-learning fine-tuning service for open-weight language models and agents, priced per GPU node-hour.",
+    "hq_city": "San Francisco",
+    "hq_region": "CA",
+    "hq_country": "US",
+    "industry": "AI",
+    "stage": "Pre-Seed",
+    "status": "Private",
+    "founding_year": 2025,
+    "yc_batch": "P'25",
+    "icon_url": "https://app.runrl.com/favicon.ico",
+    "founders": [
+      {
+        "id": "andrew-gritsevskiy",
+        "name": "Andrew Gritsevskiy",
+        "role": "Co-Founder",
+        "linkedin": "https://linkedin.com/in/agritsevskiy",
+        "x_url": "https://x.com/dyushag",
+        "wikipedia_url": "",
+        "bio": "Founder of RunRL. He studied at the University of Toronto from 2019 to 2022 in an Honours B.Sc. program in mathematics, computer science, statistics and biology, working as a research assistant at the Vector Institute in Jimmy Ba's lab and on U of T's iGEM team. He then started a computer science PhD in reinforcement learning at UW–Madison, which he left to build RunRL. He co-founded the AI safety research nonprofit Cavendish Labs and has been a MATS researcher.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Toronto",
+        "canadian_institutions": [
+          "University of Toronto"
+        ],
+        "canadian_city": "Toronto, ON"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2025",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 500000,
+        "amount_display": "$500K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Y Combinator"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.ycombinator.com/companies/runrl"
+        ],
+        "notes": "Standard YC deal (Spring 2025 batch). PitchBook (search snippet) also lists Macroscopic Ventures and Pioneer Fund as investors; no amounts or announcement, so not itemised."
+      }
+    ],
+    "capital_raised_usd": 500000,
+    "capital_raised_display": "$500K",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.ycombinator.com/companies/runrl",
+        "https://runrl.com/",
+        "https://app.runrl.com/",
+        "https://promontorylabs.com/",
+        "https://www.andrew.gr/CV.pdf",
+        "https://andrew.gr/",
+        "https://news.ycombinator.com/item?id=45277704",
+        "https://startupintros.com/people/andrew-gritsevskiy",
+        "https://pitchbook.com/profiles/company/772828-66",
+        "https://linkedin.com/in/agritsevskiy"
+      ],
+      "last_verified": "2026-12-16T10:19:00-08:00",
+      "notes": "Found by the YC Spring 2025 (P'25) sweep. FOUNDER: Andrew Gritsevskiy's CV (andrew.gr/CV.pdf, dated Jan 21, 2025) lists 'University of Toronto, Honours B.S.' for 2019–2022 in mathematics, computer science, statistics and biology. It also lists a MAT495 research course paper, the UofT iGEM team (2020–21), a Vector Institute RA in Jimmy Ba's lab (2020–22) and a 2022 Rhodes Scholarship for Canada nomination, so U of T was a degree program, not a visiting stay. Conferral is not independently confirmed (one aggregator says he 'left his studies' at U of T in 2022), but three years in the program qualifies either way. The CV gives US citizenship; he grew up in Lexington, MA, and spent 2018–19 at UCLA. YC lists only Andrew. The Launch HN post names Derik Kauffman as a co-founder; no Canadian link found for him, omitted. CAP TABLE: runrl.com has no legal pages and no entity name was found; jurisdiction unconfirmed. HQ: San Francisco per YC and the site footer. The site now reads 'The Aligned Model Lab' and links to Promontory Labs (promontorylabs.com), where Andrew says he is 'cooking up interesting things'. This may be a rebrand. FUNDING: only the standard YC deal is itemised. PitchBook (search snippet) lists Macroscopic Ventures and Pioneer Fund as investors and $500K raised in total; no announced round. DESCRIPTION NOTE (16 Dec 2026): rewritten for the current site, which reads 'The Aligned Model Lab' and links to Promontory Labs; recheck for a rename."
+    }
+  },
+  {
+    "id": "minerva",
+    "name": "Minerva",
+    "website": "https://joinminerva.ai",
+    "description": "AI accounting service for small and medium-sized businesses. It connects to bank feeds, email, Stripe, Shopify and other places where money moves, then handles transaction categorization, bookkeeping, reconciliation, and tax-ready reports and filings with AI agents and human accountants.",
+    "hq_city": "San Francisco",
+    "hq_region": "CA",
+    "hq_country": "US",
+    "industry": "Fintech",
+    "stage": "Pre-Seed",
+    "status": "Private",
+    "founding_year": 2025,
+    "yc_batch": "P'25",
+    "icon_url": "https://www.joinminerva.ai/apple-touch-icon.png",
+    "founders": [
+      {
+        "id": "peter-zhu",
+        "name": "Peter Zhu",
+        "role": "Co-Founder & CEO",
+        "linkedin": "https://www.linkedin.com/in/zhudanmeng",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Co-founder and CEO of Minerva. He graduated from Harrison Trimble High School in Moncton, New Brunswick, and was named a 2020 Schulich Leader. At the 2019 Canada-Wide Science Fair he won awards for an AI system that classifies acute promyelocytic leukemia. He then studied math and computer science at Brown University, and has worked as a software engineer at Recurrency and a venture partner at Contrary.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "Harrison Trimble High School",
+        "canadian_institutions": [
+          "Harrison Trimble High School"
+        ],
+        "canadian_city": "Moncton, NB"
+      },
+      {
+        "id": "om-agarwal",
+        "name": "Om Agarwal",
+        "role": "Co-Founder & President",
+        "linkedin": "https://www.linkedin.com/in/om-agarwal/",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Co-founder and President of Minerva. He went to high school in Halifax, Nova Scotia; at 16, as a Grade 11 student representing Halifax, he won a senior gold medal at the 2019 Canada-Wide Science Fair, where he met co-founder Peter Zhu.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "",
+        "canadian_institutions": [],
+        "canadian_city": "Halifax, NS"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2025",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 500000,
+        "amount_display": "$500K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Y Combinator"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.ycombinator.com/companies/minerva"
+        ],
+        "notes": "Standard YC deal (Spring 2025 batch). No other round announced and no valuation."
+      }
+    ],
+    "capital_raised_usd": 500000,
+    "capital_raised_display": "$500K",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.ycombinator.com/companies/minerva",
+        "https://www.ycombinator.com/launches/NXG-minerva-ai-accountant-for-smbs",
+        "https://www.joinminerva.ai/",
+        "https://americanbazaaronline.com/2025/05/20/ai-accounting-platform-minerva-intelligence-aims-to-empower-business-owners-462843/",
+        "https://youthscience.ca/wp-content/uploads/2020/05/2019_CWSF_Awards-EN.pdf",
+        "https://schulichleaders.com/scholars/peter-zhu/",
+        "https://globalnews.ca/video/5929044/45-canadian-students-travel-to-science-fair-in-abu-dhabi",
+        "https://www.linkedin.com/in/zhudanmeng",
+        "https://www.linkedin.com/in/om-agarwal/"
+      ],
+      "last_verified": "2026-12-16T10:23:00-08:00",
+      "notes": "Found by the YC Spring 2025 (P'25) sweep. FOUNDER: the YC launch post says 'We're from Canada & met at an international science fair during high school', and American Bazaar (May 20, 2025) says 'Agarwal and Zhu are from Canada'. CEO Peter Zhu: the Schulich Leaders page lists a 2020 Schulich Leader from Harrison Trimble High School, Moncton, NB (the scholarship goes to graduating high-school students), and the 2019 CWSF awards list has 'Peter Zhu [16] – South-East New Brunswick NB' for an AI-based acute promyelocytic leukemia classifier. Two pieces tie this Peter Zhu to Minerva's CEO: the founders' own 'from Canada / science fair' statement, and Om Agarwal appearing in the same 2019 CWSF list. The Schulich page names the University of Waterloo (Engineering), but YC says he studied at Brown; Waterloo attendance is unconfirmed and not claimed. Co-founder and President Om Agarwal ('Om Agarwal [16] – Halifax NS' at CWSF 2019, gold medallist; also in a Global News piece on 45 Canadian students going to a science fair in Abu Dhabi) is listed: the 2019 CWSF awards list him as 'Om Agarwal [16] – Halifax NS', a senior gold medallist and one of two Grade 11 winners of the U of T Engineering Award, so he attended high school in Halifax (graduation not required, owner's rule 16 Dec 2026). His school's name is not published. CAP TABLE: joinminerva.ai has no legal pages and no entity name was found; jurisdiction unconfirmed. HQ: San Francisco per YC. FUNDING: only the standard YC deal. A June 2025 TBPN digest said the company was raising a $2M seed, and CB Insights shows a $7.16M 'Seed VC - II' on Dec 15, 2025 (The General Partnership). Neither was announced by the company, so neither is itemised."
+    }
+  },
+  {
+    "id": "units",
+    "name": "Units",
+    "website": "https://units.school",
+    "description": "Online Ontario private high school where students earn OSSD credits at their own pace, with an AI voice tutor and coursework built around real projects such as op-eds, pitches or the student's own startup. Students can study for free and pay per course to receive the credit on their Ontario transcript.",
+    "hq_city": "",
+    "hq_region": "",
+    "hq_country": "US",
+    "industry": "Consumer",
+    "stage": "Pre-Seed",
+    "status": "Private",
+    "founding_year": 2025,
+    "yc_batch": "P'25",
+    "icon_url": "https://units.school/assets/logo/square-icon.png",
+    "founders": [
+      {
+        "id": "daniel-martinez",
+        "name": "Daniel Martinez",
+        "role": "Founder & CEO",
+        "linkedin": "https://www.linkedin.com/in/danielmartinezdev",
+        "x_url": "https://x.com/coderpr0grammer",
+        "wikipedia_url": "",
+        "bio": "Founder and CEO of Units. He attended Hodan Nalayeh Secondary School in Vaughan, Ontario, where he built a grading tool used by about 12,000 teachers, and joined Y Combinator's Spring 2025 batch at 18 with one semester of high school left; the school withdrew him for going to YC. Units is the online Ontario high school he started in response.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "Hodan Nalayeh Secondary School",
+        "canadian_institutions": [
+          "Hodan Nalayeh Secondary School"
+        ],
+        "canadian_city": "Vaughan, ON"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2025",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 500000,
+        "amount_display": "$500K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Y Combinator"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.ycombinator.com/companies/units"
+        ],
+        "notes": "Standard YC deal (Spring 2025 batch)."
+      }
+    ],
+    "capital_raised_usd": 500000,
+    "capital_raised_display": "$500K",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.ycombinator.com/companies/units",
+        "https://units.school/",
+        "https://units.school/founders",
+        "https://units.school/terms",
+        "https://startupintros.com/people/daniel-martinez"
+      ],
+      "last_verified": "2026-12-16T10:23:00-08:00",
+      "notes": "Found by the YC Spring 2025 (P'25) sweep. FOUNDER: Daniel Martinez attended Hodan Nalayeh Secondary School in Vaughan, Ontario (YC school list). Units' founders page says he 'got into Y Combinator with one semester of high school left' and that 'the school demitted him for going to YC'. Years at a Canadian high school qualify without graduation (owner's rule, 16 Dec 2026). Birthplace and citizenship not found. A former co-founder, Musa Aqeel, is no longer on YC's founder list. CAP TABLE: the terms are with GradeAssist, Inc. and are governed by Ontario law; the site says 'GradeAssist Education Inc., its Canadian subsidiary, operates the school' (an inspected Ontario private school, BSID 881013). A parent with a Canadian subsidiary points to a non-Canadian (likely US) parent, but its jurisdiction is not stated. HQ: left empty. YC says San Francisco, but the only US address is a virtual mailbox (2261 Market St STE 86458) and an aggregator places the founder in Toronto, as with SideKit. FUNDING: only the standard YC deal; YC lists a team of one."
     }
   }
 ]
