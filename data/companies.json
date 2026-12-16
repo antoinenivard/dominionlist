@@ -11614,10 +11614,52 @@
           "Thrive Capital"
         ],
         "source_urls": [
-          "https://www.databricks.com/company/newsroom/press-releases/databricks-grows-80-yoy-surpasses-7b-revenue-run-rate-scales",
           "https://www.databricks.com/company/newsroom/press-releases/databricks-grows-80-yoy-surpasses-7b-revenue-run-rate-scales"
         ],
         "notes": "Closed at $190B (announced Jul 16 at $188B). Databricks calls this 'strategic funding'; no series letter. It was labelled Series K here until December 2026, but the Series K was the September 2025 round."
+      },
+      {
+        "date": "2026-12-16",
+        "round": "Strategic",
+        "kind": "funding",
+        "amount_usd": 4000000000,
+        "amount_display": "$4B",
+        "valuation_usd": 236000000000,
+        "valuation_display": "$236B",
+        "lead_investors": [
+          "TPG",
+          "Clearlake Capital",
+          "J.P. Morgan Asset Management",
+          "T. Rowe Price"
+        ],
+        "other_investors": [
+          "Andreessen Horowitz",
+          "Baillie Gifford",
+          "BDT & MSD Partners",
+          "BlackRock",
+          "CPPIB",
+          "Capital Group",
+          "Coatue",
+          "Fidelity",
+          "Franklin Templeton",
+          "GIC",
+          "Insight Partners",
+          "Kinetic Partners",
+          "Lead Edge Capital",
+          "Premji Invest",
+          "Sixth Street",
+          "Summit Partners",
+          "Temasek",
+          "Thrive Capital",
+          "UC Investments",
+          "WCM Investment Management",
+          "XN"
+        ],
+        "source_urls": [
+          "https://www.databricks.com/company/newsroom/press-releases/databricks-surpasses-8-billion-revenue-run-rate-growing-70-year",
+          "https://www.reuters.com/business/databricks-valued-236-billion-strategic-funding-round-2026-12-16/"
+        ],
+        "notes": "Announced 16 Dec 2026 alongside an $8B revenue run-rate: $4B of strategic funding at $236B, led by TPG and co-led by Clearlake, J.P. Morgan Asset Management and T. Rowe Price. Databricks calls it strategic funding; no series letter. Recheck the amount if a completion is announced, as with the Series L."
       }
     ],
     "metadata": {
@@ -11627,19 +11669,20 @@
         "https://en.wikipedia.org/wiki/Matei_Zaharia",
         "https://www.databricks.com/company/newsroom/press-releases/databricks-raises-10-billion-series-j",
         "https://www.crunchbase.com/organization/databricks",
-        "https://techcrunch.com/2017/08/22/big-data-analytics-platform-databricks-raises-140m-series-d-round-led-by-andreessen-horowitz/"
+        "https://techcrunch.com/2017/08/22/big-data-analytics-platform-databricks-raises-140m-series-d-round-led-by-andreessen-horowitz/",
+        "https://www.databricks.com/company/newsroom/press-releases/databricks-surpasses-8-billion-revenue-run-rate-growing-70-year"
       ],
-      "last_verified": "2026-12-11T12:00:00-08:00",
-      "valuation_usd": 190000000000,
-      "valuation_display": "$190B",
+      "last_verified": "2026-12-16T09:29:00-08:00",
+      "valuation_usd": 236000000000,
+      "valuation_display": "$236B",
       "valuation_type": "post_money",
       "valuation_confidence": "high",
-      "valuation_source_url": "https://www.databricks.com/company/newsroom/press-releases/databricks-grows-80-yoy-surpasses-7b-revenue-run-rate-scales",
-      "valuation_as_of": "2026-08",
-      "notes": "Valuation source: Series J Dec 2024."
+      "valuation_source_url": "https://www.databricks.com/company/newsroom/press-releases/databricks-surpasses-8-billion-revenue-run-rate-growing-70-year",
+      "valuation_as_of": "2026-12",
+      "notes": "Valuation source: December 2026 strategic round ($236B)."
     },
-    "capital_raised_usd": 25000000000,
-    "capital_raised_display": "$25B",
+    "capital_raised_usd": 29000000000,
+    "capital_raised_display": "$29B",
     "icon_url": "https://www.databricks.com/en-website-assets/icons/icon-512x512.png?v=c9b9916c3b27dc51866c46b79a6e9b88"
   },
   {
@@ -29039,13 +29082,13 @@
   {
     "id": "normal",
     "name": "Normal",
-    "website": "https://www.normalfactory.com",
-    "description": "A hardware certification automation platform that streamlines compliance processes for physical products like drones and robots, reducing certification time by 50x.",
+    "website": "https://normal.ai",
+    "description": "Applied research lab building AI agents for hardware engineering teams. Its agent, Zeus, turns requirements into editable parametric CAD, reviews designs for manufacturability and compliance, and quotes and orders parts from suppliers.",
     "hq_city": "San Francisco",
     "hq_region": "CA",
     "hq_country": "US",
     "founding_year": 2025,
-    "industry": "Consumer",
+    "industry": "AI",
     "stage": "Seed",
     "status": "Private",
     "yc_batch": "S'25",
@@ -29104,12 +29147,14 @@
     "metadata": {
       "sources": [
         "https://www.ycombinator.com/companies/normal",
-        "https://www.linkedin.com/in/anson-yu/"
+        "https://www.linkedin.com/in/anson-yu/",
+        "https://normal.ai",
+        "https://dealroom.co/news/talk-r689tptN5Vo-normals-anson-yu-on-building-a-heavy-lift-drone-in-six-days-with-an-ai-h/"
       ],
-      "last_verified": "2026-04-12T00:00:00Z",
+      "last_verified": "2026-12-16T09:39:00-08:00",
       "valuation_usd": null,
       "valuation_display": "",
-      "notes": ""
+      "notes": "Dec 2026 YC Summer 2025 sweep: the website moved from normalfactory.com, which now redirects, to normal.ai. Normal now calls itself an applied research lab for hardware design, and its product is the Zeus agent for CAD, design review and parts sourcing; the description was rewritten and the industry changed from Consumer to AI."
     },
     "capital_raised_usd": 500000,
     "capital_raised_display": "$500K",
@@ -40546,8 +40591,8 @@
     "id": "shor",
     "legacy_id": "296",
     "name": "Shor",
-    "website": "https://tryshor.com",
-    "description": "AI-powered Employer of Record using stablecoins for fast, affordable global payroll and cross-border payments.",
+    "website": "https://shorpay.com",
+    "description": "International payroll for startups. Founders run UK employee payroll, pay overseas contractors and hire employees abroad through Shor's employer of record, with same-day local-currency payouts.",
     "hq_city": "San Francisco",
     "hq_region": "CA",
     "hq_country": "US",
@@ -40597,12 +40642,14 @@
     ],
     "metadata": {
       "sources": [
-        "https://tryshor.com"
+        "https://tryshor.com",
+        "https://shorpay.com",
+        "https://www.ycombinator.com/companies/shor"
       ],
       "valuation_usd": null,
       "valuation_display": "",
-      "last_verified": "2026-03-25T00:00:00Z",
-      "notes": ""
+      "last_verified": "2026-12-16T09:39:00-08:00",
+      "notes": "Dec 2026 YC Summer 2025 sweep: the website moved from tryshor.com, which now redirects, to shorpay.com, and the description was updated to the current product. YC names Polychain Capital, Founders Capital and Goodwater as backers, but no round amount has been announced, so only the standard YC deal is recorded."
     },
     "capital_raised_usd": 500000,
     "capital_raised_display": "$500K"
@@ -46038,7 +46085,7 @@
     "industry": "Industrial",
     "stage": "Series A",
     "status": "Private",
-    "yc_batch": "S'25",
+    "yc_batch": "P'25",
     "icon_url": "https://www.google.com/s2/favicons?sz=128&domain=sygaldry.com",
     "founders": [
       {
@@ -46118,7 +46165,7 @@
       "last_verified": "2026-08-14T12:00:00-08:00",
       "valuation_usd": null,
       "valuation_display": "",
-      "notes": "Checked 2026-08-14 in full financing sweep — no new round/exit found."
+      "notes": "Checked 2026-08-14 in full financing sweep — no new round/exit found. Dec 2026: batch corrected from S'25 to P'25; YC lists Sygaldry in the Spring 2025 batch, and it did not appear in the Summer 2025 roster."
     },
     "capital_raised_usd": 139000000,
     "capital_raised_display": "$139M"
@@ -46362,9 +46409,9 @@
     "legacy_id": "199",
     "name": "Synthetic Society",
     "website": "https://syntheticsociety.ai",
-    "description": "AI platform creating synthetic users to simulate real user behavior for QA testing and product development.",
-    "hq_city": "San Francisco",
-    "hq_region": "CA",
+    "description": "Makes synthetic videos for marketing. The company started out building synthetic users that simulate real people to automate QA and UX testing.",
+    "hq_city": "New York",
+    "hq_region": "NY",
     "hq_country": "US",
     "founding_year": 2025,
     "industry": "AI",
@@ -46408,12 +46455,13 @@
     ],
     "metadata": {
       "sources": [
-        "https://www.ycombinator.com/companies/synthetic-society"
+        "https://www.ycombinator.com/companies/synthetic-society",
+        "https://syntheticsociety.ai"
       ],
       "valuation_usd": null,
       "valuation_display": "",
-      "last_verified": "2026-03-24T20:03:37Z",
-      "notes": ""
+      "last_verified": "2026-12-16T09:39:00-08:00",
+      "notes": "Dec 2026 YC Summer 2025 sweep: YC now describes the company as 'Synthetic Videos to Power Marketing' and lists New York City as its location, so the description and HQ were updated (it was San Francisco). Its own site still carries the synthetic-users description behind an application page."
     },
     "capital_raised_usd": 500000,
     "capital_raised_display": "$500K"
@@ -62919,6 +62967,340 @@
       ],
       "last_verified": "2026-12-15T16:36:00-08:00",
       "notes": "Found by the YC Fall 2026 (F'26) sweep. FOUNDER: CPO Thilo Tamme qualifies through a completed University of Victoria degree, the Gustavson School's Master of Global Business (2019). His ORCID record lists 'MGB (Master of Global Business)' at the University of Victoria, and its biography says he holds 'a MGB Degree from University of Victoria (UVic)'. His Xing profile says he 'Graduated in the top 5%' in a 'Program across three continents: University of Victoria (Canada), Maastricht University (Netherlands) and CENTRUM PUCP (Peru)'. The TUM CSO team page lists 'MBA in Global Business (University of Victoria, Canada)' as a degree and lists Hong Kong and Lima separately as exchanges. Caveat: UVic says MGB students spend 'approximately 3 months at each MGB partner university', and Maastricht lists the MGB as a one-year, three-university network programme with UVic and Centrum Peru. His time physically in Victoria was therefore probably one module. Because UVic awarded the degree, it counts as a completed degree under the rule, not an exchange term. CEO Anton Hantel (left MIT MBA; Bocconi, Goethe Frankfurt, UC Davis) and CTO Madeleine Malmsten (ex-McKinsey/QuantumBlack, Berlin) have no known Canadian link and are omitted. CAP TABLE: the imprint reads 'Sona8 Inc., a Delaware corporation, 1875 Mission St Ste 103 #813, San Francisco, CA 94103', represented by CEO Anton Hantel, with an EU contact c/o Madeleine Malmsten in Berlin. The site's structured data gives legalName 'Sona8 Inc.'. HQ: San Francisco per YC and the site. The imprint address is a suite with a box number, but the founders are based in San Francisco. Customers are mostly in Germany, Austria and the Nordics (Implicator). FUNDING: standard YC deal. The homepage also shows OpenAI under 'Backed by', with no amount or round disclosed, so no round is recorded. JUDGEMENT CALL: Thilo Tamme's University of Victoria Master of Global Business is a UVic-awarded degree, but the cohort ran across Victoria, Maastricht and Lima, so he likely spent about one term in Canada. Revisit if the owner treats such joint degrees like an exchange term."
+    }
+  },
+  {
+    "id": "blue",
+    "name": "Blue",
+    "website": "https://heyblue.com",
+    "description": "Makes the Blue Phone, a smartphone whose built-in AI assistant reads incoming notifications, texts and emails, handles routine ones or drafts replies for the user's approval, and carries out tasks across apps in the background. It runs the company's own BlueOS, built on Android, on Google Pixel phones, with its own hardware in development, and moves a user's apps, messages, photos and passwords over from an iPhone.",
+    "hq_city": "Santa Clara",
+    "hq_region": "CA",
+    "hq_country": "US",
+    "industry": "AI",
+    "stage": "Pre-Seed",
+    "status": "Private",
+    "founding_year": 2024,
+    "yc_batch": "S'25",
+    "icon_url": "https://heyblue.com/assets/brand/apple-touch-icon.png",
+    "founders": [
+      {
+        "id": "farhan-hossain",
+        "name": "Farhan Hossain",
+        "role": "Co-Founder & Chief Hardware and Operations Officer",
+        "linkedin": "https://www.linkedin.com/in/mfarhanh/",
+        "x_url": "https://x.com/FarhanBuilds",
+        "wikipedia_url": "",
+        "bio": "Co-founder of Blue, where he runs hardware and operations. He earned a mechatronics engineering degree (BASc) at the University of Waterloo; his early roles included medical-imaging software in Waterloo's physics and astronomy department, Communitech, Baylis Medical and North. He then spent nearly five years on Apple's product design team for Vision Pro, from first prototypes to mass production, and is named on 24 granted patents from that work. Before Blue he built a basketball passing machine at Hoopfit and worked on optics for Amazon's delivery-driver glasses.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Waterloo",
+        "canadian_institutions": [
+          "University of Waterloo"
+        ],
+        "canadian_city": "Waterloo, ON"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2025",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 500000,
+        "amount_display": "$500K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Y Combinator"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.ycombinator.com/companies/blue"
+        ],
+        "notes": "Standard YC deal (Summer 2025 batch). No other round announced; PitchBook lists a seed entry dated Aug 25, 2025 with no visible amount, not itemised."
+      }
+    ],
+    "capital_raised_usd": 500000,
+    "capital_raised_display": "$500K",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.ycombinator.com/companies/blue",
+        "https://heyblue.com/",
+        "https://heyblue.com/terms-of-service",
+        "https://heyblue.com/privacy",
+        "https://farhanhossain.com/about/",
+        "https://www.f6s.com/member/farhan-hossain",
+        "https://me.sh/profile/farhan-hossain",
+        "https://www.linkedin.com/in/mfarhanh/",
+        "https://pitchbook.com/profiles/company/904240-99"
+      ],
+      "last_verified": "2026-12-16T09:47:00-08:00",
+      "notes": "Found by the YC Summer 2025 (S'25) sweep. FOUNDER: Farhan Hossain qualifies through a completed University of Waterloo mechatronics engineering degree: his own site says \"I studied mechatronics engineering at the University of Waterloo. After I graduated I washed dishes for money. Then Apple called.\" F6S lists \"Honours Mechatronics Engineering @University of Waterloo\" and me.sh a Bachelor of Applied Science in Mechatronics Engineering; graduation year not published. His co-op employers (Communitech, North, Baylis Medical, UNB, Waterloo medical imaging) fit the Waterloo co-op pattern. CEO Omar Abdelaziz (Stanford, WashU) and co-founder Peter Krogh (Charles University, Cornish, Principia, New College of Florida) have no known Canadian link and are omitted. CAP TABLE: the Terms of Service and Privacy Policy (both effective Nov 16, 2026) name \"Effortless Trading, Inc.\", Santa Clara, California, governed by California law with venue in Santa Clara County; state of incorporation not stated, so the entity's jurisdiction is unconfirmed. HQ: Santa Clara, CA per the legal pages, the site footer (\"© 2026 Blue. Santa Clara, California.\") and all seven YC job listings; YC's location field says San Francisco. FUNDING: only the standard YC deal is itemised. PitchBook (search snippet) lists a seed entry dated Aug 25, 2025 with no visible amount and aggregators give conflicting figures; nothing announced. Founding year 2024 per YC."
+    }
+  },
+  {
+    "id": "closera",
+    "name": "Closera",
+    "website": "https://closera.com",
+    "description": "AI shopping agent that e-commerce brands add to their online stores. Trained on a brand's products and voice, it acts as a round-the-clock sales associate, using a profile of each shopper to suggest products, bundles and upsells.",
+    "hq_city": "New York",
+    "hq_region": "NY",
+    "hq_country": "US",
+    "industry": "AI",
+    "stage": "Pre-Seed",
+    "status": "Private",
+    "founding_year": 2025,
+    "yc_batch": "S'25",
+    "icon_url": "https://framerusercontent.com/images/3tikuQq2seI0CHwPi9OUnqqmlU.png",
+    "founders": [
+      {
+        "id": "anmol-tukrel",
+        "name": "Anmol Tukrel",
+        "role": "Co-Founder & CEO",
+        "linkedin": "https://www.linkedin.com/in/anmoltukrel/",
+        "x_url": "https://x.com/anmoltukrel",
+        "wikipedia_url": "",
+        "bio": "Co-founder and CEO of Closera. He grew up in Markham, Ontario, and went to high school at Holy Trinity School in Richmond Hill, where as a Grade 12 student he built iDentifi, an object-recognition app for visually impaired people that won the Ontario Science Centre's 2017 Weston Youth Innovation Award. He studied computer science at Stanford, then joined Google as an associate product manager on Gmail and Photos and later, as a PM, worked on monetizing Gemini, NotebookLM and Flow.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "Holy Trinity School",
+        "canadian_institutions": [
+          "Holy Trinity School"
+        ],
+        "canadian_city": "Richmond Hill, ON"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2025",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 500000,
+        "amount_display": "$500K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Y Combinator"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.ycombinator.com/companies/closera"
+        ],
+        "notes": "Standard YC deal (Summer 2025 batch)."
+      }
+    ],
+    "capital_raised_usd": 500000,
+    "capital_raised_display": "$500K",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.ycombinator.com/companies/closera",
+        "https://closera.com",
+        "https://www.thestar.com/news/gta/2016/11/28/toronto-teen-uses-app-to-give-visually-impaired-a-new-look-at-the-world.html",
+        "https://www.freelists.org/post/vip_students/Toronto-teen-uses-app-to-give-visuallyimpaired-a-new-look-at-the-world-Toronto-Star",
+        "https://coolblindtech.com/teen-wins-youth-innovation-award-with-app-that-assists-the-blind/",
+        "https://techcrunch.com/2016/11/17/students-identifi-app-puts-object-recognition-in-the-hands-of-the-visually-impaired/",
+        "https://newswire.ca/news-releases/markham-teen-wins-ontario-science-centres-2017-weston-youth-innovation-award-629711103.html",
+        "https://www.crunchbase.com/person/anmol-tukrel",
+        "https://www.linkedin.com/in/anmoltukrel/",
+        "https://tbpn-digest.vercel.app/story/2025-09-10/closera-automates-commercial-real-estate-brokerage-workflows-closed-round-in-48-hours"
+      ],
+      "last_verified": "2026-12-16T09:47:00-08:00",
+      "notes": "Found by the YC Summer 2025 (S'25) sweep. FOUNDER: CEO Anmol Tukrel qualifies through a Canadian high school. The Toronto Star (Nov 28, 2016) called him \"a 17-year-old grade 12 student at Holy Trinity School in Richmond Hill\"; TechCrunch (Nov 2016) a 12th-grade student from Toronto; the Ontario Science Centre's June 2017 release on his Weston Youth Innovation Award \"the seventeen-year-old from Markham, Ontario\". He then did a Stanford CS degree (Google APM from Aug 2021 per Crunchbase). A July 2017 report also calls him a 'high school student' and 'the seventeen-year-old from Markham, Ontario'. The graduation itself is inferred from Grade 12 in 2016-17 followed by Stanford, not stated in a source; treated like Andy Liang (Lucidic AI). Birthplace and citizenship not found. The YC bio's 'Canad' mention is a Google commercial alongside the Prime Minister of Canada. CTO Chinmay Patel (BS/MS Stanford, Harvard Kennedy School, MIT Sloan) has no known Canadian link and is omitted. CAP TABLE: closera.com has no terms, privacy or legal pages and no entity name; jurisdiction unconfirmed, added under the US-HQ rule. HQ: New York City per YC and the site's contact block (\"New York City (HQ)\", 1 World Trade Center; also a Flatiron office and 560 20th St, San Francisco). FUNDING: only the standard YC deal is itemised. A Sept 2025 TBPN digest headline says the company \"closed round in 48 hours\" (page returned an error, amount unknown); not itemised. The company first built AI agents for commercial real estate brokerages (2025) before pivoting to e-commerce."
+    }
+  },
+  {
+    "id": "duranium",
+    "name": "Duranium",
+    "website": "https://www.duranium.co",
+    "description": "Produces primary magnesium and aluminum in the US from domestic feedstocks, with plans to add specialty alloys and, over time, finished components. Its Oakland pilot plant uses molten-salt electrolysis and has made independently verified 99.9%-pure magnesium; the company is also developing a lower-energy aluminum process.",
+    "hq_city": "Oakland",
+    "hq_region": "CA",
+    "hq_country": "US",
+    "industry": "Industrial",
+    "stage": "Pre-Seed",
+    "status": "Private",
+    "founding_year": 2025,
+    "yc_batch": "S'25",
+    "icon_url": "https://framerusercontent.com/images/uQ0BEqBzPWCqft9b5Z8I8WnAN9g.png",
+    "founders": [
+      {
+        "id": "brenden-prins-mckinney",
+        "name": "Brenden Prins-McKinney",
+        "role": "Co-Founder & CEO",
+        "linkedin": "https://www.linkedin.com/in/brenden-prins-mckinney-96959a69/",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Co-founder and CEO of Duranium. He earned a bachelor's degree in economics at McGill University, where he co-founded PennyDrops, a financial-literacy nonprofit that reached tens of thousands of Canadian high school students, and Zua Microfinance, which offered index-based microinsurance to women farmers in Zambia. He was an investment banking analyst at Goldman Sachs, a research fellow at the McKinsey Global Institute, and a McKinsey consultant in Washington, D.C., advising the Department of Defense on reshoring critical chemical production. He graduated from Stanford Law School, where he was a Knight-Hennessy Scholar (2022 cohort). From Los Angeles.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "McGill University",
+        "canadian_institutions": [
+          "McGill University"
+        ],
+        "canadian_city": "Montreal, QC"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2025",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 500000,
+        "amount_display": "$500K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Y Combinator"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.ycombinator.com/companies/duranium"
+        ],
+        "notes": "Standard YC deal (Summer 2025 batch)."
+      }
+    ],
+    "capital_raised_usd": 500000,
+    "capital_raised_display": "$500K",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.ycombinator.com/companies/duranium",
+        "https://www.ycombinator.com/companies/duranium/jobs",
+        "https://www.duranium.co/",
+        "https://knight-hennessy.stanford.edu/people/brenden-prins-mckinney",
+        "https://startupintros.com/people/brenden-prins-mckinney",
+        "https://www.linkedin.com/in/brenden-prins-mckinney-96959a69/",
+        "https://huge-magazine.pages.dev/feature/duranium",
+        "https://www.tekedia.com/tekedia-capital-welcomes-duranium-a-us-based-rare-earth-metal-producer/",
+        "https://pitchbook.com/profiles/company/1078170-13"
+      ],
+      "last_verified": "2026-12-16T09:47:00-08:00",
+      "notes": "Found by the YC Summer 2025 (S'25) sweep. FOUNDER: CEO Brenden Prins-McKinney qualifies through a completed McGill bachelor's degree in economics; his Knight-Hennessy Scholars profile (2022 cohort, JD and PhD in sociology at Stanford) says \"He graduated from McGill University with a bachelor's degree in economics\" and that in university he co-founded PennyDrops (financial literacy for high school students across Canada) and Zua Microfinance. Graduation year not published. He is from Los Angeles; no other Canadian tie. CTO Berkley Noble (University of Oregon, Oregon State) has no known Canadian link and is omitted. CAP TABLE: duranium.co (Framer) has no terms, privacy or legal pages and no entity name; Tekedia Capital calls it \"a US-based rare earth metal production and processing company\". Jurisdiction unconfirmed, added under the US-HQ rule. HQ: the current YC description says \"Our Oakland team\" and the site says the pilot plant is \"In production in Oakland\"; YC's older hiring text and PitchBook give Alameda, a Feb 2026 profile says Alameda, and YC's location field says San Francisco. Oakland used as the most recent company statement. FUNDING: only the standard YC deal is itemised. Tekedia Capital announced an investment on Nov 14, 2025 without an amount or round name; PitchBook (search snippet) lists a $5.2M early-stage VC round dated Sep 30, 2025 with FundersClub and Y Combinator and $5.7M total, but no company or press announcement was found, so it is not itemised."
+    }
+  },
+  {
+    "id": "opennote",
+    "name": "Opennote",
+    "website": "https://www.opennote.com",
+    "description": "AI notebook for students with a built-in AI tutor, Feynman, that edits writing, draws on the user's notes and the web, runs background tasks and gives feedback while they work. It began as a way to turn course material into personalized study and practice. Acquired by document-AI company Reducto in May 2026.",
+    "hq_city": "San Francisco",
+    "hq_region": "CA",
+    "hq_country": "US",
+    "industry": "Consumer",
+    "stage": "Seed",
+    "status": "Acquired",
+    "founding_year": 2025,
+    "yc_batch": "S'25",
+    "icon_url": "https://www.opennote.com/favicon.ico",
+    "founders": [
+      {
+        "id": "vedant-vyas",
+        "name": "Vedant Vyas",
+        "role": "Co-Founder & COO",
+        "linkedin": "https://www.linkedin.com/in/vedant-vyas5/",
+        "x_url": "https://x.com/vedantvyas",
+        "wikipedia_url": "",
+        "bio": "Co-founder and COO of Opennote, an AI study notebook he started with UC Irvine students Rishi Srihari and Abhigyan Arya while still in school. He completed a software engineering degree at the University of Guelph, graduating at the 2026 convocation, and was active in the Guelph Student Investment Council. Opennote went through Y Combinator's Summer 2025 batch and was acquired by Reducto in May 2026, where he now works.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Guelph",
+        "canadian_institutions": [
+          "University of Guelph"
+        ],
+        "canadian_city": "Guelph, ON"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2025-04",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 850000,
+        "amount_display": "$850K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Afore Capital"
+        ],
+        "other_investors": [
+          "Sancus Ventures",
+          "Script Capital",
+          "Untitled Ventures"
+        ],
+        "source_urls": [
+          "https://betakit.com/opennote-raises-850000-usd-secures-y-combinator-spot-for-edtech-platform/"
+        ],
+        "notes": "All SAFEs, closed in April 2025 before YC; undisclosed angels also took part. Reported by BetaKit on July 9, 2025 as $850,000 USD (about $1.2M CAD). Some aggregators show $500K, which looks like the YC deal alone."
+      },
+      {
+        "date": "2025",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 500000,
+        "amount_display": "$500K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Y Combinator"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.ycombinator.com/companies/opennote"
+        ],
+        "notes": "Standard YC deal (Summer 2025 batch)."
+      },
+      {
+        "date": "2025-11",
+        "round": "Seed",
+        "kind": "funding",
+        "amount_usd": 3300000,
+        "amount_display": "$3.3M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [],
+        "source_urls": [
+          "https://betakit.com/canadian-founded-opennote-acquired-by-san-francisco-based-reducto/",
+          "https://pitchbook.com/profiles/company/686050-57"
+        ],
+        "notes": "BetaKit (May 12, 2026): 'Later, in November, Vyas told BetaKit that Opennote had raised an additional $3.3 million USD ($4.5 million CAD) in seed funding.' No investors named. PitchBook's profile shows a seed round dated 1 Nov 2025 and $4.65M raised in total, which matches the three rounds here."
+      },
+      {
+        "date": "2026-05-07",
+        "round": "Acquired",
+        "kind": "event",
+        "amount_usd": null,
+        "amount_display": "Undisclosed",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [],
+        "source_urls": [
+          "https://reducto.ai/blog/reducto-acquires-opennote",
+          "https://betakit.com/canadian-founded-opennote-acquired-by-san-francisco-based-reducto/"
+        ],
+        "notes": "Reducto announced the acquisition on May 7, 2026 and took on the whole Opennote team. Terms not disclosed. BetaKit reported that Opennote would sunset its own education product in the following months.",
+        "acquirer": "Reducto"
+      }
+    ],
+    "capital_raised_usd": 4650000,
+    "capital_raised_display": "$4.65M",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.ycombinator.com/companies/opennote",
+        "https://www.opennote.com",
+        "https://www.opennote.com/info/privacy-policy",
+        "https://www.uoguelph.ca/news/archive/2026/11/from-software-engineering-student-to-startup-success/",
+        "https://betakit.com/opennote-raises-850000-usd-secures-y-combinator-spot-for-edtech-platform/",
+        "https://betakit.com/canadian-founded-opennote-acquired-by-san-francisco-based-reducto/",
+        "https://reducto.ai/blog/reducto-acquires-opennote",
+        "https://pitchbook.com/profiles/company/686050-57"
+      ],
+      "last_verified": "2026-12-16T09:47:00-08:00",
+      "notes": "Found by the YC Summer 2025 (S'25) sweep. FOUNDER: Vedant Vyas (co-founder and COO) completed a software engineering degree at the University of Guelph. A U of G News feature (Nov 18, 2026) calls him 'a recent software engineering graduate', with the photo caption 'Software engineering graduate Vedant Vyas at his 2026 convocation ceremony'. BetaKit (July 2025) described him as a 'University of Guelph engineering student', and YC lists the school. His hometown and citizenship were not found and are not claimed. Co-founders Rishi Srihari (CEO; UC Irvine, Singapore American School) and Abhi Arya (CTO; UC Irvine, Fairmont Preparatory Academy) have no known Canadian tie and are not listed. BetaKit headlined the acquisition as 'Canadian-founded Opennote'; the company was originally Guelph, Ont.- and Irvine, Calif.-based. CAP TABLE: the privacy policy reads 'Opennote, Inc. is a Delaware company that is headquartered in San Francisco, California.' HQ: San Francisco per the privacy policy and YC. FUNDING: $850K pre-YC SAFE round led by Afore Capital (closed April 2025), the standard $500K YC deal, and a $3.3M USD seed round in November 2025 disclosed by Vyas to BetaKit (no investors named). Total is $4.65M, which matches PitchBook's total. Reducto acquired Opennote on May 7, 2026 (Reducto blog); terms were not disclosed. YC now lists the company as Acquired. BetaKit said the standalone education product would be sunset, but opennote.com was still live on 2026-12-16."
     }
   }
 ]
