@@ -1,0 +1,4856 @@
+{
+ "batch": "Winter 2025",
+ "sweeps": [
+  {
+   "date": "2026-12-16",
+   "companies": 165,
+   "new": 165
+  }
+ ],
+ "companies": {
+  "10x-dental": {
+   "name": "10x Dental",
+   "website": "https://www.10xdental.com/",
+   "location": "San Francisco",
+   "first_seen": "2026-12-16",
+   "founders": {
+    "1991406": {
+     "name": "Max Bohun",
+     "title": "Founder/CEO",
+     "schools": [
+      "Cornell University",
+      "Ukrainian Catholic University"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/maxbohun/"
+    },
+    "1491506": {
+     "name": "Aman Garg",
+     "title": "Founder/CTO",
+     "schools": [
+      "Cornell University",
+      "UWC South East Asia"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/amanmadhavgarg/"
+    }
+   },
+   "outcome": "no-canadian-link",
+   "db_id": null
+  },
+  "a0-dev": {
+   "name": "a0.dev",
+   "website": "https://a0.dev",
+   "location": "San Francisco",
+   "first_seen": "2026-12-16",
+   "founders": {
+    "1607594": {
+     "name": "Seth Setse",
+     "title": "Founder/CEO",
+     "schools": [
+      "Carnegie Mellon University"
+     ],
+     "flags": [],
+     "linkedin": "https://linkedin.com/in/seth-setse-0641b6175"
+    },
+    "1671930": {
+     "name": "Ayomide Omolewa",
+     "title": "Founder/CTO",
+     "schools": [
+      "Baylor University",
+      "Grand Prairie Collegiate Institute",
+      "Carnegie Mellon University"
+     ],
+     "flags": [
+      "Grand Prairie Collegiate Institute"
+     ],
+     "linkedin": "https://linkedin.com/in/omolewa"
+    }
+   },
+   "outcome": "no-canadian-link",
+   "db_id": null,
+   "decided": "2026-12-16",
+   "note": "Ayomide Omolewa's 'Grand Prairie Collegiate Institute' is in Grand Prairie, Texas (the Alberta city is Grande Prairie); Baylor and CMU otherwise."
+  },
+  "a1base": {
+   "name": "A1Base",
+   "website": "https://www.a1base.com/",
+   "location": "San Francisco",
+   "first_seen": "2026-12-16",
+   "founders": {
+    "1512": {
+     "name": "Pasha Rayan",
+     "title": "Founder/CEO",
+     "schools": [
+      "University of New South Wales"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/pasharayan"
+    },
+    "311896": {
+     "name": "Pennie Huang",
+     "title": "Founder",
+     "schools": [
+      "University of New South Wales",
+      "North Sydney Girls High School"
+     ],
+     "flags": [],
+     "linkedin": "https://linkedin.com/in/pennieli"
+    }
+   },
+   "outcome": "no-canadian-link",
+   "db_id": null
+  },
+  "adam": {
+   "name": "Adam",
+   "website": "https://adam.new/",
+   "location": "San Francisco",
+   "first_seen": "2026-12-16",
+   "founders": {
+    "1626462": {
+     "name": "Zach Dive",
+     "title": "Founder/CEO",
+     "schools": [
+      "University of California, Berkeley",
+      "University of Exeter",
+      "Aalto University"
+     ],
+     "flags": [],
+     "linkedin": "https://linkedin.com/in/zacharydive"
+    },
+    "1806102": {
+     "name": "Aaron Li",
+     "title": "Founder",
+     "schools": [
+      "University of California, Berkeley"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/aaronlico/"
+    }
+   },
+   "outcome": "no-canadian-link",
+   "db_id": null
+  },
+  "afterquery": {
+   "name": "AfterQuery",
+   "website": "https://afterquery.com",
+   "location": "San Francisco",
+   "first_seen": "2026-12-16",
+   "founders": {
+    "2382342": {
+     "name": "Spencer Mateega",
+     "title": "Founder/CEO",
+     "schools": [
+      "The Wharton School, University of Pennsylvania",
+      "University of Pennsylvania"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/spencermateega"
+    },
+    "503252": {
+     "name": "Carlos Georgescu",
+     "title": "Founder/CTO",
+     "schools": [
+      "The University of British Columbia"
+     ],
+     "flags": [
+      "The University of British Columbia",
+      "bio: British Columbia"
+     ],
+     "linkedin": "https://www.linkedin.com/in/carlossgg/"
+    }
+   },
+   "outcome": "in-db",
+   "db_id": "afterquery"
+  },
+  "agentin-ai": {
+   "name": "Agentin AI",
+   "website": "https://www.agentin.ai",
+   "location": "San Francisco",
+   "first_seen": "2026-12-16",
+   "founders": {
+    "423828": {
+     "name": "Sankeerth Rao Karingula",
+     "title": "Founder/CEO",
+     "schools": [
+      "Y Combinator",
+      "University of California, San Diego",
+      "IIT Bombay",
+      "Little Flower High School",
+      "Little Flower High School (Hyderabad)"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/sankeerthrao"
+    }
+   },
+   "outcome": "no-canadian-link",
+   "db_id": null
+  },
+  "agentjam": {
+   "name": "AgentJam",
+   "website": "https://agentjam.com/",
+   "location": "San Francisco",
+   "first_seen": "2026-12-16",
+   "founders": {
+    "974285": {
+     "name": "Archit Mehta",
+     "title": "Founder/CEO",
+     "schools": [
+      "Cornell University"
+     ],
+     "flags": [],
+     "linkedin": "https://linkedin.com/in/4architmehta"
+    }
+   },
+   "outcome": "no-canadian-link",
+   "db_id": null
+  },
+  "alice-tech": {
+   "name": "Alice.tech",
+   "website": "https://www.alice.tech/",
+   "location": "Copenhagen, Denmark",
+   "first_seen": "2026-12-16",
+   "founders": {
+    "1900651": {
+     "name": "Kim Rants",
+     "title": "Founder/CEO",
+     "schools": [
+      "Imperial College London",
+      "London School of Economics and Political Science",
+      "Copenhagen Business School"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/kimrants/"
+    }
+   },
+   "outcome": "no-canadian-link",
+   "db_id": null
+  },
+  "altrina": {
+   "name": "Altrina",
+   "website": "https://altrina.com",
+   "location": "San Francisco",
+   "first_seen": "2026-12-16",
+   "founders": {
+    "1374660": {
+     "name": "Mo Nasir",
+     "title": "Founder/CEO",
+     "schools": [
+      "Massachusetts Institute of Technology"
+     ],
+     "flags": [],
+     "linkedin": "https://linkedin.com/in/mohammednasir"
+    },
+    "955322": {
+     "name": "Harvey Hu",
+     "title": "Founder",
+     "schools": [
+      "University of California, Berkeley",
+      "High School Affilated with Renmin University of China"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/yubin-hu-berkeley/"
+    }
+   },
+   "outcome": "no-canadian-link",
+   "db_id": null
+  },
+  "amby-health": {
+   "name": "Amby Health",
+   "website": "https://tryamby.com",
+   "location": "San Francisco",
+   "first_seen": "2026-12-16",
+   "founders": {
+    "541108": {
+     "name": "Yos Wagenmans",
+     "title": "Founder/CEO",
+     "schools": [
+      "Massachusetts Institute of Technology",
+      "Lakeside School"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/yosw/"
+    },
+    "1616056": {
+     "name": "Timmy Dang",
+     "title": "Founder/CTO",
+     "schools": [
+      "Massachusetts Institute of Technology"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/timmydang27/"
+    }
+   },
+   "outcome": "no-canadian-link",
+   "db_id": null
+  },
+  "archon": {
+   "name": "Archon",
+   "website": "https://archon.inc",
+   "location": "San Francisco",
+   "first_seen": "2026-12-16",
+   "founders": {
+    "1220402": {
+     "name": "George Parks",
+     "title": "Founder/CEO",
+     "schools": [
+      "Georgia Institute of Technology"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/george-parks/"
+    }
+   },
+   "outcome": "no-canadian-link",
+   "db_id": null
+  },
+  "artifact-2": {
+   "name": "Artifact",
+   "website": "https://www.artifact.engineer/",
+   "location": "Los Angeles, CA",
+   "first_seen": "2026-12-16",
+   "founders": {
+    "2436016": {
+     "name": "Antony Samuel",
+     "title": "Founder/CEO",
+     "schools": [
+      "Georgia Institute of Technology"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/antony-samuel/"
+    },
+    "1860411": {
+     "name": "Corbin Klett",
+     "title": "Founder/CTO",
+     "schools": [
+      "Georgia Institute of Technology"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/corbinklett"
+    }
+   },
+   "outcome": "no-canadian-link",
+   "db_id": null
+  },
+  "artificial-societies": {
+   "name": "Artificial Societies",
+   "website": "https://societies.ai",
+   "location": "London, United Kingdom",
+   "first_seen": "2026-12-16",
+   "founders": {
+    "2143774": {
+     "name": "James He",
+     "title": "Founder/CEO",
+     "schools": [
+      "University of Cambridge"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/james-k-he/"
+    },
+    "2390979": {
+     "name": "Patrick Sharpe",
+     "title": "Founder/CPO",
+     "schools": [
+      "Erasmus School of Economics",
+      "Durham University"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/patrick-sharpe-684250110/"
+    }
+   },
+   "outcome": "no-canadian-link",
+   "db_id": null
+  },
+  "artil": {
+   "name": "Artil",
+   "website": "https://artil.ai/connect",
+   "location": "London, United Kingdom",
+   "first_seen": "2026-12-16",
+   "founders": {
+    "626328": {
+     "name": "Alex Tkachenko",
+     "title": "Founder/CEO",
+     "schools": [
+      "Universität des Saarlandes",
+      "Southern Federal University (former Rostov State University)"
+     ],
+     "flags": [],
+     "linkedin": "https://linkedin.com/in/alextcn"
+    }
+   },
+   "outcome": "no-canadian-link",
+   "db_id": null
+  },
+  "assistant-ui": {
+   "name": "assistant-ui",
+   "website": "https://assistant-ui.com",
+   "location": "San Francisco",
+   "first_seen": "2026-12-16",
+   "founders": {
+    "1152943": {
+     "name": "Simon Farshid",
+     "title": "Founder/CEO",
+     "schools": [
+      "Frankfurt School of Finance & Management"
+     ],
+     "flags": [],
+     "linkedin": "https://linkedin.com/in/simon-farshid"
+    }
+   },
+   "outcome": "no-canadian-link",
+   "db_id": null
+  },
+  "asteroid": {
+   "name": "Asteroid",
+   "website": "https://asteroid.ai",
+   "location": "San Francisco",
+   "first_seen": "2026-12-16",
+   "founders": {
+    "1651915": {
+     "name": "David Mlcoch",
+     "title": "Founder/CEO",
+     "schools": [
+      "The University of Edinburgh",
+      "Faculty of Electrical Engineering, Czech Technical University in Prague",
+      "Tel Aviv University",
+      "Nanyang Technological University"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/davidmlcoch/"
+    },
+    "1891505": {
+     "name": "Joe Hewett",
+     "title": "Founder/CTO",
+     "schools": [
+      "University Of Warwick",
+      "King Edward's School, Bath"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/joehewett/"
+    }
+   },
+   "outcome": "no-canadian-link",
+   "db_id": null
+  },
+  "astro": {
+   "name": "Astro",
+   "website": "https://www.astroenergy.ai/",
+   "location": "New York City, NY",
+   "first_seen": "2026-12-16",
+   "founders": {
+    "2392441": {
+     "name": "Alex Fuster",
+     "title": "Founder/CEO",
+     "schools": [
+      "Stanford University"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/alex-f-573560101/"
+    }
+   },
+   "outcome": "no-canadian-link",
+   "db_id": null
+  },
+  "athenahq": {
+   "name": "AthenaHQ",
+   "website": "https://www.athenahq.ai",
+   "location": "San Francisco",
+   "first_seen": "2026-12-16",
+   "founders": {
+    "556828": {
+     "name": "Andrew Yan",
+     "title": "Founder/CEO",
+     "schools": [
+      "University of Oxford",
+      "Columbia University",
+      "Princeton High School"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/andrew-yan-200"
+    },
+    "1639890": {
+     "name": "Alan Yao",
+     "title": "Founder",
+     "schools": [
+      "University of Illinois Urbana-Champaign",
+      "Mission San Jose High School"
+     ],
+     "flags": [],
+     "linkedin": "https://linkedin.com/in/alanya0"
+    }
+   },
+   "outcome": "no-canadian-link",
+   "db_id": null
+  },
+  "awen": {
+   "name": "awen",
+   "website": "https://www.awen.ai/",
+   "location": "Paris, France",
+   "first_seen": "2026-12-16",
+   "founders": {
+    "1031855": {
+     "name": "Thibault Henriet",
+     "title": "Founder/CEO",
+     "schools": [
+      "Sciences Po"
+     ],
+     "flags": [],
+     "linkedin": "https://linkedin.com/in/thibault-henriet-595a5860"
+    }
+   },
+   "outcome": "no-canadian-link",
+   "db_id": null
+  },
+  "axal": {
+   "name": "Axal",
+   "website": "https://www.axal.ai/",
+   "location": "San Francisco",
+   "first_seen": "2026-12-16",
+   "founders": {
+    "1097575": {
+     "name": "Samai Patel",
+     "title": "Founder",
+     "schools": [
+      "University of Maryland, College Park"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/samaipatel"
+    },
+    "570999": {
+     "name": "Nand Vinchhi",
+     "title": "Founder",
+     "schools": [
+      "University of Maryland, College Park",
+      "National Public School"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/nandvinchhi"
+    }
+   },
+   "outcome": "no-canadian-link",
+   "db_id": null
+  },
+  "axiom": {
+   "name": "Axiom",
+   "website": "https://axiom.trade",
+   "location": "Austin, TX",
+   "first_seen": "2026-12-16",
+   "founders": {
+    "1601203": {
+     "name": "Henry Zhang",
+     "title": "Founder/CEO",
+     "schools": [
+      "University of California, San Diego - Jacobs School of Engineering"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/henryzhang03/"
+    },
+    "1550170": {
+     "name": "Preston Ellis",
+     "title": "Founder/CTO",
+     "schools": [
+      "University of California, Berkeley",
+      "University of California, San Diego"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/preellis/"
+    }
+   },
+   "outcome": "no-canadian-link",
+   "db_id": null
+  },
+  "bezel": {
+   "name": "Bezel",
+   "website": "https://www.trybezel.com/",
+   "location": "New York City, NY",
+   "first_seen": "2026-12-16",
+   "founders": {
+    "717333": {
+     "name": "Kashyap Achar",
+     "title": "Founder",
+     "schools": [
+      "Carleton University"
+     ],
+     "flags": [
+      "Carleton University"
+     ],
+     "linkedin": "https://www.linkedin.com/in/kashyapachar/"
+    }
+   },
+   "outcome": "in-db",
+   "db_id": "bezelfi",
+   "decided": "2026-12-16",
+   "note": "DB bezelfi renamed BezelFi -> Bezel (trybezel.com; Replenish Labs d/b/a Bezel and BezelFi); AI industry; standard YC row replaces unsourced 'Seed 2024'."
+  },
+  "bild-ai": {
+   "name": "Bild AI",
+   "website": "https://www.bild.ai",
+   "location": "San Francisco",
+   "first_seen": "2026-12-16",
+   "founders": {
+    "1759634": {
+     "name": "Roop Pal",
+     "title": "Founder",
+     "schools": [
+      "Fu Foundation School of Engineering",
+      "Columbia University - Fu Foundation School of Engineering and Applied Science",
+      "Columbia University",
+      "Bard College at Simon's Rock",
+      "Y Combinator"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/rooppal/"
+    },
+    "2392093": {
+     "name": "Puneet Sukhija",
+     "title": "Founder",
+     "schools": [
+      "UFV"
+     ],
+     "flags": [
+      "bio: British Columbia"
+     ],
+     "linkedin": "https://www.linkedin.com/in/puneet-sukhija-bb58ba1a0/"
+    }
+   },
+   "outcome": "in-db",
+   "db_id": "bild-ai"
+  },
+  "blindpay": {
+   "name": "BlindPay",
+   "website": "https://blindpay.com/",
+   "location": "San Francisco",
+   "first_seen": "2026-12-16",
+   "founders": {
+    "754326": {
+     "name": "Bernardo Simonassi",
+     "title": "Founder/CEO",
+     "schools": [
+      "Universidade Vila Velha - UVV",
+      "Universidade Vila Velha UVV",
+      "Universidade Federal do Espírito Santo (Oficial)"
+     ],
+     "flags": [],
+     "linkedin": "https://linkedin.com/in/bernardosm"
+    },
+    "2097650": {
+     "name": "Joao Borges",
+     "title": "Founder",
+     "schools": [
+      "Universidade Salvador (UNIFACS)"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/joaoborgesjr/"
+    },
+    "2098545": {
+     "name": "Gustavo Marinho",
+     "title": "Founder/CPO",
+     "schools": [
+      "Universidade Positivo"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/gustavomarinho/"
+    }
+   },
+   "outcome": "no-canadian-link",
+   "db_id": null
+  },
+  "bluebook": {
+   "name": "Bluebook",
+   "website": "https://getbluebook.com",
+   "location": "Stockholm, Sweden",
+   "first_seen": "2026-12-16",
+   "founders": {
+    "2091916": {
+     "name": "Filip Stål",
+     "title": "Founder/CTO",
+     "schools": [
+      "Y Combinator",
+      "Kungliga tekniska högskolan",
+      "KTH Royal Institute of Technology"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/filip-st%C3%A5l-464849229/"
+    }
+   },
+   "outcome": "no-canadian-link",
+   "db_id": null
+  },
+  "browser-use": {
+   "name": "Browser Use",
+   "website": "https://browser-use.com",
+   "location": "San Francisco",
+   "first_seen": "2026-12-16",
+   "founders": {
+    "2614311": {
+     "name": "Magnus Müller",
+     "title": "Founder/CEO",
+     "schools": [
+      "ETH Zürich - Swiss Federal Institute of Technology Zurich",
+      "University Osnabrueck",
+      "National University of Singapore"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/magnus-mueller  "
+    },
+    "2611702": {
+     "name": "Gregor Zunic",
+     "title": "Founder/CTO",
+     "schools": [
+      "ETH Zürich",
+      "University of Ljubljana, Faculty of Mathematics and Physics",
+      "Gimnazija Bezigrad"
+     ],
+     "flags": [],
+     "linkedin": "https://linkedin.com/in/gregorzunic"
+    }
+   },
+   "outcome": "no-canadian-link",
+   "db_id": null
+  },
+  "bud": {
+   "name": "Bud",
+   "website": "https://bud.app/",
+   "location": "San Francisco",
+   "first_seen": "2026-12-16",
+   "founders": {
+    "1311789": {
+     "name": "Kevin Lu",
+     "title": "Founder/CEO",
+     "schools": [
+      "University of Pennsylvania"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/kevin-lu-22724b1a5/"
+    },
+    "1370943": {
+     "name": "Bach Tran",
+     "title": "Founder/CTO",
+     "schools": [
+      "University of Pennsylvania"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/giabachtran"
+    }
+   },
+   "outcome": "no-canadian-link",
+   "db_id": null
+  },
+  "butter": {
+   "name": "Butter",
+   "website": "https://butter.dev",
+   "location": "San Francisco",
+   "first_seen": "2026-12-16",
+   "founders": {
+    "265552": {
+     "name": "Erik Dunteman",
+     "title": "Founder/CEO",
+     "schools": [
+      "National University of Singapore",
+      "Iowa State University"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/edunteman/"
+    }
+   },
+   "outcome": "no-canadian-link",
+   "db_id": null
+  },
+  "bystreet": {
+   "name": "Bystreet",
+   "website": "http://www.bystreet.com",
+   "location": "San Francisco",
+   "first_seen": "2026-12-16",
+   "founders": {
+    "945679": {
+     "name": "Charlie Maki",
+     "title": "Founder/CTO",
+     "schools": [
+      "Harvard University"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/charlie-maki-40543617a/"
+    },
+    "1571157": {
+     "name": "Corey Anderson",
+     "title": "Founder",
+     "schools": [
+      "University of Wisconsin-Madison"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/corey-anderson-3875a11aa/"
+    },
+    "1541133": {
+     "name": "Cameron Hake",
+     "title": "Founder",
+     "schools": [
+      "University of Wisconsin-Madison"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/cameron-hake-651062194/"
+    }
+   },
+   "outcome": "no-canadian-link",
+   "db_id": null
+  },
+  "calltree": {
+   "name": "Calltree",
+   "website": "https://calltree.ai",
+   "location": "San Francisco",
+   "first_seen": "2026-12-16",
+   "founders": {
+    "73858": {
+     "name": "Kun Qian",
+     "title": "Founder/CEO",
+     "schools": [
+      "University of Auckland",
+      "Tsinghua University",
+      "Takapuna Grammar School",
+      "Microsoft Professional Program in Data Science",
+      "AWS Certified Solutions Architect"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/qian-kun/"
+    },
+    "818746": {
+     "name": "Robertson Taylor",
+     "title": "Founder/CRO",
+     "schools": [
+      "University of Washington",
+      "Georgia Institute of Technology"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/robertsonotaylor/"
+    }
+   },
+   "outcome": "no-canadian-link",
+   "db_id": null
+  },
+  "candor": {
+   "name": "Candor",
+   "website": "https://www.usecandor.ai",
+   "location": "San Francisco",
+   "first_seen": "2026-12-16",
+   "founders": {
+    "1819706": {
+     "name": "Marcus Zimmerman",
+     "title": "Founder/CEO",
+     "schools": [
+      "Stanford University"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/marcus-zimmerman-4878ba245/"
+    },
+    "1004652": {
+     "name": "Ethne Laude",
+     "title": "Founder/CTO",
+     "schools": [
+      "Stanford University"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/ethne-laude-289801224/"
+    }
+   },
+   "outcome": "no-canadian-link",
+   "db_id": null
+  },
+  "candor-security": {
+   "name": "Candor",
+   "website": "https://candor.security/",
+   "location": "San Francisco",
+   "first_seen": "2026-12-16",
+   "founders": {
+    "1583056": {
+     "name": "Ansh Gupta",
+     "title": "Founder",
+     "schools": [
+      "Georgia Institute of Technology"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/gupta-ansh"
+    },
+    "1753464": {
+     "name": "Aditya Iyengar",
+     "title": "Founder",
+     "schools": [
+      "Stanford University"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/aditya-v-iyengar"
+    }
+   },
+   "outcome": "no-canadian-link",
+   "db_id": null
+  },
+  "cardamon": {
+   "name": "Cardamon",
+   "website": "https://cardamon.ai/",
+   "location": "London, United Kingdom",
+   "first_seen": "2026-12-16",
+   "founders": {
+    "2331736": {
+     "name": "Areg Nzsdejan",
+     "title": "Founder/CEO",
+     "schools": [
+      "Imperial College London"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/areg-nzsdejan-85b894a1/"
+    },
+    "2391897": {
+     "name": "Dmytro Astakhov",
+     "title": "Founder/CTO",
+     "schools": [
+      "National Technical University of Ukraine 'Kharkiv Polytechnic Institute'",
+      "Dresden University of Technology"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/dmytro-astakhov"
+    }
+   },
+   "outcome": "no-canadian-link",
+   "db_id": null
+  },
+  "carecycle": {
+   "name": "careCycle",
+   "website": "https://www.careCycle.ai",
+   "location": "San Francisco",
+   "first_seen": "2026-12-16",
+   "founders": {
+    "2032692": {
+     "name": "Alex Doonanco",
+     "title": "Founder/CEO",
+     "schools": [
+      "The University of British Columbia"
+     ],
+     "flags": [
+      "The University of British Columbia"
+     ],
+     "linkedin": "https://www.linkedin.com/in/alexdoonanco"
+    },
+    "458762": {
+     "name": "Evan Roubekas",
+     "title": "Founder/CTO",
+     "schools": [
+      "University of Victoria",
+      "Western Canada High School"
+     ],
+     "flags": [
+      "University of Victoria",
+      "Western Canada High School"
+     ],
+     "linkedin": "https://www.linkedin.com/in/evanroubekas/"
+    }
+   },
+   "outcome": "in-db",
+   "db_id": "carecycle",
+   "decided": "2026-12-16",
+   "note": "Added CEO Alex Doonanco (UBC BA 2022, grad program). HQ San Mateo -> San Francisco (privacy policy). Funding split into YC K + M seed (Strike, Pioneer Fund, Aug 2025)."
+  },
+  "caseflood-ai": {
+   "name": "Caseflood.ai",
+   "website": "https://caseflood.ai",
+   "location": "San Francisco",
+   "first_seen": "2026-12-16",
+   "founders": {
+    "2244729": {
+     "name": "Ethan Hilton",
+     "title": "Founder/CEO",
+     "schools": [
+      "Carnegie Mellon University"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/ethan-hilton/"
+    }
+   },
+   "outcome": "no-canadian-link",
+   "db_id": null
+  },
+  "cedar": {
+   "name": "Cedar",
+   "website": "https://mail.cedarcopilot.com/",
+   "location": "San Francisco",
+   "first_seen": "2026-12-16",
+   "founders": {
+    "561766": {
+     "name": "Jesse Li",
+     "title": "Founder/CEO",
+     "schools": [
+      "Georgia Institute of Technology",
+      "International School of Prague",
+      "Android Studio, Github, JetBrains IDE IntelliJ, Apple Certified Professional in Final Cut Pro",
+      "Photoshop, Davinci Resolve, Adobe Lightroom, Notion, Bloomberg Market Terminal"
+     ],
+     "flags": [],
+     "linkedin": "https://linkedin.com/in/jesseli751"
+    },
+    "1652458": {
+     "name": "Isabelle Ilyia",
+     "title": "Founder/CTO",
+     "schools": [
+      "Georgia Institute of Technology",
+      "Dhahran High School",
+      "ABRSM"
+     ],
+     "flags": [],
+     "linkedin": "https://linkedin.com/in/isabelle-i "
+    }
+   },
+   "outcome": "no-canadian-link",
+   "db_id": null
+  },
+  "cenote": {
+   "name": "Cenote",
+   "website": "https://www.joincenote.com/",
+   "location": "San Francisco",
+   "first_seen": "2026-12-16",
+   "founders": {
+    "2213671": {
+     "name": "Kofi Ansong",
+     "title": "Founder/CEO",
+     "schools": [
+      "Yale University",
+      "Phillips Exeter Academy"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/kofi-ansong-89294016a/"
+    },
+    "601677": {
+     "name": "Kristy Gao",
+     "title": "Founder/CTO",
+     "schools": [
+      "University of Waterloo"
+     ],
+     "flags": [
+      "University of Waterloo",
+      "bio: Waterloo"
+     ],
+     "linkedin": "https://www.linkedin.com/in/gaoxk/"
+    }
+   },
+   "outcome": "in-db",
+   "db_id": "cenote"
+  },
+  "cifrato": {
+   "name": "Cifrato",
+   "website": "https://cifrato.ai",
+   "location": "Bogotá, Colombia",
+   "first_seen": "2026-12-16",
+   "founders": {
+    "951645": {
+     "name": "Juan Pisco",
+     "title": "Founder/CEO",
+     "schools": [
+      "Google Careers",
+      "Udacity"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/juan-pisco/"
+    }
+   },
+   "outcome": "no-canadian-link",
+   "db_id": null
+  },
+  "closure": {
+   "name": "Closure",
+   "website": "https://closure-intel.com/",
+   "location": "New York City, NY",
+   "first_seen": "2026-12-16",
+   "founders": {
+    "2105711": {
+     "name": "Aaron Zelinger",
+     "title": "Founder/CEO",
+     "schools": [
+      "Stanford University"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/aaron-zelinger/"
+    },
+    "2370244": {
+     "name": "Gilad Levy",
+     "title": "Founder/CTO",
+     "schools": [
+      "Tel Aviv University",
+      "The Interdisciplinary Center",
+      "Ben-Gurion University of the Negev"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/gilad-levy/"
+    }
+   },
+   "outcome": "no-canadian-link",
+   "db_id": null
+  },
+  "codevisor": {
+   "name": "Codevisor",
+   "website": "https://www.codevisor.dev",
+   "location": "San Francisco",
+   "first_seen": "2026-12-16",
+   "founders": {
+    "688130": {
+     "name": "Alexandru Ţurcanu",
+     "title": "Founder/CEO",
+     "schools": [
+      "Make School"
+     ],
+     "flags": [],
+     "linkedin": "https://linkedin.com/in/pondorasti"
+    },
+    "1750881": {
+     "name": "Dylan Player",
+     "title": "Founder/CTO",
+     "schools": [
+      "Make School"
+     ],
+     "flags": [],
+     "linkedin": "https://linkedin.com/in/dylan-player"
+    }
+   },
+   "outcome": "no-canadian-link",
+   "db_id": null
+  },
+  "confident-ai": {
+   "name": "Confident AI",
+   "website": "https://confident-ai.com",
+   "location": "San Francisco",
+   "first_seen": "2026-12-16",
+   "founders": {
+    "1314014": {
+     "name": "Jeffrey Ip",
+     "title": "Founder/CEO",
+     "schools": [
+      "Imperial College London"
+     ],
+     "flags": [],
+     "linkedin": "https://linkedin.com/in/jeffrey-ip-2295ab224"
+    },
+    "1993540": {
+     "name": "Kritin Vongthongsri",
+     "title": "Founder/CTO",
+     "schools": [
+      "Princeton University"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/kritin-vongthongsri"
+    }
+   },
+   "outcome": "no-canadian-link",
+   "db_id": null
+  },
+  "conntour": {
+   "name": "Conntour",
+   "website": "https://www.conntour.com/",
+   "location": "Tel Aviv-Yafo, Israel",
+   "first_seen": "2026-12-16",
+   "founders": {
+    "1375912": {
+     "name": "Matan Goldner",
+     "title": "Founder/CEO",
+     "schools": [
+      "Ben-Gurion University of the Negev"
+     ],
+     "flags": [],
+     "linkedin": "https://linkedin.com/in/matan-goldner"
+    },
+    "405332": {
+     "name": "Tomer Kulla",
+     "title": "Founder/CTO",
+     "schools": [
+      "Ben-Gurion University of the Negev"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/tomer-kulla/"
+    }
+   },
+   "outcome": "no-canadian-link",
+   "db_id": null
+  },
+  "contrario": {
+   "name": "Contrario",
+   "website": "https://contrario.ai",
+   "location": "San Francisco",
+   "first_seen": "2026-12-16",
+   "founders": {
+    "2304578": {
+     "name": "Arya Marwaha",
+     "title": "Founder/CEO",
+     "schools": [
+      "Stanford University",
+      "Fairmont Preparatory Academy",
+      "LeapYear",
+      "Y Combinator"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/arya-marwaha/"
+    },
+    "1665251": {
+     "name": "Aditya Sood",
+     "title": "Founder/CTO",
+     "schools": [
+      "Stanford University",
+      "Westview High School"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/adibsood/"
+    }
+   },
+   "outcome": "no-canadian-link",
+   "db_id": null
+  },
+  "copycat-ai": {
+   "name": "CopyCat AI",
+   "website": "https://runcopycat.com",
+   "location": "Seattle, WA",
+   "first_seen": "2026-12-16",
+   "founders": {
+    "688190": {
+     "name": "Graham Sabin",
+     "title": "Founder",
+     "schools": [
+      "Gonzaga University"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/grahamsabin/"
+    },
+    "1300501": {
+     "name": "Abhi Balijepalli",
+     "title": "Founder",
+     "schools": [
+      "Oregon State University"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/a8hi/"
+    }
+   },
+   "outcome": "no-canadian-link",
+   "db_id": null
+  },
+  "corsair": {
+   "name": "Corsair",
+   "website": "https://www.corsair.dev",
+   "location": "New York City, NY",
+   "first_seen": "2026-12-16",
+   "founders": {
+    "932430": {
+     "name": "Dev Jain",
+     "title": "Founder/CTO",
+     "schools": [
+      "The University of Texas at Austin"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/devrjain/"
+    }
+   },
+   "outcome": "no-canadian-link",
+   "db_id": null
+  },
+  "cuckoo-labs": {
+   "name": "Cuckoo Labs",
+   "website": "https://www.cuckoo.so/",
+   "location": "Seoul, South Korea",
+   "first_seen": "2026-12-16",
+   "founders": {
+    "427995": {
+     "name": "Yong Hee Lee",
+     "title": "Founder/CEO",
+     "schools": [
+      "Korea Advanced Institute of Science and Technology"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/harryyongheelee/"
+    }
+   },
+   "outcome": "no-canadian-link",
+   "db_id": null
+  },
+  "dalus": {
+   "name": "Dalus",
+   "website": "https://dalus.io",
+   "location": "San Francisco",
+   "first_seen": "2026-12-16",
+   "founders": {
+    "460293": {
+     "name": "Sebastian Völkl",
+     "title": "Founder/CEO",
+     "schools": [
+      "University of Applied Sciences Munich"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/sebastian-voelkl/"
+    },
+    "1363858": {
+     "name": "Eliot Khachi",
+     "title": "Founder/CTO",
+     "schools": [
+      "California State Polytechnic University-Pomona"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/eliot-khachi-426424159/"
+    }
+   },
+   "outcome": "no-canadian-link",
+   "db_id": null
+  },
+  "dartboard": {
+   "name": "Dartboard",
+   "website": "https://dartboard.ai",
+   "location": "San Francisco",
+   "first_seen": "2026-12-16",
+   "founders": {
+    "44103": {
+     "name": "Rohun Ati",
+     "title": "Founder/CEO",
+     "schools": [
+      "Y Combinator",
+      "The University of Texas at Dallas"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/rohunati"
+    }
+   },
+   "outcome": "no-canadian-link",
+   "db_id": null
+  },
+  "delineate": {
+   "name": "Delineate",
+   "website": "https://delineate.pro/",
+   "location": "Boston",
+   "first_seen": "2026-12-16",
+   "founders": {
+    "1994202": {
+     "name": "Emily Nieves",
+     "title": "Founder/CEO",
+     "schools": [
+      "Massachusetts Institute of Technology",
+      "University of Georgia College of Engineering"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/emily-nieves-a67b90144/"
+    },
+    "1991260": {
+     "name": "Jawad Iqbal",
+     "title": "Founder/CTO",
+     "schools": [],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/jawad-iqbal/"
+    }
+   },
+   "outcome": "no-canadian-link",
+   "db_id": null,
+   "decided": "2026-12-16",
+   "note": "Jawad Iqbal: University of Georgia master's (2020), then Lockheed Skunk Works; no Canadian tie found."
+  },
+  "deployparagon": {
+   "name": "Paragon",
+   "website": "https://www.runparagon.com",
+   "location": "San Francisco",
+   "first_seen": "2026-12-16",
+   "founders": {
+    "1522101": {
+     "name": "Ishir Vaidyanath",
+     "title": "Founder/CTO",
+     "schools": [
+      "The Wharton School, University of Pennsylvania"
+     ],
+     "flags": [],
+     "linkedin": "https://linkedin.com/in/ishirv"
+    },
+    "956884": {
+     "name": "Kasyap Chakra",
+     "title": "Founder",
+     "schools": [
+      "University of Pennsylvania",
+      "Basis Scottsdale High School"
+     ],
+     "flags": [],
+     "linkedin": "https://linkedin.com/in/kasyap-chakravadhanula-357b41132"
+    }
+   },
+   "outcome": "no-canadian-link",
+   "db_id": null
+  },
+  "dexto": {
+   "name": "Dexto",
+   "website": "https://www.dexto.ai/",
+   "location": "San Francisco",
+   "first_seen": "2026-12-16",
+   "founders": {
+    "1684384": {
+     "name": "Shaunak Srivastava",
+     "title": "Founder/CEO",
+     "schools": [
+      "Birla Institute of Technology and Science, Pilani - Goa Campus"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/shaunak-srivastava-244567163/"
+    },
+    "2369842": {
+     "name": "Rahul Karajgikar",
+     "title": "Founder/CTO",
+     "schools": [
+      "Birla Institute of Technology and Science, Pilani"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/rahul-karajgikar"
+    }
+   },
+   "outcome": "no-canadian-link",
+   "db_id": null
+  },
+  "dotwave": {
+   "name": ".Wave",
+   "website": "https://dotwave.ai/",
+   "location": "Paris, France",
+   "first_seen": "2026-12-16",
+   "founders": {
+    "1458005": {
+     "name": "Thomas Minassian",
+     "title": "Founder/CEO",
+     "schools": [
+      "University of California, Berkeley",
+      "HEC Paris",
+      "Université Paris Cité",
+      "Université de la Méditerranée (Aix-Marseille II)"
+     ],
+     "flags": [],
+     "linkedin": "https://linkedin.com/in/thomas-minassian-b25626102"
+    },
+    "1646678": {
+     "name": "Paul-Henri Biojout",
+     "title": "Founder/CTO",
+     "schools": [
+      "CentraleSupélec",
+      "Collège Stanislas Paris"
+     ],
+     "flags": [],
+     "linkedin": "https://linkedin.com/in/phbiojout"
+    }
+   },
+   "outcome": "no-canadian-link",
+   "db_id": null
+  },
+  "edexia": {
+   "name": "Edexia",
+   "website": "https://www.edexia.com/",
+   "location": "Brisbane, Australia",
+   "first_seen": "2026-12-16",
+   "founders": {
+    "1485291": {
+     "name": "Daniel Gibbon",
+     "title": "Founder/CEO",
+     "schools": [
+      "The University of Queensland",
+      "Citipointe Christian College (Brisbane)"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/daniel-gibbon-/"
+    },
+    "1485300": {
+     "name": "Nathan Wang",
+     "title": "Founder/CTO",
+     "schools": [
+      "QUT (Queensland University of Technology)"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/nathan-wang-b73966235/"
+    }
+   },
+   "outcome": "no-canadian-link",
+   "db_id": null
+  },
+  "egress-health": {
+   "name": "Egress Health",
+   "website": "https://tryegress.com",
+   "location": "San Francisco",
+   "first_seen": "2026-12-16",
+   "founders": {
+    "668444": {
+     "name": "Alex Pedersen",
+     "title": "Founder",
+     "schools": [
+      "Harvard University"
+     ],
+     "flags": [],
+     "linkedin": "https://linkedin.com/in/alex-pedersen-30340915a"
+    }
+   },
+   "outcome": "no-canadian-link",
+   "db_id": null
+  },
+  "elip-ai": {
+   "name": "Elip AI",
+   "website": "https://tryelip.ai",
+   "location": "San Francisco",
+   "first_seen": "2026-12-16",
+   "founders": {
+    "992401": {
+     "name": "Gaurav Luhariwala",
+     "title": "Founder/CEO",
+     "schools": [
+      "Indian Institute of Information Technology Kota",
+      "Tagore International School - India"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/gauravluhariwala/"
+    }
+   },
+   "outcome": "no-canadian-link",
+   "db_id": null
+  },
+  "enhanced-radar": {
+   "name": "Enhanced Radar",
+   "website": "https://www.enhancedradar.com/",
+   "location": "San Francisco",
+   "first_seen": "2026-12-16",
+   "founders": {
+    "805992": {
+     "name": "Eric Button",
+     "title": "Founder/CEO",
+     "schools": [],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/ericjacobbutton/"
+    },
+    "2233285": {
+     "name": "Kristian Gaylord",
+     "title": "Founder/CTO",
+     "schools": [
+      "Institut d'Etudes politiques de Paris",
+      "Columbia University"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/kaylord/"
+    }
+   },
+   "outcome": "no-canadian-link",
+   "db_id": null,
+   "decided": "2026-12-16",
+   "note": "Eric Button: former pilot, Contrast co-founder; no schools or Canadian tie published (a different Eric Button has a UBC master's)."
+  },
+  "ergo": {
+   "name": "Ergo",
+   "website": "https://joinergo.com",
+   "location": "San Francisco",
+   "first_seen": "2026-12-16",
+   "founders": {
+    "1783321": {
+     "name": "Yash Dulla",
+     "title": "Founder/CEO",
+     "schools": [
+      "Georgia Institute of Technology"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/yash-dulla/"
+    },
+    "1607244": {
+     "name": "Ishan Sheth",
+     "title": "Founder/CTO",
+     "schools": [
+      "Georgia Institute of Technology",
+      "The Westminster Schools"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/isheth/"
+    }
+   },
+   "outcome": "no-canadian-link",
+   "db_id": null
+  },
+  "excellence-learning": {
+   "name": "Excellence Learning",
+   "website": "https://excellence-ai.com/",
+   "location": "San Francisco",
+   "first_seen": "2026-12-16",
+   "founders": {
+    "2347519": {
+     "name": "Mattia Mauro",
+     "title": "Founder/CEO",
+     "schools": [
+      "Stanford University",
+      "Ecole polytechnique",
+      "Lycée Sainte Genevieve and Stanislas Paris"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/mattia-mauro-437a35197/"
+    },
+    "2383727": {
+     "name": "Sovann Linden",
+     "title": "Founder/CPO",
+     "schools": [
+      "Stanford University",
+      "University of Oxford",
+      "Lycée Français Charles De Gaulle de Londres",
+      "Lycée Français Charles de Gaulle de  Londres"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/sovann-linden/"
+    },
+    "2386466": {
+     "name": "Alexis Bonnafont",
+     "title": "Founder/CTO",
+     "schools": [
+      "Stanford University",
+      "Ecole Polytechnique, Paris",
+      "Collège Stanislas Paris"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/alexis-bonnafont"
+    }
+   },
+   "outcome": "no-canadian-link",
+   "db_id": null
+  },
+  "exin-therapeutics": {
+   "name": "Exin Therapeutics",
+   "website": "https://www.exintherapeutics.com/",
+   "location": "San Francisco",
+   "first_seen": "2026-12-16",
+   "founders": {
+    "1960104": {
+     "name": "Gabriel Ocana Santero",
+     "title": "Founder/CEO",
+     "schools": [
+      "University of Oxford",
+      "Universidad Autónoma de Madrid",
+      "I.E.S. Marques de Suanzes"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/gabriel-ocana-santero-85b41819a"
+    },
+    "1960211": {
+     "name": "Marko Tvrdic",
+     "title": "Founder/COO",
+     "schools": [
+      "University of Oxford",
+      "University of Edinburgh"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/marko-tvrdic/"
+    }
+   },
+   "outcome": "no-canadian-link",
+   "db_id": null
+  },
+  "exla": {
+   "name": "Exla",
+   "website": "https://exla.ai/",
+   "location": "San Francisco",
+   "first_seen": "2026-12-16",
+   "founders": {
+    "956313": {
+     "name": "Viraat Das",
+     "title": "Founder/CEO",
+     "schools": [
+      "Purdue University"
+     ],
+     "flags": [],
+     "linkedin": "https://linkedin.com/in/viraatdas"
+    },
+    "2212412": {
+     "name": "Pranav Nair",
+     "title": "Founder/CTO",
+     "schools": [
+      "Purdue University"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/pranavnair311/"
+    }
+   },
+   "outcome": "no-canadian-link",
+   "db_id": null
+  },
+  "finbar": {
+   "name": "Finbar",
+   "website": "https://finbar.com",
+   "location": "London, United Kingdom",
+   "first_seen": "2026-12-16",
+   "founders": {
+    "2312013": {
+     "name": "Edward Huang",
+     "title": "Founder/CEO",
+     "schools": [
+      "University of Oxford"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/edward-huang-cfa-8807b4149/"
+    },
+    "2375293": {
+     "name": "Robin Gan",
+     "title": "Founder/CTO",
+     "schools": [
+      "University of Oxford"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/robin-gan-180060126"
+    }
+   },
+   "outcome": "no-canadian-link",
+   "db_id": null
+  },
+  "flowtel": {
+   "name": "Flowtel",
+   "website": "https://flowtel.ai",
+   "location": "San Francisco",
+   "first_seen": "2026-12-16",
+   "founders": {
+    "824876": {
+     "name": "Eylon Miz",
+     "title": "Founder/CEO",
+     "schools": [
+      "The Open University of Israel"
+     ],
+     "flags": [],
+     "linkedin": "https://linkedin.com/in/eylonmiz"
+    }
+   },
+   "outcome": "no-canadian-link",
+   "db_id": null
+  },
+  "forge-automation": {
+   "name": "Forge Automation",
+   "website": "https://www.forgeautomation.ca",
+   "location": "Toronto, Canada",
+   "first_seen": "2026-12-16",
+   "founders": {
+    "1502123": {
+     "name": "Timothy Seto",
+     "title": "Founder/CEO",
+     "schools": [
+      "University of Waterloo"
+     ],
+     "flags": [
+      "University of Waterloo",
+      "bio: Waterloo"
+     ],
+     "linkedin": "https://linkedin.com/in/timmy-seto"
+    },
+    "1631233": {
+     "name": "Walter Raftus",
+     "title": "Founder/CTO",
+     "schools": [
+      "University of Waterloo"
+     ],
+     "flags": [
+      "University of Waterloo",
+      "bio: Waterloo"
+     ],
+     "linkedin": "https://linkedin.com/in/walterraftus"
+    }
+   },
+   "outcome": "excluded",
+   "db_id": null,
+   "decided": "2026-12-16",
+   "note": "Founders qualify (Waterloo Eng 2022), but Forge Automation Corp. is Canadian: CRA BN 743355109, two NRC IRAP grants (IRAP requires Canadian incorporation), North York address on its Apr 2024 Form D (read on formds.com), Toronto HQ; no US parent found. Recheck if a Delaware parent appears."
+  },
+  "fuse-ai": {
+   "name": "Fuse AI",
+   "website": "https://fuseai.com/",
+   "location": "San Francisco",
+   "first_seen": "2026-12-16",
+   "founders": {
+    "1530683": {
+     "name": "Saurav Bubber",
+     "title": "Founder/CEO",
+     "schools": [
+      "Università Commerciale 'Luigi Bocconi'",
+      "Ivey Business School at Western University"
+     ],
+     "flags": [
+      "Ivey Business School at Western University"
+     ],
+     "linkedin": "https://linkedin.com/in/sauravbubber"
+    },
+    "1134000": {
+     "name": "Imogen Low",
+     "title": "Founder/CTO",
+     "schools": [
+      "University of Technology, Sydney (Dropped Out)"
+     ],
+     "flags": [],
+     "linkedin": "https://linkedin.com/in/imogen-low"
+    }
+   },
+   "outcome": "in-db",
+   "db_id": "fuseai",
+   "decided": "2026-12-16",
+   "note": "DB entry fuseai (FuseAI): website moved tryfuse.ai -> fuseai.com, updated 16 Dec 2026."
+  },
+  "g-lnk": {
+   "name": "G LNK",
+   "website": "https://glnkco.com/",
+   "location": "New York City, NY",
+   "first_seen": "2026-12-16",
+   "founders": {
+    "2366179": {
+     "name": "Rayan Ghandour",
+     "title": "Founder/CEO",
+     "schools": [
+      "University of Chicago"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/rayan-ghandour-75191618a/"
+    },
+    "2360566": {
+     "name": "Raouf Abujaber",
+     "title": "Founder/CTO",
+     "schools": [
+      "University of Chicago"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/raouf-abujaber-169330256/"
+    }
+   },
+   "outcome": "no-canadian-link",
+   "db_id": null
+  },
+  "gale": {
+   "name": "Gale",
+   "website": "https://galevisa.com",
+   "location": "San Francisco",
+   "first_seen": "2026-12-16",
+   "founders": {
+    "1760440": {
+     "name": "Rahul Gudise",
+     "title": "Founder/CEO",
+     "schools": [
+      "University of Waterloo"
+     ],
+     "flags": [
+      "University of Waterloo",
+      "bio: Canad",
+      "bio: Waterloo"
+     ],
+     "linkedin": "https://linkedin.com/in/rahulgudise"
+    },
+    "1751117": {
+     "name": "Haokun Qin",
+     "title": "Founder/CPO",
+     "schools": [
+      "University of Waterloo"
+     ],
+     "flags": [
+      "University of Waterloo",
+      "bio: Waterloo"
+     ],
+     "linkedin": "https://linkedin.com/in/haokun-qin"
+    },
+    "1997743": {
+     "name": "Rishabh Sambare",
+     "title": "Founder/CTO",
+     "schools": [
+      "Y Combinator",
+      "University of Waterloo"
+     ],
+     "flags": [
+      "University of Waterloo",
+      "bio: Canad",
+      "bio: Waterloo"
+     ],
+     "linkedin": "https://linkedin.com/in/rishabhsamb"
+    }
+   },
+   "outcome": "in-db",
+   "db_id": "gale"
+  },
+  "general-trajectory": {
+   "name": "General Trajectory",
+   "website": "https://www.generaltrajectory.com/",
+   "location": "Los Angeles, CA",
+   "first_seen": "2026-12-16",
+   "founders": {
+    "1366241": {
+     "name": "Joshua Belofsky",
+     "title": "Founder/CEO",
+     "schools": [
+      "University of Chicago"
+     ],
+     "flags": [],
+     "linkedin": "https://linkedin.com/in/joshua-belofsky-25328523b"
+    }
+   },
+   "outcome": "no-canadian-link",
+   "db_id": null
+  },
+  "goodshelf": {
+   "name": "Goodshelf",
+   "website": "https://goodshelf.com",
+   "location": "San Francisco",
+   "first_seen": "2026-12-16",
+   "founders": {
+    "2074409": {
+     "name": "Kaushik Mahorker",
+     "title": "Founder/CEO",
+     "schools": [
+      "University of California, Los Angeles",
+      "University of California, Santa Barbara",
+      "Monta Vista High School"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/kaushikmahorker"
+    }
+   },
+   "outcome": "no-canadian-link",
+   "db_id": null
+  },
+  "harbera": {
+   "name": "Harbera",
+   "website": "https://harbera.com/",
+   "location": "New York City, NY",
+   "first_seen": "2026-12-16",
+   "founders": {
+    "582417": {
+     "name": "Sophia Clark",
+     "title": "Founder/CEO",
+     "schools": [
+      "Harvard University",
+      "Ecole Polytechnique, Paris"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/sophia-c-07a508b8/"
+    },
+    "1991575": {
+     "name": "Veronica Nutting",
+     "title": "Founder/CTO",
+     "schools": [
+      "Harvard University",
+      "Phillips Academy"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/veronicanutting/"
+    }
+   },
+   "outcome": "no-canadian-link",
+   "db_id": null
+  },
+  "harper": {
+   "name": "Harper",
+   "website": "https://www.harperinsure.com/",
+   "location": "San Francisco",
+   "first_seen": "2026-12-16",
+   "founders": {
+    "1653612": {
+     "name": "Dakotah Rice",
+     "title": "Founder/CEO",
+     "schools": [
+      "Harvard Business School",
+      "Brown University",
+      "Gwinnett School of Mathematics Science and Technology"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/dakotahrice/"
+    },
+    "1654704": {
+     "name": "Tushar Nair",
+     "title": "Founder/CTO",
+     "schools": [
+      "Illinois Institute of Technology"
+     ],
+     "flags": [],
+     "linkedin": "https://linkedin.com/in/tushar-nair-100787144"
+    }
+   },
+   "outcome": "no-canadian-link",
+   "db_id": null
+  },
+  "healthkey": {
+   "name": "HealthKey",
+   "website": "https://gethealthkey.com/",
+   "location": "Austin, TX",
+   "first_seen": "2026-12-16",
+   "founders": {
+    "105349": {
+     "name": "Josh Sabol",
+     "title": "Founder/CEO",
+     "schools": [
+      "Arizona State University"
+     ],
+     "flags": [],
+     "linkedin": "https://linkedin.com/in/joshsabol"
+    }
+   },
+   "outcome": "no-canadian-link",
+   "db_id": null
+  },
+  "hey-telo": {
+   "name": "Hey Telo",
+   "website": "https://www.heytelo.com",
+   "location": "Germany",
+   "first_seen": "2026-12-16",
+   "founders": {
+    "1101892": {
+     "name": "Christopher Grittner",
+     "title": "Founder/CEO",
+     "schools": [
+      "Manage and More by UnternehmerTUM",
+      "University of Cambridge, Judge Business School",
+      "Technical University of Munich",
+      "National University of Singapore",
+      "FOM Hochschule für Oekonomie & Management",
+      "Y Combinator"
+     ],
+     "flags": [],
+     "linkedin": "https://linkedin.com/in/christopher-grittner"
+    },
+    "1069014": {
+     "name": "Daniel Grittner",
+     "title": "Founder/CTO",
+     "schools": [
+      "ETH Zürich - Swiss Federal Institute of Technology Zurich",
+      "Technical University of Munich"
+     ],
+     "flags": [],
+     "linkedin": "https://linkedin.com/in/daniel-m-grittner"
+    }
+   },
+   "outcome": "no-canadian-link",
+   "db_id": null
+  },
+  "hud": {
+   "name": "HUD",
+   "website": "https://www.hud.ai",
+   "location": "San Francisco",
+   "first_seen": "2026-12-16",
+   "founders": {
+    "738085": {
+     "name": "Jay Ram",
+     "title": "Founder/CEO",
+     "schools": [
+      "Columbia University"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/jay-ram-29003b198/"
+    },
+    "1308385": {
+     "name": "Lorenss M.",
+     "title": "Founder",
+     "schools": [
+      "Yale University"
+     ],
+     "flags": [],
+     "linkedin": "https://linkedin.com/in/lorenss"
+    },
+    "353935": {
+     "name": "Parth Patel",
+     "title": "Founder/CTO",
+     "schools": [
+      "Rutgers University"
+     ],
+     "flags": [],
+     "linkedin": "https://linkedin.com/in/parth220"
+    }
+   },
+   "outcome": "no-canadian-link",
+   "db_id": null
+  },
+  "infinite": {
+   "name": "Infinite",
+   "website": "https://infinite.net",
+   "location": "San Francisco",
+   "first_seen": "2026-12-16",
+   "founders": {
+    "39977": {
+     "name": "Nikhil Srinivasan",
+     "title": "Founder/CEO",
+     "schools": [
+      "Rensselaer Polytechnic Institute"
+     ],
+     "flags": [],
+     "linkedin": "https://linkedin.com/in/nikhilsrinivasan"
+    },
+    "661959": {
+     "name": "Raj Lad",
+     "title": "Founder/CTO",
+     "schools": [
+      "University of Waterloo"
+     ],
+     "flags": [
+      "University of Waterloo"
+     ],
+     "linkedin": "https://www.linkedin.com/in/rajlad/"
+    }
+   },
+   "outcome": "added",
+   "db_id": null,
+   "decided": "2026-12-16",
+   "note": "Raj Lad (CTO): Waterloo Engineering (BASc). Infinite Agents, Inc., Delaware-law terms; HQ San Francisco (Presidio)."
+  },
+  "instinct-space": {
+   "name": "Instinct Space",
+   "website": "https://www.instinct-space.com/",
+   "location": "London, United Kingdom",
+   "first_seen": "2026-12-16",
+   "founders": {
+    "1741395": {
+     "name": "Alex Pinel Neparidze",
+     "title": "Founder",
+     "schools": [
+      "University College London",
+      "Queen Mary University of London"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/alex-pinel/"
+    },
+    "2390225": {
+     "name": "Joaquim Dickson",
+     "title": "Founder/CTO",
+     "schools": [
+      "University College London",
+      "Imperial College London"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/joaquim-ropd/"
+    },
+    "1830493": {
+     "name": "Ashwin Iyer",
+     "title": "Founder",
+     "schools": [
+      "University of Cambridge",
+      "Queen Mary University of London"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/ashwin-iyer-626263245/"
+    }
+   },
+   "outcome": "no-canadian-link",
+   "db_id": null
+  },
+  "inversion-semiconductor": {
+   "name": "Inversion Semiconductor",
+   "website": "https://www.inversionsemi.com",
+   "location": "San Francisco",
+   "first_seen": "2026-12-16",
+   "founders": {
+    "1787486": {
+     "name": "Rohan Karthik",
+     "title": "Founder/CEO",
+     "schools": [
+      "Imperial College London"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/rohan-karthik-60a0b61b7/"
+    },
+    "2326493": {
+     "name": "Daniel Vega",
+     "title": "Founder/CTO",
+     "schools": [
+      "University College London",
+      "Cypress High School",
+      "Y Combinator",
+      "University of California, Irvine"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/daniel-r-vega/"
+    }
+   },
+   "outcome": "no-canadian-link",
+   "db_id": null
+  },
+  "karoo": {
+   "name": "Karoo",
+   "website": "https://www.karoo.ca",
+   "location": "Toronto, Canada",
+   "first_seen": "2026-12-16",
+   "founders": {
+    "1867063": {
+     "name": "Jeanot Dawson",
+     "title": "Founder/CEO",
+     "schools": [
+      "University of Exeter",
+      "International School of Geneva"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/jeanot-dawson-67191b17?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app"
+    },
+    "2202197": {
+     "name": "Hugo Markland",
+     "title": "Founder",
+     "schools": [
+      "University of Oxford"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/hugo-markland-cfa-712409125/"
+    },
+    "1876466": {
+     "name": "Oliver Lambson",
+     "title": "Founder/CTO",
+     "schools": [
+      "University of Cambridge",
+      "Stellenbosch University"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/oliverlambson/"
+    }
+   },
+   "outcome": "no-canadian-link",
+   "db_id": null
+  },
+  "karsa": {
+   "name": "Karsa",
+   "website": "https://gokarsa.com/",
+   "location": "New York City, NY",
+   "first_seen": "2026-12-16",
+   "founders": {
+    "1110862": {
+     "name": "Shahryar Hasnani",
+     "title": "Founder/CEO",
+     "schools": [
+      "Northwestern University",
+      "American School of Dubai"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/shahryar-hasnani/"
+    },
+    "951402": {
+     "name": "Dale Wilson",
+     "title": "Founder/CTO",
+     "schools": [
+      "University of Virginia",
+      "Loudon Academy of Science"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/dalewilson21/"
+    }
+   },
+   "outcome": "no-canadian-link",
+   "db_id": null
+  },
+  "ladderai": {
+   "name": "Ladder",
+   "website": "https://ladderai.com",
+   "location": "San Francisco",
+   "first_seen": "2026-12-16",
+   "founders": {
+    "2345302": {
+     "name": "David Tondreau",
+     "title": "Founder/CEO",
+     "schools": [
+      "University of California, Berkeley",
+      "University of Virginia"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/david-tondreau/"
+    },
+    "833145": {
+     "name": "Will Cray",
+     "title": "Founder/President",
+     "schools": [
+      "The University of Texas at Austin",
+      "University of Virginia"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/willcray/"
+    }
+   },
+   "outcome": "no-canadian-link",
+   "db_id": null
+  },
+  "leaping-ai": {
+   "name": "Leaping AI",
+   "website": "https://www.leapingai.com",
+   "location": "San Francisco",
+   "first_seen": "2026-12-16",
+   "founders": {
+    "1218980": {
+     "name": "Kevin Wu",
+     "title": "Founder/CEO",
+     "schools": [
+      "Technical University of Munich",
+      "Center for Digital Technology and Management",
+      "Carnegie Mellon University"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/kevin-wu-452a6393/"
+    },
+    "2682699": {
+     "name": "Arkadiy Telegin",
+     "title": "Founder",
+     "schools": [
+      "Technical University of Munich"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/a-telegin"
+    }
+   },
+   "outcome": "no-canadian-link",
+   "db_id": null
+  },
+  "liquid-compute": {
+   "name": "Liquid Compute",
+   "website": "https://www.liquidcompute.com",
+   "location": "New York City, NY",
+   "first_seen": "2026-12-16",
+   "founders": {
+    "1526382": {
+     "name": "Ronit Jain",
+     "title": "Founder/CEO",
+     "schools": [
+      "University of California, Berkeley",
+      "Maggie L. Walker Governor's School for Government and International Studies"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/ronitjain5"
+    },
+    "2378932": {
+     "name": "Aarav Patel",
+     "title": "Founder/CTO",
+     "schools": [
+      "University of California, Berkeley"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/aaravpatel04"
+    }
+   },
+   "outcome": "no-canadian-link",
+   "db_id": null
+  },
+  "lopus": {
+   "name": "Lopus",
+   "website": "https://lopus.ai",
+   "location": "San Francisco",
+   "first_seen": "2026-12-16",
+   "founders": {
+    "1017454": {
+     "name": "Aamish Ahmad Beg",
+     "title": "Founder/CEO",
+     "schools": [
+      "Dartmouth College"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/aamish-ahmad-beg/"
+    },
+    "2379881": {
+     "name": "Danylo Borodchuk",
+     "title": "Founder",
+     "schools": [
+      "Dartmouth College",
+      "National Technical University of Ukraine 'Kyiv Polytechnic Institute'"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/danylo-borodchuk/"
+    }
+   },
+   "outcome": "no-canadian-link",
+   "db_id": null
+  },
+  "lucid": {
+   "name": "Lucid",
+   "website": "https://lucid.ai",
+   "location": "San Francisco",
+   "first_seen": "2026-12-16",
+   "founders": {
+    "1134468": {
+     "name": "Rami Seid",
+     "title": "Founder/CTO",
+     "schools": [
+      "Select Distance School"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/rami-mohammed-seid/"
+    }
+   },
+   "outcome": "no-canadian-link",
+   "db_id": null
+  },
+  "lucidic-ai": {
+   "name": "Lucidic AI",
+   "website": "https://lucidic.ai",
+   "location": "San Francisco",
+   "first_seen": "2026-12-16",
+   "founders": {
+    "2183616": {
+     "name": "Abhinav Sinha",
+     "title": "Founder/CEO",
+     "schools": [
+      "Stanford University",
+      "Dulles High School"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/abhinavsinha15/"
+    },
+    "2373805": {
+     "name": "Andy Liang",
+     "title": "Founder/CTO",
+     "schools": [
+      "Stanford University",
+      "Eric Hamber Secondary School"
+     ],
+     "flags": [
+      "Eric Hamber Secondary School",
+      "bio: Canad"
+     ],
+     "linkedin": "https://www.linkedin.com/in/andyliang223/"
+    },
+    "2373806": {
+     "name": "Jeremy Tian",
+     "title": "Founder",
+     "schools": [
+      "Stanford University",
+      "Park Tudor High School"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/jeremy-tian-a2076a239/"
+    }
+   },
+   "outcome": "in-db",
+   "db_id": "lucidic-ai"
+  },
+  "macadamia": {
+   "name": "Macadamia",
+   "website": "https://macadamialabs.com",
+   "location": "Amsterdam, Netherlands",
+   "first_seen": "2026-12-16",
+   "founders": {
+    "1605924": {
+     "name": "Abel Van Steenweghen",
+     "title": "Founder/CEO",
+     "schools": [
+      "TU Delft"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/abelvs/"
+    }
+   },
+   "outcome": "no-canadian-link",
+   "db_id": null
+  },
+  "maritime-fusion": {
+   "name": "Maritime Fusion",
+   "website": "https://maritimefusion.com",
+   "location": "San Francisco",
+   "first_seen": "2026-12-16",
+   "founders": {
+    "2336806": {
+     "name": "Justin Cohen",
+     "title": "Founder/CEO",
+     "schools": [
+      "Columbia University",
+      "North Carolina State University",
+      "Nyack High School"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/justin-cohen707"
+    },
+    "2364454": {
+     "name": "Jason Kaufmann",
+     "title": "Founder/CTO",
+     "schools": [
+      "University of Pennsylvania"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/jasonskaufmann/"
+    }
+   },
+   "outcome": "no-canadian-link",
+   "db_id": null
+  },
+  "mastra": {
+   "name": "Mastra",
+   "website": "https://mastra.ai",
+   "location": "San Francisco",
+   "first_seen": "2026-12-16",
+   "founders": {
+    "153911": {
+     "name": "Sam Bhagwat",
+     "title": "Founder/CEO",
+     "schools": [
+      "Stanford University"
+     ],
+     "flags": [],
+     "linkedin": "https://linkedin.com/in/sambhagwat"
+    },
+    "2249037": {
+     "name": "Abhi Aiyer",
+     "title": "Founder/CTO",
+     "schools": [
+      "University of California, San Diego"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/abhi-aiyer-aa41bb42/"
+    },
+    "2131238": {
+     "name": "Shane Thomas",
+     "title": "Founder",
+     "schools": [
+      "Dakota State University"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/smthomas3"
+    }
+   },
+   "outcome": "no-canadian-link",
+   "db_id": null
+  },
+  "mecha-health": {
+   "name": "Mecha Health",
+   "website": "https://www.mecha-health.ai/",
+   "location": "Dallas, TX",
+   "first_seen": "2026-12-16",
+   "founders": {
+    "1653084": {
+     "name": "Ahmed Abdulaal",
+     "title": "Founder/CEO",
+     "schools": [
+      "UCL - Microsoft",
+      "Imperial College London",
+      "Royal College of Surgeons"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/ahmed-abdulaal-5b8b6a295/"
+    },
+    "2219237": {
+     "name": "Hugo Fry",
+     "title": "Founder",
+     "schools": [
+      "University of Cambridge",
+      "Queen Elizabeth's Grammar School, Alford UK"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/hugo-fry-825828271/"
+    },
+    "2209530": {
+     "name": "Ayodeji Ijishakin",
+     "title": "Founder",
+     "schools": [
+      "University College London",
+      "King's College London, U. of London",
+      "University of Kent"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/ayodeji-ijishakin-b6208b1a9/"
+    },
+    "2272824": {
+     "name": "Nina Montaña Brown",
+     "title": "Founder/CTO",
+     "schools": [
+      "University College London"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/nina-monta%C3%B1a-brown-6aa24b133/"
+    }
+   },
+   "outcome": "no-canadian-link",
+   "db_id": null
+  },
+  "mentra": {
+   "name": "Mentra",
+   "website": "https://mentra.glass",
+   "location": "San Francisco",
+   "first_seen": "2026-12-16",
+   "founders": {
+    "899367": {
+     "name": "Cayden Pierce",
+     "title": "Founder/CEO",
+     "schools": [
+      "MIT Media Lab",
+      "Western University"
+     ],
+     "flags": [
+      "Western University"
+     ],
+     "linkedin": "https://www.linkedin.com/in/cayden-pierce/"
+    },
+    "590151": {
+     "name": "Alexander Israelov",
+     "title": "Founder",
+     "schools": [
+      "University of Colorado Boulder"
+     ],
+     "flags": [],
+     "linkedin": "https://linkedin.com/in/alexanderisraelov"
+    }
+   },
+   "outcome": "in-db",
+   "db_id": "mentra"
+  },
+  "mercura": {
+   "name": "Mercura",
+   "website": "https://www.mercura.ai",
+   "location": "Germany",
+   "first_seen": "2026-12-16",
+   "founders": {
+    "2084930": {
+     "name": "Lukas Bock",
+     "title": "Founder/CEO",
+     "schools": [
+      "University of Cambridge",
+      "Center for Digital Technology and Management",
+      "Technical University of Munich",
+      "Sorbonne Université"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/lukas-bock-7636a0131"
+    },
+    "555541": {
+     "name": "Stefan Zheng",
+     "title": "Founder/CPO",
+     "schools": [
+      "Technical University Munich",
+      "Center for Digital Technology and Management (CDTM)",
+      "Technical University of Munich",
+      "Harvard Business School",
+      "Harvard University",
+      "Massachusetts Institute of Technology",
+      "Center for Digital Technology and Management",
+      "Technische Universität Darmstadt",
+      "University Of California",
+      "University of California, San Diego",
+      "Wolfgang-Ernst-Gymnasium Buedingen"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/stefan-zheng/"
+    },
+    "4163420": {
+     "name": "Sean Sdahl",
+     "title": "Founder",
+     "schools": [],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/sean-sdahl/"
+    }
+   },
+   "outcome": "no-canadian-link",
+   "db_id": null,
+   "decided": "2026-12-16",
+   "note": "Sean Sdahl: German-educated (Paracelsus-Gymnasium Hohenheim, TU Munich); company in Munich and New York."
+  },
+  "mesh-2": {
+   "name": "Mesh",
+   "website": "http://www.usemesh.com",
+   "location": "San Francisco",
+   "first_seen": "2026-12-16",
+   "founders": {
+    "1492732": {
+     "name": "Erin Kim",
+     "title": "Founder/CEO",
+     "schools": [
+      "Washington University in St. Louis - Olin Business School",
+      "Bergen County Academies",
+      "Y Combinator"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/erinkim720/"
+    },
+    "2331870": {
+     "name": "Nandini Ramakrishnan",
+     "title": "Founder",
+     "schools": [
+      "Carnegie Mellon University"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/nandiniramakrishnan/"
+    }
+   },
+   "outcome": "no-canadian-link",
+   "db_id": null
+  },
+  "misprint": {
+   "name": "Misprint",
+   "website": "https://www.misprint.com",
+   "location": "New York City, NY",
+   "first_seen": "2026-12-16",
+   "founders": {
+    "2304336": {
+     "name": "Eva Herget",
+     "title": "Founder/CEO",
+     "schools": [
+      "University of Chicago",
+      "Phillips Exeter Academy"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/eva-herget/"
+    }
+   },
+   "outcome": "no-canadian-link",
+   "db_id": null
+  },
+  "miyagi-labs": {
+   "name": "Miyagi Labs",
+   "website": "https://miyagilabs.ai",
+   "location": "New York City, NY",
+   "first_seen": "2026-12-16",
+   "founders": {
+    "2421683": {
+     "name": "Tyrone Davis III",
+     "title": "Founder/CEO",
+     "schools": [
+      "Massachusetts Institute of Technology"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/tyroned3/"
+    },
+    "546268": {
+     "name": "Guang Cui",
+     "title": "Founder/CTO",
+     "schools": [
+      "Massachusetts Institute of Technology",
+      "Montgomery Blair High School"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/guang-cui-40140a89/"
+    }
+   },
+   "outcome": "no-canadian-link",
+   "db_id": null
+  },
+  "mosaic-2": {
+   "name": "Mosaic",
+   "website": "https://mosaic.so",
+   "location": "San Francisco",
+   "first_seen": "2026-12-16",
+   "founders": {
+    "579449": {
+     "name": "Adish Jain",
+     "title": "Founder/CEO",
+     "schools": [
+      "University of California, Berkeley",
+      "Lynbrook High School"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/adish-jain/"
+    },
+    "915744": {
+     "name": "Kyle Wade",
+     "title": "Founder/CTO",
+     "schools": [
+      "University of California, San Diego"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/kylewade13731/"
+    }
+   },
+   "outcome": "no-canadian-link",
+   "db_id": null,
+   "decided": "2026-12-16",
+   "note": "Name-only match with DB Mosaic (mosaic.pe, NYC deal modeling); this is mosaic.so, a different company; no founder flagged."
+  },
+  "mundo-ai": {
+   "name": "Mundo AI",
+   "website": "https://mundoai.world",
+   "location": "Vancouver, Canada",
+   "first_seen": "2026-12-16",
+   "founders": {
+    "750534": {
+     "name": "Jason Liao",
+     "title": "Founder/CEO",
+     "schools": [
+      "The University of British Columbia",
+      "Tsinghua University"
+     ],
+     "flags": [
+      "The University of British Columbia",
+      "bio: Canad"
+     ],
+     "linkedin": "https://www.linkedin.com/in/jasonliao02/"
+    },
+    "984513": {
+     "name": "Naijide Anwaer",
+     "title": "Founder",
+     "schools": [
+      "The University of British Columbia"
+     ],
+     "flags": [
+      "The University of British Columbia"
+     ],
+     "linkedin": "https://www.linkedin.com/in/naijide-anwaer"
+    },
+    "2380741": {
+     "name": "Garreth Lee",
+     "title": "Founder",
+     "schools": [
+      "The University of British Columbia"
+     ],
+     "flags": [
+      "The University of British Columbia"
+     ],
+     "linkedin": "https://www.linkedin.com/in/garrethlee"
+    },
+    "1060697": {
+     "name": "Kenneth Wu",
+     "title": "Founder",
+     "schools": [],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/wukenneth/"
+    }
+   },
+   "outcome": "in-db",
+   "db_id": "mundo-ai",
+   "decided": "2026-12-16",
+   "note": "HQ blanked: YC now says Vancouver and all jobs are on-site in Vancouver; terms name Mundo AI Inc. under Delaware law with only a Dover registered-agent address."
+  },
+  "nitrode": {
+   "name": "Nitrode",
+   "website": "https://www.nitrode.com",
+   "location": "San Francisco",
+   "first_seen": "2026-12-16",
+   "founders": {
+    "1654263": {
+     "name": "Ben Kim",
+     "title": "Founder/CEO",
+     "schools": [
+      "Cornell University",
+      "Korea International School"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/ben-yoonsung-kim/"
+    },
+    "1654842": {
+     "name": "Sejoon Chang",
+     "title": "Founder/COO",
+     "schools": [
+      "Stanford University"
+     ],
+     "flags": [],
+     "linkedin": "https://linkedin.com/in/sejoonchang"
+    },
+    "1654330": {
+     "name": "Brian La",
+     "title": "Founder/CTO",
+     "schools": [
+      "Cornell University College of Engineering",
+      "Homestead High School"
+     ],
+     "flags": [],
+     "linkedin": "https://linkedin.com/in/brianyla"
+    }
+   },
+   "outcome": "no-canadian-link",
+   "db_id": null
+  },
+  "oki": {
+   "name": "Oki",
+   "website": "https://okihome.ai",
+   "location": "San Francisco",
+   "first_seen": "2026-12-16",
+   "founders": {
+    "341385": {
+     "name": "Luofei Chen",
+     "title": "Founder/CEO",
+     "schools": [
+      "University of California, Berkeley"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/luofei-c/"
+    }
+   },
+   "outcome": "no-canadian-link",
+   "db_id": null
+  },
+  "olive": {
+   "name": "Olive",
+   "website": "https://fromolive.com",
+   "location": "San Francisco",
+   "first_seen": "2026-12-16",
+   "founders": {
+    "595992": {
+     "name": "Bardia Safari",
+     "title": "Founder/CEO",
+     "schools": [
+      "Stanford University"
+     ],
+     "flags": [],
+     "linkedin": "https://linkedin.com/in/bardiasafari"
+    },
+    "545673": {
+     "name": "Shrey Gupta",
+     "title": "Founder/CTO",
+     "schools": [
+      "University of California, Davis"
+     ],
+     "flags": [],
+     "linkedin": "https://linkedin.com/in/shreygups"
+    }
+   },
+   "outcome": "no-canadian-link",
+   "db_id": null
+  },
+  "onlook": {
+   "name": "Onlook",
+   "website": "https://onlook.com/",
+   "location": "San Francisco",
+   "first_seen": "2026-12-16",
+   "founders": {
+    "137575": {
+     "name": "Daniel Farrell",
+     "title": "Founder/CEO",
+     "schools": [
+      "University of Denver",
+      "St Marys School"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/danielrfarrell/"
+    }
+   },
+   "outcome": "no-canadian-link",
+   "db_id": null
+  },
+  "openintake": {
+   "name": "OpenIntake",
+   "website": "https://www.openintake.ai/",
+   "location": "New York City, NY",
+   "first_seen": "2026-12-16",
+   "founders": {
+    "2375948": {
+     "name": "Yash Sahota",
+     "title": "Founder",
+     "schools": [
+      "Cornell University"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/yashsahota"
+    },
+    "2371405": {
+     "name": "Grayson Pike",
+     "title": "Founder",
+     "schools": [
+      "The University of Texas at Austin"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/graysonpike/"
+    }
+   },
+   "outcome": "no-canadian-link",
+   "db_id": null
+  },
+  "operand": {
+   "name": "Operand",
+   "website": "https://www.operand.com/",
+   "location": "New York City, NY",
+   "first_seen": "2026-12-16",
+   "founders": {
+    "1973960": {
+     "name": "Ram Gorthi",
+     "title": "Founder",
+     "schools": [
+      "Dartmouth College",
+      "Bellarmine College Preparatory"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/ramgorthi"
+    },
+    "1967861": {
+     "name": "Akhil Iyengar",
+     "title": "Founder",
+     "schools": [
+      "Cornell University",
+      "Bellarmine College Preparatory"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/akhiliyengar/"
+    },
+    "1973001": {
+     "name": "Arjun Sahney",
+     "title": "Founder",
+     "schools": [],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/arjun-sahney-40b88624b/"
+    }
+   },
+   "outcome": "no-canadian-link",
+   "db_id": null,
+   "decided": "2026-12-16",
+   "note": "Arjun Sahney: Dartmouth CS/physics '26; nothing points to Canada."
+  },
+  "optifye-ai": {
+   "name": "Optifye.ai",
+   "website": "https://www.optifye.ai",
+   "location": "New Delhi, India",
+   "first_seen": "2026-12-16",
+   "founders": {
+    "1289176": {
+     "name": "Vivaan Baid",
+     "title": "Founder/CEO",
+     "schools": [
+      "Duke University",
+      "Jayshree Periwal International School"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/vivaan-baid-119415177/"
+    },
+    "2122711": {
+     "name": "Kushal Mohta",
+     "title": "Founder",
+     "schools": [
+      "Duke University",
+      "Dhirubhai Ambani International School",
+      "VIBGYOR Group of Schools"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/kushal-mohta-6926931b4/"
+    }
+   },
+   "outcome": "no-canadian-link",
+   "db_id": null
+  },
+  "orbital-operations": {
+   "name": "Orbital Operations",
+   "website": "https://www.orbitalops.tech/",
+   "location": "Los Angeles, CA",
+   "first_seen": "2026-12-16",
+   "founders": {
+    "2270355": {
+     "name": "Ben Schleuniger",
+     "title": "Founder/CEO",
+     "schools": [
+      "MIT Professional Education",
+      "University of California, Riverside",
+      "University of California Riverside Extension",
+      "Murrieta Valley High School"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/bschleuniger/"
+    },
+    "2288560": {
+     "name": "Ross Doherty",
+     "title": "Founder/COO",
+     "schools": [
+      "Case Western Reserve University"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/ross-doherty-992a2790"
+    }
+   },
+   "outcome": "no-canadian-link",
+   "db_id": null
+  },
+  "osmosis": {
+   "name": "Osmosis",
+   "website": "https://osmosis.ai/",
+   "location": "San Francisco",
+   "first_seen": "2026-12-16",
+   "founders": {
+    "695591": {
+     "name": "Kasey Zhang",
+     "title": "Founder/CEO",
+     "schools": [
+      "Northeastern University"
+     ],
+     "flags": [],
+     "linkedin": "https://linkedin.com/in/kasey-zhang"
+    },
+    "1479747": {
+     "name": "Andy Lyu",
+     "title": "Founder/CTO",
+     "schools": [
+      "Boston University"
+     ],
+     "flags": [],
+     "linkedin": "https://linkedin.com/in/baiqingl"
+    }
+   },
+   "outcome": "no-canadian-link",
+   "db_id": null
+  },
+  "outlit": {
+   "name": "Outlit",
+   "website": "https://outlit.ai/",
+   "location": "San Francisco",
+   "first_seen": "2026-12-16",
+   "founders": {
+    "1927158": {
+     "name": "Josh Earle",
+     "title": "Founder/CEO",
+     "schools": [
+      "Y Combinator",
+      "Carleton University"
+     ],
+     "flags": [
+      "Carleton University"
+     ],
+     "linkedin": "https://www.linkedin.com/in/joshearle/"
+    },
+    "995863": {
+     "name": "Leo Paz",
+     "title": "Founder/CTO",
+     "schools": [
+      "Carleton University"
+     ],
+     "flags": [
+      "Carleton University"
+     ],
+     "linkedin": "https://linkedin.com/in/leo-paz"
+    }
+   },
+   "outcome": "in-db",
+   "db_id": "outlit"
+  },
+  "outship": {
+   "name": "Outship",
+   "website": "https://outship.ai",
+   "location": "San Francisco",
+   "first_seen": "2026-12-16",
+   "founders": {
+    "979984": {
+     "name": "Saner Cakir",
+     "title": "Founder/CEO",
+     "schools": [
+      "University of California, Berkeley"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/saner-cakir-697385300/"
+    },
+    "1639012": {
+     "name": "Kayla Lee",
+     "title": "Founder/COO",
+     "schools": [
+      "University of California, Berkeley"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/kayla-lee-715149160/"
+    }
+   },
+   "outcome": "no-canadian-link",
+   "db_id": null
+  },
+  "overstand-labs": {
+   "name": "Overstand Labs",
+   "website": "https://overstandlabs.com",
+   "location": "New York City, NY",
+   "first_seen": "2026-12-16",
+   "founders": {
+    "1993194": {
+     "name": "Mihir Patil",
+     "title": "Founder/CTO",
+     "schools": [
+      "University of California, Berkeley"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/mihirnpatil/"
+    },
+    "282405": {
+     "name": "Derrick Cheng",
+     "title": "Founder",
+     "schools": [
+      "University of California, Berkeley"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/chengderrick"
+    }
+   },
+   "outcome": "no-canadian-link",
+   "db_id": null
+  },
+  "ovlo": {
+   "name": "Ovlo",
+   "website": "https://ovlo.ai",
+   "location": "Dubai, United Arab Emirates",
+   "first_seen": "2026-12-16",
+   "founders": {
+    "2199835": {
+     "name": "Andrew Malouf",
+     "title": "Founder/CEO",
+     "schools": [
+      "The Australian National University"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/agmalouf/"
+    },
+    "1545340": {
+     "name": "Amer Eid",
+     "title": "Founder/CTO",
+     "schools": [
+      "American University of Beirut"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/amer-eid92/"
+    }
+   },
+   "outcome": "no-canadian-link",
+   "db_id": null
+  },
+  "paratus-health": {
+   "name": "Paratus Health",
+   "website": "https://paratushealth.com/",
+   "location": "San Francisco",
+   "first_seen": "2026-12-16",
+   "founders": {
+    "2004293": {
+     "name": "Pablo Bermudez-Canete",
+     "title": "Founder/CEO",
+     "schools": [
+      "Stanford University",
+      "The American School of Barcelona",
+      "Boston College",
+      "Brown University",
+      "St Christopher's School, Bahrain",
+      "Y Combinator"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/pablobermudezcanete?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app"
+    },
+    "1786718": {
+     "name": "Tannen Hall",
+     "title": "Founder/CTO",
+     "schools": [
+      "Stanford University"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/tannen-hall/"
+    }
+   },
+   "outcome": "no-canadian-link",
+   "db_id": null
+  },
+  "pave-robotics": {
+   "name": "Pave Robotics",
+   "website": "https://pave-robotics.com",
+   "location": "San Francisco",
+   "first_seen": "2026-12-16",
+   "founders": {
+    "1490740": {
+     "name": "Josh Kelly",
+     "title": "Founder/CEO",
+     "schools": [
+      "Stanford University"
+     ],
+     "flags": [],
+     "linkedin": "https://linkedin.com/in/joshak18"
+    }
+   },
+   "outcome": "no-canadian-link",
+   "db_id": null
+  },
+  "pax-markets": {
+   "name": "PAX Markets",
+   "website": "https://pax.markets/",
+   "location": "San Francisco",
+   "first_seen": "2026-12-16",
+   "founders": {
+    "1537672": {
+     "name": "Pete Stevenson",
+     "title": "Founder/CEO",
+     "schools": [
+      "Stanford University",
+      "US Naval Academy"
+     ],
+     "flags": [],
+     "linkedin": "https://linkedin.com/in/etepnosnevets"
+    },
+    "2226869": {
+     "name": "Benjamin Kilimnik",
+     "title": "Founder",
+     "schools": [
+      "Brown University"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/benkilimnik"
+    }
+   },
+   "outcome": "no-canadian-link",
+   "db_id": null
+  },
+  "peppr-ai": {
+   "name": "Peppr AI",
+   "website": "https://www.usepeppr.ai/",
+   "location": "San Francisco",
+   "first_seen": "2026-12-16",
+   "founders": {
+    "1481983": {
+     "name": "Nitya Arora",
+     "title": "Founder/CEO",
+     "schools": [
+      "Georgia Institute of Technology",
+      "Georgia Institute of Technology (Atlanta)",
+      "Singapore American School"
+     ],
+     "flags": [],
+     "linkedin": "https://linkedin.com/in/nityaarora108"
+    },
+    "2243103": {
+     "name": "Sachitt Arora",
+     "title": "Founder/CTO",
+     "schools": [
+      "Georgia Institute of Technology"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/sachittarora/"
+    }
+   },
+   "outcome": "no-canadian-link",
+   "db_id": null
+  },
+  "permitify": {
+   "name": "Permitify",
+   "website": "https://permitify.com",
+   "location": "Salt Lake City, UT",
+   "first_seen": "2026-12-16",
+   "founders": {
+    "1681156": {
+     "name": "Adam Chandler",
+     "title": "Founder/CEO",
+     "schools": [
+      "Brigham Young University Marriott School of Business",
+      "Utah Valley University"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/adam-chandler99/"
+    }
+   },
+   "outcome": "no-canadian-link",
+   "db_id": null
+  },
+  "pickle-2": {
+   "name": "Pickle",
+   "website": "https://www.pickle.com",
+   "location": "San Francisco",
+   "first_seen": "2026-12-16",
+   "founders": {
+    "2376609": {
+     "name": "Daniel Park",
+     "title": "Founder/CEO",
+     "schools": [
+      "Kyung Hee University 경희대학교",
+      "Hansung Science High School",
+      "KyungHee University"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/danielpkl"
+    },
+    "2376618": {
+     "name": "Sanio Jung",
+     "title": "Founder",
+     "schools": [
+      "Kyung Hee University"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/saniopkl/"
+    },
+    "2376616": {
+     "name": "Emmett Kim",
+     "title": "Founder",
+     "schools": [
+      "KAIST(Korea Advanced Institute of Science and Technology)"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/emmettpkl/"
+    },
+    "2376614": {
+     "name": "Hojin Yu",
+     "title": "Founder",
+     "schools": [
+      "KAIST"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/sampkl/"
+    }
+   },
+   "outcome": "no-canadian-link",
+   "db_id": null
+  },
+  "pinch": {
+   "name": "Pinch",
+   "website": "https://startpinch.com",
+   "location": "Spain",
+   "first_seen": "2026-12-16",
+   "founders": {
+    "1002282": {
+     "name": "Christian Safka",
+     "title": "Founder/CEO",
+     "schools": [],
+     "flags": [],
+     "linkedin": "https://linkedin.com/in/christiansafka"
+    }
+   },
+   "outcome": "no-canadian-link",
+   "db_id": null,
+   "decided": "2026-12-16",
+   "note": "Christian Safka: born in New Jersey, raised between NJ and Estonia, studied in Tallinn; Pinch based in Spain."
+  },
+  "praxim": {
+   "name": "Praxim",
+   "website": "https://www.praxim.ai/",
+   "location": "San Francisco",
+   "first_seen": "2026-12-16",
+   "founders": {
+    "2305260": {
+     "name": "Richie Hsiung",
+     "title": "Founder/CEO",
+     "schools": [
+      "Yale University"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/richiehsiung/"
+    },
+    "1276682": {
+     "name": "Frank Li",
+     "title": "Founder/CTO",
+     "schools": [
+      "Yale University",
+      "Madison West High School"
+     ],
+     "flags": [
+      "bio: Toronto"
+     ],
+     "linkedin": "https://www.linkedin.com/in/frank-li-6866411b0/"
+    }
+   },
+   "outcome": "no-canadian-link",
+   "db_id": null,
+   "decided": "2026-12-16",
+   "note": "Frank Li's Toronto tie is the 9-week 2024 Fields summer research program (listed as a Yale student, American); high school in Madison, WI."
+  },
+  "proception-inc": {
+   "name": "Proception Inc",
+   "website": "https://proception.ai/",
+   "location": "San Francisco",
+   "first_seen": "2026-12-16",
+   "founders": {
+    "2177365": {
+     "name": "Jay Li",
+     "title": "Founder/CEO",
+     "schools": [
+      "Stanford University",
+      "State University of New York at Stony Brook",
+      "Harbin Institute of Technology"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/jaylicareer/"
+    },
+    "2602106": {
+     "name": "Jack Xu",
+     "title": "Founder",
+     "schools": [
+      "University of Waterloo"
+     ],
+     "flags": [
+      "University of Waterloo",
+      "bio: Waterloo"
+     ],
+     "linkedin": "https://www.linkedin.com/in/jack-xu-jxinbox/"
+    }
+   },
+   "outcome": "in-db",
+   "db_id": "proception",
+   "decided": "2026-12-16",
+   "note": "No change: company's own legal pages say Mountain View; YC's San Francisco is stale."
+  },
+  "promptless": {
+   "name": "Promptless",
+   "website": "https://promptless.ai/",
+   "location": "San Francisco",
+   "first_seen": "2026-12-16",
+   "founders": {
+    "729272": {
+     "name": "Prithvi Ramakrishnan",
+     "title": "Founder",
+     "schools": [
+      "Stanford University"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/prithvi-r"
+    },
+    "609516": {
+     "name": "Frances Liu",
+     "title": "Founder",
+     "schools": [
+      "Stanford University",
+      "Yale University"
+     ],
+     "flags": [],
+     "linkedin": "https://linkedin.com/in/frances-liu-1a426057"
+    }
+   },
+   "outcome": "no-canadian-link",
+   "db_id": null
+  },
+  "quantstruct": {
+   "name": "Quantstruct",
+   "website": "https://quantstruct.com",
+   "location": "San Francisco",
+   "first_seen": "2026-12-16",
+   "founders": {
+    "120963": {
+     "name": "Sarthak Srinivas",
+     "title": "Founder/CEO",
+     "schools": [
+      "Georgia Institute of Technology"
+     ],
+     "flags": [],
+     "linkedin": "https://linkedin.com/in/sarthaksrinivas"
+    },
+    "1091044": {
+     "name": "Newman Hu",
+     "title": "Founder/CTO",
+     "schools": [
+      "University of California, Berkeley"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/newmanhu/"
+    }
+   },
+   "outcome": "no-canadian-link",
+   "db_id": null
+  },
+  "rally-3": {
+   "name": "Rally",
+   "website": "https://www.getrally.com/",
+   "location": "Berlin, Germany",
+   "first_seen": "2026-12-16",
+   "founders": {
+    "642337": {
+     "name": "Nick Telecki",
+     "title": "Founder/CEO",
+     "schools": [
+      "Queen's University",
+      "Smith School of Business at Queen's University",
+      "SGH Warsaw School of Economics",
+      "Y Combinator"
+     ],
+     "flags": [
+      "Queen's University",
+      "Smith School of Business at Queen's University"
+     ],
+     "linkedin": "https://www.linkedin.com/in/nick-telecki"
+    },
+    "2022803": {
+     "name": "Thiago Peres",
+     "title": "Founder/CTO",
+     "schools": [
+      "Pontifícia Universidade Católica do Rio de Janeiro"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/thiagoperespm/"
+    }
+   },
+   "outcome": "held",
+   "db_id": null,
+   "decided": "2026-12-16",
+   "note": "Nick Telecki qualifies (Queen's BCom 2016; SGH Warsaw was an exchange). Only entity named is Rally Europe B.V. (Dutch, Amsterdam; terms archived Aug 2026), whose name suggests a regional subsidiary of an unnamed parent; HQ Berlin. Add with HQ empty if a US parent is documented; exclude if the B.V. is the top entity."
+  },
+  "rebolt": {
+   "name": "Rebolt",
+   "website": "https://rebolt.ai",
+   "location": "San Francisco",
+   "first_seen": "2026-12-16",
+   "founders": {
+    "889685": {
+     "name": "Celia Manzano",
+     "title": "Founder",
+     "schools": [
+      "Universidad Politécnica de Madrid"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/celiamanz"
+    },
+    "756971": {
+     "name": "Javier Sanchez",
+     "title": "Founder",
+     "schools": [
+      "Universidad Politécnica de Madrid"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/sanchezfdezjavier"
+    }
+   },
+   "outcome": "no-canadian-link",
+   "db_id": null
+  },
+  "red-barn-robotics": {
+   "name": "Red Barn Robotics",
+   "website": "https://www.redbarnrobotics.com",
+   "location": "Seattle, WA",
+   "first_seen": "2026-12-16",
+   "founders": {
+    "277065": {
+     "name": "Adam Iseman",
+     "title": "Founder/CEO",
+     "schools": [
+      "University of Washington",
+      "Columbia University"
+     ],
+     "flags": [],
+     "linkedin": "https://linkedin.com/in/adamiseman"
+    },
+    "1921575": {
+     "name": "Ilya Kelner",
+     "title": "Founder/CTO",
+     "schools": [
+      "Carnegie Mellon University"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/ilyakelner/"
+    },
+    "1662245": {
+     "name": "Alex Neff",
+     "title": "Founder/COO",
+     "schools": [
+      "The Wharton School, University of Pennsylvania",
+      "Brown University"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/alex-neff-2245732b/"
+    }
+   },
+   "outcome": "no-canadian-link",
+   "db_id": null
+  },
+  "reditus-space": {
+   "name": "Reditus Space",
+   "website": "https://www.reditus.space/",
+   "location": "Atlanta, GA",
+   "first_seen": "2026-12-16",
+   "founders": {
+    "2231256": {
+     "name": "Stef Crum",
+     "title": "Founder/CEO",
+     "schools": [
+      "Georgia Institute of Technology",
+      "Technische Universiteit Delft",
+      "Erasmus Universiteit Rotterdam"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/spcrum/"
+    },
+    "2250643": {
+     "name": "Will Sherman",
+     "title": "Founder/CTO",
+     "schools": [
+      "Georgia Institute of Technology",
+      "University of South Alabama"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/willamasherman/"
+    }
+   },
+   "outcome": "no-canadian-link",
+   "db_id": null
+  },
+  "rejot": {
+   "name": "ReJot",
+   "website": "https://rejot.dev",
+   "location": "Amsterdam, Netherlands",
+   "first_seen": "2026-12-16",
+   "founders": {
+    "2356635": {
+     "name": "Wilco Kruijer",
+     "title": "Founder/CEO",
+     "schools": [
+      "University of Amsterdam"
+     ],
+     "flags": [],
+     "linkedin": "https://linkedin.com/in/wilcokruijer/"
+    },
+    "2377112": {
+     "name": "Jan Schutte",
+     "title": "Founder/CTO",
+     "schools": [
+      "Universiteit van Amsterdam"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/jan-schutte-183145135/"
+    }
+   },
+   "outcome": "no-canadian-link",
+   "db_id": null
+  },
+  "retrofit": {
+   "name": "Retrofit",
+   "website": "https://www.retrofit.shop/",
+   "location": "Los Angeles, CA",
+   "first_seen": "2026-12-16",
+   "founders": {
+    "1336189": {
+     "name": "Sandra Lifshits",
+     "title": "Founder/CEO",
+     "schools": [
+      "Stanford University Graduate School of Business",
+      "Brown University"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/sandra-lifshits-a7a60284/"
+    }
+   },
+   "outcome": "no-canadian-link",
+   "db_id": null
+  },
+  "revise-robotics": {
+   "name": "Revise Robotics",
+   "website": "https://www.reviserobotics.com/",
+   "location": "New York City, NY",
+   "first_seen": "2026-12-16",
+   "founders": {
+    "943950": {
+     "name": "Rupesh Jeyaram",
+     "title": "Founder/CEO",
+     "schools": [
+      "The Wharton School, University of Pennsylvania",
+      "California Institute of Technology"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/rupesh-jeyaram/"
+    },
+    "1985135": {
+     "name": "Antonio Monreal",
+     "title": "Founder/CTO",
+     "schools": [
+      "California Institute of Technology"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/antonio-monreal-71b0751b5/"
+    }
+   },
+   "outcome": "no-canadian-link",
+   "db_id": null
+  },
+  "riviera": {
+   "name": "Riviera",
+   "website": "https://www.withriviera.com",
+   "location": "San Francisco",
+   "first_seen": "2026-12-16",
+   "founders": {
+    "683820": {
+     "name": "Shaun Lane",
+     "title": "Founder/CEO",
+     "schools": [
+      "University of California, Berkeley"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/shaun--lane/"
+    },
+    "1069552": {
+     "name": "Daniel Tyshler",
+     "title": "Founder/COO",
+     "schools": [
+      "Stanford University School of Engineering",
+      "Stanford University",
+      "Bellevue High School"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/daniel-tyshler-b742b217a/"
+    }
+   },
+   "outcome": "no-canadian-link",
+   "db_id": null
+  },
+  "roark": {
+   "name": "Roark",
+   "website": "https://roark.ai",
+   "location": "Mosta, Malta",
+   "first_seen": "2026-12-16",
+   "founders": {
+    "91038": {
+     "name": "James Zammit",
+     "title": "Founder/CEO",
+     "schools": [
+      "University of Malta",
+      "St.Aloysius College Advanced Maths and Physics",
+      "St Aloysius' College"
+     ],
+     "flags": [],
+     "linkedin": "https://linkedin.com/in/zammitjames"
+    },
+    "320609": {
+     "name": "Daniel Gauci",
+     "title": "Founder/CTO",
+     "schools": [
+      "University of Malta"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/gaucidaniel/"
+    }
+   },
+   "outcome": "no-canadian-link",
+   "db_id": null
+  },
+  "rocketable": {
+   "name": "Rocketable",
+   "website": "https://www.rocketable.com",
+   "location": "San Francisco",
+   "first_seen": "2026-12-16",
+   "founders": {
+    "34777": {
+     "name": "Alan Wells",
+     "title": "Founder/CEO",
+     "schools": [
+      "Write of Passage",
+      "Udacity",
+      "Launch School",
+      "University of California, Davis",
+      "James Cook University"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/awells/"
+    }
+   },
+   "outcome": "no-canadian-link",
+   "db_id": null
+  },
+  "salespatriot": {
+   "name": "SalesPatriot",
+   "website": "https://www.salespatriot.com/",
+   "location": "San Francisco",
+   "first_seen": "2026-12-16",
+   "founders": {
+    "2378685": {
+     "name": "Nelson Ray",
+     "title": "Founder/CEO",
+     "schools": [
+      "University of California, Berkeley, Haas School of Business",
+      "UC Berkeley College of Engineering",
+      "UC Berkeley Management, Entrepreneurship, & Technology (M.E.T.) program",
+      "Elkhorn Area High School",
+      "Stanford University"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/nelson-ray/"
+    },
+    "2376143": {
+     "name": "Ben Rhodes-Kropf",
+     "title": "Founder/CTO",
+     "schools": [
+      "Massachusetts Institute of Technology",
+      "Milton Academy"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/ben-rhodes-kropf-26b617217/"
+    },
+    "2228575": {
+     "name": "Maciej Szymczyk",
+     "title": "Founder/COO",
+     "schools": [
+      "University of California, Berkeley",
+      "UC Berkeley Management, Entrepreneurship, & Technology (M.E.T.) program",
+      "UC Berkeley College of Engineering",
+      "University of California, Berkeley, Haas School of Business",
+      "International Baccalaureate"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/maciej-szymczyk-74392b1b8"
+    }
+   },
+   "outcome": "no-canadian-link",
+   "db_id": null
+  },
+  "sammy-labs": {
+   "name": "SAMMY Labs",
+   "website": "https://www.sammylabs.com",
+   "location": "London, United Kingdom",
+   "first_seen": "2026-12-16",
+   "founders": {
+    "2145857": {
+     "name": "Joe Savidge",
+     "title": "Founder/CEO",
+     "schools": [
+      "University College London"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/josephsavidge"
+    },
+    "2420295": {
+     "name": "Shav Vimalendiran",
+     "title": "Founder/CTO",
+     "schools": [
+      "Imperial College London"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/shavvimalendiran/"
+    }
+   },
+   "outcome": "no-canadian-link",
+   "db_id": null
+  },
+  "scout-4": {
+   "name": "Scout",
+   "website": "https://scoutforschools.com/",
+   "location": "New York City, NY",
+   "first_seen": "2026-12-16",
+   "founders": {
+    "1495921": {
+     "name": "Noah Fichter",
+     "title": "Founder/CEO",
+     "schools": [
+      "University of Maryland, College Park",
+      "Stuyvesant High School"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/noah-p-fichter/"
+    },
+    "502779": {
+     "name": "Max Bertfield",
+     "title": "Founder/CTO",
+     "schools": [
+      "University College London",
+      "Stuyvesant High School"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/maxbertfield/"
+    }
+   },
+   "outcome": "no-canadian-link",
+   "db_id": null
+  },
+  "sennu-ai": {
+   "name": "Sennu AI",
+   "website": "https://www.sennu.ai",
+   "location": "San Francisco",
+   "first_seen": "2026-12-16",
+   "founders": {
+    "1939169": {
+     "name": "Sukhjit Singh",
+     "title": "Founder/CEO",
+     "schools": [
+      "The University of Texas at Austin"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/sukhjit-singh-ut/"
+    },
+    "990840": {
+     "name": "Sriman Gaddam",
+     "title": "Founder/CTO",
+     "schools": [
+      "The University of Texas at Austin"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/sriman-gaddam/"
+    }
+   },
+   "outcome": "no-canadian-link",
+   "db_id": null
+  },
+  "sherpa-labs": {
+   "name": "Sherpa Labs",
+   "website": "https://www.sherpalabs.ai",
+   "location": "San Francisco",
+   "first_seen": "2026-12-16",
+   "founders": {
+    "2275056": {
+     "name": "Justin Jiang",
+     "title": "Founder/CEO",
+     "schools": [
+      "Harvey Mudd College"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/justinjiang12/"
+    }
+   },
+   "outcome": "no-canadian-link",
+   "db_id": null
+  },
+  "solidroad": {
+   "name": "Solidroad",
+   "website": "https://solidroad.com",
+   "location": "San Francisco",
+   "first_seen": "2026-12-16",
+   "founders": {
+    "1146096": {
+     "name": "Mark Hughes",
+     "title": "Founder/CEO",
+     "schools": [
+      "Trinity College, Dublin",
+      "HEC Paris"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/mark-hughes-a36915a7/"
+    },
+    "342569": {
+     "name": "Patrick Finlay",
+     "title": "Founder/CTO",
+     "schools": [
+      "university of dublin, trinity college",
+      "Trinity College Dublin"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/patjfin/"
+    }
+   },
+   "outcome": "no-canadian-link",
+   "db_id": null
+  },
+  "splash-inc": {
+   "name": "Splash Inc.",
+   "website": "https://splash9.com/",
+   "location": "Los Angeles, CA",
+   "first_seen": "2026-12-16",
+   "founders": {
+    "2193228": {
+     "name": "Ivan Avanesov",
+     "title": "Founder/CEO",
+     "schools": [
+      "University of Pennsylvania",
+      "Sevenoaks School"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/ivan-avanesov-2b511515a/"
+    },
+    "2238795": {
+     "name": "Marcell Veszpremi",
+     "title": "Founder/CTO",
+     "schools": [
+      "University of California, Los Angeles",
+      "Sevenoaks School"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/veszpremimarcell/"
+    }
+   },
+   "outcome": "no-canadian-link",
+   "db_id": null
+  },
+  "spott": {
+   "name": "Spott",
+   "website": "https://spott.io",
+   "location": "Leuven, Belgium",
+   "first_seen": "2026-12-16",
+   "founders": {
+    "2021689": {
+     "name": "Lander Degreve",
+     "title": "Founder/CEO",
+     "schools": [
+      "Università Bocconi",
+      "KU Leuven"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/lander-degr%C3%A8ve/"
+    },
+    "2229948": {
+     "name": "Manu Vanderveeren",
+     "title": "Founder/COO",
+     "schools": [
+      "London Business School",
+      "KU Leuven"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/manuvanderveeren/"
+    },
+    "943846": {
+     "name": "Samuel Smeys",
+     "title": "Founder/CTO",
+     "schools": [
+      "London School of Economics and Political Science",
+      "KU Leuven",
+      "The Wharton School, University of Pennsylvania"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/samuelsmeys/"
+    }
+   },
+   "outcome": "no-canadian-link",
+   "db_id": null
+  },
+  "steinmetz": {
+   "name": "Steinmetz",
+   "website": "https://steinmetzmotors.com/",
+   "location": "San Francisco",
+   "first_seen": "2026-12-16",
+   "founders": {
+    "596175": {
+     "name": "Owen Brake",
+     "title": "Founder/CEO",
+     "schools": [
+      "University of Waterloo"
+     ],
+     "flags": [
+      "University of Waterloo",
+      "bio: Waterloo"
+     ],
+     "linkedin": "https://www.linkedin.com/in/owen-brake-39363a169/"
+    },
+    "1381592": {
+     "name": "Ethan Childerhose",
+     "title": "Founder",
+     "schools": [
+      "University of Waterloo"
+     ],
+     "flags": [
+      "University of Waterloo"
+     ],
+     "linkedin": "https://linkedin.com/in/ethan-childerhose"
+    }
+   },
+   "outcome": "in-db",
+   "db_id": "steinmetz"
+  },
+  "stillwind": {
+   "name": "Stillwind",
+   "website": "https://stillwind.ai",
+   "location": "Zürich, Switzerland",
+   "first_seen": "2026-12-16",
+   "founders": {
+    "1909734": {
+     "name": "Hannes Furmans",
+     "title": "Founder/CEO",
+     "schools": [
+      "ETH Zürich - Swiss Federal Institute of Technology Zurich",
+      "Albertus Magnus High School, Ettlingen"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/hannes-furmans-52923625a/"
+    },
+    "2235211": {
+     "name": "Josef Zoller",
+     "title": "Founder",
+     "schools": [
+      "ETH Zürich - Swiss Federal Institute of Technology Zurich",
+      "University of Toronto"
+     ],
+     "flags": [
+      "University of Toronto"
+     ],
+     "linkedin": "https://www.linkedin.com/in/zollerboy1"
+    }
+   },
+   "outcome": "no-canadian-link",
+   "db_id": null,
+   "decided": "2026-12-16",
+   "note": "Josef Zoller's U of T entry is most likely a one-semester ETH exchange (ETH BSc 2021-25; German, born in Switzerland). Recheck only if a longer U of T enrolment appears; entity P2P Industries Inc. (Delaware) would pass."
+  },
+  "subimage": {
+   "name": "Subimage",
+   "website": "https://subimage.io",
+   "location": "San Francisco",
+   "first_seen": "2026-12-16",
+   "founders": {
+    "1645462": {
+     "name": "Alex Chantavy",
+     "title": "Founder/CEO",
+     "schools": [
+      "University of Washington",
+      "University of Hawaii at Manoa"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/alexchantavy/"
+    },
+    "2387134": {
+     "name": "Kunaal Sikka",
+     "title": "Founder/President",
+     "schools": [
+      "ETH Zürich",
+      "University of Washington",
+      "Issaquah High School"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/kunaals/"
+    }
+   },
+   "outcome": "no-canadian-link",
+   "db_id": null
+  },
+  "sublingual": {
+   "name": "Sublingual",
+   "website": "https://sublingual.ai/",
+   "location": "San Francisco",
+   "first_seen": "2026-12-16",
+   "founders": {
+    "2378452": {
+     "name": "Matthew Tang",
+     "title": "Founder/CEO",
+     "schools": [
+      "University of Illinois Urbana-Champaign",
+      "University Laboratory High School"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/mhtang2/"
+    },
+    "2000233": {
+     "name": "Dylan Bowman",
+     "title": "Founder",
+     "schools": [
+      "University of Illinois Urbana-Champaign"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/dylan-bowman-68a56218b/"
+    }
+   },
+   "outcome": "no-canadian-link",
+   "db_id": null
+  },
+  "subtrace": {
+   "name": "Subtrace",
+   "website": "https://subtrace.dev",
+   "location": "San Francisco",
+   "first_seen": "2026-12-16",
+   "founders": {
+    "211631": {
+     "name": "Adhityaa Chandrasekar",
+     "title": "Founder/CEO",
+     "schools": [
+      "University of Waterloo",
+      "IIT Madras"
+     ],
+     "flags": [
+      "University of Waterloo",
+      "bio: Waterloo"
+     ],
+     "linkedin": "https://linkedin.com/in/adtac"
+    },
+    "1755130": {
+     "name": "Sachin Sridhar",
+     "title": "Founder/CTO",
+     "schools": [
+      "IIT Madras"
+     ],
+     "flags": [],
+     "linkedin": "https://linkedin.com/in/sachin-sridhar"
+    }
+   },
+   "outcome": "in-db",
+   "db_id": "subtrace"
+  },
+  "superglue": {
+   "name": "superglue",
+   "website": "https://superglue.ai/",
+   "location": "Germany",
+   "first_seen": "2026-12-16",
+   "founders": {
+    "1344607": {
+     "name": "Adina Goerres",
+     "title": "Founder/CEO",
+     "schools": [
+      "Technical University Munich (TUM)",
+      "Center for Digital Technology and Management (CDTM)",
+      "Reichman University - The Interdisciplinary Center (IDC)",
+      "Yonsei University 연세대학교"
+     ],
+     "flags": [],
+     "linkedin": "https://linkedin.com/in/adinagoerres"
+    },
+    "2247582": {
+     "name": "Stefan Faistenauer",
+     "title": "Founder/CTO",
+     "schools": [
+      "Center for Digital Technology and Management",
+      "Stanford University",
+      "Technical University of Munich",
+      "The University of Hong Kong",
+      "HTBLVA Anichstraße, Innsbruck"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/stefan-faistenauer/"
+    }
+   },
+   "outcome": "no-canadian-link",
+   "db_id": null
+  },
+  "swerve": {
+   "name": "Swerve",
+   "website": "https://www.getswerve.com/",
+   "location": "San Francisco",
+   "first_seen": "2026-12-16",
+   "founders": {
+    "2247154": {
+     "name": "Soroush Saryazdi",
+     "title": "Founder",
+     "schools": [
+      "Concordia University, Montreal",
+      "Shahid Bahonar University of Kerman"
+     ],
+     "flags": [
+      "Concordia University, Montreal"
+     ],
+     "linkedin": "https://linkedin.com/in/soroush-saryazdi-792365175"
+    },
+    "611689": {
+     "name": "Jason Zhou",
+     "title": "Founder",
+     "schools": [
+      "University of California, Berkeley"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/jasonxzhou/"
+    }
+   },
+   "outcome": "in-db",
+   "db_id": "swerve"
+  },
+  "tamlabs": {
+   "name": "TamLabs",
+   "website": "https://tamlabs.ai",
+   "location": "San Francisco",
+   "first_seen": "2026-12-16",
+   "founders": {
+    "2271465": {
+     "name": "Joshua Doolan",
+     "title": "Founder/CEO",
+     "schools": [
+      "Harvard University",
+      "Horace Mann School"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/joshua-doolan"
+    },
+    "2271471": {
+     "name": "Ben Doolan",
+     "title": "Founder/COO",
+     "schools": [
+      "Georgetown University",
+      "Horace Mann School"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/ben-doolan-66aa64204/"
+    }
+   },
+   "outcome": "no-canadian-link",
+   "db_id": null
+  },
+  "tensorpool": {
+   "name": "TensorPool",
+   "website": "https://tensorpool.dev",
+   "location": "San Francisco",
+   "first_seen": "2026-12-16",
+   "founders": {
+    "2359695": {
+     "name": "Tycho Svoboda",
+     "title": "Founder",
+     "schools": [
+      "Stanford University"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/tycho-svoboda/"
+    },
+    "969804": {
+     "name": "Joshua Martinez",
+     "title": "Founder/CTO",
+     "schools": [
+      "Stanford University"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/joshkmartinez/"
+    },
+    "1709047": {
+     "name": "Hlumelo Notshe",
+     "title": "Founder/CPO",
+     "schools": [
+      "Stanford University"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/hlumelo-notshe"
+    }
+   },
+   "outcome": "no-canadian-link",
+   "db_id": null
+  },
+  "tergle": {
+   "name": "Tergle",
+   "website": "https://tergle.com",
+   "location": "New York City, NY",
+   "first_seen": "2026-12-16",
+   "founders": {
+    "2368724": {
+     "name": "Adam Bowen",
+     "title": "Founder/CEO",
+     "schools": [
+      "University of Cambridge"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/adamhbowen"
+    }
+   },
+   "outcome": "no-canadian-link",
+   "db_id": null
+  },
+  "thirdlayer": {
+   "name": "Thirdlayer",
+   "website": "https://thirdlayer.inc",
+   "location": "San Francisco",
+   "first_seen": "2026-12-16",
+   "founders": {
+    "1003357": {
+     "name": "Regina Lin",
+     "title": "Founder/CEO",
+     "schools": [
+      "Harvard University"
+     ],
+     "flags": [
+      "bio: Regina"
+     ],
+     "linkedin": "https://linkedin.com/in/reginaclin"
+    },
+    "1733297": {
+     "name": "Kevin Gu",
+     "title": "Founder",
+     "schools": [
+      "Harvard University"
+     ],
+     "flags": [],
+     "linkedin": "https://linkedin.com/in/kevinrgu"
+    }
+   },
+   "outcome": "no-canadian-link",
+   "db_id": null,
+   "decided": "2026-12-16",
+   "note": "'Regina' flag is the founder's first name (Regina Lin, Harvard)."
+  },
+  "toothy-ai": {
+   "name": "Toothy AI",
+   "website": "https://www.toothy.ai/",
+   "location": "San Francisco",
+   "first_seen": "2026-12-16",
+   "founders": {
+    "2386492": {
+     "name": "Johnny Chen",
+     "title": "Founder/CEO",
+     "schools": [
+      "Hack Reactor",
+      "Purdue University Krannert School of Management"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/johnnychen54/"
+    },
+    "2380535": {
+     "name": "Matt Kerrigan",
+     "title": "Founder/CTO",
+     "schools": [
+      "Purdue University"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/mkerrig/"
+    },
+    "2380507": {
+     "name": "Tejas Konduru",
+     "title": "Founder/CRO",
+     "schools": [
+      "BYU"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/tejas-konduru"
+    }
+   },
+   "outcome": "no-canadian-link",
+   "db_id": null
+  },
+  "trainloop": {
+   "name": "TrainLoop",
+   "website": "http://trainloop.ai",
+   "location": "San Francisco",
+   "first_seen": "2026-12-16",
+   "founders": {
+    "1997228": {
+     "name": "Jackson Stokes",
+     "title": "Founder/CEO",
+     "schools": [
+      "University of Washington"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/jacksonstokes/"
+    },
+    "681927": {
+     "name": "Mason Pierce",
+     "title": "Founder/CTO",
+     "schools": [
+      "Baskin Engineering at UCSC"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/malapier"
+    }
+   },
+   "outcome": "no-canadian-link",
+   "db_id": null
+  },
+  "trata": {
+   "name": "Trata",
+   "website": "https://www.trytrata.com/",
+   "location": "New York City, NY",
+   "first_seen": "2026-12-16",
+   "founders": {
+    "1739520": {
+     "name": "Eric Cho",
+     "title": "Founder/CEO",
+     "schools": [
+      "Cornell University",
+      "Y Combinator",
+      "Cornell Dyson School of Applied Economics & Management"
+     ],
+     "flags": [],
+     "linkedin": "https://linkedin.com/in/emc329"
+    }
+   },
+   "outcome": "no-canadian-link",
+   "db_id": null
+  },
+  "trava": {
+   "name": "Trava",
+   "website": "https://www.usetrava.com/",
+   "location": "San Francisco",
+   "first_seen": "2026-12-16",
+   "founders": {
+    "2380951": {
+     "name": "Pushkar Lanka",
+     "title": "Founder/CEO",
+     "schools": [
+      "The University of Texas at Austin"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/pushkarlanka/"
+    }
+   },
+   "outcome": "no-canadian-link",
+   "db_id": null
+  },
+  "trim": {
+   "name": "Trim",
+   "website": "https://trimresearch.com",
+   "location": "San Francisco",
+   "first_seen": "2026-12-16",
+   "founders": {
+    "2370858": {
+     "name": "Emanuel Gordis",
+     "title": "Founder",
+     "schools": [
+      "Cornell University",
+      "Reed College",
+      "Homeschool"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/emanuelgordis/"
+    }
+   },
+   "outcome": "no-canadian-link",
+   "db_id": null
+  },
+  "tweeksio": {
+   "name": "Tweeks.io",
+   "website": "https://tweeks.io",
+   "location": "San Francisco",
+   "first_seen": "2026-12-16",
+   "founders": {
+    "2387967": {
+     "name": "Jason Madeano",
+     "title": "Founder/CEO",
+     "schools": [
+      "Massachusetts Institute of Technology"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/jason-madeano/"
+    },
+    "2304301": {
+     "name": "Matt Stallone",
+     "title": "Founder/CTO",
+     "schools": [
+      "Massachusetts Institute of Technology"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/mattstallone/"
+    }
+   },
+   "outcome": "no-canadian-link",
+   "db_id": null
+  },
+  "uncommon-therapeutics": {
+   "name": "Uncommon Therapeutics",
+   "website": "https://uncommontherapeutics.com",
+   "location": "San Francisco",
+   "first_seen": "2026-12-16",
+   "founders": {
+    "1883658": {
+     "name": "Noah Auerhahn",
+     "title": "Founder/CEO",
+     "schools": [
+      "University of Southern California - Marshall School of Business"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/noahauerhahn/"
+    },
+    "1967780": {
+     "name": "Ryan Lim",
+     "title": "Founder",
+     "schools": [
+      "University of California, Irvine"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/ryanlimphd"
+    }
+   },
+   "outcome": "no-canadian-link",
+   "db_id": null
+  },
+  "valkai": {
+   "name": "Valkai",
+   "website": "https://www.valkai.com/",
+   "location": "New York City, NY",
+   "first_seen": "2026-12-16",
+   "founders": {
+    "1334934": {
+     "name": "Vignesh Rajendran",
+     "title": "Founder/CEO",
+     "schools": [
+      "Princeton University"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/vigneshprajendran/"
+    },
+    "2375750": {
+     "name": "Steven Takeshita",
+     "title": "Founder/CTO",
+     "schools": [
+      "Princeton University"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/stakeshita/"
+    }
+   },
+   "outcome": "no-canadian-link",
+   "db_id": null
+  },
+  "vantel": {
+   "name": "Vantel",
+   "website": "https://vantel.com/",
+   "location": "Stockholm, Sweden",
+   "first_seen": "2026-12-16",
+   "founders": {
+    "1763011": {
+     "name": "Love Redin",
+     "title": "Founder/CEO",
+     "schools": [
+      "KTH Royal Institute of Technology",
+      "Lund University"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/love-redin/"
+    },
+    "677886": {
+     "name": "Ulme Wennberg",
+     "title": "Founder/CTO",
+     "schools": [
+      "Kungliga tekniska högskolan",
+      "Y Combinator",
+      "KTH Royal Institute of Technology",
+      "University of Cambridge",
+      "University of Washington",
+      "Stockholm School of Economics",
+      "Stockholm University",
+      "Viktor Rydberg Gymnasium Odenplan"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/ulme-wennberg/"
+    }
+   },
+   "outcome": "no-canadian-link",
+   "db_id": null
+  },
+  "verbiflow": {
+   "name": "Verbiflow",
+   "website": "https://verbiflow.com",
+   "location": "San Francisco",
+   "first_seen": "2026-12-16",
+   "founders": {
+    "2368054": {
+     "name": "Kashyab Ambarani",
+     "title": "Founder",
+     "schools": [
+      "Purdue University Fort Wayne"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/kashyab-ambarani/"
+    },
+    "2087146": {
+     "name": "Rishi Mahadevan",
+     "title": "Founder",
+     "schools": [
+      "National University of Singapore",
+      "freeCodeCamp",
+      "Global Indian International School"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/rishi-mahadevan-625844109/"
+    }
+   },
+   "outcome": "no-canadian-link",
+   "db_id": null
+  },
+  "vetnio": {
+   "name": "Vetnio",
+   "website": "https://vetnio.com/",
+   "location": "Stockholm, Sweden",
+   "first_seen": "2026-12-16",
+   "founders": {
+    "1054865": {
+     "name": "Arman Karégar",
+     "title": "Founder/CEO",
+     "schools": [
+      "Y Combinator",
+      "Kungliga tekniska högskolan",
+      "KTH Royal Institute of Technology",
+      "Nanyang Technological University",
+      "Nanyang Technological University Singapore"
+     ],
+     "flags": [],
+     "linkedin": "https://linkedin.com/in/armankaregar"
+    },
+    "1055457": {
+     "name": "Max Henry Xie",
+     "title": "Founder/CTO",
+     "schools": [
+      "Nanyang Technological University",
+      "Kungliga tekniska högskolan",
+      "KTH Royal Institute of Technology",
+      "Nanyang Technological University Singapore",
+      "Y Combinator"
+     ],
+     "flags": [],
+     "linkedin": "https://linkedin.com/in/max-henry-xie"
+    }
+   },
+   "outcome": "no-canadian-link",
+   "db_id": null
+  },
+  "vocality-health": {
+   "name": "Vocality Health",
+   "website": "https://www.vocalityhealth.com",
+   "location": "San Francisco",
+   "first_seen": "2026-12-16",
+   "founders": {
+    "467701": {
+     "name": "Brogan McPartland",
+     "title": "Founder/CEO",
+     "schools": [
+      "Harvard University"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/brogan-mcpartland-05830031a/"
+    }
+   },
+   "outcome": "no-canadian-link",
+   "db_id": null
+  },
+  "waypoint-transit": {
+   "name": "Waypoint Transit",
+   "website": "https://waypointtransit.com",
+   "location": null,
+   "first_seen": "2026-12-16",
+   "founders": {
+    "846930": {
+     "name": "Varun Tandon",
+     "title": "Founder/CEO",
+     "schools": [
+      "Stanford University"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/vrntandon/"
+    },
+    "2273724": {
+     "name": "Ryan Johnston",
+     "title": "Founder/CTO",
+     "schools": [
+      "Stanford University",
+      "Duluth East High"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/ryan-johnston-b919a7180/"
+    }
+   },
+   "outcome": "no-canadian-link",
+   "db_id": null
+  },
+  "weave-3": {
+   "name": "Weave",
+   "website": "https://weaveos.com",
+   "location": "San Francisco",
+   "first_seen": "2026-12-16",
+   "founders": {
+    "1938955": {
+     "name": "Adam Cohen",
+     "title": "Founder/CEO",
+     "schools": [
+      "Western University",
+      "Y Combinator"
+     ],
+     "flags": [
+      "Western University"
+     ],
+     "linkedin": "https://www.linkedin.com/in/adam-b-cohen/"
+    },
+    "2077133": {
+     "name": "Andrew Churchill",
+     "title": "Founder/CTO",
+     "schools": [
+      "Massachusetts Institute of Technology",
+      "Somerville High School"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/andrew-d-churchill/"
+    }
+   },
+   "outcome": "in-db",
+   "db_id": "weave-dev"
+  },
+  "woz": {
+   "name": "Woz",
+   "website": "https://www.wozcode.com/",
+   "location": "San Francisco",
+   "first_seen": "2026-12-16",
+   "founders": {
+    "1831330": {
+     "name": "Ben Collins",
+     "title": "Founder/CEO",
+     "schools": [
+      "Stanford University Graduate School of Business",
+      "Massachusetts Institute of Technology",
+      "Y Combinator"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/bentcollins/"
+    },
+    "200594": {
+     "name": "Brad Eckert",
+     "title": "Founder/CTO",
+     "schools": [
+      "Massachusetts Institute of Technology",
+      "Menlo School",
+      "Y Combinator"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/chefeckert"
+    }
+   },
+   "outcome": "no-canadian-link",
+   "db_id": null
+  },
+  "youshift": {
+   "name": "YouShift",
+   "website": "https://www.youshift.com/",
+   "location": "New York City, NY",
+   "first_seen": "2026-12-16",
+   "founders": {
+    "1383017": {
+     "name": "Jota Chamorro",
+     "title": "Founder/CTO",
+     "schools": [
+      "Harvard University"
+     ],
+     "flags": [],
+     "linkedin": "https://linkedin.com/in/jotachamorro"
+    },
+    "434646": {
+     "name": "Adolfo Roquero Gimenez",
+     "title": "Founder/CIO",
+     "schools": [
+      "Harvard University",
+      "Lycée Français de Madrid"
+     ],
+     "flags": [],
+     "linkedin": "https://linkedin.com/in/adolfo-roquero-gimenez-a8b853181"
+    }
+   },
+   "outcome": "no-canadian-link",
+   "db_id": null
+  },
+  "zeroentropy": {
+   "name": "ZeroEntropy",
+   "website": "https://www.zeroentropy.dev",
+   "location": "San Francisco",
+   "first_seen": "2026-12-16",
+   "founders": {
+    "1276815": {
+     "name": "Ghita Houir Alami",
+     "title": "Founder/CEO",
+     "schools": [
+      "University of California, Berkeley",
+      "Ecole polytechnique",
+      "Ecole Polytechnique, Paris",
+      "Lycée Sainte Geneviève"
+     ],
+     "flags": [],
+     "linkedin": "https://linkedin.com/in/ghita-houir-alami"
+    },
+    "1802968": {
+     "name": "Nicholas Pipitone",
+     "title": "Founder/CTO",
+     "schools": [
+      "Carnegie Mellon University",
+      "Suncoast Community High School"
+     ],
+     "flags": [],
+     "linkedin": "https://www.linkedin.com/in/nicholas-pipitone-5736a2107/"
+    }
+   },
+   "outcome": "no-canadian-link",
+   "db_id": null
+  }
+ }
+}

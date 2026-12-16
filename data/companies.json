@@ -5440,18 +5440,18 @@
     "capital_raised_display": "$20M"
   },
   {
-    "name": "BezelFi",
-    "website": "https://bezelfi.com",
-    "description": "Subscription tracking and cancellation app that finds hidden charges and provides step-by-step cancellation instructions. Claims $420/year average savings.",
+    "name": "Bezel",
+    "website": "https://www.trybezel.com",
+    "description": "Works with private-equity firms to find, build and deploy AI systems inside their portfolio companies, from workflow audits to production software for finance, sales, customer operations and management reporting. It also plans and runs ChatGPT ad campaigns for consumer brands. Earlier products included AI phone agents for financial services, AI-generated fashion models for e-commerce, and BezelFi, a subscription-tracking app.",
     "hq_city": "New York",
     "hq_region": "NY",
     "hq_country": "US",
     "founding_year": 2024,
-    "industry": "Fintech",
-    "stage": "Seed",
+    "industry": "AI",
+    "stage": "Pre-Seed",
     "status": "Private",
     "yc_batch": "W'25",
-    "icon_url": "https://bezelfi.com/favicon.ico",
+    "icon_url": "https://www.trybezel.com/favicon.svg",
     "capital_raised_usd": 500000,
     "capital_raised_display": "$500K",
     "founders": [
@@ -5459,7 +5459,7 @@
         "id": "kashyap-achar",
         "name": "Kashyap Achar",
         "linkedin": "https://www.linkedin.com/in/kashyapachar",
-        "bio": "Co-Founder & CEO. BSc Computer Science from Carleton University. Previously at Bilt and Clearco.",
+        "bio": "Founder and CEO of Bezel, which he runs alone. He earned a Bachelor of Computer Science from Carleton University in 2022 and built Workitt, a remote team fitness-challenge app, while a student there. Before Bezel he was a software engineer at Bilt, working on its rent-rewards platform, and at Clearco, building funding technology for e-commerce companies.",
         "canadian_connection_type": "education",
         "canadian_institution": "Carleton University",
         "canadian_city": "Ottawa, ON",
@@ -5468,13 +5468,13 @@
         ],
         "x_url": "",
         "wikipedia_url": "",
-        "role": ""
+        "role": "Founder & CEO"
       }
     ],
     "funding_rounds": [
       {
-        "date": "2024",
-        "round": "Seed",
+        "date": "2025",
+        "round": "Pre-Seed",
         "kind": "funding",
         "amount_usd": 500000,
         "amount_display": "$500K",
@@ -5484,15 +5484,32 @@
           "Y Combinator"
         ],
         "other_investors": [],
-        "source_urls": [],
-        "notes": "YC W25 batch"
+        "source_urls": [
+          "https://www.ycombinator.com/companies/bezel"
+        ],
+        "notes": "Standard YC deal (Winter 2025 batch)."
       }
     ],
     "metadata": {
-      "last_verified": "2026-05-05T17:26:00-08:00",
+      "last_verified": "2026-12-16T11:01:00-08:00",
       "valuation_usd": null,
       "valuation_display": "",
-      "notes": ""
+      "notes": "Rechecked in the YC Winter 2025 (W'25) sweep; entry renamed from BezelFi to Bezel. FOUNDER: sole founder Kashyap Achar holds a Bachelor of Computer Science from Carleton University (graduated 2022), per Carleton's Innovation Hub mentor profile, which also lists his degree field. CAP TABLE: Bezel's privacy policy (effective Feb 24, 2026) names 'Replenish Labs, doing business as Bezel'; trybezel.com footers read '© 2024 Replenish Labs' (May 2025) and '© 2025 Replenish Labs' (Oct 2025). BezelFi's terms (Mar 23, 2026) name 'Replenish Labs Corporation, doing business as BezelFi' under Delaware governing law, and the App Store seller is Replenish Labs Inc. State of incorporation not stated, so the entity is unconfirmed. HQ: New York City per YC; no street address published. PRODUCT HISTORY: AI phone agents for banks, insurers and BPOs (May 2025), AI fashion models (Oct 2025–Jul 2026; still YC's description), then by Nov 2026 AI transformation for private-equity portfolio companies plus ChatGPT ad campaigns. BezelFi (bezelfi.com; iOS app released Mar 15, 2026, last updated Jun 11, 2026) is a consumer subscription-tracking app from the same entity, with support at kashyap@trybezel.com. It is a product of this company, not a separate one. FUNDING: only the standard YC deal is known. The id stays 'bezelfi' so existing links keep working.",
+      "sources": [
+        "https://www.ycombinator.com/companies/bezel",
+        "https://www.trybezel.com/",
+        "https://www.trybezel.com/chatgpt-ads",
+        "https://web.archive.org/web/20250515053330/https://trybezel.com/",
+        "https://web.archive.org/web/20251010214122/https://trybezel.com/",
+        "https://web.archive.org/web/20260719235010/https://trybezel.com/",
+        "https://web.archive.org/web/20261112201705/https://trybezel.com/",
+        "https://web.archive.org/web/20260719235000/https://www.trybezel.com/privacy",
+        "https://bezelfi.com/",
+        "https://bezelfi.com/privacy-policy",
+        "https://bezelfi.com/terms-of-service",
+        "https://apps.apple.com/ca/app/bezelfi-save-more-money/id6760266758",
+        "https://carleton.ca/innovationhub/people/kashyap-achar-2/"
+      ]
     },
     "id": "bezelfi",
     "legacy_id": "403"
@@ -8005,7 +8022,7 @@
     "name": "careCycle",
     "website": "https://www.careCycle.ai",
     "description": "CareCycle provides voice AI teams for Medicare agencies that automate patient screening, enrollment, and support workflows.",
-    "hq_city": "San Mateo",
+    "hq_city": "San Francisco",
     "hq_region": "CA",
     "hq_country": "US",
     "founding_year": 2024,
@@ -8015,48 +8032,91 @@
     "yc_batch": "W'25",
     "founders": [
       {
+        "id": "alex-doonanco",
+        "name": "Alex Doonanco",
+        "role": "Co-Founder & CEO",
+        "linkedin": "https://www.linkedin.com/in/alexdoonanco",
+        "x_url": "https://x.com/AlexDoonanco",
+        "wikipedia_url": "",
+        "bio": "Co-founder and CEO of careCycle. He earned a Bachelor of Arts in Interdisciplinary Studies from the University of British Columbia in 2022, concentrating in economics, philosophy and Mandarin Chinese. Before careCycle he was the first U.S. hire and go-to-market lead at the voice AI company AI Rudder.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of British Columbia",
+        "canadian_institutions": [
+          "University of British Columbia"
+        ],
+        "canadian_city": "Vancouver, BC"
+      },
+      {
         "id": "evan-roubekas",
         "name": "Evan Roubekas",
+        "role": "Co-Founder & CTO",
         "linkedin": "https://www.linkedin.com/in/evanroubekas",
-        "role": "Founder",
+        "x_url": "",
+        "wikipedia_url": "",
         "bio": "CTO and co-founder, UVic Software Engineering graduate specializing in AI orchestration for healthcare.",
         "canadian_connection_type": "education",
         "canadian_institution": "University of Victoria",
         "canadian_institutions": [
           "University of Victoria"
         ],
-        "wikipedia_url": "",
-        "x_url": ""
+        "canadian_city": "Victoria, BC"
       }
     ],
     "funding_rounds": [
       {
-        "date": "",
+        "date": "2025",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 500000,
+        "amount_display": "$500K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Y Combinator"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.ycombinator.com/companies/carecycle"
+        ],
+        "notes": "Standard YC deal (Winter 2025 batch)."
+      },
+      {
+        "date": "2025-08-20",
         "round": "Seed",
         "kind": "funding",
         "amount_usd": 2000000,
         "amount_display": "$2M",
         "valuation_usd": null,
         "valuation_display": "",
-        "lead_investors": [],
-        "other_investors": [
-          "Y Combinator"
+        "lead_investors": [
+          "Strike Capital",
+          "Pioneer Fund"
         ],
+        "other_investors": [],
         "source_urls": [
-          "https://www.crunchbase.com/organization/carecycle"
+          "https://www.upstartsmedia.com/p/carecycle-startup-ai-voice-medicare",
+          "https://yespress.io/carecycle-yc-w25",
+          "https://www.caplight.com/company/carecycle"
         ],
-        "notes": ""
+        "notes": "$2M seed from investors including Strike Capital and Pioneer Fund (Upstarts Media); YesPress says they led it; Caplight dates it Aug 20, 2025. The reports don't name YC in the round, so the YC deal is listed separately."
       }
     ],
     "metadata": {
       "sources": [
         "https://www.ycombinator.com/companies/carecycle",
-        "https://www.linkedin.com/in/evan-roubekas/"
+        "https://carecycle.ai/about",
+        "https://carecycle.ai/privacy-policy",
+        "https://carecycle.ai/terms",
+        "https://web.archive.org/web/20220524233957/https://graduation.sites.olt.ubc.ca/files/2022/05/Spr-2022-Digital-Grad-Program.pdf",
+        "https://www.unite.ai/alex-doonanco-ceo-and-co-founder-of-carecycle-interview-series/",
+        "https://yespress.io/alex-doonanco",
+        "https://www.upstartsmedia.com/p/carecycle-startup-ai-voice-medicare",
+        "https://www.caplight.com/company/carecycle"
       ],
-      "last_verified": "2026-03-24T20:03:37Z",
+      "last_verified": "2026-12-16T11:01:00-08:00",
       "valuation_usd": null,
       "valuation_display": "",
-      "notes": ""
+      "notes": "Rechecked in the YC Winter 2025 (W'25) sweep. FOUNDER: CEO Alex Doonanco holds a UBC Bachelor of Arts (Interdisciplinary Studies; economics, philosophy and Mandarin Chinese), listed in UBC's Spring Congregation 2022 graduation program at the May 26, 2022 Faculty of Arts ceremony, with YC and LinkedIn also listing UBC. CTO Evan Roubekas is a University of Victoria Software Engineering graduate (YC bio). CAP TABLE: the terms (Dec 8, 2025) and privacy policy (Nov 19, 2026) name Nodable Labs, Inc. d/b/a careCycle, under California law with exclusive venue in San Francisco County; state of incorporation not stated. HQ: 222 Columbus Ave #310, San Francisco, CA 94133 (privacy policy); the about page says 'based in San Francisco'; YC agrees. FUNDING: standard YC deal plus a $2M seed (Aug 2025) from Strike Capital and Pioneer Fund, $2.5M in total."
     },
     "capital_raised_usd": 2500000,
     "capital_raised_display": "$2.5M",
@@ -17513,7 +17573,7 @@
     "id": "fuseai",
     "legacy_id": "459",
     "name": "FuseAI",
-    "website": "https://tryfuse.ai",
+    "website": "https://fuseai.com",
     "description": "AI-native sales platform for modern revenue teams, consolidating data enrichment, multi-channel automation, real-time buying signals, and AI-driven execution into one seamless outbound sales system.",
     "hq_city": "San Francisco",
     "hq_region": "CA",
@@ -17557,8 +17617,8 @@
     "status": "Private",
     "yc_batch": "W'25",
     "metadata": {
-      "last_verified": "2026-05-05T17:26:00-08:00",
-      "notes": "Co-founder Imogen Low (prev co-founded Nwo.ai, acquired by Growth Protocol). Saurav previously at Deel (3rd hire on GTM team, scaled $50M->$600M+ ARR) and Deloitte Toronto.",
+      "last_verified": "2026-12-16T10:33:00-08:00",
+      "notes": "Co-founder Imogen Low (prev co-founded Nwo.ai, acquired by Growth Protocol). Saurav previously at Deel (3rd hire on GTM team, scaled $50M->$600M+ ARR) and Deloitte Toronto. Dec 2026 YC Winter 2025 sweep: the website moved from tryfuse.ai, which now redirects, to fuseai.com. The name is kept as FuseAI to keep it distinct from the unrelated Fuse entry.",
       "valuation_usd": null,
       "valuation_display": ""
     },
@@ -27807,8 +27867,8 @@
     "name": "Mundo AI",
     "website": "https://mundoai.world",
     "description": "Builds multimodal training data, evaluations, and applied research for frontier AI labs — spanning audio, video, and other perceptual modalities.",
-    "hq_city": "San Francisco",
-    "hq_region": "CA",
+    "hq_city": "",
+    "hq_region": "",
     "hq_country": "US",
     "industry": "AI",
     "stage": "Series A",
@@ -27888,28 +27948,16 @@
         "valuation_usd": null,
         "valuation_display": "",
         "lead_investors": [],
-        "other_investors": [],
-        "source_urls": [],
-        "notes": "Previously unannounced; disclosed by the company alongside the Series A. Date and lead not stated."
-      },
-      {
-        "date": "2025-01",
-        "round": "Pre-Seed",
-        "kind": "funding",
-        "amount_usd": 500000,
-        "amount_display": "$500K",
-        "valuation_usd": null,
-        "valuation_display": "",
-        "lead_investors": [
-          "Y Combinator"
-        ],
         "other_investors": [
+          "Y Combinator",
           "N1"
         ],
         "source_urls": [
+          "https://betakit.com/mundo-announces-24-million-usd-to-help-tackle-ais-next-frontier/",
+          "https://pulse2.com/mundo-raises-20-million-series-a-bringing-total-funding-to-24-million/",
           "https://www.ycombinator.com/companies/mundo-ai"
         ],
-        "notes": "Standard YC deal, Winter 2025 batch."
+        "notes": "Previously unannounced; disclosed alongside the Series A. The company puts total funding at $24M ($4M seed plus the $20M Series A), so the standard YC deal (Winter 2025 batch) is counted inside this seed. Date and lead not stated."
       },
       {
         "date": "2026-08-24",
@@ -27922,9 +27970,15 @@
         "lead_investors": [
           "GreatPoint Ventures"
         ],
-        "other_investors": [],
+        "other_investors": [
+          "Y Combinator",
+          "E12 Ventures",
+          "Next Frontier Capital"
+        ],
         "source_urls": [
-          "https://www.gpv.com/companies"
+          "https://www.gpv.com/companies",
+          "https://betakit.com/mundo-announces-24-million-usd-to-help-tackle-ais-next-frontier/",
+          "https://pulse2.com/mundo-raises-20-million-series-a-bringing-total-funding-to-24-million/"
         ],
         "notes": "Announced by the company on X; confirmed on GreatPoint Ventures' own portfolio page."
       }
@@ -27934,8 +27988,22 @@
     "metadata": {
       "valuation_usd": null,
       "valuation_display": "",
-      "last_verified": "2026-08-24T14:00:00-08:00",
-      "notes": "Legal entity Mundo AI Inc. All four co-founders met and studied at the University of British Columbia. Naijide Anwaer's UBC enrolment is self-attested in his own LinkedIn post (highest confidence); the other three are corroborated across multiple independent sources but not from a primary one. HQ NOTE: recorded as San Francisco per the DB owner. Sources conflict — Crunchbase and PitchBook say San Francisco, but YC's company-maintained page lists Vancouver, and the company hires for in-person Vancouver roles. Most likely a Delaware C-Corp with an SF corporate office and engineering in Vancouver. No SEC Form D on file. Series A was announced 24 Aug 2026."
+      "last_verified": "2026-12-16T11:01:00-08:00",
+      "notes": "Rechecked in the YC Winter 2025 (W'25) sweep. FOUNDER: all four co-founders met and studied at the University of British Columbia. Naijide Anwaer's UBC enrolment is self-attested in his own LinkedIn post; the other three are corroborated across several independent sources but not by a primary one. YC lists UBC for Liao, Anwaer and Lee. CAP TABLE: the Terms of Use and Privacy Policy (both updated April 15, 2026) name Mundo AI Inc., apply Delaware law with exclusive venue in the courts of Dover, Delaware, give 8 The Green, STE B, Dover, DE 19901 (a registered-agent building) as the only postal address, and state 'Mundo AI is based in the United States'. They do not literally say 'Delaware corporation'. No Canadian grant records found for Mundo. HQ: operations are in Vancouver. The company changed its YC location from San Francisco (through at least May 9, 2026) to 'Vancouver, Canada' by November 2026, all open roles (Ashby) are on-site in Vancouver with CAD pay, and BetaKit (Sep 2, 2026) and Techcouver call it Vancouver-based. No first-party US office exists beyond the Dover agent address, so hq_city and hq_region are left empty; the earlier San Francisco value came from the old YC listing, copied by Crunchbase and PitchBook. FUNDING: $20M Series A led by GreatPoint Ventures with YC, E12 Ventures and Next Frontier Capital, announced Aug 2026, plus a previously unannounced $4M seed that includes the YC deal, $24M in total (BetaKit, Pulse 2.0).",
+      "sources": [
+        "https://mundoai.world/terms",
+        "https://mundoai.world/privacy",
+        "https://mundoai.world/careers",
+        "https://jobs.ashbyhq.com/mundo-ai",
+        "https://www.ycombinator.com/companies/mundo-ai",
+        "https://web.archive.org/web/20260509162305/https://www.ycombinator.com/companies/mundo-ai",
+        "https://betakit.com/mundo-announces-24-million-usd-to-help-tackle-ais-next-frontier/",
+        "https://techcouver.com/?p=17084",
+        "https://corp.delaware.gov/remoteagts.shtml",
+        "https://search.open.canada.ca/grants/?search_text=%22Mundo+AI%22",
+        "https://www.gpv.com/companies",
+        "https://pulse2.com/mundo-raises-20-million-series-a-bringing-total-funding-to-24-million/"
+      ]
     }
   },
   {
@@ -63889,6 +63957,79 @@
       ],
       "last_verified": "2026-12-16T10:23:00-08:00",
       "notes": "Found by the YC Spring 2025 (P'25) sweep. FOUNDER: Daniel Martinez attended Hodan Nalayeh Secondary School in Vaughan, Ontario (YC school list). Units' founders page says he 'got into Y Combinator with one semester of high school left' and that 'the school demitted him for going to YC'. Years at a Canadian high school qualify without graduation (owner's rule, 16 Dec 2026). Birthplace and citizenship not found. A former co-founder, Musa Aqeel, is no longer on YC's founder list. CAP TABLE: the terms are with GradeAssist, Inc. and are governed by Ontario law; the site says 'GradeAssist Education Inc., its Canadian subsidiary, operates the school' (an inspected Ontario private school, BSID 881013). A parent with a Canadian subsidiary points to a non-Canadian (likely US) parent, but its jurisdiction is not stated. HQ: left empty. YC says San Francisco, but the only US address is a virtual mailbox (2261 Market St STE 86458) and an aggregator places the founder in Toronto, as with SideKit. FUNDING: only the standard YC deal; YC lists a team of one."
+    }
+  },
+  {
+    "id": "infinite",
+    "name": "Infinite",
+    "website": "https://infinite.net",
+    "description": "Payments and compliance platform for businesses that move money across borders. One API gives customers dedicated bank accounts with their own routing numbers, payments over ACH, wire and stablecoin rails, and AI agents that run onboarding and counterparty compliance reviews. Built for fintechs, neobanks, payment service providers, marketplaces and import-export businesses.",
+    "hq_city": "San Francisco",
+    "hq_region": "CA",
+    "hq_country": "US",
+    "industry": "Fintech",
+    "stage": "Seed",
+    "status": "Private",
+    "founding_year": 2025,
+    "yc_batch": "W'25",
+    "icon_url": "https://infinite.net/apple-touch-icon.png",
+    "founders": [
+      {
+        "id": "raj-lad",
+        "name": "Raj Lad",
+        "role": "Co-Founder & CTO",
+        "linkedin": "https://www.linkedin.com/in/rajlad",
+        "x_url": "https://x.com/rajlad_",
+        "wikipedia_url": "",
+        "bio": "Co-founder and CTO of Infinite. Earned a Bachelor of Applied Science in engineering at the University of Waterloo. Previously payments tech lead at Sardine, where he led payments engineering, took its first virtual account product to market and launched its global stablecoin payments and credit risk workflow products.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Waterloo",
+        "canadian_institutions": [
+          "University of Waterloo"
+        ],
+        "canadian_city": "Waterloo, ON"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2025",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 500000,
+        "amount_display": "$500K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Y Combinator"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.ycombinator.com/companies/infinite"
+        ],
+        "notes": "Standard YC deal (Winter 2025 batch)."
+      }
+    ],
+    "capital_raised_usd": 500000,
+    "capital_raised_display": "$500K",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://infinite.net",
+        "https://infinite.net/about",
+        "https://infinite.net/careers",
+        "https://infinite.net/news",
+        "https://infinite.net/legal/terms-of-service",
+        "https://www.ycombinator.com/companies/infinite",
+        "https://www.ycombinator.com/launches/Mxo-infinite-global-stablecoin-payment-processor",
+        "https://www.ycombinator.com/companies/infinite/jobs/LqkMhIs-founding-engineer",
+        "https://startupintros.com/people/raj-lad",
+        "https://www.crunchbase.com/person/raj-lad-3170",
+        "https://fintech.global/2026/07/03/sardine-and-infinite-integration-targets-stablecoin-risk-gap/",
+        "https://standout.work/companies/infinite"
+      ],
+      "last_verified": "2026-12-16T11:01:00-08:00",
+      "notes": "Found by the YC Winter 2025 (W'25) sweep. FOUNDER: CTO Raj Lad qualifies through University of Waterloo engineering: YC lists the University of Waterloo as his school, the company's About and Careers pages end his bio with \"Waterloo Engineering.\", Crunchbase (per a search-result summary) lists a Bachelor of Applied Science from Waterloo, and a profile aggregator lists him as an academic class representative for the Class of 2018. No primary source gives the degree dates. CEO Nikhil Srinivasan (Rensselaer Polytechnic Institute; ex-Sardine, ex-Coinbase via the Distributed Systems acquisition) has no known Canadian link and is omitted. Krisan Nichani, named by the CEO in a July 2026 press quote as a co-founder, is listed by the company as Chief Compliance Officer and its first hire (Nov 2025); not checked for a Canadian link. CAP TABLE: the Terms of Service are provided by \"Infinite Agents, Inc.\", deem the Service \"solely based in the State of Delaware\" and are governed by Delaware law; the state of incorporation is not stated outright. US services are provided by Infinite Pay, LLC (NMLS 2829860). HQ: San Francisco per YC; the site says the team works from the Presidio, and the Terms give 2261 Market Street STE 22797, San Francisco (a mailbox address). FUNDING: only the standard YC deal is itemised. The company names Bessemer Venture Partners, Y Combinator, 468 Capital, Rebel Fund, Coinbase Ventures, Trousdale Ventures and Orrick as backers, plus angels, but no round amount or date has been announced; Standout.work shows $6M total at Seed (aggregator, unverified). Stage set to Seed on the strength of the named institutional investors."
     }
   }
 ]
