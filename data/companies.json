@@ -13292,16 +13292,33 @@
       {
         "id": "benjamin-martindale",
         "name": "Benjamin Martindale",
-        "role": "Co-Founder",
+        "role": "Co-Founder & CEO",
         "linkedin": "https://www.linkedin.com/in/benjamin-martindale",
         "x_url": "",
-        "bio": "Co-Founder of Donkey. Finance at Rotman Commerce, University of Toronto. Previously founded Prelude OS (China factory sourcing) and ran a Toronto marketing company. Fluent Mandarin.",
         "wikipedia_url": "",
+        "bio": "Co-Founder & CEO of Donkey. Grew up in his family's importing business in Toronto and graduated from Bayview Secondary School (2021, per YC). He then studied finance at Rotman Commerce, University of Toronto, and per his YC bio is one credit short of the degree. Earlier he advised Chinese heavy-machinery makers on selling into the West, ran an office in China in Mandarin, and founded a Toronto marketing company.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Toronto",
+        "canadian_institutions": [
+          "University of Toronto",
+          "Bayview Secondary School"
+        ],
+        "canadian_city": "Toronto, ON"
+      },
+      {
+        "id": "minghao-tan",
+        "name": "Minghao Tan",
+        "role": "Co-Founder & CTO",
+        "linkedin": "https://www.linkedin.com/in/james-tan-5a4b07224",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Co-Founder & CTO of Donkey, where he builds the data side: parsing raw customs filings, separating real factories from shells and forwarders, and the software that runs the trade. Goes by James Tan on the company site. He studied at the University of Toronto (YC lists a class year of 2025) and previously built industrial supply-chain agents at InstaLILY.",
         "canadian_connection_type": "education",
         "canadian_institution": "University of Toronto",
         "canadian_institutions": [
           "University of Toronto"
-        ]
+        ],
+        "canadian_city": "Toronto, ON"
       }
     ],
     "funding_rounds": [
@@ -13317,8 +13334,10 @@
           "Y Combinator"
         ],
         "other_investors": [],
-        "source_urls": [],
-        "notes": "Standard YC S'26 deal"
+        "source_urls": [
+          "https://www.ycombinator.com/companies/donkey"
+        ],
+        "notes": "Standard YC deal (Summer 2026 batch)."
       }
     ],
     "capital_raised_usd": 500000,
@@ -13326,8 +13345,15 @@
     "metadata": {
       "valuation_usd": null,
       "valuation_display": "",
-      "last_verified": "2026-09-30T16:00:00-08:00",
-      "notes": ""
+      "last_verified": "2026-12-15T16:36:00-08:00",
+      "notes": "Updated 15 Dec 2026 (YC Summer 2026 re-sweep): YC now lists a second founder, CTO Minghao Tan, who appears as 'James Tan, Cofounder and CTO' on donkey.trade/about. He is added on YC's school record (University of Toronto, class of 2025). No independent source for his degree was found, so his U of T tie is supported only by YC. Benjamin Martindale's role is now Co-Founder & CEO, per YC ('Founder/CEO') and the About page ('Cofounder and CEO'). YC also lists Bayview Secondary School (2021), so he additionally qualifies through an Ontario high school. CAP TABLE: the site's sales confirmation names 'Donkey Trade Inc.' and the Terms are governed by Delaware law.",
+      "sources": [
+        "https://www.ycombinator.com/companies/donkey",
+        "https://www.ycombinator.com/founders/benjamin-martindale",
+        "https://www.ycombinator.com/founders/minghao-tan",
+        "https://donkey.trade/about",
+        "https://donkey.trade/terms"
+      ]
     }
   },
   {
@@ -17052,42 +17078,73 @@
   },
   {
     "id": "fractal-machine-research",
-    "name": "Fractal Machine Research",
-    "website": "https://www.fractalresearch.ai",
-    "description": "Continual learning and recursive self-improvement for AI. Builds systems, easy to integrate, that let models improve recursively after deployment — aiming to make sovereign, self-learning intelligence cheap, easy, and open.",
+    "name": "Belvedir",
+    "website": "https://belvedir.ai",
+    "description": "Platform for building custom AI models from a company's own data. Its SDKs collect telemetry from the customer's applications, and Belvedir turns that and imported data into datasets, then trains, evaluates and serves models and keeps training them as new data arrives. It is in closed alpha, with access by invitation.",
     "hq_city": "San Francisco",
     "hq_region": "CA",
     "hq_country": "US",
     "industry": "AI",
-    "stage": "Seed",
+    "stage": "Pre-Seed",
     "status": "Private",
     "founding_year": 2026,
-    "yc_batch": "",
-    "icon_url": "https://img.logo.dev/fractalresearch.ai?token=pk_TMPlbc0JR9SVBY_55sZSPQ&retina=true&fallback=404",
+    "yc_batch": "S'26",
+    "icon_url": "https://belvedir.ai/apple-icon.png",
     "founders": [
       {
         "id": "zachary-yu",
         "name": "Zachary Yu",
         "role": "Founder & CEO",
         "linkedin": "https://www.linkedin.com/in/zacharyyu",
-        "x_url": "",
-        "bio": "Founder & CEO of Fractal Machine Research. University of Waterloo (Honours Computer Science + Co-op, on leave). YC alum. Previously co-founded Traverse (YC W26, selling RL environments to frontier labs), SWE at Mercor, and a founding engineer working on long-horizon agent memory.",
+        "x_url": "https://x.com/thezacharyyu",
         "wikipedia_url": "",
+        "bio": "Founder and CEO of Belvedir (formerly Fractal Machine Research). He studied Honours Computer Science (co-op) at the University of Waterloo. He previously co-founded Traverse (YC W26) as CTO, which sold RL environments to frontier labs, and was a software engineer at Mercor. Belvedir is his second YC company.",
         "canadian_connection_type": "education",
         "canadian_institution": "University of Waterloo",
         "canadian_institutions": [
           "University of Waterloo"
-        ]
+        ],
+        "canadian_city": "Waterloo, ON"
       }
     ],
-    "funding_rounds": [],
-    "capital_raised_usd": null,
-    "capital_raised_display": "",
+    "funding_rounds": [
+      {
+        "date": "2026",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 500000,
+        "amount_display": "$500K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Y Combinator"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.ycombinator.com/companies/belvedir"
+        ],
+        "notes": "Standard YC deal (Summer 2026 batch)."
+      }
+    ],
+    "capital_raised_usd": 500000,
+    "capital_raised_display": "$500K",
     "metadata": {
       "valuation_usd": null,
       "valuation_display": "",
-      "last_verified": "2026-06-18T10:00:00-08:00",
-      "notes": "Founder Zachary Yu (University of Waterloo). Repeat founder (ex-Traverse YC W26, Mercor). Stealth, incorporated 2026 in SF."
+      "last_verified": "2026-12-15T16:36:00-08:00",
+      "notes": "Found by the YC Summer 2026 (S'26) sweep; formerly listed as Fractal Machine Research. FOUNDER: Zachary Yu studied Honours Computer Science (co-op) at the University of Waterloo. YC lists Waterloo, his own site says he 'studied Computer Science at the University of Waterloo', and Crunchbase lists 'Honours Computer Science + Co-op'. The DB's earlier bio says he is on leave; that was not rechecked. He is the only founder YC lists. RENAME: Belvedir is the same company renamed. The Terms, Privacy Policy and footer of belvedir.ai name 'Fractal Machine Research, Inc.', fractalresearch.ai now redirects to belvedir.ai, and www.fractalresearch.ai returns 404. CAP TABLE: the Terms (Nov 24, 2026) name Fractal Machine Research, Inc. and are governed by Delaware law with Delaware courts; the state of incorporation is not stated. HQ: San Francisco per YC, and all five open roles are on-site in San Francisco. FUNDING: standard YC deal. PitchBook (search snippet) shows $500K raised, with Fjor, Rock Yard Ventures and Team Ignite Ventures among investors; no other round has been announced.",
+      "sources": [
+        "https://www.ycombinator.com/companies/belvedir",
+        "https://belvedir.ai/",
+        "https://belvedir.ai/terms",
+        "https://belvedir.ai/privacy",
+        "https://careers.belvedir.ai/",
+        "https://fractalresearch.ai",
+        "https://zacharyyu.com/",
+        "https://www.crunchbase.com/person/zachary-yu-ea18",
+        "https://pitchbook.com/profiles/company/1478375-11",
+        "https://www.linkedin.com/in/zacharyyu"
+      ]
     }
   },
   {
@@ -29361,7 +29418,7 @@
         "name": "Abraham Heifets",
         "linkedin": "https://www.linkedin.com/in/abrahamheifets",
         "role": "Founder",
-        "bio": "Co-Founder & CEO. PhD Computer Science from University of Toronto; BSc/MSc from Cornell. Massey Fellow at U of T.",
+        "bio": "Co-founder of Atomwise (now Numerion Labs) in 2012 and its CEO until he left in 2024; he went on to found WonderTx (YC S26). PhD Computer Science from the University of Toronto; BSc/MSc from Cornell. Massey Fellow at U of T.",
         "canadian_connection_type": "education",
         "canadian_institution": "University of Toronto",
         "canadian_institutions": [
@@ -29506,7 +29563,8 @@
         "https://techcrunch.com/2015/06/03/yc-alum-atomwise-raises-6-million-to-advance-artificial-intelligence-in-drug-discovery/",
         "https://techcrunch.com/2018/03/07/atomwise-which-uses-ai-to-improve-drug-discovery-raises-45m-series-a/",
         "https://www.businesswire.com/news/home/20200811005313/en/Atomwise-Raises-123-Million-in-Series-B-Financing-Co-Led-by-B-Capital-Group-and-Sanabil",
-        "https://www.utoronto.ca/news/co-founder-atomwise-returns-u-t-speak-about-starting-his-ai-powered-drug-discovery-business"
+        "https://www.utoronto.ca/news/co-founder-atomwise-returns-u-t-speak-about-starting-his-ai-powered-drug-discovery-business",
+        "https://endpoints.news/ai-company-atomwises-founding-ceo-exits-casting-doubt-over-startup/"
       ],
       "last_verified": "2026-08-14T12:00:00-08:00",
       "valuation_usd": 500000000,
@@ -29514,7 +29572,7 @@
       "valuation_type": "post_money",
       "valuation_confidence": "medium",
       "valuation_source_url": "https://www.crunchbase.com/organization/atomwise",
-      "notes": "Checked 2026-08-14 in full financing sweep — no new round/exit found. Valuation source: Series B 2020."
+      "notes": "Checked 2026-08-14 in full financing sweep — no new round/exit found. Valuation source: Series B 2020. 15 Dec 2026: Abraham Heifets left the company in 2024 (Endpoints News) and founded WonderTx (YC S26), which has its own entry; he stays listed here as a co-founder."
     },
     "icon_url": "https://numerionlabs.ai/wp-content/uploads/2025/11/nl-logomark-512x512-1-300x300.png",
     "capital_raised_usd": 318790000,
@@ -30069,6 +30127,19 @@
     "icon_url": "https://olamlabs.ai/icons/lab-apple-icon.png",
     "founders": [
       {
+        "id": "om-buddhdev",
+        "name": "Om Buddhdev",
+        "role": "Co-Founder & CEO",
+        "linkedin": "https://www.linkedin.com/in/ombud",
+        "x_url": "https://x.com/sensho",
+        "wikipedia_url": "",
+        "bio": "Co-founder and CEO of Olam Labs. Born in Canada in 2004, he applied to Canadian universities from high school and briefly enrolled at the University of Ottawa, where he played on its College VALORANT team, before leaving. He was previously a product engineer and then staff engineer at Latitude.io, the company behind AI Dungeon.",
+        "canadian_connection_type": "birthplace",
+        "canadian_institution": "",
+        "canadian_institutions": [],
+        "canadian_city": ""
+      },
+      {
         "id": "shreshth-sharma",
         "name": "Shreshth Sharma",
         "role": "Co-Founder & CTO",
@@ -30105,8 +30176,12 @@
     "metadata": {
       "valuation_usd": null,
       "valuation_display": "",
-      "last_verified": "2026-09-30T16:00:00-08:00",
-      "notes": ""
+      "last_verified": "2026-12-15T16:36:00-08:00",
+      "notes": "15 Dec 2026 (YC S26 sweep): added co-founder and CEO Om Buddhdev, who writes on his own site that he was born in Canada in 2004 (his site is the only source for this). He spent one semester at the University of Ottawa, which alone would not qualify.",
+      "sources": [
+        "https://sensho.xyz/llms-full.txt",
+        "https://www.ycombinator.com/companies/olam-labs"
+      ]
     }
   },
   {
@@ -44627,32 +44702,33 @@
   },
   {
     "id": "stratum-industries",
-    "name": "Stratum Industries",
-    "website": "https://stratumindustries.co",
-    "description": "AI agents that clear the US government adjudication backlog. A reviewer drops in a permit, license, patent, drug approval, or benefits claim, selects a rubric, and agents plan, execute, and review the file end-to-end with a human in the loop.",
-    "hq_city": "New York",
-    "hq_region": "NY",
+    "name": "Elite",
+    "website": "https://elitecompany.co",
+    "description": "Builds AI voice agents that run the front office for healthcare practices. The agents answer patient calls, texts and web requests around the clock, then handle scheduling, triage, referrals, refills, eligibility checks, intake and billing inside the practice's EHR, and escalate complex cases to staff. The company says it plans to extend the approach to other industries such as government and manufacturing.",
+    "hq_city": "San Francisco",
+    "hq_region": "CA",
     "hq_country": "US",
-    "industry": "Enterprise",
+    "industry": "Health",
     "stage": "Pre-Seed",
     "status": "Private",
     "founding_year": 2026,
     "yc_batch": "S'26",
-    "icon_url": "https://img.logo.dev/stratumindustries.co?token=pk_TMPlbc0JR9SVBY_55sZSPQ&retina=true&fallback=404",
+    "icon_url": "https://elitecompany.co/apple-icon.png",
     "founders": [
       {
         "id": "vihaan-jagiasi",
         "name": "Vihaan Jagiasi",
-        "role": "Co-Founder",
+        "role": "Co-Founder & CTO",
         "linkedin": "https://www.linkedin.com/in/vihaanjagiasi",
-        "x_url": "",
-        "bio": "Co-Founder of Stratum Industries. Dropped out of the University of Waterloo to build Stratum; previously founding engineer #3 at Cadastral (acquired by Legora).",
+        "x_url": "https://x.com/VihaanJagiasi",
         "wikipedia_url": "",
+        "bio": "Co-Founder & CTO of Elite (legally Stratum Industries Inc). He left the University of Waterloo to build the company; YC lists Waterloo with a class year of 2027. Previously he was engineer #3 at Cadastral, which Legora acquired.",
         "canadian_connection_type": "education",
         "canadian_institution": "University of Waterloo",
         "canadian_institutions": [
           "University of Waterloo"
-        ]
+        ],
+        "canadian_city": "Waterloo, ON"
       }
     ],
     "funding_rounds": [
@@ -44668,8 +44744,10 @@
           "Y Combinator"
         ],
         "other_investors": [],
-        "source_urls": [],
-        "notes": "Standard YC S'26 deal"
+        "source_urls": [
+          "https://www.ycombinator.com/companies/elite"
+        ],
+        "notes": "Standard YC deal (Summer 2026 batch)."
       }
     ],
     "capital_raised_usd": 500000,
@@ -44677,8 +44755,20 @@
     "metadata": {
       "valuation_usd": null,
       "valuation_display": "",
-      "last_verified": "2026-09-30T16:00:00-08:00",
-      "notes": ""
+      "last_verified": "2026-12-15T16:36:00-08:00",
+      "notes": "Renamed (15 Dec 2026, YC Summer 2026 re-sweep): Stratum Industries now trades as Elite and has pivoted from AI agents for government application review to AI voice agents for healthcare front offices. The old YC URL /companies/stratum-industries 301-redirects to /companies/elite, which still carries the 'Stratum Industries - Applied AI for Governments' launch post and the @Stratum_Inc X handle. stratumindustries.co and elitehq.ai both 301 to elitecompany.co. FOUNDER: CTO Vihaan Jagiasi qualifies as a University of Waterloo dropout (YC bio 'waterloo dropout'; YC school Waterloo, class of 2027; American Bazaar says he 'dropped out of Waterloo to build Stratum'). His brother, co-founder and CEO Raj Jagiasi, lists the University of Bath (a grad program he left to found the company) and previously worked at Deel and as a chef in Mumbai. He is left out because no Canadian tie was found: no Canadian school, birth or citizenship on YC, his site or press. His undergraduate school is undisclosed. CAP TABLE: the site footer and the Terms and Privacy Policy (effective Nov 2, 2026) name Stratum Industries Inc, with 'Elite Health is a trading name of Stratum Industries Inc' and a postal address in Westford, MA. No state of incorporation is given, so the US entity is unconfirmed. HQ: San Francisco per YC's current location field and Raj Jagiasi's site ('San Francisco, CA'). YC previously showed New York City, and Vihaan's site says he is 'usually based out of nyc - in sf till december'. The Westford, MA address is a mailing address, not a published office. FUNDING: standard YC deal only.",
+      "sources": [
+        "https://www.ycombinator.com/companies/elite",
+        "https://www.ycombinator.com/founders/vihaan-jagiasi",
+        "https://www.ycombinator.com/founders/raj-jagiasi",
+        "https://elitecompany.co/",
+        "https://health.elitehq.ai/terms",
+        "https://health.elitehq.ai/privacy",
+        "https://www.vihaanjagiasi.com/",
+        "https://rajjagiasi.com/",
+        "https://rajjagiasi.com/work",
+        "https://americanbazaaronline.com/2026/08/11/startup-stratum-launched-to-clear-us-government-backlog-486171/"
+      ]
     }
   },
   {
@@ -51182,6 +51272,21 @@
     "icon_url": "https://www.vernius.systems/favicon.svg",
     "founders": [
       {
+        "id": "arthur-nguyen-cao",
+        "name": "Arthur Nguyen-cao",
+        "role": "Co-Founder & CEO",
+        "linkedin": "https://www.linkedin.com/in/arthur-nguyen-cao-690847146",
+        "x_url": "https://x.com/Arthur_NC_",
+        "wikipedia_url": "",
+        "bio": "Co-Founder & CEO of Vernius Systems. He studied Engineering Science at the University of Toronto, entering in 2017 (YC lists a class year of 2021). While a student he co-founded Auctify with fellow U of T engineer Hisham El-Halabi; the Toronto startup made smart glasses. He has 6+ years of RF PCB engineering experience. Earlier he worked at Pratt & Whitney Canada, and he later led 14 engineers at Defense Tech for Ukraine building FPV drone systems.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Toronto",
+        "canadian_institutions": [
+          "University of Toronto"
+        ],
+        "canadian_city": "Toronto, ON"
+      },
+      {
         "id": "hisham-el-halabi",
         "name": "Hisham El-Halabi",
         "role": "Co-Founder & CTO",
@@ -51225,8 +51330,15 @@
     "metadata": {
       "valuation_usd": null,
       "valuation_display": "",
-      "last_verified": "2026-09-30T16:00:00-08:00",
-      "notes": "Canadian tie is co-founder/CTO Hisham El-Halabi (U of T Engineering Science), per his YC founder bio. CEO Arthur Nguyen-cao lists no school on YC and has no verified Canadian tie — worth a second look if his education surfaces. Co-founder Joe Gonzalez: Sacramento State, no tie. The $500M figure in their launch post is LETTERS OF INTENT for 2027, not capital raised, and is deliberately not recorded as funding."
+      "last_verified": "2026-12-15T16:36:00-08:00",
+      "notes": "Canadian tie is co-founder/CTO Hisham El-Halabi (U of T Engineering Science), per his YC founder bio. CEO Arthur Nguyen-cao lists no school on YC and has no verified Canadian tie — worth a second look if his education surfaces. Co-founder Joe Gonzalez: Sacramento State, no tie. The $500M figure in their launch post is LETTERS OF INTENT for 2027, not capital raised, and is deliberately not recorded as funding. Updated 15 Dec 2026 (YC Summer 2026 re-sweep): CEO Arthur Nguyen-cao now lists the University of Toronto (class of 2021) on YC and is added, which resolves the open question above. Corroboration: a 2020 Curiocity piece says Auctify's founders built the product 'when they were studying at the University of Toronto'. A PRWeb release datelined Toronto, Sept. 1, 2020 names him 'Chairman and CEO of Auctify'. An Almanac bio, seen as a search snippet, says he enrolled in U of T's Engineering Science program in 2017 alongside Hisham El-Halabi. YC also lists Pratt & Whitney Canada, the University of Waterloo and the University of Calgary among his prior roles. Joe Gonzalez (COO; Sacramento State) still has no Canadian tie.",
+      "sources": [
+        "https://www.ycombinator.com/companies/vernius-systems-inc",
+        "https://www.ycombinator.com/founders/arthur-nguyen-cao",
+        "https://curiocity.com/the-worlds-first-smart-glasses-that-actually-boost-your-productivity-are-almost-here/",
+        "https://www.prweb.com/releases/auctify-unveils-world-s-first-productivity-boosting-smart-glasses-887265680.html",
+        "https://www.thealmanac.ai/article/arthur-nguyen-cao-690847146"
+      ]
     }
   },
   {
@@ -53481,8 +53593,8 @@
   {
     "id": "redoubt-insurance",
     "name": "Redoubt Insurance",
-    "website": "https://www.redoubt.agency",
-    "description": "AI-driven independent commercial insurance agency for small businesses — contractors, service providers and trucking. Handles general liability, commercial auto, cargo and workers' compensation across multiple carriers, plus certificates of insurance, DOT filings and renewals.",
+    "website": "https://www.redoubt.insure",
+    "description": "Independent commercial insurance agency in Salt Lake City for small businesses, mainly contractors and trucking companies. Places general liability, commercial auto, cargo and workers' compensation coverage across carriers and wholesalers such as Progressive Commercial and Burns & Wilcox, and handles certificates of insurance, DOT and FMCSA filings and renewals. It builds its own software to automate this work, with the stated aim of becoming an autonomous commercial insurance carrier.",
     "hq_city": "Salt Lake City",
     "hq_region": "UT",
     "hq_country": "US",
@@ -53491,14 +53603,14 @@
     "status": "Private",
     "founding_year": 2026,
     "yc_batch": "F'26",
-    "icon_url": "https://www.redoubt.agency/icon.png",
+    "icon_url": "https://www.redoubt.insure/icon.png",
     "founders": [
       {
         "id": "andre-beukers",
         "name": "Andre Beukers",
         "role": "Founder & CEO",
-        "linkedin": "",
-        "x_url": "",
+        "linkedin": "https://www.linkedin.com/in/andre-beukers/",
+        "x_url": "https://x.com/BeukersAndre",
         "wikipedia_url": "",
         "bio": "Founder & CEO of Redoubt Insurance. BA in economics, philosophy and psychology from the University of British Columbia (2017), then a PhD in computational psychology at Princeton, where he built neural-network models of human learning and memory.",
         "canadian_connection_type": "education",
@@ -53540,10 +53652,13 @@
       "sources": [
         "https://www.ycombinator.com/companies/redoubt-insurance",
         "https://www.redoubt.agency/",
-        "https://compmem.princeton.edu/andre-olibeu/"
+        "https://compmem.princeton.edu/andre-olibeu/",
+        "https://www.redoubt.insure/",
+        "https://www.redoubt.insure/andre",
+        "https://www.linkedin.com/company/redoubt-insurance"
       ],
-      "last_verified": "2026-09-11T15:00:00-07:00",
-      "notes": "Sourced from a Y Combinator investor announcement email, Fall 2026 batch. US HQ is unusually well evidenced for a company this young: the site footer states 'Redoubt, LLC is a licensed Utah insurance agency', with National Producer Number 22193947, Utah agency licence 1116212 and a physical address at 56 East 300 South, Salt Lake City. A state insurance licence tied to a physical address is stronger evidence than a governing-law clause. YC's page also lists Salt Lake City, UT. UBC confirmed independently of the YC blurb by his Princeton Computational Memory Lab profile: 'B.A., University of British Columbia (2017)'. Sole founder; no co-founders named on the YC page, the company site or elsewhere. Redoubt is an agency working across carriers such as Progressive Commercial and Burns & Wilcox rather than an underwriter."
+      "last_verified": "2026-12-15T16:36:00-08:00",
+      "notes": "Sourced from a Y Combinator investor announcement email, Fall 2026 batch. US HQ is unusually well evidenced for a company this young: the site footer states 'Redoubt, LLC is a licensed Utah insurance agency', with National Producer Number 22193947, Utah agency licence 1116212 and a physical address at 56 East 300 South, Salt Lake City. A state insurance licence tied to a physical address is stronger evidence than a governing-law clause. YC's page also lists Salt Lake City, UT. UBC confirmed independently of the YC blurb by his Princeton Computational Memory Lab profile: 'B.A., University of British Columbia (2017)'. Sole founder; no co-founders named on the YC page, the company site or elsewhere. Redoubt is an agency working across carriers such as Progressive Commercial and Burns & Wilcox rather than an underwriter. WEBSITE (15 December 2026): www.redoubt.agency now 308-redirects to www.redoubt.insure, the same Utah agency (NPN 22193947, Utah licence 1116212, 56 East 300 South, Salt Lake City), and YC also lists redoubt.insure. The footer now reads 'Redoubt Corp is a licensed Utah insurance agency' where it previously named Redoubt, LLC, which points to a conversion to a corporation; its state of incorporation is not published. YC's location field now says San Francisco (it said Salt Lake City in September), but the site, the founder's contact card and the LinkedIn company page all still place the agency in Salt Lake City, so HQ stays there. YC now frames the company as building 'the autonomous insurance company, starting with commercial trucking', operating as a brokerage today. ICON: switched to www.redoubt.insure/icon.png."
     }
   },
   {
@@ -53561,6 +53676,51 @@
     "yc_batch": "S'26",
     "icon_url": "https://www.greypointindustries.com/favicon.svg",
     "founders": [
+      {
+        "id": "darcy-zhang",
+        "name": "Darcy Zhang",
+        "role": "Co-Founder & CEO",
+        "linkedin": "https://www.linkedin.com/in/darcy-zhang-021134243",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Co-Founder & CEO of Greypoint Industries. He studied at the University of Calgary (YC lists a class year of 2026). Previously he served in the Canadian Armed Forces and worked at Enverus.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Calgary",
+        "canadian_institutions": [
+          "University of Calgary"
+        ],
+        "canadian_city": "Calgary, AB"
+      },
+      {
+        "id": "nic-chu",
+        "name": "Nic Chu",
+        "role": "Co-Founder & COO",
+        "linkedin": "https://www.linkedin.com/in/nicchu",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Co-Founder & COO of Greypoint Industries. He is a student in the University of British Columbia's Faculty of Applied Science (YC lists a class year of 2026). Innovation UBC's Venture Founder program lists him, as Nicholas Chu, on Greypoint's founding team. He was part of the team that won first place at The Icebreaker's defence-tech hackathon in Toronto, and he left a job at General Dynamics to start the company.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of British Columbia",
+        "canadian_institutions": [
+          "University of British Columbia"
+        ],
+        "canadian_city": "Vancouver, BC"
+      },
+      {
+        "id": "jordan-khoo",
+        "name": "Jordan Khoo",
+        "role": "Co-Founder & CTO",
+        "linkedin": "https://www.linkedin.com/in/jordankh00",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Co-Founder & CTO of Greypoint Industries. He is an engineering student in the University of British Columbia's Faculty of Applied Science (BASc, 2022–2026; YC lists a class year of 2026), and Innovation UBC's Venture Founder program lists him on Greypoint's founding team. Previously he was a mechatronics and UAV engineer at TerraSense Analytics and also worked at General Dynamics. Per YC, he led an autonomous loitering-munition project with Lockheed Martin Skunk Works.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of British Columbia",
+        "canadian_institutions": [
+          "University of British Columbia"
+        ],
+        "canadian_city": "Vancouver, BC"
+      },
       {
         "id": "steven-xu",
         "name": "Steven Xu",
@@ -53605,10 +53765,16 @@
         "https://www.ycombinator.com/companies/greypoint-industries",
         "https://www.greypointindustries.com/",
         "https://give.ubc.ca/impact-stories/steven-xu/",
-        "https://innovation.ubc.ca/news/october-10-2025/meet-our-50th-cohort-venture-founder-next-wave-innovators-leading-charge"
+        "https://innovation.ubc.ca/news/october-10-2025/meet-our-50th-cohort-venture-founder-next-wave-innovators-leading-charge",
+        "https://www.ycombinator.com/founders/darcy-zhang",
+        "https://www.ycombinator.com/founders/nic-chu",
+        "https://www.ycombinator.com/founders/jordan-khoo",
+        "https://www.terrasense.ca/post/building-mission-driven-technology-life-at-terrasense",
+        "https://www.theglobeandmail.com/business/economy/article-defence-hackathon-arctic-surveillance-engineers/",
+        "https://www.newsweek.com/why-defense-innovation-is-moving-beyond-traditional-contractors-12254009"
       ],
-      "last_verified": "2026-09-30T16:00:00-08:00",
-      "notes": "YC Summer 2026, team of four. US HQ per YC's own location field, which reads San Francisco. HQ CAVEAT: the company originated in Vancouver, keeps greypointindustries.ca as a live domain and serves its og-image from it, and Canadian press covers it heavily. The site now reads 'Designed and manufactured in the West' rather than the earlier 'Built in Canada'. Recorded as US on YC's location field, which is the same signal used to exclude ORO AI (Vancouver) and Lamb Labs (London) — applied symmetrically here. Worth re-checking once the company publishes terms or a registered address, neither of which exists yet. Steven Xu's UBC connection is confirmed twice over: YC's own founder card says 'Presidential Scholar at UBC', and UBC's own giving site carries a profile stating he 'had just found out that he had won the UBC Presidential Scholars Award for the fall of 2022' while in his first year in the Faculty of Applied Science. Co-founder Jordan Khoo (CTO) is also reported as UBC Engineering Physics, but the only source is his LinkedIn, which this dataset excludes — left unlisted pending a citable source. Darcy Zhang (CEO) and Nic Chu (COO) are described in press as part of an all-Canadian founding team, but with no individually sourced birth, citizenship or university, so they are not listed either. No headshot: the only founder images found are YC bookface avatars, which are presigned and expire, and a three-person Globe and Mail hackathon photo."
+      "last_verified": "2026-12-15T16:36:00-08:00",
+      "notes": "YC Summer 2026, team of four. US HQ per YC's own location field, which reads San Francisco. HQ CAVEAT: the company originated in Vancouver, keeps greypointindustries.ca as a live domain and serves its og-image from it, and Canadian press covers it heavily. The site now reads 'Designed and manufactured in the West' rather than the earlier 'Built in Canada'. Recorded as US on YC's location field, which is the same signal used to exclude ORO AI (Vancouver) and Lamb Labs (London) — applied symmetrically here. Worth re-checking once the company publishes terms or a registered address, neither of which exists yet. Steven Xu's UBC connection is confirmed twice over: YC's own founder card says 'Presidential Scholar at UBC', and UBC's own giving site carries a profile stating he 'had just found out that he had won the UBC Presidential Scholars Award for the fall of 2022' while in his first year in the Faculty of Applied Science. Co-founder Jordan Khoo (CTO) is also reported as UBC Engineering Physics, but the only source is his LinkedIn, which this dataset excludes — left unlisted pending a citable source. Darcy Zhang (CEO) and Nic Chu (COO) are described in press as part of an all-Canadian founding team, but with no individually sourced birth, citizenship or university, so they are not listed either. No headshot: the only founder images found are YC bookface avatars, which are presigned and expire, and a three-person Globe and Mail hackathon photo. Updated 15 Dec 2026 (YC Summer 2026 re-sweep): YC's founder records now give a school for every co-founder, so three are added. CEO Darcy Zhang: University of Calgary (class of 2026) on YC. YC also lists the Canadian Armed Forces and Enverus as prior roles, and a LinkedIn search snippet places him in Calgary. No independent source for his degree was found. COO Nic Chu and CTO Jordan Khoo: YC lists UBC (class of 2026) for both, and Innovation UBC's Venture Founder cohort page (Oct 10, 2025) lists 'Eric Buys, Jordan Khoo, Nicholas Chu, Steven Xu' as Greypoint's founding team with UBC Faculty of Applied Science affiliation. A RocketReach snippet gives Khoo a UBC BASc for 2022–2026, and his LinkedIn snippet says Engineering Physics. This resolves the earlier gap noted above. Eric Buys, on the 2025 UBC list, is not a founder on YC. The Globe and Mail names Nic Chu and Jordan Khoo on the first-place team at The Icebreaker defence hackathon. Newsweek quotes Zhang as co-founder and says the team includes active-duty Canadian infantry. CAP TABLE / HQ: no new entity evidence; greypointindustries.com is a bare landing page. YC still says San Francisco, while Crunchbase says Vancouver, so the existing HQ caveat stands."
     }
   },
   {
@@ -57132,24 +57298,24 @@
   {
     "id": "resin-technologies",
     "name": "Resin Technologies",
-    "website": "https://resineda.com",
-    "description": "AI-native ECAD workspace for printed-circuit-board design. Engineers describe what they need and the product researches parts, drafts schematics, generates component symbols and footprints and routes boards with its own routing engine. Runs entirely in the cloud with collaboration, imports existing Altium and KiCad projects, and exposes an MCP interface so it can be driven from coding agents.",
+    "website": "https://resintechnologies.com",
+    "description": "AI-enabled electronics design firm. Hardware teams send a spec, sketch or existing board, and Resin designs the PCB, has it fabricated and assembled, and brings it up and tests it before delivering working boards. It also handles respins, cost-downs and replacement of obsolete parts. Its own AI design software, also offered as the browser-based PCB tool Resin EDA (resineda.com), lets it turn boards around faster than a traditional design shop.",
     "hq_city": "San Francisco",
     "hq_region": "CA",
     "hq_country": "US",
-    "industry": "Enterprise",
+    "industry": "Industrial",
     "stage": "Pre-Seed",
     "status": "Private",
     "founding_year": 2026,
     "yc_batch": "F'26",
-    "icon_url": "https://resineda.com/favicon.svg",
+    "icon_url": "https://resintechnologies.com/apple-touch-icon.png",
     "founders": [
       {
         "id": "anmol-jawandha",
         "name": "Anmol Jawandha",
         "role": "Founder & CEO",
         "linkedin": "https://www.linkedin.com/in/anmol-jawandha-42aaa9a2/",
-        "x_url": "",
+        "x_url": "https://x.com/anmolsj",
         "wikipedia_url": "",
         "bio": "Founder & CEO of Resin Technologies (YC F26). Engineering Physics at the University of British Columbia, where he met his co-founder. Previously an AI lead and a startup founding engineer.",
         "canadian_connection_type": "education",
@@ -57201,10 +57367,14 @@
       "valuation_display": "",
       "sources": [
         "https://www.ycombinator.com/companies/resin-technologies",
-        "https://resineda.com"
+        "https://resineda.com",
+        "https://resintechnologies.com/",
+        "https://www.ycombinator.com/launches/Xkb-resin-technologies-ai-enabled-electronics-firm",
+        "https://resineda.com/terms",
+        "https://resineda.com/about"
       ],
-      "last_verified": "2026-10-09T16:00:00-07:00",
-      "notes": "Sourced from a Y Combinator investor announcement email of 9 October 2026, Fall 2026 batch. BOTH FOUNDERS QUALIFY on the University of British Columbia, each from their own YC bio — Jawandha “Engineering Physics @ UBC” and Rezaiezadeh “BSc Engineering Physics from UBC” — and their launch post adds “we met in college where we studied Engineering Physics together”. HQ San Francisco and founding year 2026 both per YC. Note the product site is resineda.com rather than a resin-technologies domain. YC reports team size 0, which is an unpopulated field rather than a literal count. ICON (3 December 2026): now the site’s own icon at resineda.com, matching the logo on the company’s YC page; switched because it no longer depends on logo.dev, which rate-limits page loads."
+      "last_verified": "2026-12-15T16:36:00-08:00",
+      "notes": "Sourced from a Y Combinator investor announcement email of 9 October 2026, Fall 2026 batch. BOTH FOUNDERS QUALIFY on the University of British Columbia, each from their own YC bio — Jawandha “Engineering Physics @ UBC” and Rezaiezadeh “BSc Engineering Physics from UBC” — and their launch post adds “we met in college where we studied Engineering Physics together”. HQ San Francisco and founding year 2026 both per YC. Note the product site is resineda.com rather than a resin-technologies domain. YC reports team size 0, which is an unpopulated field rather than a literal count. ICON (3 December 2026): now the site’s own icon at resineda.com, matching the logo on the company’s YC page; switched because it no longer depends on logo.dev, which rate-limits page loads. WEBSITE (15 December 2026): website switched from resineda.com to resintechnologies.com. On 19 November 2026 the company relaunched on YC as 'an AI-enabled electronics firm' ('We design it, get it manufactured, and validate it, then hand you working hardware'), and YC now lists resintechnologies.com, whose footer reads 'Resin Technologies, Inc. A Delaware corporation operating in California'. This is a change of model, not a new company. resineda.com's terms describe Resin EDA as 'a service of Resin Technologies, Inc., a Delaware corporation operating in California', the founders are the same, and the launch says 'We build our own AI design software'. Resin EDA stays live at resineda.com (blog last updated 25 October 2026), so the description now leads with the design service and mentions the software. CAP TABLE: the Delaware entity is now confirmed on both sites. The launch reports six-figure annualized revenue two weeks after launch. The new site cites 'angels from Anthropic, OpenAI' with no amounts, so no round was added. ICON: switched to resintechnologies.com/apple-touch-icon.png, the same R mark."
     }
   },
   {
@@ -62250,6 +62420,505 @@
       ],
       "last_verified": "2026-12-14T15:35:00-08:00",
       "notes": "From the YC Spring 2026 (P'26) sweep. Two co-founders qualify. CEO Arash Barati holds a BBA from York University's Schulich School of Business, per a LinkedIn post introducing 'the two Canadian brothers behind PLAN0 AI' (seen in search snippets; LinkedIn itself was not opened); YC lists Schulich, Columbia and Rotterdam School of Management. His brother, co-founder and CTO Shervin Barati, graduated in Engineering Science (Robotics) from the University of Toronto, per the same post, yctierlist, Standout and his Facebook profile. Shervin isn't on YC's current company page, but the YC launch post, constructionindustry.ai, Extruct and vcbacked name him as a co-founder. The third co-founder, Dimitris Pagonakis (MIT), has no Canadian tie. CAP TABLE: plan0.ai has no legal pages (the footer reads only 'PLAN0 — © 2026'), YC lists no location, and Extruct gives San Francisco. The founders are US-based (Arash in New York real estate and at Columbia, Shervin at Apple in Cupertino), so nothing suggests a Canadian entity, but the entity is unconfirmed. YC's standard deal is made with a US (Delaware) corporation. HQ is from an aggregator only; recheck it and the entity when legal pages or a Form D appear. HQ left empty: YC gives no location, the site publishes none, and the only city on record is an aggregator's (Extruct: San Francisco), while the founders are in New York and Cupertino."
+    }
+  },
+  {
+    "id": "6thsense",
+    "name": "6thSense",
+    "website": "https://6thsense.dev",
+    "description": "Builds tactile-capture hardware for robot learning: Skin, a wearable sensor that records touch as force, and Eye2 Pro, an egocentric camera synced to it. Its capture app records human hand demonstrations as video, depth, touch and motion data, which the company turns into training datasets for robotics teams.",
+    "hq_city": "San Francisco",
+    "hq_region": "CA",
+    "hq_country": "US",
+    "industry": "AI",
+    "stage": "Pre-Seed",
+    "status": "Private",
+    "founding_year": 2026,
+    "yc_batch": "S'26",
+    "icon_url": "https://6thsense.dev/logos/Logo_Alpha.png",
+    "founders": [
+      {
+        "id": "matt-wulff",
+        "name": "Matt Wulff",
+        "role": "Co-Founder & CPO",
+        "linkedin": "https://www.linkedin.com/in/makeitmatto/",
+        "x_url": "https://x.com/makeitmatto",
+        "wikipedia_url": "",
+        "bio": "Co-founder and CPO of 6thSense. Studies mechatronics engineering (co-op) at McMaster University, where he enrolled in 2022 on an Engineering Award of Excellence scholarship and led mechanical design for the McMaster Aerial Robotics drone team in 2025. Led vision-guided robotics as a body-in-white manufacturing engineer at Tesla (2023-2024), designed drone equipment at Skygauge Robotics and repaired FANUC robots at 2Ri Robotics in Ontario, and later led tactile data capture at Mecka AI. Ran a 3D printing and engineering consultancy, 3D Alive, from age 16.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "McMaster University",
+        "canadian_institutions": [
+          "McMaster University"
+        ],
+        "canadian_city": "Hamilton, ON"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2026",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 500000,
+        "amount_display": "$500K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Y Combinator"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.ycombinator.com/companies/6thsense"
+        ],
+        "notes": "Standard YC deal (Summer 2026 batch)."
+      }
+    ],
+    "capital_raised_usd": 500000,
+    "capital_raised_display": "$500K",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.ycombinator.com/companies/6thsense",
+        "https://6thsense.dev/",
+        "https://6thsense.dev/about",
+        "https://6thsense.dev/careers",
+        "https://6thsense.dev/terms",
+        "https://6thsense.dev/privacy",
+        "https://mattttman.github.io/Matt_Wulff_Portfolio/",
+        "https://mattttman.github.io/Matt_Wulff_Portfolio/Matt's%20Resume%20(2026).pdf",
+        "https://www.linkedin.com/in/makeitmatto/"
+      ],
+      "last_verified": "2026-12-15T16:36:00-08:00",
+      "notes": "Found by the YC Summer 2026 (S'26) sweep. FOUNDER: Matt Wulff (CPO) qualifies on education. His portfolio lists 'Mechatronics Engineering, McMaster University, B.Eng in Mechatronics' for 2022-2027 and his 2026 resume shows the McMaster Bachelor of Mechatronics Engineering (Co-op) as 'Present' (Ontario, Canada), with an Engineering Award of Excellence scholarship. Between terms he did a Tesla co-op (Sep 2023-Aug 2024) and led McMaster Aerial Robotics (Mar-Aug 2025), so he has 3+ years in the program; no completion is on record. The portfolio, resume and YC bio match (Tesla vision-guided robotics at 20, first company at 16, rockets, tactile sensing). Co-founders James Baek (CEO, Georgia Tech), Ronak Agarwal (CTO, Georgia Tech) and Alex Hyungwoo Noh (COO, UChicago) have no known Canadian connection and are omitted. CAP TABLE: no legal entity is named on the site; the terms read 'The Service is provided by [COMPANY ADDRESS]' and say they are governed by the law of the company's principal place of business. HQ San Francisco per YC; jurisdiction unconfirmed. HQ: YC lists San Francisco; the careers page says it is hiring in Shenzhen and Austin. YC gives no founding year; 2026 is assumed from the batch. FUNDING: only the standard YC deal is recorded; an aggregator figure of about $660K pre-seed is unannounced and not used."
+    }
+  },
+  {
+    "id": "evergrove",
+    "name": "Evergrove",
+    "website": "https://www.evergrovelabs.com",
+    "description": "AI contact center for workers' compensation. Its voice agents handle the phone, SMS, fax and email work across a claim, from injury intake and appointment scheduling to provider follow-up and billing status checks. Customers include managed care organizations, third-party administrators, provider networks and clinics.",
+    "hq_city": "New York",
+    "hq_region": "NY",
+    "hq_country": "US",
+    "industry": "Health",
+    "stage": "Pre-Seed",
+    "status": "Private",
+    "founding_year": 2026,
+    "yc_batch": "S'26",
+    "icon_url": "https://www.evergrovelabs.com/favicon.png",
+    "founders": [
+      {
+        "id": "siddhanth-unnithan",
+        "name": "Siddhanth Unnithan",
+        "role": "Co-Founder & CEO",
+        "linkedin": "https://www.linkedin.com/in/siddhanthunnithan",
+        "x_url": "https://x.com/SidUnnithan",
+        "wikipedia_url": "",
+        "bio": "Co-founder and CEO of Evergrove. Graduated in engineering from the University of Waterloo in 2018, where his Systems Design Engineering capstone team built SHAREIT, a platform for sharing university lab equipment. Previously led AI product at Newfront, where he and co-founder Jacob Chia built an AI-native insurance placement service, and worked on Azure ML and VS Code at Microsoft. Also co-founded the bootstrapped tattoo-booking app Inkflow.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Waterloo",
+        "canadian_institutions": [
+          "University of Waterloo"
+        ],
+        "canadian_city": "Waterloo, ON"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2026",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 500000,
+        "amount_display": "$500K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Y Combinator"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.ycombinator.com/companies/evergrove"
+        ],
+        "notes": "Standard YC deal (Summer 2026 batch)."
+      }
+    ],
+    "capital_raised_usd": 500000,
+    "capital_raised_display": "$500K",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.ycombinator.com/companies/evergrove",
+        "https://www.evergrovelabs.com/",
+        "https://www.evergrovelabs.com/privacy",
+        "https://uwaterloo.ca/capstone-design/project-abstracts/2018-projects/2018-systems-design-engineering-capstone-design-projects",
+        "https://github.com/SiddhanthUnnithan",
+        "https://appinkflow.com/",
+        "https://www.linkedin.com/in/siddhanthunnithan"
+      ],
+      "last_verified": "2026-12-15T16:36:00-08:00",
+      "notes": "Found by the YC Summer 2026 (S'26) sweep. FOUNDER: CEO Siddhanth (Sid) Unnithan qualifies on education. His YC bio reads 'Waterloo Eng Alum (2018)', and the University of Waterloo's 2018 Systems Design Engineering capstone design projects page lists him on the SHAREIT team; the capstone is the final-year project, which supports a completed degree. Co-founder and CTO Jacob Chia (National University of Singapore) has no known Canadian connection and is omitted. CAP TABLE: the site footer reads 'Nony AI Inc. dba Evergrove'; the privacy and SMS terms pages do not name a jurisdiction. HQ New York per YC; jurisdiction unconfirmed. HQ: YC and his GitHub profile give New York. FUNDING: only the standard YC deal; the site shows Y Combinator as the only backer. His GitHub bio says 'YC S25' but YC's directory lists the Summer 2026 batch."
+    }
+  },
+  {
+    "id": "radley",
+    "name": "Radley",
+    "website": "https://radley.health",
+    "description": "AI-native radiology practice for hospitals and imaging centers. AI drafts each report before a board-certified radiologist reviews, corrects and signs it, and the practice handles result delivery, critical-finding calls, follow-ups and claims. The company says it is acquiring an existing radiology practice to rebuild around its software.",
+    "hq_city": "San Francisco",
+    "hq_region": "CA",
+    "hq_country": "US",
+    "industry": "Health",
+    "stage": "Pre-Seed",
+    "status": "Private",
+    "founding_year": 2026,
+    "yc_batch": "S'26",
+    "icon_url": "",
+    "founders": [
+      {
+        "id": "maryam-jahed",
+        "name": "Maryam Jahed",
+        "role": "Co-Founder & CEO",
+        "linkedin": "https://www.linkedin.com/in/maryamjahed",
+        "x_url": "https://x.com/MaryamJM",
+        "wikipedia_url": "",
+        "bio": "Co-founder and CEO of Radley. Holds dual degrees from the University of Waterloo, a BASc in electrical engineering and a BA in sociology. Previously Director of Product at Carbon Health, where she shipped its billing platform, and Head of Product at Midday (Lisa Health), a menopause care company later acquired by a Fortune 100 insurer. Before that she led Woebot's FDA breakthrough-designated CBT chatbot and co-founded Airo Health (YC S16), which used AI to track mental health.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Waterloo",
+        "canadian_institutions": [
+          "University of Waterloo"
+        ],
+        "canadian_city": "Waterloo, ON"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2026",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 500000,
+        "amount_display": "$500K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Y Combinator"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.ycombinator.com/companies/radley"
+        ],
+        "notes": "Standard YC deal (Summer 2026 batch)."
+      }
+    ],
+    "capital_raised_usd": 500000,
+    "capital_raised_display": "$500K",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.ycombinator.com/companies/radley",
+        "https://radley.health/",
+        "https://maryamjahed.com/",
+        "https://impacthealth2023.marsdd.com/speaker/maryam-jahed",
+        "https://www.ycombinator.com/companies/airo-health",
+        "https://www.linkedin.com/in/maryamjahed"
+      ],
+      "last_verified": "2026-12-15T16:36:00-08:00",
+      "notes": "Found by the YC Summer 2026 (S'26) sweep. FOUNDER: CEO Maryam Jahed qualifies on education. Her YC bio lists 'BASc Electrical Engineering, BA Sociology from Waterloo', and her MaRS Impact Health 2023 speaker bio (seen in search results; the page blocks automated fetches) gives dual degrees in electrical engineering and sociology from the University of Waterloo. Graduation years are not published. Her own site (maryamjahed.com) confirms the same career: Airo Health (YC S16), Woebot, Carbon Health and Midday. Co-founder and CTO Seak Meng Lay (MIT, ex-Carbon Health and Twitter) has no known Canadian connection and is omitted. CAP TABLE: the site footer reads 'Radley AI, Inc.'; the site has no terms or privacy pages and does not state a jurisdiction. HQ San Francisco per YC; jurisdiction unconfirmed. HQ: San Francisco per YC. FUNDING: only the standard YC deal. Dealroom shows an unexplained $125K seed line, not used. The YC profile says it is acquiring a radiology practice (about $4.6M annualized revenue) and has $2.2M in contracts; neither is a funding round. The site has no favicon file (inline SVG only), so icon_url is empty."
+    }
+  },
+  {
+    "id": "mosaic-inc",
+    "name": "Mosaic.inc",
+    "website": "https://mosaic.inc",
+    "description": "Gives software teams and their coding agents a shared, continuously synced record of AI coding sessions, so teammates can see what happened in a session and why, and pick up where someone else left off. It began as a multiplayer macOS terminal where people and agents work in the same live terminal sessions.",
+    "hq_city": "San Francisco",
+    "hq_region": "CA",
+    "hq_country": "US",
+    "industry": "AI",
+    "stage": "Pre-Seed",
+    "status": "Private",
+    "founding_year": 2026,
+    "yc_batch": "S'26",
+    "icon_url": "https://mosaic.inc/icon.png",
+    "founders": [
+      {
+        "id": "dorsa-rohani",
+        "name": "Dorsa Rohani",
+        "role": "Co-Founder",
+        "linkedin": "https://www.linkedin.com/in/dorsarohani/",
+        "x_url": "https://x.com/dorsar",
+        "wikipedia_url": "",
+        "bio": "Co-founder of Mosaic. Studied computer science at the University of Toronto (enrolled by fall 2025) after Pierre Elliott Trudeau High School in Markham, Ontario. Interned at Toronto's Deep Genomics while in high school, was named to MLH's Top 50 Hackers list in 2023 at 17, and later worked on model inference at Tenstorrent and NVIDIA. Moved to San Francisco at 19 after receiving a US green card.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Toronto",
+        "canadian_institutions": [
+          "University of Toronto",
+          "Pierre Elliott Trudeau High School"
+        ],
+        "canadian_city": "Markham, ON"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2026",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 500000,
+        "amount_display": "$500K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Y Combinator"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.ycombinator.com/companies/mosaic-inc"
+        ],
+        "notes": "Standard YC deal (Summer 2026 batch)."
+      }
+    ],
+    "capital_raised_usd": 500000,
+    "capital_raised_display": "$500K",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.ycombinator.com/companies/mosaic-inc",
+        "https://mosaic.inc/",
+        "https://mosaic.inc/install",
+        "https://mosaic.inc/blog/memo",
+        "https://github.com/emergent-inc/mosaic",
+        "https://dorsarohani.com/",
+        "https://github.com/DorsaRoh",
+        "https://github.com/DorsaRoh/FizzBuzz",
+        "https://github.com/CSC207-2025F-UofT/NumberTriangle",
+        "https://github.com/groobob/ICS4U-Greenfoot-Casino",
+        "https://trubotics.github.io/",
+        "https://top.mlh.io/2023/profiles/dorsa-rohani",
+        "https://www.linkedin.com/in/dorsarohani/"
+      ],
+      "last_verified": "2026-12-15T16:36:00-08:00",
+      "notes": "Found by the YC Summer 2026 (S'26) sweep. Not the existing entry mosaic-pe (mosaic.pe). FOUNDER: Dorsa Rohani qualifies on education. YC lists the University of Toronto ('NVIDIA, University of Toronto'), and her GitHub (DorsaRoh) has September 2025 forks of the UofT course repos CSC207-2025F-UofT/FizzBuzz, NumberTriangle and LostInTranslation (CSC207 Software Design labs), so she was a UofT student at least in fall 2025; enrollment likely began in fall 2024 and no degree is on record. Before that she was in Ontario high school: she co-authored an ICS4U (Ontario Grade 12 computer science) Greenfoot project in November 2023 and is a member of the GitHub org of Trubotics, the VEX robotics team of Pierre Elliott Trudeau High School in Markham. Graduation from that school is inferred, not documented. Her own site says she interned at Deep Genomics (Toronto) while in high school and moved to San Francisco at 19 after getting a US green card. Co-founder Shubham Patil (UC San Diego) has no known Canadian connection and is omitted. YC lists neither founder as CEO. CAP TABLE: the site has no terms or privacy pages (404). The macOS app's license reads 'Portions Copyright (c) 2026 emergent.inc' (code derived from Manaflow's cmux), and the GitHub org and Homebrew tap are 'emergent-inc', so the legal name may be Emergent, Inc.; jurisdiction unconfirmed. HQ San Francisco per YC. FUNDING: only the standard YC deal; no other round announced. NAME: listed as 'Mosaic.inc', after its domain, because the database already has a different company named Mosaic (mosaic.pe); the product calls itself Mosaic."
+    }
+  },
+  {
+    "id": "wondertx",
+    "name": "WonderTx",
+    "website": "https://wondertx.ai",
+    "description": "AI-native biotech that looks for oral small-molecule drugs for targets now treated only with injected antibodies or peptides, choosing targets whose biology is already validated in people. It trains its own models to find binders for targets that have no existing chemical starting point or training data. Its first goal is pill alternatives to injectable drugs.",
+    "hq_city": "San Francisco",
+    "hq_region": "CA",
+    "hq_country": "US",
+    "industry": "Health",
+    "stage": "Pre-Seed",
+    "status": "Private",
+    "founding_year": 2026,
+    "yc_batch": "S'26",
+    "icon_url": "https://wondertx.ai/assets/favicon/apple-touch-icon.png",
+    "founders": [
+      {
+        "id": "abraham-heifets",
+        "name": "Abraham Heifets",
+        "role": "Founder & CEO",
+        "linkedin": "https://www.linkedin.com/in/abrahamheifets",
+        "x_url": "https://x.com/AbeHeifets",
+        "wikipedia_url": "",
+        "bio": "Founder and CEO of WonderTx. He earned a PhD in computer science at the University of Toronto after a BSc and MSc at Cornell. The idea for Atomwise (YC W15, now Numerion Labs) began in 2011 while he was a U of T PhD student, and he co-founded it in 2012 with Izhar Wallach. As CEO he raised more than $220 million and signed partnerships with Sanofi, Bayer and Eli Lilly before leaving in 2024. Earlier he worked at IBM Research. He is an inventor on 15 patents and applications.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Toronto",
+        "canadian_institutions": [
+          "University of Toronto"
+        ],
+        "canadian_city": "Toronto, ON",
+        "photo_url": "https://www.biocom.org/wp-content/uploads/2024/03/25-768x768.png",
+        "image_source_type": "other",
+        "image_source_page": "https://www.biocom.org/people/abraham-heifets/",
+        "image_last_checked_at": "2026-09-01T18:00:00Z"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2026",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 500000,
+        "amount_display": "$500K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Y Combinator"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.ycombinator.com/companies/wondertx"
+        ],
+        "notes": "Standard YC deal (Summer 2026 batch)."
+      }
+    ],
+    "capital_raised_usd": 500000,
+    "capital_raised_display": "$500K",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.ycombinator.com/companies/wondertx",
+        "https://www.ycombinator.com/launches/T5S-wondertx-extrapolative-ai-to-unlock-first-in-class-drugs",
+        "https://wondertx.ai/",
+        "https://wondertx.ai/about.html",
+        "https://wondertx.ai/blog/vision-and-rationale.html",
+        "https://www.utoronto.ca/news/co-founder-atomwise-returns-u-t-speak-about-starting-his-ai-powered-drug-discovery-business",
+        "https://endpoints.news/ai-company-atomwises-founding-ceo-exits-casting-doubt-over-startup/",
+        "https://www.vcbacked.co/company/wondertx",
+        "https://www.linkedin.com/posts/singularity-capital-management-llc_backedbysingularitycapital-portfolio-portco-activity-7504026155952275456-RZzI",
+        "https://zaka.vc/",
+        "https://www.linkedin.com/in/abrahamheifets"
+      ],
+      "last_verified": "2026-12-15T16:36:00-08:00",
+      "notes": "Found by the YC Summer 2026 (S'26) sweep. FOUNDER: CEO Abraham Heifets (already in the DB as a co-founder of Atomwise, now Numerion Labs) holds a University of Toronto PhD in computer science; his YC bio says 'PhD @ U of T', and U of T News (Nov 29, 2018) calls him a 'University of Toronto alumnus' who was a PhD student in 2011. He is the only founder YC lists. The launch post also names team members Saulo (structural-biology and generative-chemistry software) and Cam (co-founder of Xbox and Xbox Live) by first name only; their backgrounds were not checked. SEPARATE COMPANY: WonderTx is a new company, not a rename or spin-out of Numerion Labs. Endpoints News reported in early October 2024 that Heifets had left Atomwise 'after a dozen years'. Numerion Labs keeps its own YC W15 profile, website and team. WonderTx's site cites 'previous work by the team' across 318 targets, but no licence or spin-out from Numerion is disclosed. CAP TABLE: wondertx.ai has no terms, privacy or legal pages and names no entity; HQ is San Francisco per YC, so it is added with the entity unconfirmed. HQ: San Francisco per YC and the LinkedIn company page; f6s lists Mountain View. FUNDING: standard YC deal (vcbacked: $500K pre-seed, Sep 2026). Singularity Capital announced WonderTx as its first S'26 investment (LinkedIn, Sep 2026) and ZAKA VC lists it in its portfolio; neither amount is disclosed, so neither is recorded as a round. YC gives no founding year; 2026 (the public launch, Aug 24, 2026) is assumed."
+    }
+  },
+  {
+    "id": "outworld-labs",
+    "name": "Outworld Labs",
+    "website": "https://outworldlabs.com",
+    "description": "Simulation platform for training and evaluating robot foundation models, built on its own physics engine designed for dexterous manipulation. Researchers use it to build realistic environments, reconstruct and augment real-world data, and improve their models through large-scale simulation instead of physical robots and real-world data collection.",
+    "hq_city": "San Francisco",
+    "hq_region": "CA",
+    "hq_country": "US",
+    "industry": "AI",
+    "stage": "Pre-Seed",
+    "status": "Private",
+    "founding_year": 2026,
+    "yc_batch": "F'26",
+    "icon_url": "https://outworldlabs.com/favicon.svg",
+    "founders": [
+      {
+        "id": "matei-gardea",
+        "name": "Matei Gardea",
+        "role": "Co-Founder & CEO",
+        "linkedin": "https://www.linkedin.com/in/matei-gardea/",
+        "x_url": "https://x.com/mateigardea",
+        "wikipedia_url": "",
+        "bio": "Co-founder and CEO of Outworld Labs. He grew up in Toronto and went to high school at the University of Toronto Schools, where in grade 11 he built Blind Pilot, a sidewalk-navigation app for visually impaired people that the Toronto Star covered in April 2020. He then did a combined BA/MEng in EECS at UC Berkeley, where he did robotics research at BAIR and was head TA for a large undergraduate course. He also worked in banking at the Royal Bank of Canada.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Toronto Schools",
+        "canadian_institutions": [
+          "University of Toronto Schools"
+        ],
+        "canadian_city": "Toronto, ON"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2026",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 500000,
+        "amount_display": "$500K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Y Combinator"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.ycombinator.com/companies/outworld-labs"
+        ],
+        "notes": "Standard YC deal (Fall 2026 batch)."
+      }
+    ],
+    "capital_raised_usd": 500000,
+    "capital_raised_display": "$500K",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.ycombinator.com/companies/outworld-labs",
+        "https://www.ycombinator.com/launches/XSo-outworld-labs-simulation-for-training-and-evaluating-robot-foundation-models",
+        "https://outworldlabs.com/",
+        "https://www.thestar.com/news/gta/high-school-student-develops-navigation-app-for-visually-impaired/article_4aaf8ecc-0e65-5ce3-a415-95d67b8eae1c.html",
+        "https://www.facebook.com/utschools/posts/amazing-to-see-uts-student-matei-gardea-s5-grade-11-featured-in-the-the-toronto-/3054059497947589/",
+        "https://medium.com/risingyouth/matei-gardea-risingyouth-developing-an-app-to-help-visually-impaired-persons-to-navigate-9aef2198d582",
+        "https://www.utsc.utoronto.ca/programs/torontosciencefair/special-awards/",
+        "https://mathematica.ca/pdf/palmares/2013/Byron/Palmares-eleves.pdf",
+        "https://inst.eecs.berkeley.edu/~cs188/sp24/staff/",
+        "https://www.linkedin.com/in/matei-gardea/"
+      ],
+      "last_verified": "2026-12-15T16:36:00-08:00",
+      "notes": "Found by the YC Fall 2026 (F'26) sweep. FOUNDER: CEO Matei Gardea qualifies through a Canadian high school, the University of Toronto Schools. The Toronto Star (27 April 2020) calls him 'a high school junior at the University of Toronto Schools', and UTS's own post calls him 'UTS student Matei Gardea S5 (Grade 11)'. A TakingITGlobal #RisingYouth profile (28 September 2020) quotes 'I live in Toronto, Ontario' and says he heard of the grant through his guidance counsellor. The Toronto Science Fair lists his entry under University of Toronto Schools, and a 2013 Mathematica contest list places him at The Giles School, Toronto. He was a 'third year CS major' at UC Berkeley in spring 2024 (CS 188 staff page), so he started there in fall 2021. That timeline puts his UTS graduation in 2021, but no source found says so outright. YC's 'Canad' flag came only from his bio line about working at the Royal Bank of Canada. Birthplace and citizenship were not found. Co-founder and CTO Daniel Grant (Berkeley MEng, Bowdoin BA, Oxford visiting scholar, Bellarmine College Preparatory) has no known Canadian link and is omitted. CAP TABLE: outworldlabs.com has no terms, privacy or imprint page and names no legal entity; no foreign entity was found. (Nordic9 calls it a 'British' startup; nothing else supports that.) HQ: San Francisco per YC, Dealroom and Caplight; entity unconfirmed. FUNDING: standard YC deal only; no other round found."
+    }
+  },
+  {
+    "id": "sona8",
+    "name": "Sona8",
+    "website": "https://sona8.com",
+    "description": "Runs AI voice interviews with employees, by phone or in the browser and in their own language, to learn how work actually gets done. Consulting, transformation and corporate-development teams use the resulting themes and process maps to compare problems across sites and departments and decide what to improve or automate. AI agents can read the maps through an MCP connector.",
+    "hq_city": "San Francisco",
+    "hq_region": "CA",
+    "hq_country": "US",
+    "industry": "AI",
+    "stage": "Pre-Seed",
+    "status": "Private",
+    "founding_year": 2026,
+    "yc_batch": "F'26",
+    "icon_url": "https://sona8.com/apple-icon.png",
+    "founders": [
+      {
+        "id": "thilo-tamme",
+        "name": "Thilo Tamme",
+        "role": "Co-Founder & CPO",
+        "linkedin": "https://www.linkedin.com/in/ttamme/",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Co-founder and CPO of Sona8. He holds a Master of Global Business (2019) from the University of Victoria's Gustavson School of Business, earned in a cohort program that ran across Victoria, Maastricht University and CENTRUM PUCP in Lima. He also holds an M.Sc. in International Business from Maastricht, an M.Sc. in International Business Development from ESB Business School and bachelor's degrees in economics and business from Leuphana University. Before Sona8 he was a project lead at BCG X and a growth architect at BCG Digital Ventures, and did PhD research on conversational AI at the Technical University of Munich.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Victoria",
+        "canadian_institutions": [
+          "University of Victoria"
+        ],
+        "canadian_city": "Victoria, BC"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2026",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 500000,
+        "amount_display": "$500K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Y Combinator"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.ycombinator.com/companies/sona8"
+        ],
+        "notes": "Standard YC deal (Fall 2026 batch)."
+      }
+    ],
+    "capital_raised_usd": 500000,
+    "capital_raised_display": "$500K",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.ycombinator.com/companies/sona8",
+        "https://sona8.com/",
+        "https://sona8.com/imprint",
+        "https://orcid.org/0009-0002-4786-4917",
+        "https://www.xing.com/profile/Thilo_Tamme3",
+        "https://www.tumcso.com/team/thilo-tamme",
+        "https://www.uvic.ca/gustavson/gill/mgb/index.php",
+        "https://www.uvic.ca/gustavson/gill/mgb/paths",
+        "https://www.maastrichtuniversity.nl/file/mod18doubledegreeandnetworkprogrammespdf",
+        "https://www.implicator.ai/sona8-employee-interviews-workflow-maps/",
+        "https://www.linkedin.com/in/ttamme/"
+      ],
+      "last_verified": "2026-12-15T16:36:00-08:00",
+      "notes": "Found by the YC Fall 2026 (F'26) sweep. FOUNDER: CPO Thilo Tamme qualifies through a completed University of Victoria degree, the Gustavson School's Master of Global Business (2019). His ORCID record lists 'MGB (Master of Global Business)' at the University of Victoria, and its biography says he holds 'a MGB Degree from University of Victoria (UVic)'. His Xing profile says he 'Graduated in the top 5%' in a 'Program across three continents: University of Victoria (Canada), Maastricht University (Netherlands) and CENTRUM PUCP (Peru)'. The TUM CSO team page lists 'MBA in Global Business (University of Victoria, Canada)' as a degree and lists Hong Kong and Lima separately as exchanges. Caveat: UVic says MGB students spend 'approximately 3 months at each MGB partner university', and Maastricht lists the MGB as a one-year, three-university network programme with UVic and Centrum Peru. His time physically in Victoria was therefore probably one module. Because UVic awarded the degree, it counts as a completed degree under the rule, not an exchange term. CEO Anton Hantel (left MIT MBA; Bocconi, Goethe Frankfurt, UC Davis) and CTO Madeleine Malmsten (ex-McKinsey/QuantumBlack, Berlin) have no known Canadian link and are omitted. CAP TABLE: the imprint reads 'Sona8 Inc., a Delaware corporation, 1875 Mission St Ste 103 #813, San Francisco, CA 94103', represented by CEO Anton Hantel, with an EU contact c/o Madeleine Malmsten in Berlin. The site's structured data gives legalName 'Sona8 Inc.'. HQ: San Francisco per YC and the site. The imprint address is a suite with a box number, but the founders are based in San Francisco. Customers are mostly in Germany, Austria and the Nordics (Implicator). FUNDING: standard YC deal. The homepage also shows OpenAI under 'Backed by', with no amount or round disclosed, so no round is recorded. JUDGEMENT CALL: Thilo Tamme's University of Victoria Master of Global Business is a UVic-awarded degree, but the cohort ran across Victoria, Maastricht and Lima, so he likely spent about one term in Canada. Revisit if the owner treats such joint degrees like an exchange term."
     }
   }
 ]

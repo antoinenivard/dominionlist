@@ -94,7 +94,7 @@ def main(argv):
     slugs, n_mirror, n_fresh = batch_slugs(batch)
     print(f"{batch}: {len(slugs)} companies (mirror {n_mirror}, {n_fresh} sitemap slugs newer than the mirror)")
 
-    report = {"new": [], "new_founders": [], "flagged": [], "no_school_data": [], "moved": [], "recheck": []}
+    report = {"new": [], "new_founders": [], "flagged": [], "no_school_data": [], "moved": [], "recheck": [], "name_only": []}
     for slug in sorted(set(slugs) | set(log["companies"])):
         c = page_props(get(f"{YC}/companies/{slug}")).get("company") or {}
         time.sleep(0.3)
@@ -106,7 +106,12 @@ def main(argv):
                 entry.update(outcome="left-batch", note=f"YC now lists {c.get('batch_name')}")
                 report["moved"].append(f"{slug} -> {c.get('batch_name')}")
             continue
-        db_id = (slug if slug in ids else None) or by_dom.get(domain(c.get("website"))) or by_name.get((c.get("name") or "").lower())
+        db_id = (slug if slug in ids else None) or by_dom.get(domain(c.get("website")))
+        # A shared name alone is not a match (YC S26's Mosaic, mosaic.inc, is not our Mosaic, mosaic.pe):
+        # report it for a manual check instead of logging the company as already in the DB.
+        name_match = None if db_id else by_name.get((c.get("name") or "").lower())
+        if name_match and (entry is None or not entry.get("db_id")):
+            report["name_only"].append(f"{slug} ({c.get('website')}) shares a name with DB entry {name_match}")
         if entry is None:
             entry = log["companies"][slug] = {"name": c.get("name"), "website": c.get("website"),
                                               "location": c.get("location"), "first_seen": today,
@@ -137,7 +142,7 @@ def main(argv):
     for e in log["companies"].values():
         counts[e["outcome"]] = counts.get(e["outcome"], 0) + 1
     print(f"new companies: {len(report['new'])}  outcomes: {counts}")
-    for k in ("new_founders", "moved", "flagged", "no_school_data"):
+    for k in ("new_founders", "moved", "flagged", "no_school_data", "name_only"):
         if report[k]:
             print(f"\n{k.replace('_', ' ')}:")
             print("\n".join("  " + x for x in report[k]))
