@@ -11705,8 +11705,8 @@
         "id": "serena-ge",
         "name": "Serena Ge",
         "linkedin": "https://www.linkedin.com/in/serena-ge-4583731b4",
-        "role": "Founder",
-        "bio": "19-year-old CEO and co-founder, former ML engineer intern at Cohere, University of Waterloo CS graduate.",
+        "role": "Co-Founder & CEO",
+        "bio": "Co-founder and CEO of Datacurve. Studied computer science at the University of Waterloo for about a year before leaving to build the company, after a co-op term at Cohere working on its language models' reasoning and coding.",
         "canadian_connection_type": "education",
         "canadian_institution": "University of Waterloo",
         "canadian_institutions": [
@@ -11714,6 +11714,21 @@
         ],
         "wikipedia_url": "",
         "x_url": "https://x.com/serenaa_ge"
+      },
+      {
+        "id": "charley-lee",
+        "name": "Charley Lee",
+        "role": "Co-Founder",
+        "linkedin": "https://www.linkedin.com/in/charley-lee",
+        "x_url": "https://x.com/charleyslee",
+        "wikipedia_url": "",
+        "bio": "Co-founder of Datacurve. Studied computer science at the University of Waterloo, where Serena Ge was a classmate, and left to build Datacurve through YC's Winter 2024 batch; named with Ge to the 2025 Forbes 30 Under 30 list in AI.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Waterloo",
+        "canadian_institutions": [
+          "University of Waterloo"
+        ],
+        "canadian_city": "Waterloo, ON"
       }
     ],
     "funding_rounds": [
@@ -11757,12 +11772,14 @@
     "metadata": {
       "sources": [
         "https://www.ycombinator.com/companies/datacurve",
-        "https://www.linkedin.com/in/serena-ge/"
+        "https://uwaterloo.ca/news/four-waterloo-founded-startups-earn-2-million-seed-funding",
+        "https://cs.uwaterloo.ca/news/cs-led-startup-secures-177m-transform-ai-training-data",
+        "https://uwaterloo.ca/news/waterloo-students-and-alumni-named-among-forbes-30-under-30"
       ],
       "last_verified": "2026-12-01T10:30:00-08:00",
       "valuation_usd": null,
       "valuation_display": "",
-      "notes": "No new round since 2025-10 Series A ($15M, Chemistry). Total $17.7-18.2M consistent. FLAG: co-founder Charley Lee (Waterloo CS) missing from founders list. Checked 2026-12-01 in monthly sweep: no new round/exit found."
+      "notes": "No new round since 2025-10 Series A ($15M, Chemistry). Total $17.7-18.2M consistent. YC Winter 2024 sweep (16 Dec 2026): FOUNDER: co-founder Charley Lee studied computer science at the University of Waterloo (YC bio 'Went to Waterloo CS'; Waterloo news May 2024 calls him Ge's 'classmate', Oct 2025 a 'former computer science student'); he did not finish, and the length of his study is not published. Serena Ge's bio corrected: YC says she studied at Waterloo CS for a year then dropped out, not that she graduated. Checked 2026-12-01 in monthly sweep: no new round/exit found."
     },
     "capital_raised_usd": 18200000,
     "capital_raised_display": "$18.2M",
@@ -13481,132 +13498,6 @@
     },
     "capital_raised_usd": null,
     "capital_raised_display": ""
-  },
-  {
-    "id": "double-finance",
-    "legacy_id": "247",
-    "name": "Double Finance",
-    "website": "https://double.finance",
-    "description": "Direct indexing platform allowing users to design and invest in custom stock indexes with 0% expense ratios and tax loss harvesting. Shut down in July 2025.",
-    "hq_city": "San Francisco",
-    "hq_region": "CA",
-    "hq_country": "US",
-    "founding_year": 2023,
-    "industry": "Fintech",
-    "stage": "Seed",
-    "status": "Inactive",
-    "yc_batch": "",
-    "icon_url": "https://img.logo.dev/double.finance?token=pk_TMPlbc0JR9SVBY_55sZSPQ&retina=true&fallback=404",
-    "founders": [
-      {
-        "id": "mark-wai",
-        "name": "Mark Wai",
-        "linkedin": "https://www.linkedin.com/in/markwai",
-        "wikipedia_url": "",
-        "x_url": "https://x.com/markstevenwai",
-        "bio": "UWaterloo Systems Design Engineering grad. Serial founder: Orbiter (YC W20), Double Finance, Pillar (YC W24).",
-        "canadian_connection_type": "education",
-        "canadian_institution": "University of Waterloo",
-        "canadian_city": "Waterloo, ON",
-        "canadian_institutions": [
-          "University of Waterloo"
-        ],
-        "role": ""
-      }
-    ],
-    "funding_rounds": [
-      {
-        "date": "2024-12",
-        "round": "Seed",
-        "kind": "funding",
-        "amount_usd": 3900000,
-        "amount_display": "$4M",
-        "valuation_usd": null,
-        "valuation_display": "",
-        "lead_investors": [],
-        "other_investors": [
-          "Matrix Partners",
-          "Peak State Ventures"
-        ],
-        "source_urls": [
-          "https://www.crunchbase.com/organization/double-finance"
-        ],
-        "notes": ""
-      }
-    ],
-    "metadata": {
-      "sources": [
-        "https://www.crunchbase.com/organization/double-2"
-      ],
-      "valuation_usd": null,
-      "valuation_display": "",
-      "last_verified": "2026-03-24T20:03:37Z",
-      "notes": ""
-    },
-    "capital_raised_usd": 3900000,
-    "capital_raised_display": "$3.9M"
-  },
-  {
-    "id": "draftaid",
-    "name": "Draftaid",
-    "website": "https://draftaid.io",
-    "description": "DraftAid is AI-powered software that automates the generation of 2D fabrication drawings from 3D CAD models, reducing a process that takes hours or weeks to minutes.",
-    "hq_city": "San Francisco",
-    "hq_region": "CA",
-    "hq_country": "US",
-    "founding_year": 2023,
-    "industry": "Enterprise",
-    "stage": "Seed",
-    "status": "Private",
-    "yc_batch": "W'24",
-    "founders": [
-      {
-        "id": "mohammed-al-arnawoot",
-        "name": "Mohammed Al-arnawoot",
-        "linkedin": "https://www.linkedin.com/in/mohammed-al-arnawoot",
-        "role": "Founder",
-        "bio": "Co-Founder & CEO of DraftAid, mechatronics engineering degree from Waterloo, previously a technical director in multiple AI startups.",
-        "canadian_connection_type": "education",
-        "canadian_institution": "University of Waterloo",
-        "canadian_institutions": [
-          "University of Waterloo"
-        ],
-        "wikipedia_url": "",
-        "x_url": ""
-      }
-    ],
-    "funding_rounds": [
-      {
-        "date": "",
-        "round": "Seed",
-        "kind": "funding",
-        "amount_usd": 500000,
-        "amount_display": "$500K",
-        "valuation_usd": null,
-        "valuation_display": "",
-        "lead_investors": [],
-        "other_investors": [
-          "Y Combinator"
-        ],
-        "source_urls": [
-          "https://www.crunchbase.com/organization/draftaid"
-        ],
-        "notes": ""
-      }
-    ],
-    "metadata": {
-      "sources": [
-        "https://www.ycombinator.com/companies/draftaid",
-        "https://betakit.com/here-are-the-canadian-startups-in-y-combinators-winter-2024-batch/"
-      ],
-      "last_verified": "2026-03-24T20:03:37Z",
-      "valuation_usd": null,
-      "valuation_display": "",
-      "notes": ""
-    },
-    "capital_raised_usd": 1000000,
-    "capital_raised_display": "$1M",
-    "icon_url": "https://draftaid.io/assets/media/038918a564583ae4.ico"
   },
   {
     "id": "dryft",
@@ -21870,11 +21761,11 @@
     "legacy_id": "237",
     "name": "Jo",
     "website": "https://askjo.ai",
-    "description": "Personal AI that runs locally on Mac, learns user life patterns and provides autonomous assistance via messaging.",
-    "hq_city": "Menlo Park",
+    "description": "Personal AI agent for Mac and the web that draws on a user's email, calendar, files, contacts and messages to answer questions, write daily briefings and reminders, and run recurring workflows. It asks for approval before consequential actions such as sending messages or making purchases, and is also reachable through Telegram and WhatsApp, for individuals and families.",
+    "hq_city": "San Francisco",
     "hq_region": "CA",
     "hq_country": "US",
-    "founding_year": 2024,
+    "founding_year": 2023,
     "industry": "AI",
     "stage": "Seed",
     "status": "Private",
@@ -21894,7 +21785,7 @@
         "canadian_institutions": [
           "University of Waterloo"
         ],
-        "role": ""
+        "role": "Co-Founder & CMO"
       }
     ],
     "funding_rounds": [
@@ -21917,11 +21808,15 @@
       }
     ],
     "metadata": {
-      "sources": [],
+      "sources": [
+        "https://www.ycombinator.com/companies/jo",
+        "https://askjo.ai/terms",
+        "https://web.archive.org/web/20251116031351/https://www.ycombinator.com/companies/jo"
+      ],
       "valuation_usd": null,
       "valuation_display": "",
       "last_verified": "2026-12-01T10:30:00-08:00",
-      "notes": "Checked 2026-12-01 in monthly sweep: no new round/exit found."
+      "notes": "Checked 2026-12-01 in monthly sweep: no new round/exit found. YC Winter 2024 sweep (16 Dec 2026): YC's directory relabelled jo from Winter 2024 to Spring 2026 between Nov 2025 and Jun 2026 (Wayback); both founders' bios still say W24, so W'24 is kept. Kevin Li, the Canadian co-founder, is marked inactive on YC since mid-2026 and describes himself as ex-CMO, now at Kraken; CEO Pradeep Elankumaran (University of Maryland) has no Canadian link found. Entity Jo Inc., San Francisco (terms, California law); jurisdiction not stated. Kept under the departed-founder rule."
     },
     "capital_raised_usd": 4500000,
     "capital_raised_display": "$4.5M"
@@ -30110,6 +30005,21 @@
     "icon_url": "https://offdeal.io/icon.png?icon.2addkumxlcl3p.png",
     "founders": [
       {
+        "id": "ori-eldarov",
+        "name": "Ori Eldarov",
+        "role": "Co-Founder & CEO",
+        "linkedin": "https://www.linkedin.com/in/eldarov",
+        "x_url": "https://x.com/leveredvlad",
+        "wikipedia_url": "",
+        "bio": "Co-founder and CEO of OffDeal. Earned a Bachelor of Commerce in finance and economics at the University of British Columbia's Sauder School of Business (2010–2014), spent about six years in investment banking at RBC Capital Markets, then completed an MBA at Harvard Business School.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of British Columbia",
+        "canadian_institutions": [
+          "University of British Columbia"
+        ],
+        "canadian_city": "Vancouver, BC"
+      },
+      {
         "id": "alston-lin",
         "name": "Alston Lin",
         "linkedin": "https://www.linkedin.com/in/alstonlin",
@@ -30122,7 +30032,7 @@
         "canadian_institutions": [
           "University of Waterloo"
         ],
-        "role": "",
+        "role": "Co-Founder & CTO",
         "photo_url": "https://s3.amazonaws.com/cco-avatars/10e2226d-f216-4b94-96bd-d7bb100d7f38.png",
         "image_source_type": "other",
         "image_source_page": "https://councils.forbes.com/profile/Alston-Lin-Founder-CTO-OffDeal/26380f6b-8aa5-42e5-b298-79fee76c19a5",
@@ -30170,7 +30080,10 @@
     ],
     "metadata": {
       "sources": [
-        "https://offdeal.io"
+        "https://offdeal.io",
+        "https://www.ycombinator.com/companies/offdeal",
+        "https://thelogic.co/briefing/offdeal-raises-us12m-series-a-to-build-worlds-first-ai-native-investment-bank/",
+        "https://www.crunchbase.com/person/ori-eldarov"
       ],
       "valuation_usd": 99000000,
       "valuation_display": "$99M",
@@ -30178,7 +30091,7 @@
       "valuation_confidence": "",
       "valuation_as_of": "2025-07",
       "last_verified": "2026-09-30T16:00:00-08:00",
-      "notes": "",
+      "notes": "YC Winter 2024 sweep (16 Dec 2026): CEO Ori Eldarov added. The Logic (Jul 2025) says he studied at UBC before six years at RBC Capital Markets; Crunchbase search text gives a UBC Bachelor of Commerce in finance and economics (2010–2014). Alston Lin is CTO per YC.",
       "valuation_type": "post_money"
     },
     "capital_raised_usd": 17200000,
@@ -31057,7 +30970,7 @@
         "linkedin": "https://www.linkedin.com/in/markwai",
         "wikipedia_url": "",
         "x_url": "https://x.com/markstevenwai",
-        "bio": "UWaterloo Systems Design Engineering grad. Serial founder: Orbiter (YC W20), Double Finance, Pillar (YC W24).",
+        "bio": "University of Waterloo Systems Design Engineering graduate. Serial founder: Orbiter (YC W20), then Double, later renamed Pillar and then Polished (YC W24).",
         "canadian_connection_type": "education",
         "canadian_institution": "University of Waterloo",
         "canadian_city": "Waterloo, ON",
@@ -33403,39 +33316,55 @@
   {
     "id": "pillar",
     "legacy_id": "248",
-    "name": "Pillar",
-    "website": "https://trypillar.com",
-    "description": "Embedded AI copilot that executes tasks inside your product for users and agents. Operates client-side in the browser using the user's existing session and permissions.",
+    "name": "Polished",
+    "website": "https://polished.ad",
+    "description": "AI agent that produced finished static and video ads from a prompt or by remixing an existing ad, then revised them in plain English, applying a brand's logo, colors, fonts and voice and translating ads into other languages. The YC W24 company started as Double, a direct-indexing investment platform that wound down in July 2025, and also built Pillar, an embedded AI copilot SDK launched in February 2026. YC now lists it as inactive and its site is offline.",
     "hq_city": "San Francisco",
     "hq_region": "CA",
     "hq_country": "US",
-    "founding_year": 2024,
+    "founding_year": 2023,
     "industry": "AI",
     "stage": "Seed",
-    "status": "Private",
+    "status": "Inactive",
     "yc_batch": "W'24",
     "icon_url": "https://bookface-images.s3.amazonaws.com/small_logos/b6b130da6813f93f556cf04be9132b6ba506b4fc.png",
     "founders": [
       {
-        "id": "mark-wai",
-        "name": "Mark Wai",
-        "linkedin": "https://www.linkedin.com/in/markwai",
+        "id": "jj-maxwell",
+        "name": "JJ Maxwell",
+        "role": "Co-Founder",
+        "linkedin": "https://www.linkedin.com/in/jj-maxwell-753b5026",
+        "x_url": "https://x.com/jjmaxwell4",
         "wikipedia_url": "",
-        "x_url": "https://x.com/markstevenwai",
-        "bio": "UWaterloo Systems Design Engineering grad. Serial founder: Orbiter (YC W20), Double Finance, Pillar (YC W24).",
+        "bio": "Co-founder of Polished (YC W24) and CEO of its first product, Double, a direct-indexing investment platform that wound down in July 2025, after which the team built Pillar and Polished. Attended Lakefield College School, an Ontario boarding school (class of 2009), and earned a Mechatronics Engineering degree at the University of Waterloo in 2014. Earlier co-founded Jetfuel, acquired by Liftoff in 2021.",
         "canadian_connection_type": "education",
         "canadian_institution": "University of Waterloo",
-        "canadian_city": "Waterloo, ON",
+        "canadian_institutions": [
+          "University of Waterloo",
+          "Lakefield College School"
+        ],
+        "canadian_city": "Waterloo, ON"
+      },
+      {
+        "id": "mark-wai",
+        "name": "Mark Wai",
+        "role": "Co-Founder",
+        "linkedin": "https://www.linkedin.com/in/markwai",
+        "x_url": "https://x.com/markstevenwai",
+        "wikipedia_url": "",
+        "bio": "University of Waterloo Systems Design Engineering graduate. Serial founder: Orbiter (YC W20), then Double, later renamed Pillar and then Polished (YC W24).",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Waterloo",
         "canadian_institutions": [
           "University of Waterloo"
         ],
-        "role": ""
+        "canadian_city": "Waterloo, ON"
       }
     ],
     "funding_rounds": [
       {
-        "date": "2024-01",
-        "round": "Seed",
+        "date": "2024",
+        "round": "Pre-Seed",
         "kind": "funding",
         "amount_usd": 500000,
         "amount_display": "$500K",
@@ -33445,21 +33374,64 @@
           "Y Combinator"
         ],
         "other_investors": [],
-        "source_urls": [],
-        "notes": "YC W'24 standard deal."
+        "source_urls": [
+          "https://www.ycombinator.com/companies/polished"
+        ],
+        "notes": "Standard YC deal (Winter 2024 batch)."
+      },
+      {
+        "date": "2024-12-10",
+        "round": "Seed",
+        "kind": "funding",
+        "amount_usd": 3900000,
+        "amount_display": "$3.9M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [
+          "Ilya Sukhar",
+          "Garry Tan",
+          "Jawed Karim",
+          "Jon Xu",
+          "JJ Fliegelman",
+          "Rich Aberman",
+          "Nick Elledge",
+          "Jason Freedman",
+          "Roger Dickey"
+        ],
+        "source_urls": [
+          "https://web.archive.org/web/20241210170718/https://double.finance/blog/10M-AUM",
+          "https://www.axios.com/pro/fintech-deals/2024/12/10/direct-indexing-platform-double-finance-raises-seed"
+        ],
+        "notes": "Raised as Double and announced Dec 10, 2024 on the company blog ('our $3.9 million seed round') and by Axios Pro. No lead is named; the post lists these angels 'among others', with Sukhar described as 'now at Matrix' and Tan as 'now at YC'. The DB's separate double-finance entry cites Crunchbase for Matrix Partners and Peak State Ventures, which the announcement does not name. CB Insights shows about $4.4M total, i.e., this round plus the YC deal."
       }
     ],
     "metadata": {
       "sources": [
-        "https://www.ycombinator.com/companies/trypillar"
+        "https://www.ycombinator.com/companies/polished",
+        "https://www.ycombinator.com/companies/trypillar",
+        "https://www.ycombinator.com/founders/jj-maxwell",
+        "https://www.ycombinator.com/founders/mark-wai",
+        "https://www.ycombinator.com/launches/PUQ-pillar-your-app-s-copilot",
+        "https://www.ycombinator.com/launches/LXV-double-design-your-own-stock-index",
+        "https://web.archive.org/web/20261015023614/https://www.ycombinator.com/companies/polished",
+        "https://web.archive.org/web/20261115213133/https://www.ycombinator.com/companies/polished",
+        "https://web.archive.org/web/20260604145728/https://polished.ad/",
+        "https://web.archive.org/web/20260604145728/https://polished.ad/terms",
+        "https://web.archive.org/web/20260716170004/https://trypillar.com/",
+        "https://web.archive.org/web/20241210170718/https://double.finance/blog/10M-AUM",
+        "https://web.archive.org/web/20250702154942/https://double.finance/blog/wind_down",
+        "https://www.axios.com/pro/fintech-deals/2024/12/10/direct-indexing-platform-double-finance-raises-seed",
+        "https://www.lcs.on.ca/career-day/jj-maxwell",
+        "https://uwaterloo.ca/engineering/sites/default/files/uploads/documents/2014_capstone_project_list-mte_vmar10_0.pdf"
       ],
       "valuation_usd": null,
       "valuation_display": "",
       "last_verified": "2026-03-24T20:03:37Z",
-      "notes": ""
+      "notes": "Updated by the YC Winter 2024 (W'24) sweep: Pillar is now Polished. Same YC company (id 29332): ycombinator.com/companies/trypillar 301-redirects to /polished, whose page lists the same two founders and carries both the Pillar launch (Feb 2026) and the original Double launch (Aug 2024). The company began as Double (Double Finance), a direct-indexing platform that wound down in July 2025. Pillar (trypillar.com, an embedded AI copilot SDK, later 'the control plane for AI agents') ran from about Feb to Jul 2026, and Polished (polished.ad, AI ad generation; terms dated Apr 2, 2026) followed. STATUS: YC showed Active on Oct 15, 2026 and Inactive by Nov 15, 2026; polished.ad returns Vercel DEPLOYMENT_NOT_FOUND and trypillar.com no longer completes a TLS connection (Dec 16, 2026). No shutdown announcement was found. FOUNDER: JJ Maxwell attended Lakefield College School, Ontario (class of '09 per the LCS alumni page in a search snippet; the page itself returns 403 to automated fetches) and earned a Mechatronics Engineering degree from Waterloo in 2014 (LCS page; a 'James Maxwell' is on Waterloo's 2014 Mechatronics capstone list; YC lists Waterloo 2014 and Lakefield). He was CEO of Double. Mark Wai: University of Waterloo per YC (no year); the Systems Design Engineering detail is carried over from the existing entry and was not re-verified. CAP TABLE: the Polished Ads terms (Apr 2, 2026) are governed by Delaware law with AAA arbitration; the entity name is given only as 'Polished Ads'. Double was a US SEC-registered investment adviser (site footer). US entity presumed. HQ: San Francisco per YC. FUNDING: standard YC deal plus Double's $3.9M seed (company blog and Axios Pro, Dec 10, 2024), no lead named. LOGO: the YC logo is the green 'D' mark that polished.ad also used as its apple-icon (archived Jun 2026); the site is offline, so the YC copy is kept. DUPLICATE: DB entry 'double-finance' (Inactive, no yc_batch, the same $3.9M seed, Mark Wai) is the same YC company and should be merged into this one or removed, or the seed is double-counted. MERGED 16 Dec 2026: the separate double-finance entry was the same YC company (ycombinator.com/companies/double-2 and /trypillar both redirect to /polished), so it was folded into this one and removed; its Crunchbase-only Matrix Partners and Peak State Ventures attribution was dropped in favour of the announcement."
     },
-    "capital_raised_usd": 500000,
-    "capital_raised_display": "$500K"
+    "capital_raised_usd": 4400000,
+    "capital_raised_display": "$4.4M"
   },
   {
     "id": "pique-ai",
@@ -49111,83 +49083,6 @@
     "capital_raised_usd": 580000000,
     "capital_raised_display": "$580M",
     "icon_url": ""
-  },
-  {
-    "id": "tower",
-    "name": "Tower",
-    "website": "https://withtower.com",
-    "description": "Tower is an AI-powered legal due diligence platform that automates and centralizes contract analysis and legal request management.",
-    "hq_city": "San Francisco",
-    "hq_region": "CA",
-    "hq_country": "US",
-    "founding_year": 2024,
-    "industry": "Enterprise",
-    "stage": "Seed",
-    "status": "Private",
-    "yc_batch": "W'24",
-    "founders": [
-      {
-        "id": "adam-dorfman",
-        "name": "Adam Dorfman",
-        "linkedin": "https://www.linkedin.com/in/adam-dorfman",
-        "role": "Founder",
-        "bio": "CEO and co-founder, former early engineer at Float and Apple, studied Mathematical Physics at University of Waterloo.",
-        "canadian_connection_type": "education",
-        "canadian_institution": "University of Waterloo",
-        "canadian_institutions": [
-          "University of Waterloo"
-        ],
-        "wikipedia_url": "",
-        "x_url": "https://x.com/headcaffeinator"
-      },
-      {
-        "id": "andy-zhang",
-        "name": "Andy Zhang",
-        "linkedin": "https://www.linkedin.com/in/andy-z",
-        "role": "Founder",
-        "bio": "CTO and co-founder, founding engineer at ArenaX Labs, graduated from University of Waterloo BCS.",
-        "canadian_connection_type": "education",
-        "canadian_institution": "University of Waterloo",
-        "canadian_institutions": [
-          "University of Waterloo"
-        ],
-        "wikipedia_url": "",
-        "x_url": ""
-      }
-    ],
-    "funding_rounds": [
-      {
-        "date": "",
-        "round": "Seed",
-        "kind": "funding",
-        "amount_usd": 500000,
-        "amount_display": "$500K",
-        "valuation_usd": null,
-        "valuation_display": "",
-        "lead_investors": [],
-        "other_investors": [
-          "Y Combinator"
-        ],
-        "source_urls": [
-          "https://www.crunchbase.com/organization/tower"
-        ],
-        "notes": ""
-      }
-    ],
-    "metadata": {
-      "sources": [
-        "https://www.ycombinator.com/companies/tower",
-        "https://www.linkedin.com/in/adam-dorfman/",
-        "https://www.linkedin.com/in/andy-zhang/"
-      ],
-      "last_verified": "2026-09-30T16:00:00-08:00",
-      "valuation_usd": null,
-      "valuation_display": "",
-      "notes": ""
-    },
-    "capital_raised_usd": 1000000,
-    "capital_raised_display": "$1M",
-    "icon_url": "https://framerusercontent.com/images/mStaiuoOUaIT2UqsxpicVWF9Udg.png"
   },
   {
     "id": "transcend",
@@ -65289,6 +65184,617 @@
       ],
       "last_verified": "",
       "notes": "Found by the YC Summer 2024 (S'24) sweep. FOUNDER: CTO Turja Chowdhury holds a Ryerson University (now TMU) BSc in computer science with a minor in economics. Sources: YC's school field (Ryerson, 2023) and LinkedIn-derived profile data (enrichment provider; linkedin.com not opened; no dates given). A December 2020 repo on Chowdhury's GitHub, MindTrack, says it was built 'for CPS530 - Web Systems Development' (CPS is Ryerson's CS course code), and the GitHub profile is located in Toronto, ON. Earlier roles were Toronto-based (Scotiabank, KPMG Canada, Ripple Ventures, Toronto Machine Learning Society). CEO Roger Cawdette studied at Harvard and left after sophomore year to co-found Finary (YC W21); no Canadian connection, not listed. CAP TABLE: entity unconfirmed. The site footer says only '(c) Village Labs'; the terms and privacy policy (April 2026) name 'Village Labs' with no Inc., no jurisdiction and no governing-law clause. US HQ, so added under the unconfirmed-entity treatment (as with Grade). HQ: the site and terms say 'based in Brooklyn, New York'; YC says New York City. DOMAIN: villagelabs.app now redirects to villagelabs.com. PIVOT: YC describes ESOP setup and management for business owners; the current site sells Peninsula, AI software for ESOP advisory firms, administrators, trustees and lenders, plus repurchase-obligation forecasting and AI advisory. Founded 2023 per the site and YC. FUNDING: standard YC deal only. Dealroom shows a $125K seed and $750K total (New York Ventures, Unpopular Ventures), unannounced, so it is not recorded; PitchBook's $16M under this name looks like a different company."
+    }
+  },
+  {
+    "id": "alai",
+    "name": "Alai",
+    "website": "https://getalai.com",
+    "description": "AI presentation maker: users bring in notes, documents, PDFs or existing PowerPoint files and get a first draft of a deck with several design options for each slide, then refine it with the AI on a canvas built from high-level blocks. It also makes social posts and infographics and offers an API for generating on-brand decks from structured data.",
+    "hq_city": "San Francisco",
+    "hq_region": "CA",
+    "hq_country": "US",
+    "industry": "AI",
+    "stage": "Pre-Seed",
+    "status": "Private",
+    "founding_year": 2023,
+    "yc_batch": "W'24",
+    "icon_url": "https://framerusercontent.com/images/uGjPyJhug32oTQNB2E0g5tZIh3k.png",
+    "founders": [
+      {
+        "id": "krishna-gupta",
+        "name": "Krishna Gupta",
+        "role": "Co-Founder",
+        "linkedin": "https://www.linkedin.com/in/krishnagupta21",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Co-founder of Alai. Earned a B.A.Sc. in computer engineering at the University of Toronto (2013–2018), then worked as a software engineer at Thomson Reuters and at Replicant, rising to senior software engineer, before starting Alai in December 2023.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Toronto",
+        "canadian_institutions": [
+          "University of Toronto"
+        ],
+        "canadian_city": "Toronto, ON"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2024",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 500000,
+        "amount_display": "$500K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Y Combinator"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.ycombinator.com/companies/alai"
+        ],
+        "notes": "Standard YC deal (Winter 2024 batch)."
+      }
+    ],
+    "capital_raised_usd": 500000,
+    "capital_raised_display": "$500K",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.ycombinator.com/companies/alai",
+        "https://www.ycombinator.com/founders/krishna-gupta",
+        "https://foundertrace.com/founders/krishna-gupta/",
+        "https://peerlist.io/krishna_geta/resume",
+        "https://getalai.com",
+        "https://getalai.com/terms-of-service",
+        "https://getalai.com/privacy-policy",
+        "https://pitchbook.com/profiles/company/592429-06",
+        "https://tracxn.com/d/companies/alai/__MuGgMWHdWlQClU49eos-VLf2YwPTFhIvQnXhJoCu8Ds"
+      ],
+      "last_verified": "",
+      "notes": "Found by the YC Winter 2024 (W'24) sweep. FOUNDER: co-founder Krishna Gupta holds a B.A.Sc. in computer engineering from the University of Toronto, 2013-2018. A LinkedIn search snippet reads 'University of Toronto ... Computer Engineering. 2013 - 2018'; FounderTrace (Crustdata data) lists 'Bachelor of Applied Science (B.A.Sc.), Computer Engineering, 2018'; a Peerlist resume shows the same degree and years (seen in a search summary only; the page refuses automated fetches); YC lists University of Toronto, class of 2018. No primary university record found. Co-founder Anmol Sood (IIT Delhi 2018; ex-Meta staff software engineer, Microsoft) has no known Canadian link and is omitted. CAP TABLE: the Terms of Service and Privacy Policy (both last updated 01/29/2026) name 'Back to the core Inc.' as the operator of getalai.com and apply California law. The state of incorporation is not stated, so the entity is unconfirmed; no Canadian entity found. HQ: San Francisco per YC. FUNDING: only the standard YC deal; PitchBook, Tracxn and Extruct all show $500K in total. ICON: the apple-touch-icon getalai.com declares, served from Framer's CDN (getalai.com/favicon.ico returns 404)."
+    }
+  },
+  {
+    "id": "governgpt",
+    "name": "GovernGPT",
+    "website": "https://www.governgpt.com",
+    "description": "AI software that drafts answers to RFPs and due-diligence questionnaires (DDQs) for asset managers raising money from institutional investors, using each firm's approved past answers and documents. Clients named by the company include Coatue, Pantheon, ICONIQ, DigitalBridge, Tishman Speyer and Stonepeak.",
+    "hq_city": "",
+    "hq_region": "",
+    "hq_country": "US",
+    "industry": "AI",
+    "stage": "Pre-Seed",
+    "status": "Private",
+    "founding_year": 2023,
+    "yc_batch": "W'24",
+    "icon_url": "https://www.governgpt.com/apple-icon.png",
+    "founders": [
+      {
+        "id": "mamal-amini",
+        "name": "Mamal Amini",
+        "role": "Co-Founder & CEO",
+        "linkedin": "https://www.linkedin.com/in/mamal-amini-235810170",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Co-founder and CEO of GovernGPT. Earned an M.Sc. in computer science at McGill University (2017–2020) and was a deep learning researcher at Mila, then a machine learning researcher at Huawei Canada and an applied machine learning scientist at Cerebras Systems before founding GovernGPT.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "McGill University",
+        "canadian_institutions": [
+          "McGill University"
+        ],
+        "canadian_city": "Montreal, QC"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2024",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 500000,
+        "amount_display": "$500K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Y Combinator"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.ycombinator.com/companies/governgpt"
+        ],
+        "notes": "Standard YC deal (Winter 2024 batch)."
+      }
+    ],
+    "capital_raised_usd": 500000,
+    "capital_raised_display": "$500K",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.ycombinator.com/companies/governgpt",
+        "https://www.ycombinator.com/companies/governgpt/jobs/Jf7q0ZT-president-coo-governgpt-montreal",
+        "https://www.ycombinator.com/companies/governgpt/jobs/hRyltS0-backend-engineer-thinking-systems",
+        "https://www.ycombinator.com/founders/mamal-amini",
+        "https://www.ycombinator.com/founders/oliver-walerys",
+        "https://foundertrace.com/founders/mamal-amini/",
+        "https://foundertrace.com/founders/oliver-walerys/",
+        "https://rocketreach.co/mamal-amini-email_576235909",
+        "https://scholar.google.com/citations?user=iaCjJ1wAAAAJ&hl=en",
+        "https://www.governgpt.com/",
+        "https://www.crunchbase.com/organization/governgpt",
+        "https://tracxn.com/d/companies/governgpt/___JgjRXuJ7ialjza3HzNHLmpRE2dtY17zeUMj0OVOXEg"
+      ],
+      "last_verified": "",
+      "notes": "Found by the YC Winter 2024 (W'24) sweep. FOUNDER: CEO Mamal Amini completed an M.Sc. in computer science at McGill University, 2017-2020 (RocketReach search snippet: '2017 - 2020 Master of Science - MS in Computer Science @ McGill University'; FounderTrace/Crustdata: 'Master of Science, MS, Computer Science, 2020'; YC lists McGill, class of 2020; his Google Scholar profile is verified at a McGill address with Doina Precup among co-authors). He was a deep learning researcher at Mila (2018-2021). Co-founder and CTO Oliver Walerys is omitted: YC lists McGill (2016) but FounderTrace describes it as 'Entrepreneurship and Information Systems Coursework' at the Desautels Faculty of Management, he calls himself self-taught, and no degree, length of study, birthplace or citizenship was found; he also attended Florida Gulf Coast University (2014). CAP TABLE: UNCONFIRMED; added with HQ empty on the Units precedent (a company statement pointing to a non-Canadian parent). The site has no terms or privacy pages (both 404) and the footer names no entity; Crunchbase gives the legal name 'GovernGPT, Inc.' without a jurisdiction. The company's own President/COO job post on YC (about two months old as of Dec 2026) lists 'setting up a Canadian entity so we can double our R&D budget without any dilution (SR&ED)' as future work, which implies the current top entity is not Canadian, likely a Delaware corporation, but no document names it. HQ LEFT EMPTY, following the Alpaca and Mundo precedent: the team works from an Old Port Montreal office (YC, job posts, site footer) and no US address was found. STATUS: operating under the same name; the old governgpt.ai domain redirects to governgpt.com; the company says it is profitable. FUNDING: only the standard YC deal (Crunchbase, Tracxn and CB Insights show $500K from YC only)."
+    }
+  },
+  {
+    "id": "indemni",
+    "name": "Indemni",
+    "website": "https://www.indemni.com",
+    "description": "Freight risk-management and insurance platform for freight brokers, shippers and logistics providers. It runs more than 18 automated checks on the driver, equipment, documents and location before releasing load details, keeps an audit trail, and links that verification data to cargo insurance placed through its own agency, a Lloyd's coverholder. Started as a cargo-theft and fraud-prevention tool.",
+    "hq_city": "San Francisco",
+    "hq_region": "CA",
+    "hq_country": "US",
+    "industry": "Fintech",
+    "stage": "Seed",
+    "status": "Private",
+    "founding_year": 2024,
+    "yc_batch": "W'24",
+    "icon_url": "https://www.indemni.com/icon.svg",
+    "founders": [
+      {
+        "id": "omar-draz",
+        "name": "Omar Draz",
+        "role": "Co-Founder & COO",
+        "linkedin": "https://www.linkedin.com/in/odraz",
+        "x_url": "https://x.com/oamdraz",
+        "wikipedia_url": "",
+        "bio": "Co-founder and COO of Indemni. Earned an honours bachelor's degree in geophysics at Western University in London, Ontario (2017), then spent nearly six years at DoorDash, finishing as head of fraud strategy and operations, before co-founding Indemni in 2024.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "Western University",
+        "canadian_institutions": [
+          "Western University"
+        ],
+        "canadian_city": "London, ON"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2024",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 500000,
+        "amount_display": "$500K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Y Combinator"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.ycombinator.com/companies/indemni"
+        ],
+        "notes": "Standard YC deal (Winter 2024 batch)."
+      },
+      {
+        "date": "2026-10",
+        "round": "Seed",
+        "kind": "funding",
+        "amount_usd": 4000000,
+        "amount_display": "$4M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Field Ventures"
+        ],
+        "other_investors": [
+          "Diagram Ventures"
+        ],
+        "source_urls": [
+          "https://fieldventures.substack.com/p/why-we-invested-in-indemni",
+          "https://financialit.net/news/fundraising-news/indemni-secures-4m-investment-further-enhance-data-led-insurance-technology",
+          "https://dealroom.co/news/160197-indemni-raises-4m-seed-to-fight-freight-fraud-with-data/"
+        ],
+        "notes": "Field Ventures (Oct 8, 2026): 'we led Indemni's $4 million financing alongside Diagram Ventures'. Financial IT carried the announcement dated 06.10.2026. Dealroom calls it a seed; Tracxn labels it Series A. Y Combinator is not named, so the YC deal is a separate row. No valuation disclosed."
+      }
+    ],
+    "capital_raised_usd": 4500000,
+    "capital_raised_display": "$4.5M",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.ycombinator.com/companies/indemni",
+        "https://www.ycombinator.com/founders/omar-draz",
+        "https://www.ycombinator.com/companies/indemni/jobs/97Pl9a9-full-stack-engineer",
+        "https://foundertrace.com/founders/omar-draz/",
+        "https://www.indemni.com/",
+        "https://www.indemni.com/terms",
+        "https://www.indemni.com/privacy",
+        "https://fieldventures.substack.com/p/why-we-invested-in-indemni",
+        "https://financialit.net/news/fundraising-news/indemni-secures-4m-investment-further-enhance-data-led-insurance-technology",
+        "https://dealroom.co/news/160197-indemni-raises-4m-seed-to-fight-freight-fraud-with-data/",
+        "https://app.dealroom.co/news/feed/indemni-raises-4m-to-protect-high-value-freight-with-data-led-insurance-tech",
+        "https://castleplacement.com/logistics-capital-raises-and-investors-in-the-u-s-october-1st-to-31st-2026/",
+        "https://pitchbook.com/profiles/company/680916-88",
+        "https://medium.com/@columbiabac/alumni-spotlight-zachary-enwezoh-16cc-19eff8069e24"
+      ],
+      "last_verified": "",
+      "notes": "Found by the YC Winter 2024 (W'24) sweep. FOUNDER: co-founder and COO Omar Draz holds a Bachelor's Degree (Hons.) in Geophysics from Western University, London, Ontario (FounderTrace/Crustdata; YC lists Western University, class of 2017). No primary university record was found. Co-founder and CEO Zach En'Wezoh (Columbia College 2016, from Kennewick, Wash.; ex-Flexport, Apple, Sonos, Cisco supply chains) has no known Canadian link, is not on YC's founder list, and is omitted. Some aggregators (Latka, The Org) call Draz CEO; the funding announcement and FounderTrace give CEO to En'Wezoh and COO to Draz. CAP TABLE: the terms are an agreement with 'Indemni Technologies, Inc.' and are 'governed by the laws of the State of Delaware'; the privacy policy names Indemni Technologies, Inc. as owner and data controller; insurance is placed through Indemni Insurance Agency, LLC. The state of incorporation is not stated, so the entity is unconfirmed (Delaware likely). No Canadian entity found. HQ: San Francisco per YC and Dealroom; the YC job post is San Francisco or remote (US). STATUS: active under the same name; the product has broadened from cargo-theft and fraud prevention to a freight risk-management and insurance platform (Lloyd's coverholder, program sponsored by Chaucer). FUNDING: standard YC deal plus a $4M seed announced in October 2026, led by Field Ventures with Diagram Ventures (Field Ventures post, Oct 8, 2026; Financial IT; Dealroom). PitchBook also lists Lloyd's Lab as an investor, with no amount."
+    }
+  },
+  {
+    "id": "leaping",
+    "name": "Leaping",
+    "website": "https://www.leaping.io",
+    "description": "Developer tool that used AI to reproduce, root-cause and fix software bugs, producing tested code fixes, and released an open-source pytest debugger that lets developers ask an LLM why a test failed. Its site went offline in 2025 and both founders have since taken other jobs.",
+    "hq_city": "New York",
+    "hq_region": "NY",
+    "hq_country": "US",
+    "industry": "AI",
+    "stage": "Pre-Seed",
+    "status": "Inactive",
+    "founding_year": 2023,
+    "yc_batch": "W'24",
+    "icon_url": "https://framerusercontent.com/images/MlHfvqDgzFJUVrC94qqFSqXfxXA.png",
+    "founders": [
+      {
+        "id": "adrien-philardeau",
+        "name": "Adrien Philardeau",
+        "role": "Co-Founder & CEO",
+        "linkedin": "https://www.linkedin.com/in/adrienphilardeau",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Co-founder and CEO of Leaping. Earned a B.Sc. in computer science at McGill University in 2022 and worked as a software engineer at Rippling before co-founding Leaping in November 2023; joined Ramp as a software engineer in July 2026.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "McGill University",
+        "canadian_institutions": [
+          "McGill University"
+        ],
+        "canadian_city": "Montreal, QC"
+      },
+      {
+        "id": "kanav-petkar",
+        "name": "Kanav Petkar",
+        "role": "Co-Founder",
+        "linkedin": "https://www.linkedin.com/in/kvptkr",
+        "x_url": "https://x.com/kvptkr",
+        "wikipedia_url": "",
+        "bio": "Co-founder of Leaping. Attended University of Toronto Schools in Toronto (class of 2017) and earned a BASc in management engineering at the University of Waterloo in 2022, then worked at Rippling as a software engineer and technical lead before co-founding Leaping.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Waterloo",
+        "canadian_institutions": [
+          "University of Toronto Schools",
+          "University of Waterloo"
+        ],
+        "canadian_city": "Waterloo, ON"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2024",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 500000,
+        "amount_display": "$500K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Y Combinator"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.ycombinator.com/companies/leaping"
+        ],
+        "notes": "Standard YC deal (Winter 2024 batch)."
+      }
+    ],
+    "capital_raised_usd": 500000,
+    "capital_raised_display": "$500K",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.ycombinator.com/companies/leaping",
+        "https://www.ycombinator.com/founders/adrien-philardeau",
+        "https://foundertrace.com/founders/adrien-philardeau/",
+        "https://foundertrace.com/founders/kanav-petkar/",
+        "https://foundertrace.com/companies/leaping/",
+        "https://uwaterloo.ca/news/four-waterloo-founded-startups-earn-2-million-seed-funding",
+        "https://kvptkr.github.io/resume.pdf",
+        "https://x.com/kvptkr",
+        "https://www.leaping.io/",
+        "https://web.archive.org/web/20250313193337/https://www.leaping.io/",
+        "https://github.com/leapingio",
+        "https://github.com/leapingio/leaping",
+        "https://tracxn.com/d/companies/leaping/___CZDlvuS3VJWZ6UBVqlEJi3pvGHBwpSiZzb66ps_fz8"
+      ],
+      "last_verified": "",
+      "notes": "Found by the YC Winter 2024 (W'24) sweep. FOUNDER: CEO Adrien Philardeau earned a B.Sc. in computer science at McGill University in 2022, a full degree, not an exchange term (FounderTrace/Crustdata: 'Bachelor of Science, BS, Computer Science, 2022'; YC lists McGill, class of 2022; LinkedIn search snippet: 'Education: McGill University'); his internships were at La Caisse in 2020 and Morgan Stanley (co-op) in 2021. Co-founder Kanav Petkar is not on YC's founder list but is named as Leaping's co-founder by the University of Waterloo ('Co-founder: Kanav Petkar (BASc '22)', Waterloo News, May 8, 2024) and FounderTrace; he holds a BASc in management engineering from Waterloo (2017-2022, his resume and RocketReach snippet) and attended University of Toronto Schools (high school, 2017). Tracxn also names a third founder, Saathvik Nooka (University of Central Florida); no other source lists him and no Canadian link was found. CAP TABLE: no terms or privacy page survives; the open-source repositories read 'Copyright (c) 2024 Leaping'. No entity or Canadian corporation was found, so the entity is unconfirmed. HQ: New York City per YC. STATUS: YC still lists Leaping as Active (team size 2), but it appears shut down: leaping.io redirects to a GoDaddy parking lander; the Wayback Machine shows the site live ('Fix your bugs, automatically.') on March 13, 2025 and returning 404 on June 21, 2025; the GitHub org was last pushed in March 2024; Petkar left in 2025 (Brain Co.) and his X bio reads 'failed yc founder'; Philardeau joined Ramp in July 2026. Recorded as Inactive. Founding year 2023 from both founders' profiles (Nov 2023); YC says 2024. Not to be confused with Leaping AI (YC W25, voice AI). FUNDING: only the standard YC deal. ICON: the favicon declared by the archived leaping.io page, still served from Framer's CDN."
+    }
+  },
+  {
+    "id": "magic-hour",
+    "name": "Magic Hour",
+    "website": "https://magichour.ai",
+    "description": "Browser-based platform and API for generating and editing video, images and audio with AI. Creators and teams use more than 100 tools, including face swap, lip sync, image-to-video, text-to-video, image editing and voice generation, and developers can reach the same features through a REST API, SDKs and a hosted MCP server.",
+    "hq_city": "San Francisco",
+    "hq_region": "CA",
+    "hq_country": "US",
+    "industry": "AI",
+    "stage": "Pre-Seed",
+    "status": "Private",
+    "founding_year": 2023,
+    "yc_batch": "W'24",
+    "icon_url": "https://magichour.ai/apple-icon.png",
+    "founders": [
+      {
+        "id": "runbo-li",
+        "name": "Runbo Li",
+        "role": "Co-Founder & CEO",
+        "linkedin": "https://www.linkedin.com/in/runboli",
+        "x_url": "https://x.com/runboli",
+        "wikipedia_url": "",
+        "bio": "Co-founder and CEO of Magic Hour. Earned an M.A. (doctoral stream) in economics at the University of Toronto (2015–2016) after a B.S. in economics at Penn State, then worked at Compass Lexecon, as a data scientist at Convoy and as a senior data scientist at Meta before founding Magic Hour.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Toronto",
+        "canadian_institutions": [
+          "University of Toronto"
+        ],
+        "canadian_city": "Toronto, ON"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2024",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 500000,
+        "amount_display": "$500K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Y Combinator"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.ycombinator.com/companies/magic-hour"
+        ],
+        "notes": "Standard YC deal (Winter 2024 batch)."
+      }
+    ],
+    "capital_raised_usd": 500000,
+    "capital_raised_display": "$500K",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.ycombinator.com/companies/magic-hour",
+        "https://www.ycombinator.com/founders/runbo-li",
+        "https://foundertrace.com/founders/runbo-li/",
+        "https://rocketreach.co/runbo-li-email_43597348",
+        "https://magichour.ai",
+        "https://magichour.ai/about",
+        "https://magichour.ai/terms-of-service",
+        "https://magichour.ai/privacy-policy",
+        "https://www.caplight.com/company/magichour",
+        "https://pitchbook.com/profiles/company/544881-52",
+        "https://www.tryspecter.com/blog/specter-monitor-230"
+      ],
+      "last_verified": "",
+      "notes": "Found by the YC Winter 2024 (W'24) sweep. FOUNDER: CEO Runbo Li completed an M.A. (Doctoral Stream) in Economics at the University of Toronto, 2015-2016 (RocketReach search snippet: '2015 - 2016 M.A. (Doctoral Stream) in Economics @ University of Toronto'; FounderTrace/Crustdata: 'M.A. (Doctoral Stream), Economics, 2016'; YC lists University of Toronto, class of 2016, and also lists the university among his past employers). It is a completed graduate degree, not a visiting stay. He grew up in Pennsylvania (About page) and took a B.S. in economics at Penn State (2014). Co-founder and CTO David Hu (University of Pittsburgh 2012; Skillz) has no known Canadian link and is omitted. CAP TABLE: the Terms of Service and Privacy Policy (both revised October 3, 2026) name 'Magic Hour AI, Inc.', apply California law and set venue in San Francisco County; the footer reads '© 2026 Magic Hour AI, Inc.'. The state of incorporation is not stated, so the entity is unconfirmed; no Canadian entity found. HQ: San Francisco (YC; terms). FUNDING: only the standard YC deal is recorded. Caplight, PitchBook and Specter show $2.5M raised (Caplight: last round Seed, May 2024) from investors including TRAC VC, ACTAI Ventures, DG Daiwa Ventures, Sangha Capital and Eight Capital, but no announcement by the company or an investor was found, so it is not recorded. The About page says 5.7M+ creators use the product."
+    }
+  },
+  {
+    "id": "nuanced",
+    "name": "Nuanced",
+    "website": "https://www.nuanced.dev",
+    "description": "Desktop document editor where developers write specs, RFCs and PRDs with AI agents and teammates. Plans are then handed over MCP to coding agents such as Claude Code, Codex or GitHub Copilot, and the documents are kept up to date as the code changes. The Mac app is available, and Windows and Linux versions are announced.",
+    "hq_city": "San Francisco",
+    "hq_region": "CA",
+    "hq_country": "US",
+    "industry": "AI",
+    "stage": "Pre-Seed",
+    "status": "Private",
+    "founding_year": 2023,
+    "yc_batch": "W'24",
+    "icon_url": "https://www.nuanced.dev/brand/icons/apple-touch-icon.png",
+    "founders": [
+      {
+        "id": "ayman-nadeem",
+        "name": "Ayman Nadeem",
+        "role": "Founder & CEO",
+        "linkedin": "https://www.linkedin.com/in/aymannadeem",
+        "x_url": "https://x.com/aymannadeem",
+        "wikipedia_url": "",
+        "bio": "Founder and CEO of Nuanced. Earned a bachelor's degree in Systems Design Engineering at the University of Waterloo in 2014, graduating as engineering valedictorian, did graduate studies in computer science at Oxford, and spent more than seven years as a software engineer at GitHub.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Waterloo",
+        "canadian_institutions": [
+          "University of Waterloo"
+        ],
+        "canadian_city": "Waterloo, ON"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2024",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 500000,
+        "amount_display": "$500K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Y Combinator"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.ycombinator.com/companies/nuanced"
+        ],
+        "notes": "Standard YC deal (Winter 2024 batch)."
+      }
+    ],
+    "capital_raised_usd": 500000,
+    "capital_raised_display": "$500K",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.ycombinator.com/companies/nuanced",
+        "https://www.ycombinator.com/founders/ayman-nadeem",
+        "https://www.ycombinator.com/launches/KLI-nuanced-detect-ai-generated-images",
+        "https://www.nuanced.dev/",
+        "https://www.nuanced.dev/terms-of-service",
+        "https://www.aymannadeem.com/about/",
+        "https://uwaterloo.ca/engineering/sites/default/files/uploads/documents/2014_capstone_project_list-mte_vmar10_0.pdf"
+      ],
+      "last_verified": "",
+      "notes": "Found by the YC Winter 2024 (W'24) sweep. FOUNDER: Ayman Nadeem (Founder & CEO) completed a bachelor's in Systems Design Engineering at the University of Waterloo, specializing in Intelligent Systems, graduating as valedictorian (her own site); YC lists Waterloo with graduation year 2014 and calls her 'engineering valedictorian'. The February 2024 Launch YC post names a co-founder, Dylan Drover, who 'met [her] while studying engineering at the University of Waterloo' (a Dylan Drover appears on Waterloo's 2014 Mechatronics capstone list), but he is no longer listed on YC or the site, which names Ayman as sole founder, so he is not listed here. CAP TABLE: the Terms of Service (April 2026) are issued by 'Nuanced, Inc.' and governed by California law; the state of incorporation is not stated, so the entity is unconfirmed. HQ: San Francisco per YC and her own site. FUNDING: only the standard YC deal is on record; aggregators (CB Insights, VCBacked) show about $500K, which matches the YC deal, and no other round has been announced. The product has pivoted twice: AI-generated image detection at launch (2024), then static analysis for coding agents, now a spec and document editor for agent-driven development."
+    }
+  },
+  {
+    "id": "oma-care",
+    "name": "Oma Care",
+    "website": "https://www.omacare.com",
+    "description": "Builds and operates home healthcare agencies, with AI built into their operations to cut administrative work, starting with care for medically complex children. Its agency Home Heart provides pediatric private-duty nursing across Florida and helps families qualify to be paid as caregivers under the state's Medicaid program. The company began by training family caregivers and helping them get paid through government programs.",
+    "hq_city": "New York",
+    "hq_region": "NY",
+    "hq_country": "US",
+    "industry": "Health",
+    "stage": "Pre-Seed",
+    "status": "Private",
+    "founding_year": 2024,
+    "yc_batch": "W'24",
+    "icon_url": "https://www.omacare.com/apple-touch-icon.png",
+    "founders": [
+      {
+        "id": "arianna-galbraith",
+        "name": "Arianna Galbraith",
+        "role": "Co-Founder & CEO",
+        "linkedin": "https://www.linkedin.com/in/arianna-galbraith",
+        "x_url": "https://x.com/Arigalbraith",
+        "wikipedia_url": "",
+        "bio": "Co-founder and CEO of Oma Care. Attended Lower Canada College in Montreal and earned a B.Sc. in pharmacology at McGill University (2021), then a Master of Public Health at Columbia University (2023). Started Oma Care after being a family caregiver.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "McGill University",
+        "canadian_institutions": [
+          "McGill University",
+          "Lower Canada College"
+        ],
+        "canadian_city": "Montreal, QC"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2024",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 500000,
+        "amount_display": "$500K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Y Combinator"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.ycombinator.com/companies/oma-care"
+        ],
+        "notes": "Standard YC deal (Winter 2024 batch)."
+      }
+    ],
+    "capital_raised_usd": 500000,
+    "capital_raised_display": "$500K",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.ycombinator.com/companies/oma-care",
+        "https://www.ycombinator.com/founders/arianna-galbraith",
+        "https://www.ycombinator.com/launches/KcX-oma-care-get-paid-for-taking-care-of-your-loved-ones",
+        "https://www.omacare.com/",
+        "https://www.omacare.com/terms/",
+        "https://www.omacare.com/privacy/",
+        "https://www.homeheartfl.com",
+        "https://startupintros.com/people/arianna-galbraith",
+        "https://foundertrace.com/founders/arianna-galbraith/",
+        "https://www.crunchbase.com/person/arianna-galbraith"
+      ],
+      "last_verified": "",
+      "notes": "Found by the YC Winter 2024 (W'24) sweep. FOUNDER: Arianna Galbraith (Co-Founder & CEO). Her YC bio reads 'Pharmacology & Medicine @ McGill' and YC lists McGill University (2021) and a role at Montreal's Jewish General Hospital Foundation; FounderTrace (Crustdata) lists a Bachelor of Science in pharmacology at McGill (2021), and Crunchbase lists a Lower Canada College (Montreal) diploma and McGill. The launch post's team section carries a Canadian flag. Co-founder and CTO James Galbraith (NYU, ex-Amazon) has no known Canadian connection and is omitted. CAP TABLE: the site footer, terms and privacy policy (Nov 28, 2026) name 'RestAssured MD Inc.' with no jurisdiction or address; US-presumed from the New York HQ but unconfirmed. HQ: New York City per YC; operations are in Florida through its agency Home Heart (homeheartfl.com), and one aggregator places the company in Miami. FUNDING: only the standard YC deal; aggregators show about $500K (pre-seed or convertible note, Feb-Apr 2024), matching the YC deal. The company has moved from a caregiver-payment app (2024 launch) to operating home healthcare agencies."
+    }
+  },
+  {
+    "id": "suretynow",
+    "name": "SuretyNow",
+    "website": "https://suretynow.com",
+    "description": "Online surety bond broker for contractors and other businesses. Customers apply for payment and performance, bid, contractor, auto dealer and other license and permit bonds online and receive quotes within minutes, often with same-day issuance. It operates as Nomad Insurance Agency, Inc., licensed in 49 states and Washington, DC.",
+    "hq_city": "Austin",
+    "hq_region": "TX",
+    "hq_country": "US",
+    "industry": "Fintech",
+    "stage": "Pre-Seed",
+    "status": "Private",
+    "founding_year": 2023,
+    "yc_batch": "W'24",
+    "icon_url": "https://cdn.prod.website-files.com/62fc875b1bab506b06570eab/67c88877d4d33e21f0a95ccf_Webclip.png",
+    "founders": [
+      {
+        "id": "jay-xiao",
+        "name": "Jay Xiao",
+        "role": "Co-Founder & President",
+        "linkedin": "https://www.linkedin.com/in/yjwxiao",
+        "x_url": "https://x.com/yjwxiao",
+        "wikipedia_url": "",
+        "bio": "Co-founder and President of SuretyNow. Studied at Queen's University in Kingston, Ontario from 2013, moving from commerce at the Smith School of Business into computer science, and graduated in 2018; then spent about three years as a software engineer at Google in Canada before co-founding SuretyNow.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "Queen's University",
+        "canadian_institutions": [
+          "Queen's University"
+        ],
+        "canadian_city": "Kingston, ON"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2024",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 500000,
+        "amount_display": "$500K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Y Combinator"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.ycombinator.com/companies/suretynow"
+        ],
+        "notes": "Standard YC deal (Winter 2024 batch)."
+      }
+    ],
+    "capital_raised_usd": 500000,
+    "capital_raised_display": "$500K",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.ycombinator.com/companies/suretynow",
+        "https://www.ycombinator.com/founders/jay-xiao",
+        "https://suretynow.com/",
+        "https://suretynow.com/about-us",
+        "https://suretynow.com/licenses",
+        "https://suretynow.com/privacy-policy-terms-of-service",
+        "https://www.techtimes.com/articles/305811/20240618/breaking-into-tech-jay-xiaos-journey-to-changing-the-insurance-industry.htm",
+        "https://hackernoon.com/lite/jay-xiao-on-the-power-of-technology-and-surety-through-suretynow",
+        "https://www.employbl.com/companies/SuretyNow"
+      ],
+      "last_verified": "",
+      "notes": "Found by the YC Winter 2024 (W'24) sweep. FOUNDER: Jay Xiao (Co-Founder & President) studied at Queen's University from 2013, starting in commerce and computer science, then focusing on computer science, and graduated in 2018 (Tech Times; HackerNoon); YC lists Queen's University and the Smith School of Business, both 2018. He then worked about three years at Google in Canada. The exact degree name is not published. CEO Bruce Chi (University of Chicago, ex-McKinsey and Indeed) has no known Canadian connection and is omitted. CAP TABLE: the footer, privacy policy and licenses page name 'Nomad Insurance Agency, Inc' (DBA SuretyNow), licensed in 49 states and DC, with a postal address at 1106 Clayton Lane, Suite 548W, Austin, TX; the state of incorporation is not published, so the entity is unconfirmed. HQ: Austin, Texas per YC and the About page ('offices in Austin, Dallas and Los Angeles'). FUNDING: only the standard YC deal is recorded. A June 2024 Tech Times profile labelled 'Sponsored Insight' says Xiao raised $450K from angels before YC (undated, no investors named), and Employbl shows $950K in total; a sponsored profile is not enough to record the round. YC lists founding year 2023; CB Insights says 2022."
     }
   }
 ]
