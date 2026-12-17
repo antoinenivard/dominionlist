@@ -2508,7 +2508,8 @@
         "wikipedia_url": "",
         "canadian_institutions": [
           "Upper Canada College"
-        ]
+        ],
+        "canadian_city": "Toronto, ON"
       }
     ],
     "funding_rounds": [
@@ -32800,9 +32801,9 @@
     "id": "perl-street",
     "name": "Perl Street",
     "website": "https://perlstreet.com",
-    "description": "Perl Street is a fintech platform providing financing solutions for distributed energy resources including solar, storage, and EV chargers.",
-    "hq_city": "Austin",
-    "hq_region": "TX",
+    "description": "Financial software for distributed renewable energy assets such as solar, storage and EV charging. Developers, asset managers, finance teams and lenders use its AssetTrack and AssetERP products and Excel connector to model projects, manage loans and report on portfolios, and it also offers embedded project financing.",
+    "hq_city": "",
+    "hq_region": "",
     "hq_country": "US",
     "founding_year": 2019,
     "industry": "Fintech",
@@ -32814,46 +32815,56 @@
         "id": "tooraj-arvajeh",
         "name": "Tooraj Arvajeh",
         "linkedin": "https://www.linkedin.com/in/toorajarvajeh",
-        "role": "Founder",
-        "bio": "CEO and co-founder with 20+ years in infrastructure and climate-tech, holding degrees from University of Waterloo and London Business School.",
+        "role": "Co-Founder & CEO",
+        "bio": "Co-founder and CEO of Perl Street. Holds a mechanical engineering degree from the University of Waterloo and business degrees from Columbia Business School, London Business School and the University of Hong Kong. Has 20+ years developing, financing and operating infrastructure and climate-tech projects, with senior engineering, project origination and research roles at Arup, Hatch, BlocPower and the Building Performance Lab.",
         "canadian_connection_type": "education",
         "canadian_institution": "University of Waterloo",
         "canadian_institutions": [
           "University of Waterloo"
         ],
         "wikipedia_url": "",
-        "x_url": "https://x.com/ToorajA"
+        "x_url": "https://x.com/ToorajA",
+        "canadian_city": "Waterloo, ON"
       }
     ],
     "funding_rounds": [
       {
-        "date": "2022-01",
-        "round": "Seed",
+        "date": "2022",
+        "round": "Pre-Seed",
         "kind": "funding",
-        "amount_usd": 125000,
-        "amount_display": "$125K",
+        "amount_usd": 500000,
+        "amount_display": "$500K",
         "valuation_usd": null,
         "valuation_display": "",
         "lead_investors": [
           "Y Combinator"
         ],
         "other_investors": [],
-        "source_urls": [],
-        "notes": ""
+        "source_urls": [
+          "https://www.ycombinator.com/companies/perl-street",
+          "https://www.caplight.com/company/perlstreet"
+        ],
+        "notes": "Standard YC deal (Winter 2022 batch). Previously recorded as $125K. Caplight shows '$500K raised from Y Combinator' (Jan 2022). Other rounds listed by aggregators have no disclosed amounts."
       }
     ],
     "metadata": {
       "sources": [
         "https://www.ycombinator.com/companies/perl-street",
-        "https://www.linkedin.com/in/tooraj-arvajeh/"
+        "https://www.perlstreet.com/about-us",
+        "https://www.perlstreet.com/terms-of-use",
+        "https://www.perlstreet.com/privacy",
+        "https://www.perlstreet.com/contact-us",
+        "https://www.caplight.com/company/perlstreet",
+        "https://third-derivative.org/portfolio/perlstreet",
+        "https://abr.business.gov.au/Search/ResultsActive?SearchText=perl%20street"
       ],
       "last_verified": "2026-03-24T20:03:37Z",
       "valuation_usd": null,
       "valuation_display": "",
-      "notes": ""
+      "notes": "Rechecked in the YC Winter 2022 (W'22) sweep. FOUNDER: CEO and co-founder Tooraj Arvajeh; YC's bio says he 'holds degrees in mechanical engineering and business from the University of Waterloo, Columbia Business School, London Business School, and the University of Hong Kong'. Co-founder and COO Arvind Vermani was not checked for a Canadian link. CAP TABLE: the Terms of Use and Privacy Policy (updated Oct 5, 2023) name 'Perl Street, Inc.' as the company, with New York governing law and a Denver, CO DMCA agent; state of incorporation not confirmed (likely Delaware). No Australian entity named Perl Street appears in the Australian Business Register. HQ LEFT EMPTY: YC now lists Sydney, Australia, and the site footer lists 'Sydney, NSW, Australia' first, then 'Austin, Texas, United States'; the company serves Australian customers (NEM/AEMO data, a separate Australian demo line, australia.perlstreet.com) and US projects. Caplight still gives Austin, TX, and CB Insights and Third Derivative give New York. Austin, TX is the alternative if the owner prefers a US city. FUNDING: standard $500K YC deal (Caplight: '$500K raised from Y Combinator', Jan 2022); the earlier $125K figure was the old YC amount. Caplight also lists undisclosed seed and accelerator rounds (Jan 2019, Jun 2023, Aug 2023) with MS&AD Ventures, Climate Capital, Exelon Foundation, Third Sphere, Fourth Realm and EnergyLab, and Third Derivative (cohort 22-1) backed it; CB Insights shows $5.5M over 5 rounds. None is itemised by amount from a primary source, so only the YC deal is recorded. YC status: Active, team of 4."
     },
-    "capital_raised_usd": 125000,
-    "capital_raised_display": "$125K",
+    "capital_raised_usd": 500000,
+    "capital_raised_display": "$500K",
     "icon_url": "https://cdn.prod.website-files.com/662a66c859b2f2a361e095a1/663d0d439d9c7a105c49c6ce_Perlstreet%20logo%20icon%20(1).png"
   },
   {
@@ -68065,6 +68076,1439 @@
       ],
       "last_verified": "",
       "notes": "Found by the YC Summer 2022 (S'22) sweep. FOUNDER: CEO Alexandre Roubaud (originally from France) graduated from McGill University with a Bachelor of Commerce (YC founder bio). Invest in Provence (Jan 2022) says Roubaud went to college and started a career in Canada, and that the two co-founders met at McGill University in Montreal. Roubaud then led product at Moka, a Montreal saving and investing app acquired by Mogo. CTO Kabir Sethi holds a McGill Bachelor of Engineering (Crustdata, via FounderTrace). Sethi co-founded Blockchain at McGill (2018) and was its president (2019-2020), which 13books Capital and FounderTrace both confirm. No graduation year was found for either founder. CAP TABLE: the site footer and legal pages name only the French operating company, Bitstack Digital Assets SAS (RCS Aix-en-Provence 899 125 090, registered office Meyreuil). It is AMF-licensed as a CASP under MiCA (A2025-003) and is an ACPR-registered agent of Xpollens. The US parent is documented by three sources. Crunchbase gives the legal name as 'Bitstack Inc.'. The French newsletter Zero Bullshit (2026) says the March 2026 Crowdcube investors bought into a Delaware entity, not the French company ('une obscure LLC du Delaware'), through a UK SPV; its footnotes name 'Bitstack Inc.' and 'Bitstack Crowd Limited'. UK Companies House shows Bitstack Crowd Limited (no. 17100222, incorporated 18 Mar 2026) with Crowdcube Limited as its initial controlling PSC, the Crowdcube nominee setup. The newsletter calls the entity an 'LLC' while naming it 'Bitstack Inc.', so treat Delaware as likely. The state of incorporation is not confirmed on a registry (Delaware ICIS not queried). Two newer French entities (Bitstack SAS, Jan 2026; Bitstack Payments SAS, Feb 2026, both Neuilly-sur-Seine, president Roubaud) appear to be subsidiaries. HQ LEFT EMPTY: the company is in Paris (STATION F) and no US office was found. FUNDING: €1M pre-seed (May 2022, led by Founders Future); €2M seed (Apr 2023, led by Founders Future, with Y Combinator named), so the standard YC deal is not listed separately; €5M (Dec 2024, led by Stillmark); $15M Series A (Dec 2025, led by 13books Capital); $4.5M Crowdcube round (Mar 2026, €51.8M pre-money). Euro rounds are converted at the rate of the announcement month. YC status: Active."
+    }
+  },
+  {
+    "id": "agave",
+    "name": "Agave",
+    "website": "https://www.useagave.com",
+    "description": "AI agents for construction back-office finance work: invoice matching, expenses, vendor compliance, billing and financial reporting. The agents run on Agave's own integrations with the accounting and project-management systems contractors already use, such as Procore, Sage, Viewpoint, CMiC and QuickBooks, many of them on-premise with no APIs. More than 600 contractors use it.",
+    "hq_city": "San Francisco",
+    "hq_region": "CA",
+    "hq_country": "US",
+    "industry": "AI",
+    "stage": "Series A",
+    "status": "Private",
+    "founding_year": 2021,
+    "yc_batch": "W'22",
+    "icon_url": "https://cdn.prod.website-files.com/686bbe4117d329bcecd33a03/68b0f7bf62539de3828ead95_256x256.png",
+    "founders": [
+      {
+        "id": "john-zucchi",
+        "name": "John Zucchi",
+        "role": "Co-Founder & CPO",
+        "linkedin": "https://www.linkedin.com/in/johnzucchi",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Co-founder and Chief Product Officer of Agave. Born and raised in Toronto, attended Upper Canada College, winning a Canadian national rowing title in the lightweight pair, then graduated from Columbia University in 2013 as a history major and lightweight rower. Previously a technical program manager at Amazon Alexa, a product manager at Graphiq (acquired by Amazon in 2017) and an equity capital markets analyst at Barclays Investment Bank.",
+        "canadian_connection_type": "birthplace_education",
+        "canadian_institution": "Upper Canada College",
+        "canadian_institutions": [
+          "Upper Canada College"
+        ],
+        "canadian_city": "Toronto, ON"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2023-08-30",
+        "round": "Seed",
+        "kind": "funding",
+        "amount_usd": 3000000,
+        "amount_display": "$3M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Accel"
+        ],
+        "other_investors": [
+          "Y Combinator"
+        ],
+        "source_urls": [
+          "https://useagave.com/blog/press/announcing-our-seed-round",
+          "https://techcrunch.com/2023/08/30/agave/"
+        ],
+        "notes": "Announced Aug 30, 2023. The company's post gives $3M with Accel, Y Combinator and dozens of angels (founders of Plaid, PlanGrid, EquipmentShare, Fieldwire and Honest Buildings, plus Autodesk and Procore executives); TechCrunch reported $2.9M led by Accel. YC is named in the round, so the standard YC deal is counted inside this row rather than listed separately."
+      },
+      {
+        "date": "",
+        "round": "Seed",
+        "kind": "funding",
+        "amount_usd": 2000000,
+        "amount_display": "$2M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [],
+        "source_urls": [
+          "https://useagave.com/blog/announcing-agaves-15m-series-a",
+          "https://www.useagave.com/about-us"
+        ],
+        "notes": "Not announced. The company says it has raised over $20M in total; this entry is that total less the $3M seed and the $15M Series A, so its round name, date and investors are unknown (Tracxn lists an unexplained March 2022 round)."
+      },
+      {
+        "date": "2026-07-07",
+        "round": "Series A",
+        "kind": "funding",
+        "amount_usd": 15000000,
+        "amount_display": "$15M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Accel"
+        ],
+        "other_investors": [
+          "Y Combinator"
+        ],
+        "source_urls": [
+          "https://useagave.com/blog/announcing-agaves-15m-series-a"
+        ],
+        "notes": "Announced Jul 7, 2026: led by Accel with continued participation from Y Combinator; angels include executives from Procore, Autodesk, PlanGrid and Plaid. No valuation disclosed. The company says it has raised over $20M in total; the itemised rounds here sum to $18M, and the gap is not itemised anywhere public."
+      }
+    ],
+    "capital_raised_usd": 20000000,
+    "capital_raised_display": "$20M",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.ycombinator.com/companies/agave",
+        "https://www.ycombinator.com/founders/770117",
+        "https://www.useagave.com",
+        "https://www.useagave.com/about-us",
+        "https://www.useagave.com/privacy",
+        "https://www.useagave.com/terms",
+        "https://gocolumbialions.com/roster.aspx?rp_id=3505",
+        "https://useagave.com/blog/press/announcing-our-seed-round",
+        "https://techcrunch.com/2023/08/30/agave/",
+        "https://useagave.com/blog/announcing-agaves-15m-series-a"
+      ],
+      "last_verified": "",
+      "notes": "Found by the YC Winter 2022 (W'22) sweep. FOUNDER: John Zucchi (co-founder and CPO) was born and raised in Toronto (YC and company bios) and attended Upper Canada College in Toronto, per Columbia's lightweight rowing roster (hometown Toronto, previous school Upper Canada College, Canadian national champion in the lightweight pair); Columbia graduate 2013. Co-founders Tom Reno (CEO; Columbia, a self-described Delawarian) and Pooria Azimi (CTO; Oregon State, Tehran Polytechnic) have no Canadian link; TechCrunch (2023) also names a fourth founder, Samantha Zhang, not on YC, with no Canadian link found. CAP TABLE: the privacy policy names Agave Tech Inc., 2093 Philadelphia Pike #5515, Claymont, DE 19703 (a registered-agent style address) with Delaware as the country; the terms are governed by Delaware law. Incorporation state not seen in a registry, but everything points to Delaware. HQ: San Francisco per YC; the Series A post says the team works from an office in downtown SF. FUNDING: $3M seed (Aug 2023) with Accel and YC named, recorded inclusive of the YC deal; $15M Series A (Jul 2026) led by Accel with YC. The company says it has raised over $20M in total, $2M+ more than the itemised rounds; Tracxn lists an unexplained March 2022 round that may be the YC deal."
+    }
+  },
+  {
+    "id": "alga-biosciences",
+    "name": "Alga Biosciences",
+    "website": "https://www.alga.bio",
+    "description": "Develops an algae-based cattle feed additive that cuts the methane cows emit from enteric fermentation. At about 0.5% of the diet it is meant to reduce methane by up to 97% and shift rumen energy toward propionate, so cattle need less feed to grow at the same rate. It works with ranchers and university research partners in Nebraska and Kentucky.",
+    "hq_city": "Berkeley",
+    "hq_region": "CA",
+    "hq_country": "US",
+    "industry": "Industrial",
+    "stage": "Seed",
+    "status": "Private",
+    "founding_year": 2021,
+    "yc_batch": "W'22",
+    "icon_url": "https://cdn.prod.website-files.com/63d1434312f0f9698647687e/63d1435fff4ee82950fb9815_Icon.png",
+    "founders": [
+      {
+        "id": "daria-balatsky",
+        "name": "Daria Balatsky",
+        "role": "Co-Founder & CTO",
+        "linkedin": "https://www.linkedin.com/in/daria-balatsky-842356121",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Co-founder and CTO of Alga Biosciences. Earned a bachelor's degree in the chemistry program at the University of British Columbia in Vancouver (YC lists 2019), with an honours thesis on tantalum catalysis for hydroaminoalkylation. Through UBC Science Co-op worked on small-molecule synthesis for rare kidney diseases at Chinook Therapeutics and grew EuO thin films by molecular beam epitaxy at the Max Planck Institute for Chemical Physics of Solids in Dresden, and earlier did computational chemistry at OpenEye Scientific Software. A PhD candidate in chemical physics at UC Berkeley, studying quantum materials.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of British Columbia",
+        "canadian_institutions": [
+          "University of British Columbia"
+        ],
+        "canadian_city": "Vancouver, BC"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2023-04-06",
+        "round": "Seed",
+        "kind": "funding",
+        "amount_usd": 4000000,
+        "amount_display": "$4M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Collaborative Fund"
+        ],
+        "other_investors": [
+          "Y Combinator",
+          "Day One Ventures",
+          "Cool Climate Collective",
+          "Pioneer Fund",
+          "Overview Capital"
+        ],
+        "source_urls": [
+          "https://collabfund.com/blog/our-investment-in-alga-bio/",
+          "https://techcrunch.com/2023/04/06/alga-biosciences-series-seed/"
+        ],
+        "notes": "Announced Apr 6, 2023. Collaborative Fund 'led Alga's $4M seed raise alongside Y Combinator'; TechCrunch gives $4M as the total raised to date and also names Day One Ventures, Cool Climate Collective, Pioneer Fund and Overview Capital. YC is named and included in the total, so the standard YC deal is counted inside this row. The company also received a USDA Climate Smart Commodities grant (amount not disclosed, not counted). The site also lists Liquid 2 Ventures, Rebel Fund and Helium 3 Ventures as investors."
+      }
+    ],
+    "capital_raised_usd": 4000000,
+    "capital_raised_display": "$4M",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.ycombinator.com/companies/alga-biosciences",
+        "https://www.ycombinator.com/founders/869082",
+        "https://www.alga.bio/",
+        "https://www.alga.bio/team",
+        "https://www.alga.bio/apply",
+        "https://roddenberryprize.org/award/alga-biosciences/",
+        "https://mpg.sciencecoop.ubc.ca/daria-balatsky-from-chemistry-program-dresden-max-planck-institute-for-chemical-physics-of-solids/",
+        "https://theorg.com/org/alga-biosciences/org-chart/daria-balatsky",
+        "https://npqc.lbl.gov/people/graduate-students/",
+        "https://collabfund.com/blog/our-investment-in-alga-bio/",
+        "https://techcrunch.com/2023/04/06/alga-biosciences-series-seed/"
+      ],
+      "last_verified": "",
+      "notes": "Found by the YC Winter 2022 (W'22) sweep. FOUNDER: Daria Balatsky (co-founder and CTO) completed a bachelor's at the University of British Columbia (YC lists 2019; theorg, in a search snippet, gives a UBC bachelor's) in the chemistry program, per the UBC Science Co-op profile title 'Daria Balatsky from Chemistry program' (Max Planck Dresden placement, 2018). The Roddenberry Prize profile says the honours thesis was on tantalum catalysis for hydroaminoalkylation, which is UBC chemistry work; theorg dates that lab stint Aug 2019 to May 2020, so the degree may have been conferred in 2020. Not an exchange term. Now a UC Berkeley PhD candidate. Co-founders Alex Brown (CEO; Michigan) and Caroline McKeon (CSO; Haverford, Berkeley PhD) have no Canadian link. CAP TABLE: alga.bio has no terms, privacy or imprint pages and no entity name was found in press or aggregators; jurisdiction unconfirmed, US HQ, so added. HQ: YC says San Francisco; the company's careers page says the team is based in Berkeley, CA, used here. FUNDING: one $4M seed (Apr 2023) led by Collaborative Fund with YC named and included; CB Insights shows $4.85M and PitchBook $4.5M in total, not itemised. USDA Climate Smart Commodities grant, amount undisclosed."
+    }
+  },
+  {
+    "id": "demo-gorilla",
+    "name": "Demo Gorilla",
+    "website": "https://demogorilla.com",
+    "description": "Browser extension for live SaaS sales demos that shows presenter notes and talking points matched to the screen being demoed and the prospect, drawn from product, engineering, marketing and sales teams. Presenters can drop slides, images and video inline, and notes and metrics sync back to the CRM.",
+    "hq_city": "San Francisco",
+    "hq_region": "CA",
+    "hq_country": "US",
+    "industry": "Enterprise",
+    "stage": "Pre-Seed",
+    "status": "Inactive",
+    "founding_year": 2021,
+    "yc_batch": "W'22",
+    "icon_url": "https://demogorilla.com/images/favicon.ico",
+    "founders": [
+      {
+        "id": "manu-zope",
+        "name": "Manu Zope",
+        "role": "Co-Founder",
+        "linkedin": "https://www.linkedin.com/in/manuzope",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Co-founder of Demo Gorilla. Graduated from the University of Waterloo in computer engineering in 2014. Spent 2014 to 2019 as a software engineer at PagerDuty (YC S10), building highly available systems, permissions and integrations, and 2019 to 2022 as an engineering manager at Sentry, building out its integrations and API function.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Waterloo",
+        "canadian_institutions": [
+          "University of Waterloo"
+        ],
+        "canadian_city": "Waterloo, ON"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2022",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 500000,
+        "amount_display": "$500K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Y Combinator"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.ycombinator.com/companies/demo-gorilla"
+        ],
+        "notes": "Standard YC deal (Winter 2022 batch). No other round disclosed."
+      }
+    ],
+    "capital_raised_usd": 500000,
+    "capital_raised_display": "$500K",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.ycombinator.com/companies/demo-gorilla",
+        "https://www.ycombinator.com/founders/861106",
+        "https://demogorilla.com/",
+        "https://demogorilla.com/terms-of-service",
+        "https://demogorilla.com/privacy-policy",
+        "https://startupintros.com/people/manu-zope",
+        "https://www.navattic.com/blog/se-trends-david-hayes",
+        "https://startups.rip/company/demo-gorilla"
+      ],
+      "last_verified": "",
+      "notes": "Found by the YC Winter 2022 (W'22) sweep. FOUNDER: Manu Zope's YC bio says '2014 Graduated from the University of Waterloo in Computer Engineering', then PagerDuty (2014-2019) and Sentry (2019-2022); startupintros and RocketReach repeat the Waterloo degree. Co-founder and CEO David Hayes (not listed on YC; ex-PagerDuty and Sentry product lead) reportedly studied mathematics at Waterloo, but only startups.rip (an AI-written aggregator) and RocketReach say so, so he is not listed; add him if a better source turns up. CAP TABLE: the terms name Demo Gorilla Inc. and are governed by California law; startups.rip says it was incorporated as Demo Gorilla Inc in San Francisco. Jurisdiction unconfirmed, US HQ, so added. HQ: San Francisco per YC. STATUS: YC lists the company as Inactive; demogorilla.com is still up, but startups.rip infers a 2023 wind-down and Zope now works elsewhere (aggregator profiles). FUNDING: only the standard YC deal; no other round found."
+    }
+  },
+  {
+    "id": "impossible-metals",
+    "name": "Impossible Metals",
+    "website": "https://impossiblemetals.com",
+    "description": "Builds Eureka, an autonomous underwater robot that hovers above the seabed and uses AI-guided robotic arms to pick polymetallic nodules rich in nickel, copper, cobalt and manganese one at a time, leaving nodules carrying visible marine life in place. It plans to supply and operate the system as a service for licensed seabed resource holders. Formerly Impossible Mining.",
+    "hq_city": "Los Angeles",
+    "hq_region": "CA",
+    "hq_country": "US",
+    "industry": "Industrial",
+    "stage": "Series A",
+    "status": "Private",
+    "founding_year": 2020,
+    "yc_batch": "W'22",
+    "icon_url": "https://impossiblemetals.com/favicon.ico",
+    "founders": [
+      {
+        "id": "jason-gillham",
+        "name": "Jason Gillham",
+        "role": "Co-Founder & CTO",
+        "linkedin": "https://www.linkedin.com/in/jason-gillham-31b23824",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Co-founder and CTO of Impossible Metals and co-inventor on its patent for selective seabed nodule collection. Earned a Bachelor of Applied Science at the University of Waterloo in 2007 and then a Master of Applied Science in mechanical and mechatronics engineering there. Founded 2G Robotics (later Voyis) in Waterloo in 2007, a University of Waterloo spinoff making underwater laser scanners and imaging systems for offshore energy, defence and civil infrastructure, and led it to an acquisition in January 2020.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Waterloo",
+        "canadian_institutions": [
+          "University of Waterloo"
+        ],
+        "canadian_city": "Waterloo, ON"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2021-09",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 2000000,
+        "amount_display": "$2M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [],
+        "source_urls": [
+          "http://web.archive.org/web/20260905044838/https://impossiblemetals.com/blog/faq-items/how-much-seed-funding-has-impossible-metals-raised-to-date/"
+        ],
+        "notes": "Company FAQ: pre-seed round of $2M closed in September 2021, before YC. Investors not named."
+      },
+      {
+        "date": "2022",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 500000,
+        "amount_display": "$500K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Y Combinator"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.ycombinator.com/companies/impossible-metals"
+        ],
+        "notes": "Standard YC deal (Winter 2022 batch)."
+      },
+      {
+        "date": "2022-06-21",
+        "round": "Seed",
+        "kind": "funding",
+        "amount_usd": 10100000,
+        "amount_display": "$10.1M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Justin Hamilton"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://communitech.ca/technews/impossible-mining-closes-us10.1m-in-seed-funding-and-announces-key-advisors.html",
+          "https://www.businesswire.com/news/home/20220621005320/en/Impossible-Mining---Closes-10.1M-in-Seed-funding-and-announces-its-key-advisors",
+          "https://techcrunch.com/2022/06/21/impossible-mining-is-combing-the-seafloor-for-battery-metals/"
+        ],
+        "notes": "Announced Jun 21, 2022 as Impossible Mining: led by angel Justin Hamilton (a University of Waterloo alumnus) with a select group of Y Combinator investors, and the investor list includes all three previous CEOs of Arm Holdings. YC itself is not named, so the standard YC deal stays a separate row. The company FAQ calls it a $10M seed closed in May 2022."
+      },
+      {
+        "date": "2026",
+        "round": "Series A",
+        "kind": "funding",
+        "amount_usd": null,
+        "amount_display": "Undisclosed",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [
+          "Smith family (FWS Enterprises)"
+        ],
+        "source_urls": [
+          "https://www.933thedrive.com/2026/11/09/impossible-metals-says-it-has-successfully-tested-ai-seabed-mining-robot/",
+          "https://www.financialcontent.com/article/bizwire-2026-11-9-impossible-metals-autonomous-robot-selectively-harvests-deep-sea-nodules-25-miles-down"
+        ],
+        "notes": "The company told Reuters (Nov 2026) that its Series A closed earlier in 2026 and that the family of FedEx founder Fred Smith took part and is now the second-largest shareholder; it declined to give the amount. Reuters cites media reports of about $25M at a valuation of roughly $110M, unconfirmed, so no amount is counted. In-Q-Tel is also named as an investor (Business Wire, Nov 9, 2026) without saying in which round."
+      }
+    ],
+    "capital_raised_usd": 12600000,
+    "capital_raised_display": "$12.6M",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.ycombinator.com/companies/impossible-metals",
+        "https://www.ycombinator.com/founders/812029",
+        "https://impossiblemetals.com",
+        "https://uwaterloo.ca/engineering/news/grad-student-company-plays-role-profiling-wreck",
+        "https://theorg.com/org/impossible-mining/org-chart/jason-gillham",
+        "https://impossiblemetals.com/frequently-asked-questions/faqs-impossible-metals-company",
+        "http://web.archive.org/web/20260905044838/https://impossiblemetals.com/blog/faq-items/how-much-seed-funding-has-impossible-metals-raised-to-date/",
+        "https://search.open.canada.ca/grants/record/nrc-cnrc%2C172-2024-2025-Q2-1021552%2Ccurrent",
+        "https://docs.house.gov/meetings/II/II06/20260122/118830/HHRG-119-II06-Wstate-GunasekaraO-20260122.pdf",
+        "https://www.businesswire.com/news/home/20260511853030/en/Impossible-Metals-Appoints-Granger-Whitelaw-CEO-to-Build-the-Worlds-First-Scalable-Ocean-Intelligence-System",
+        "https://www.financialcontent.com/article/bizwire-2026-11-9-impossible-metals-autonomous-robot-selectively-harvests-deep-sea-nodules-25-miles-down",
+        "https://www.financialcontent.com/article/bizwire-2026-12-15-impossible-metals-publishes-the-full-video-record-of-its-first-autonomous-nodule-recovery",
+        "https://www.933thedrive.com/2026/11/09/impossible-metals-says-it-has-successfully-tested-ai-seabed-mining-robot/",
+        "https://communitech.ca/technews/impossible-mining-closes-us10.1m-in-seed-funding-and-announces-key-advisors.html",
+        "https://www.businesswire.com/news/home/20220621005320/en/Impossible-Mining---Closes-10.1M-in-Seed-funding-and-announces-its-key-advisors",
+        "https://techcrunch.com/2022/06/21/impossible-mining-is-combing-the-seafloor-for-battery-metals/"
+      ],
+      "last_verified": "",
+      "notes": "Found by the YC Winter 2022 (W'22) sweep. FOUNDER: Jason Gillham (co-founder, now CTO per the Dec 15, 2026 release) holds a BASc from the University of Waterloo (2007) and was a Waterloo mechanical and mechatronics master's student in 2011 (uwaterloo.ca); YC lists Waterloo 2012 and theorg gives a Waterloo bachelor's and MASc. YC also lists Wilfrid Laurier University with no year or degree (unconfirmed). Founder of 2G Robotics (Voyis), a Waterloo spinoff acquired in January 2020. Co-founders Oliver Gunasekara (Stanford GSB, University of Greenwich) and Renee Grogan (Australian schools) have no Canadian link. Leadership changed in 2026: Granger Whitelaw succeeded Gunasekara as CEO on May 11, 2026, and the Nov 9, 2026 release names Steve Curnutte as executive chairman and CEO. CAP TABLE: the company FAQ (search snippet) says it was incorporated in 2020 as a Delaware public benefit corporation, and search snippets of a 2022 ESG report and congressional testimony say the same; site footer reads Impossible Metals Inc. Impossible Metals Canada Inc. in Collingwood, Ontario, received an NRC IRAP contribution in 2024 and is the Canadian subsidiary where lake tests run; the parent is the Delaware company. HQ: YC says Los Angeles, CA; CB Insights and 2022 releases say San Jose, and a Pittsburgh robotics hub was announced in July 2026. FUNDING: $2M pre-seed (Sep 2021), YC deal, $10.1M seed (Jun 2022, YC not named, so kept separate) and a 2026 Series A of undisclosed size (media reports of about $25M at about $110M, unconfirmed). The company FAQ put seed-stage funding at around $15M including grants. A signalbase page claims a $15M seed in May 2026 citing a TechCrunch URL that returns 404; not recorded."
+    }
+  },
+  {
+    "id": "industrial-next",
+    "name": "Industrial Next",
+    "website": "https://www.industrialnext.ai",
+    "description": "Builds robotic work cells for electronics manufacturing that run on its own robot foundation models, are taught tasks by demonstration and can be switched to a new task in minutes instead of being reprogrammed. It targets contact-rich assembly steps that fixed automation handles poorly, and runs a 10,000-square-foot robotics facility in San Francisco.",
+    "hq_city": "San Francisco",
+    "hq_region": "CA",
+    "hq_country": "US",
+    "industry": "Industrial",
+    "stage": "Series A",
+    "status": "Private",
+    "founding_year": 2021,
+    "yc_batch": "W'22",
+    "icon_url": "https://industrialnext.ai/favicon.svg",
+    "founders": [
+      {
+        "id": "allen-pan",
+        "name": "Allen Pan",
+        "role": "Co-Founder & Chief of Manufacturing",
+        "linkedin": "https://www.linkedin.com/in/allen-pan",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Co-founder and Chief of Manufacturing of Industrial Next, and its CEO in earlier years. Earned an M.Sc. in electrical and computer engineering at Lakehead University in Thunder Bay, with a 2014 thesis on a mobile robot tank with GPU-assisted vision. Led autonomous-factory work at Tesla's Fremont plant, was an advanced autonomous controls engineer at General Motors and chief architect at the autonomous-delivery company Neolix, and also worked at Momenta.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "Lakehead University",
+        "canadian_institutions": [
+          "Lakehead University"
+        ],
+        "canadian_city": "Thunder Bay, ON"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2022-06-28",
+        "round": "Seed",
+        "kind": "funding",
+        "amount_usd": 12000000,
+        "amount_display": "$12M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Lenovo Capital & Incubator Group"
+        ],
+        "other_investors": [
+          "Xiaomi",
+          "Feidian Capital (Axpfund)",
+          "AlphaX Partners",
+          "MiraclePlus",
+          "Y Combinator"
+        ],
+        "source_urls": [
+          "https://techcrunch.com/2022/06/28/tesla-veterans-industrial-next-raises-from-to-ev-auto-factories/",
+          "https://news.pedaily.cn/202206/494771.shtml",
+          "https://equalocean.com/news/2022062818368-industrial-next-bags-usd-12-million-pre-series-round-led-lcig"
+        ],
+        "notes": "Announced Jun 28, 2022 as a $12M pre-Series A, closed in Q1 2022 per EqualOcean; led by Lenovo Capital & Incubator Group with Xiaomi's strategic investment arm and Feidian Capital (TechCrunch also names AlphaX Partners). Pedaily says MiraclePlus and Y Combinator, which jointly incubated the company, also added money, so the standard YC deal is counted inside this row rather than listed separately."
+      },
+      {
+        "date": "2025-04",
+        "round": "Series A",
+        "kind": "funding",
+        "amount_usd": 10000000,
+        "amount_display": "$10M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Khosla Ventures"
+        ],
+        "other_investors": [
+          "Y Combinator",
+          "Feidian Capital (Axpfund)"
+        ],
+        "source_urls": [
+          "https://eu.36kr.com/en/p/3265336515559168",
+          "https://news.sina.cn/ai/2025-04-27/detail-ineuqiwf7808707.d.html",
+          "https://app.dealroom.co/news/feed/industrial-next-secures-multi-million-dollar-funding"
+        ],
+        "notes": "36Kr reported on Apr 27, 2025 a Series A of 'tens of millions of US dollars' led by Khosla Ventures, with existing investors Y Combinator and Feidian Capital adding to their stakes; Gaojie Capital advised. No exact figure was announced; $10M is Dealroom's figure, so treat it as approximate and possibly low."
+      }
+    ],
+    "capital_raised_usd": 22000000,
+    "capital_raised_display": "$22M",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.ycombinator.com/companies/industrial-next",
+        "https://www.ycombinator.com/founders/848063",
+        "https://www.industrialnext.ai",
+        "https://industrialnext.ai/team",
+        "https://industrialnext.ai/terms",
+        "https://industrialnext.ai/privacy",
+        "https://knowledgecommons.lakeheadu.ca/items/98e174ec-9b53-4911-858c-6d53a09b985e/full",
+        "http://knowledgecommons.lakeheadu.ca/handle/2453/467",
+        "https://www.lakeheadu.ca/sites/default/files/uploads/96/2014/2014.MAY_.GR_.SENATE.pdf",
+        "https://techcrunch.com/2022/06/28/tesla-veterans-industrial-next-raises-from-to-ev-auto-factories/",
+        "https://news.pedaily.cn/202206/494771.shtml",
+        "https://equalocean.com/news/2022062818368-industrial-next-bags-usd-12-million-pre-series-round-led-lcig",
+        "https://eu.36kr.com/en/p/3265336515559168",
+        "https://news.sina.cn/ai/2025-04-27/detail-ineuqiwf7808707.d.html",
+        "https://techcrunch.com/2026/10/13/industrial-next-wants-factory-robots-to-switch-tasks-in-minutes-not-weeks/"
+      ],
+      "last_verified": "",
+      "notes": "Found by the YC Winter 2022 (W'22) sweep. FOUNDER: Allen Pan (Allen Chih Lun Pan) completed an M.Sc. in Engineering: Electrical & Computer at Lakehead University, Thunder Bay; the thesis 'Mobile robot tank with GPU assistance' is in Lakehead's Knowledge Commons (degree M.Sc., grantor Lakehead University, dated Jan 22, 2014) and Lakehead's May 2014 graduates list includes him; YC lists Lakehead 2013. Pan was described as CEO in 2025 (36Kr); the company's team page now lists Lukas Pankau as Founder & CEO and Pan as Founder & Chief of Manufacturing. Pankau (Michigan) has no Canadian link. CAP TABLE: no entity name on the site; the terms are governed by California law with San Francisco courts. Several investors are Chinese (Lenovo Capital, Xiaomi, Feidian Capital, MiraclePlus) and the company is known in China as 英达视, so an offshore holding structure is possible but nothing found shows one. Jurisdiction unconfirmed, US HQ, so added. HQ: San Francisco (YC, TechCrunch 2026, the site's 50-robot facility). FUNDING: $12M pre-Series A (Jun 2022) with YC named, recorded as Seed and inclusive of the YC deal; Series A (Apr 2025) led by Khosla Ventures, 'tens of millions of US dollars' per 36Kr, $10M per Dealroom. YC's company page also names Lenovo, AlphaX Partners and Plug and Play as backers. CB Insights shows $12.5M total and yespress about $22M."
+    }
+  },
+  {
+    "id": "ponyrun",
+    "name": "Ponyrun",
+    "website": "https://www.ponyrun.ai",
+    "description": "AI prospect-research tool that evaluates people against criteria a user sets, such as sales fit or hiring fit: given a search URL or a list of people, it reviews each person's public profile information and returns an assessment. Formerly Nimbus, which offered one-click cloud development environments.",
+    "hq_city": "San Francisco",
+    "hq_region": "CA",
+    "hq_country": "US",
+    "industry": "AI",
+    "stage": "Pre-Seed",
+    "status": "Inactive",
+    "founding_year": 2021,
+    "yc_batch": "W'22",
+    "icon_url": "https://ponyrun-assistant-site.pages.dev/images/logo.png",
+    "founders": [
+      {
+        "id": "nish-ithayakumar",
+        "name": "Nish Ithayakumar",
+        "role": "Co-Founder & COO",
+        "linkedin": "https://www.linkedin.com/in/nithayakumar",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Co-founder and COO of Ponyrun (formerly Nimbus). Born in Sri Lanka and raised in Vancouver; Y Combinator lists studies at the University of Toronto (2008), Simon Fraser University (2011) and the University of British Columbia (2015). Previously Global Head of Growth Strategy at Unity Technologies, after business operations and strategy roles in Vancouver and San Francisco.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of British Columbia",
+        "canadian_institutions": [
+          "University of British Columbia",
+          "Simon Fraser University",
+          "University of Toronto"
+        ],
+        "canadian_city": "Vancouver, BC"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2022",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 500000,
+        "amount_display": "$500K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Y Combinator"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.ycombinator.com/companies/ponyrun"
+        ],
+        "notes": "Standard YC deal (Winter 2022 batch). Joined YC as Nimbus. No other round announced."
+      }
+    ],
+    "capital_raised_usd": 500000,
+    "capital_raised_display": "$500K",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.ycombinator.com/companies/ponyrun",
+        "https://www.ycombinator.com/founders/853354",
+        "https://thetamilcreator.com/podcast/ep-125-nish-ithayakumar-co-founder-of-yc-startup-ponyrun-ai-driven-sales-prospecting-tool/",
+        "https://ortto.com/learn/overcoming-analysis-paralysis-nimbus-co-founder-nish-ithayakumar-on-data/",
+        "https://councils.forbes.com/profile/Nish-Ithayakumar-COO-Founder-Ponyrun-ai/fcd6138d-f22f-46a5-ae31-593e6db586c9",
+        "https://ponyrun-assistant-site.pages.dev/privacy-policy.html",
+        "https://www.cbinsights.com/company/nimbus-6/financials"
+      ],
+      "last_verified": "",
+      "notes": "Found by the YC Winter 2022 (W'22) sweep. FOUNDER: Nish Ithayakumar's YC bio says 'Born in Sri Lanka. Grew up in Vancouver', and a Sep 2024 Tamil Creator podcast calls him Vancouver-raised, covering growing up in the Vancouver Grizzlies era and a move from Vancouver to Toronto to San Francisco. YC lists the University of Toronto (2008), Simon Fraser University (2011) and UBC (2015); no degree names found, and UBC pages sit behind a bot check. Qualifies on Canadian schooling (raised in Vancouver) plus those programs; citizenship likely but unconfirmed. Co-founders Liusha Huang (CEO; Taurida, University of Washington) and Neil Chen (University of Washington; raised in northern China) have no Canadian link. CAP TABLE: the Ponyrun Assistant app privacy policy (Oct 13, 2025) names Nimbus Technology Inc. as the legal entity, jurisdiction not stated. US HQ, so added with the entity unconfirmed. HQ: San Francisco per YC. STATUS: YC lists Ponyrun as Inactive; ponyrun.ai no longer resolves (www returns 404), and the last sign of activity is the Oct 2025 mobile-app privacy policy. Icon is the logo on that app site, since the company domain is down. Ithayakumar now appears as a business-operations director at Cerby (SignalHire, Apr 2026). FUNDING: only the standard YC deal recorded; CB Insights shows a $1.9M convertible note (Mar 29, 2022, Sierra Ventures) and $1.9M in total, not announced by the company."
+    }
+  },
+  {
+    "id": "starling-medical",
+    "name": "Starling Medical",
+    "website": "https://starlingmedical.com",
+    "description": "Makes UrinDx, an at-home urine monitoring device that snaps into a toilet and sends nightly readings to the Starling app and a nurse-monitored care team, which contacts the patient when results change. It is aimed at people with recurrent urinary tract infections, is offered through urology and primary care practices and reimbursed by insurance as remote patient monitoring, and is still pursuing FDA clearance.",
+    "hq_city": "Houston",
+    "hq_region": "TX",
+    "hq_country": "US",
+    "industry": "Health",
+    "stage": "Seed",
+    "status": "Private",
+    "founding_year": 2019,
+    "yc_batch": "W'22",
+    "icon_url": "https://starlingmedical.com/wp-content/uploads/2024/10/site-favicon.png",
+    "founders": [
+      {
+        "id": "drew-hendricks",
+        "name": "Drew Hendricks",
+        "role": "Co-Founder & Clinical Strategist",
+        "linkedin": "https://www.linkedin.com/in/drew-hendricks",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Co-founder of Starling Medical, listed on its team page as Founder & Clinical Strategist and earlier its head of quality and of clinical and regulatory affairs. Completed an undergraduate degree at McGill University in Montreal in 2018, after two years as a researcher in McGill's Biological and Active Materials Lab (2016–2018). Then earned a Master of Bioengineering in global medical innovation at Rice University (2019), where Starling began as a research project with two classmates, and an MD and an M.Eng. in biomedical engineering at Texas A&M University (2025).",
+        "canadian_connection_type": "education",
+        "canadian_institution": "McGill University",
+        "canadian_institutions": [
+          "McGill University"
+        ],
+        "canadian_city": "Montreal, QC"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2023-01-27",
+        "round": "Seed",
+        "kind": "funding",
+        "amount_usd": 3400000,
+        "amount_display": "$3.4M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Rebel Fund"
+        ],
+        "other_investors": [
+          "Y Combinator",
+          "Innospark Ventures",
+          "AI Basis",
+          "Capital Factory",
+          "Coho Deeptech",
+          "Magic Fund",
+          "Rogers Family Office",
+          "Hendricks Family Office",
+          "ReMy Ventures",
+          "Centauri Fund",
+          "Praxis Spinal Cord Institute",
+          "Gaingels"
+        ],
+        "source_urls": [
+          "https://techcrunch.com/2023/01/27/starling-medical-urine-health/"
+        ],
+        "notes": "Announced January 27, 2023 with the public launch of the device, led by Rebel Fund with a group of angels also participating. The announcement names Y Combinator among the investors, so the standard YC deal (Winter 2022 batch) is treated as part of this row and not listed separately. No valuation disclosed."
+      },
+      {
+        "date": "2024-09",
+        "round": "Venture",
+        "kind": "funding",
+        "amount_usd": 8890606,
+        "amount_display": "$8.9M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [],
+        "source_urls": [
+          "https://formds.com/issuers/starling-medical-inc",
+          "https://alliance.rice.edu/startup-successes"
+        ],
+        "notes": "Not announced by the company. A Form D filed September 18, 2024 by Starling Medical, Inc. reported $6,750,611 sold to 37 investors; an amendment filed December 9, 2024 reported $8,890,606 sold to 40 investors. Rice Alliance reports that the company 'raised $6.75 million from undisclosed investors'. Round name, lead and valuation undisclosed."
+      }
+    ],
+    "capital_raised_usd": 12290606,
+    "capital_raised_display": "$12.3M",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.ycombinator.com/companies/starling",
+        "https://www.ycombinator.com/founders/drew-hendricks",
+        "https://starlingmedical.com/",
+        "https://starlingmedical.com/our-company/",
+        "https://starlingmedical.com/contact-us/",
+        "https://wp2.starlingmedical.com/terms-of-use/",
+        "https://techcrunch.com/2023/01/27/starling-medical-urine-health/",
+        "https://alliance.rice.edu/startup-successes",
+        "https://praxisinstitute.org/in-conversation-with-alex-arevalos-and-sylvie-kalikoff-starling-medical/",
+        "https://formds.com/issuers/starling-medical-inc",
+        "https://innolope.com/pulse/funding/6a21f386ad395cc135adce05",
+        "https://bam.lab.mcgill.ca/people-in-the-ehrlicher-bioengineering-research-group-bam.html",
+        "https://foundertrace.com/founders/drew-hendricks/",
+        "https://foundertrace.com/companies/starling/",
+        "https://socap.ai/drew-hendricks/",
+        "https://www.crunchbase.com/person/drew-hendricks-f4b4"
+      ],
+      "last_verified": "",
+      "notes": "Found by the YC Winter 2022 (W'22) sweep. FOUNDER: Drew (William Andrew) Hendricks qualifies through McGill University, where the study was a degree program, not an exchange. YC's founder profile lists McGill with a 2018 graduation year, before Rice (2019) and Texas A&M; FounderTrace (public profile data) lists a researcher role at McGill's Biological and Active Materials Lab from April 2016 to June 2018, and the lab's own alumni list includes 'Drew Hendricks'; SoCap's profile summary says 'a BS from McGill'. Two years of lab work ending with a 2018 graduation rules out a single exchange term; the exact degree title is not published. A LinkedIn search snippet shows 'Drew Hendricks, MD, MEng, MBE' at Stanford Health Care, so the current Starling role may be part-time. Form D filings name William Andrew Hendricks as a director. Co-founders Hannah McKenney (now Founder & CEO; UNC Chapel Hill and Rice), Sylvie Kalikoff (Union College and Rice) and former CEO Alex Arevalos (Rice) have no Canadian connection found and are omitted. CAP TABLE: Form D filings are by Starling Medical, Inc., Houston; Innolope's summary of the March 19, 2026 Form D says 'Incorporated in Delaware'. The terms of use are governed by Texas law. HQ: 2450 Holcombe Blvd, Suite 1320, Houston, TX 77021 (terms of use and contact page); YC also lists Houston. FUNDING: a $3.4M seed (January 2023, TechCrunch) that names YC, so there is no separate YC row; and $8.89M sold under a September 2024 Form D (amended December 2024), which Rice Alliance reports as $6.75M raised. A March 19, 2026 Form D reports $824,990 sold of a $1.75M offering (first sale February 27, 2026); it is not recorded as a round because nothing was announced and the offering may still be open. Rice Alliance says Starling 'has raised $14.3 million to date', which may include grants. Founded 2019 per YC; it began in 2018 as a Rice student project called Dash."
+    }
+  },
+  {
+    "id": "tola",
+    "name": "Tola",
+    "website": "https://tolahq.com",
+    "description": "Accounts payable and receivable software for small and medium-sized businesses: pay bills, send invoices and get paid from one place, with an option to pay large bills later for a small fee. The Tola team joined Square in August 2025 and the standalone product was shut down.",
+    "hq_city": "San Francisco",
+    "hq_region": "CA",
+    "hq_country": "US",
+    "industry": "Fintech",
+    "stage": "Seed",
+    "status": "Acquired",
+    "founding_year": 2022,
+    "yc_batch": "W'22",
+    "icon_url": "https://bookface-images.s3.amazonaws.com/small_logos/fbc8c1ee7e52671abb62b7c0735dd822b79fde55.png",
+    "founders": [
+      {
+        "id": "guillaume-simard",
+        "name": "Guillaume Simard",
+        "role": "Co-Founder & CTO",
+        "linkedin": "https://www.linkedin.com/in/guisim",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Co-founder and CTO of Tola, whose team joined Square in August 2025. Earned an engineering degree in software engineering at Université Laval in Quebec City in 2010, then spent six years at Coveo in Quebec City, rising to engineering lead. Joined Pleo, the Copenhagen expense-management company, as its sixth employee and became engineering director, then served as CTO of Capdesk (later part of Carta). After Tola, an engineering manager at Square until 2026, then head of gaiia labs at gaiia (YC W21).",
+        "canadian_connection_type": "education",
+        "canadian_institution": "Université Laval",
+        "canadian_institutions": [
+          "Université Laval"
+        ],
+        "canadian_city": "Quebec City, QC"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2024-10-31",
+        "round": "Seed",
+        "kind": "funding",
+        "amount_usd": 10200000,
+        "amount_display": "$10.2M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Sequoia Capital"
+        ],
+        "other_investors": [
+          "Y Combinator",
+          "Cherry Ventures",
+          "Creandum",
+          "RTP Global",
+          "Founders",
+          "Pathlight Ventures",
+          "Zinal Growth",
+          "Halo Labs",
+          "Guillaume Pousaz"
+        ],
+        "source_urls": [
+          "https://www.axios.com/pro/fintech-deals/2024/10/31/sequoia-smb-cashflow-management-tola",
+          "https://sequoiacap.com/article/partnering-with-tola-cash-flow-management-for-small-businesses",
+          "https://nordic9.com/news/tola-raised-a-102-million-seed-led-by-sequoia-capital-joined-by-cherry-ventures-creandum-rtp-global-founders-pathlight-ventures-zinal-growth-yc"
+        ],
+        "notes": "$10.2M seed led by Sequoia, announced to Axios on October 31, 2024. Nordic 9 lists Y Combinator among the round's investors, so the standard YC deal (Winter 2022 batch) is treated as part of this row and not listed separately; Nordic 9 also shows $10.7M of total investment received, which would put the $500K YC deal on top. Sequoia and Creandum both date their first investment to 2022, so the round was likely raised over time. No valuation disclosed."
+      },
+      {
+        "date": "2025-08-11",
+        "round": "Acquired",
+        "kind": "event",
+        "amount_usd": null,
+        "amount_display": "Undisclosed",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [],
+        "source_urls": [
+          "https://squareup.com/us/en/press/square-welcomes-tola-team",
+          "https://www.ycombinator.com/companies/tola",
+          "https://sequoiacap.com/companies/tola"
+        ],
+        "notes": "Square's press release of August 11, 2025, 'Square Welcomes the Tola Team', announced that the team behind Tola was joining Square; terms undisclosed. YC and Sequoia list Tola as acquired in 2025. Aggregators report the standalone platform closed by August 29, 2025.",
+        "acquirer": "Square"
+      }
+    ],
+    "capital_raised_usd": 10200000,
+    "capital_raised_display": "$10.2M",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.ycombinator.com/companies/tola",
+        "https://www.ycombinator.com/founders/guillaume-simard",
+        "https://web.archive.org/web/20220814192128/https://tolahq.com/legal/privacy",
+        "https://tolahq.notion.site/Tola-Terms-of-Service-c95ab7ebdddf4527ace339f21c3a09e7",
+        "https://squareup.com/us/en/press/square-welcomes-tola-team",
+        "https://sequoiacap.com/companies/tola",
+        "https://sequoiacap.com/article/partnering-with-tola-cash-flow-management-for-small-businesses",
+        "https://www.axios.com/pro/fintech-deals/2024/10/31/sequoia-smb-cashflow-management-tola",
+        "https://nordic9.com/news/tola-raised-a-102-million-seed-led-by-sequoia-capital-joined-by-cherry-ventures-creandum-rtp-global-founders-pathlight-ventures-zinal-growth-yc",
+        "https://creandum.com/commitments/tola",
+        "https://foundertrace.com/founders/guillaume-simard/",
+        "https://www.crunchbase.com/person/guillaume-simard",
+        "https://github.com/GuiSim",
+        "https://creators.spotify.com/pod/show/saaspasse/episodes/Ep-91---Guillaume-Simard--Scaler-des-quipes--Tola-YC22--fintech--culture-remote-e2l34fi"
+      ],
+      "last_verified": "",
+      "notes": "Found by the YC Winter 2022 (W'22) sweep. FOUNDER: CTO Guillaume Simard qualifies through a completed software engineering degree (Engineer's Degree, 2006–2010) at Université Laval, Quebec City. YC's founder profile lists Laval with a 2010 graduation year, and Crunchbase (search snippet) and FounderTrace give the degree and dates. Simard then worked at Coveo in Quebec City from 2010 to 2016, and the GitHub profile location is 'Québec'. CEO Alen Cvisic (University of Maribor, University of Jyväskylä; Pleo's first employee) has no Canadian connection found and is omitted. CAP TABLE: The archived privacy policy (March 2022) names 'Tola Inc.', and the Notion-hosted terms of service (per a search snippet) are with Tola Inc., with banking through Blue Ridge Bank, N.A. No jurisdiction is stated; US HQ, so added with the entity unconfirmed. Nordic 9 tags the company's country as Denmark, probably because of the founders' Pleo background and Nordic investors; no Danish entity was found. HQ: San Francisco per YC; Sequoia describes the team as distributed across the Americas and Europe. STATUS: YC lists Tola as Acquired; Square's release (August 11, 2025) welcomed 'the team behind Tola', so the deal was an acqui-hire with terms undisclosed. tolahq.com no longer resolves (Cloudflare error 1000) and usetola.com returns 503, so icon_url uses YC's logo. FUNDING: one $10.2M seed row led by Sequoia (Axios, October 31, 2024) that includes the YC deal, since Nordic 9 lists Y Combinator among the round investors. Nordic 9's $10.7M total would instead mean $500K from YC on top; CB Insights shows only $500K raised in total."
+    }
+  },
+  {
+    "id": "tuva-health",
+    "name": "Tuva Health",
+    "website": "https://tuvahealth.com",
+    "description": "Open-source software that cleans and standardizes healthcare claims and clinical data inside an organization's own data warehouse, with a common data model, data marts and terminology sets. Paid products add data-quality tooling, patient matching, HEDIS and Star Ratings measures, medical economics and risk adjustment. Over 150 US healthcare organizations use it.",
+    "hq_city": "Salt Lake City",
+    "hq_region": "UT",
+    "hq_country": "US",
+    "industry": "Health",
+    "stage": "Seed",
+    "status": "Private",
+    "founding_year": 2021,
+    "yc_batch": "W'22",
+    "icon_url": "https://www.tuvahealth.com/img/TuvaHealth-Icon-32.png",
+    "founders": [
+      {
+        "id": "coco-zuloaga",
+        "name": "Coco Zuloaga",
+        "role": "Co-Founder & Chief Data Science Officer",
+        "linkedin": "https://www.linkedin.com/in/jorge-zuloaga",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Co-founder and Chief Data Science Officer of Tuva Health. Earned an M.S. in applied mathematics at the University of Waterloo in 2006, after a bachelor's in engineering physics at Tecnológico de Monterrey (2004), then a Ph.D. in physics at Rice University (2011). Before Tuva, led data science at Strive Health as VP of Data Science and held data science roles at Big Squid, Health Catalyst and Alliance Health.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Waterloo",
+        "canadian_institutions": [
+          "University of Waterloo"
+        ],
+        "canadian_city": "Waterloo, ON"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2024-12-12",
+        "round": "Seed",
+        "kind": "funding",
+        "amount_usd": 5000000,
+        "amount_display": "$5M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Virtue"
+        ],
+        "other_investors": [
+          "BoxGroup",
+          "Y Combinator"
+        ],
+        "source_urls": [
+          "https://hitconsultant.net/2024/12/12/tuva-health-raises-5m-for-open-source-healthcare-data-platform/",
+          "https://www.healthcareittoday.com/2025/01/10/tuva-health-launches-open-source-platform-to-transform-healthcare-analytics-industry/",
+          "https://www.fiercehealthcare.com/digital-health/tuva-health-raises-5m-seed-funding-first-its-kind-open-source-platform"
+        ],
+        "notes": "Announced December 12, 2024 as the company came out of stealth: $5M seed led by Virtue, with Box Group, Y Combinator and health tech angels participating. The announcement names Y Combinator among the investors, so the standard YC deal (Winter 2022 batch) is treated as part of this row and not listed separately. CB Insights shows $5.5M in total, which may count the YC deal on top. No valuation disclosed."
+      }
+    ],
+    "capital_raised_usd": 5000000,
+    "capital_raised_display": "$5M",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.ycombinator.com/companies/tuva-health",
+        "https://www.ycombinator.com/founders/coco-zuloaga",
+        "https://www.tuvahealth.com/",
+        "https://www.tuvahealth.com/about",
+        "https://www.tuvahealth.com/terms",
+        "https://www.tuvahealth.com/privacy",
+        "https://pearhealthcareplaybook.substack.com/p/lessons-from-aaron-neiderhiser-and",
+        "https://foundertrace.com/founders/coco-zuloaga/",
+        "https://www.crunchbase.com/person/jorge-zuloaga",
+        "https://academictree.org/physics/publications.php?pid=151179",
+        "https://hitconsultant.net/2024/12/12/tuva-health-raises-5m-for-open-source-healthcare-data-platform/",
+        "https://www.healthcareittoday.com/2025/01/10/tuva-health-launches-open-source-platform-to-transform-healthcare-analytics-industry/",
+        "https://www.fiercehealthcare.com/digital-health/tuva-health-raises-5m-seed-funding-first-its-kind-open-source-platform",
+        "https://markinton.com/trademark/tuvahealth-98427149"
+      ],
+      "last_verified": "",
+      "notes": "Found by the YC Winter 2022 (W'22) sweep. FOUNDER: Co-founder and Chief Data Science Officer Coco (Jorge) Zuloaga qualifies through a completed M.S. in applied mathematics at the University of Waterloo (2004–2006), not an exchange or research stay. Pear Healthcare Playbook says Coco completed 'an M.S. in Applied Mathematics from the University of Waterloo'; YC's founder profile lists Waterloo with a 2006 graduation year and lists the University of Waterloo and its Institute for Quantum Computing among past roles; FounderTrace gives 'Master of Science (MS), 2006'; a LinkedIn search snippet shows 'University of Waterloo Sep 2004'. CEO Aaron Neiderhiser (B.A. Coe College, M.A. University of Colorado Denver) has no Canadian connection and is omitted. CAP TABLE: The website terms and privacy pages name no entity. A USPTO trademark record for TUVAHEALTH (serial 98427149, per a search-result snippet) is owned by Tuva Health, Inc. of Salt Lake City. State of incorporation unconfirmed; US HQ, so added with the entity unconfirmed. HQ: Salt Lake City per YC; the founders previously worked together at Health Catalyst. FUNDING: one $5M seed row (December 2024) that includes the YC deal, since the announcement names Y Combinator. An earlier Pear Healthcare Playbook interview said Tuva had raised 'about $4m from YC, Virtue, BoxGroup, and some angel investors', consistent with the seed being raised before the public launch."
+    }
+  },
+  {
+    "id": "versable",
+    "name": "Versable",
+    "website": "https://versableai.com",
+    "description": "AI software that builds and fixes product catalog data for parts suppliers, distributors and retailers, led by the automotive aftermarket and extending to powersports, appliance, heavy-duty and HVAC parts. From a part number and incomplete supplier files, it fills in attributes, fitment, titles and descriptions and formats listings for channels such as Amazon, Walmart and eBay. The company started as Vista, a permissions API for software companies.",
+    "hq_city": "San Francisco",
+    "hq_region": "CA",
+    "hq_country": "US",
+    "industry": "AI",
+    "stage": "Seed",
+    "status": "Private",
+    "founding_year": 2021,
+    "yc_batch": "W'22",
+    "icon_url": "https://versableai.com/favicon.ico",
+    "founders": [
+      {
+        "id": "christina-seong",
+        "name": "Christina Seong",
+        "role": "Founder & CEO",
+        "linkedin": "https://www.linkedin.com/in/christinaseong",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Founder and CEO of Versable, which went through YC's Winter 2022 batch as Vista, a permissions API for software companies, before turning to auto parts catalog data. Born in Korea, Seong immigrated to Canada with family at 12 and finished school there before moving to California for UC Berkeley, graduating in economics in 2018. Previously worked at Alpine Investors and Salesforce.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "",
+        "canadian_institutions": [],
+        "canadian_city": "Vancouver, BC"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2022-07-13",
+        "round": "Seed",
+        "kind": "funding",
+        "amount_usd": 2600000,
+        "amount_display": "$2.6M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [
+          "Y Combinator",
+          "Bling Capital",
+          "Grix Ventures",
+          "Global Founders Capital",
+          "Soma Capital",
+          "Evening Fund"
+        ],
+        "source_urls": [
+          "https://docs.govista.io/blog/seed",
+          "https://web.archive.org/web/2022/https://docs.govista.io/blog/seed",
+          "https://www.forbes.com/profile/christina-seong/"
+        ],
+        "notes": "Announced July 13, 2022 under the company's earlier name, Vista, as the close of a $2.6M seed round, with angels including the founders of Dropbox and Citus Data. The announcement names Y Combinator among the investors, so the standard YC deal (Winter 2022 batch) is treated as part of this row and not listed separately. No lead or valuation disclosed."
+      }
+    ],
+    "capital_raised_usd": 2600000,
+    "capital_raised_display": "$2.6M",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.ycombinator.com/companies/versable",
+        "https://www.ycombinator.com/founders/christina-seong",
+        "https://versableai.com/",
+        "https://versableai.com/terms/",
+        "https://versableai.com/privacy/",
+        "https://docs.govista.io/blog/seed",
+        "https://pulse2.com/versable-christina-seong-profile/",
+        "https://www.forbes.com/profile/christina-seong/",
+        "https://www.laweekly.com/how-christina-seong-is-using-ai-to-transform-the-auto-parts-industry/",
+        "https://foundertrace.com/founders/christina-seong/",
+        "https://socap.ai/christina-seong/"
+      ],
+      "last_verified": "",
+      "notes": "Found by the YC Winter 2022 (W'22) sweep. FOUNDER: Founder and CEO Christina Seong qualifies through Canadian schooling. In a Pulse 2.0 interview Seong says 'my family immigrated to a small town in Canada when I was 12', then moved to California to start at UC Berkeley (class of 2018 per YC; economics per Forbes). The YC bio reads 'Seoul>Vancouver>SF>LA>SF'. That puts about six years in Canada, from age 12 until university, which covers secondary school; the school's name is not published, and the interview calls the town small, so Vancouver may mean the region. Citizenship not confirmed. Vista's 2022 seed post names a co-founder, Sid, whom YC no longer lists; not checked. CAP TABLE: The Terms of Service (updated July 8, 2026) name 'Versable AI, Inc.', with California governing law and AAA arbitration in San Francisco; the state of incorporation is not stated. US HQ, so added with the entity unconfirmed. HQ: San Francisco per YC and the founder's YC bio; Forbes and a LinkedIn snippet give Los Angeles. FUNDING: one $2.6M seed row (July 2022, announced as Vista) that includes the YC deal, since the announcement names Y Combinator."
+    }
+  },
+  {
+    "id": "wantd",
+    "name": "WANTD",
+    "website": "https://getwantd.com",
+    "description": "Mobile marketplace that launched as a resale app for sneakers and collectibles with virtual authentication. It then offered fashion and footwear brands a direct-to-consumer sales channel with live commerce, auctions, an influencer network and order fulfillment. The website and app are no longer available.",
+    "hq_city": "Los Angeles",
+    "hq_region": "CA",
+    "hq_country": "US",
+    "industry": "Consumer",
+    "stage": "Pre-Seed",
+    "status": "Inactive",
+    "founding_year": 2021,
+    "yc_batch": "W'22",
+    "icon_url": "https://bookface-images.s3.amazonaws.com/small_logos/12f7911d6eab556e23fa574c3f5b84c0ff87aa48.png",
+    "founders": [
+      {
+        "id": "ricky-nariani",
+        "name": "Ricky Nariani",
+        "role": "Co-Founder & CEO",
+        "linkedin": "https://www.linkedin.com/in/rickynariani",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Co-founder of WANTD, listed by YC as CEO and in the YC bio as President, and later its chief product and growth officer until 2024. Earned an MBA at the University of Calgary (2007–2010) after an undergraduate commerce degree in finance and marketing at the University of Lethbridge. Earlier career at Suncor Energy, Shell, Murphy Oil, Lux Research and Xylem, then led M&A and partnerships in IBM's corporate development team, including work on the launch of the Watson AI platform. Since 2024 founder and principal of Eighty20, and since 2026 chief product officer at Begin.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Calgary",
+        "canadian_institutions": [
+          "University of Calgary",
+          "University of Lethbridge"
+        ],
+        "canadian_city": "Calgary, AB"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2022",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 500000,
+        "amount_display": "$500K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Y Combinator"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.ycombinator.com/companies/wantd"
+        ],
+        "notes": "Standard YC deal (Winter 2022 batch)."
+      }
+    ],
+    "capital_raised_usd": 500000,
+    "capital_raised_display": "$500K",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.ycombinator.com/companies/wantd",
+        "https://www.ycombinator.com/founders/ricky-nariani",
+        "https://foundertrace.com/founders/ricky-nariani/",
+        "https://foundertrace.com/companies/wantd/",
+        "https://foundertrace.com/founders/quyen-hua/",
+        "https://www.crunchbase.com/person/ricky-nariani",
+        "https://rocketreach.co/ricky-nariani-email_4468820",
+        "https://www.producthunt.com/products/wantd",
+        "https://www.vcbacked.co/company/wantd",
+        "https://www.employbl.com/companies/wantd"
+      ],
+      "last_verified": "",
+      "notes": "Found by the YC Winter 2022 (W'22) sweep. FOUNDER: Ricky Nariani (YC title 'Founder/CEO'; YC bio 'President and Co-Founder') qualifies through a University of Calgary MBA (Masters, 2007–2010 per Crunchbase and RocketReach snippets; 2010 per FounderTrace; YC lists Calgary with a 2009 graduation year) and an undergraduate commerce degree in finance and marketing at the University of Lethbridge (Bachelors 2006 per FounderTrace; YC shows 2004). The YC bio says 'MBA with Undergraduate in Finance' and lists Suncor and Shell among past employers. Co-founder Quyen Hua (Head of Design; Art Institute of Washington; YC bio says Annandale, Virginia) has no Canadian connection and is omitted. CAP TABLE: no legal pages can be read: getwantd.com fails with a TLS error (December 2026), and wantd.com is a domain for sale. Entity and jurisdiction unknown; US HQ per YC, so added with the entity unconfirmed. HQ: Los Angeles per YC; Nariani's YC bio says New York City. STATUS: YC still lists WANTD as Active, but the site is down, no WANTD marketplace app appears in the US App Store, Nariani's WANTD role ended in April 2024 (FounderTrace; now at Eighty20 and Begin), and Hua has been Head of Product at Mantel since April 2024, although Hua's FounderTrace profile still lists the WANTD role as current. Recorded as Inactive on that evidence; no shutdown announcement found. icon_url uses YC's logo because the site is down. FUNDING: only the standard YC deal is recorded. Aggregators (Employbl, from Diffbot; VCBacked) list about $1.72M: a $100K angel round, a $700K pre-seed led by Slow Ventures and a $920K seed (March 2022) with Y Combinator, DG Daiwa Ventures, Goodwater Capital and others. None was announced. Founded 2021 per YC; Nariani's profile dates the start to May 2019, and the Crunchbase slug 'casheapp' suggests an earlier name."
+    }
+  },
+  {
+    "id": "hyperbeam",
+    "name": "Hyperbeam",
+    "website": "https://hyperbeam.com",
+    "description": "API for embedding virtual computers, such as remote Chrome, Android and Linux sessions, in web and mobile apps, with synchronized audio and video and shared multi-user control for 1 to 10,000 participants. Developers use it for watch parties, remote learning, virtual offices and collaboration tools, and the company also runs a consumer Watch Party site. Formerly Tutturu.",
+    "hq_city": "",
+    "hq_region": "",
+    "hq_country": "US",
+    "industry": "Enterprise",
+    "stage": "Pre-Seed",
+    "status": "Private",
+    "founding_year": 2020,
+    "yc_batch": "W'22",
+    "icon_url": "https://hyperbeam.com/images/webclip.png",
+    "founders": [
+      {
+        "id": "philip-scott",
+        "name": "Philip Scott",
+        "role": "Co-Founder & CEO",
+        "linkedin": "https://www.linkedin.com/in/philip-j-scott",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Co-founder and CEO of Hyperbeam. Studied software engineering at the University of Waterloo in the class of 2021, where the company began as a final-year Capstone Design project, the anime watch-party site Tutturu.tv, built with classmates Amby Balaji and Declan Goncalves. As Tutturu the team won a $50,000 Velocity pre-seed investment in June 2020, and in May 2021 the capstone team won Waterloo Engineering's Palihapitiya Venture Creation Fund Award. Interned at startups and large tech companies, including Lumina and Yahoo.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Waterloo",
+        "canadian_institutions": [
+          "University of Waterloo"
+        ],
+        "canadian_city": "Waterloo, ON"
+      },
+      {
+        "id": "ambareesh-balaji",
+        "name": "Ambareesh Balaji",
+        "role": "Co-Founder & CTO",
+        "linkedin": "https://www.linkedin.com/in/ambyjkl",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Co-founder and CTO of Hyperbeam. Studied software engineering at the University of Waterloo and was graduating with the class of 2021, according to the university; Hyperbeam grew out of the team's engineering capstone project there, the watch-party site Tutturu.tv. Interned as a software engineer at Globality and Facebook.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Waterloo",
+        "canadian_institutions": [
+          "University of Waterloo"
+        ],
+        "canadian_city": "Waterloo, ON"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2020-06",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 37000,
+        "amount_display": "$37K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Velocity Fund"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://betakit.com/velocity-announces-winners-of-its-first-virtual-pitch-competition/",
+          "https://uwaterloo.ca/software-engineering/news/se-capstone-project-wins-velocity-50k"
+        ],
+        "notes": "Won as Tutturu at Velocity's first virtual Velocity Fund Pitch Competition (June 18, 2020); BetaKit (June 25, 2020) says the winners 'each received $50,000 in pre-seed investment' from the Velocity Fund and Velocity Health Tech Fund. Velocity is a Canadian fund, so this is C$50,000, recorded here at about US$37K (June 2020 rate)."
+      },
+      {
+        "date": "2022",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 500000,
+        "amount_display": "$500K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Y Combinator"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.ycombinator.com/companies/hyperbeam"
+        ],
+        "notes": "Standard YC deal (Winter 2022 batch)."
+      }
+    ],
+    "capital_raised_usd": 537000,
+    "capital_raised_display": "$537K",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://hyperbeam.com",
+        "https://watch.hyperbeam.com/terms/",
+        "https://watch.hyperbeam.com/privacy/",
+        "https://watch.hyperbeam.com/blog/Introducing-Hyperbeam/",
+        "https://www.ycombinator.com/companies/hyperbeam",
+        "https://uwaterloo.ca/software-engineering/news/se-capstone-project-wins-velocity-50k",
+        "https://uwaterloo.ca/news/engineering-students/taking-innovation-next-level",
+        "https://uwaterloo.ca/engineering/news/projects-win-support-grads-venture-creation-contest",
+        "https://betakit.com/velocity-announces-winners-of-its-first-virtual-pitch-competition/",
+        "https://ised-isde.canada.ca/cbr/srch/api/v1/search?q=hyperbeam",
+        "https://www.cbinsights.com/company/hyperbeam/financials",
+        "https://www.npmjs.com/package/@hyperbeam/web"
+      ],
+      "last_verified": "",
+      "notes": "Found by the YC Winter 2022 (W'22) sweep. FOUNDER: CEO Philip Scott and CTO Ambareesh (Amby) Balaji both studied software engineering at the University of Waterloo, class of 2021. The Software Engineering department's news item of June 26, 2020 calls Tutturu.tv an 'SE2021 capstone project' and says 'The team includes Philip Scott, Amby Balaji, Declan Goncalves, and Keer Liu'; the Faculty of Engineering's article of May 5, 2021 calls Scott 'a software engineering student' on a senior-year Capstone Design team and says Balaji and Goncalves were 'both graduating from software engineering this spring'. YC's bios say the same, and Hyperbeam's own blog says Tutturu 'started as an engineering capstone project at the University of Waterloo'. Co-founder Declan Goncalves (Waterloo SE 2021, pictured as a co-founder in the 2021 article) is not on YC's founder list and appears to have left; Keer Liu (Waterloo CS) was on the capstone team but is not listed as a founder. Neither is included. CAP TABLE: the footers read 'Copyright © 2022 Hyperbeam Inc.' (hyperbeam.com) and '© 2022 Hyperbeam, Inc.' (watch.hyperbeam.com). The Watch Party Terms of Service (last updated Aug 5, 2022) are governed by 'the laws of the State of Delaware', with non-arbitrated disputes going to 'the state and federal courts located in the United States of America'. Canada's Business Registries return no corporation named Hyperbeam or Tutturu, federal or provincial. No document states the state of incorporation, so the jurisdiction is unconfirmed; added on Delaware governing law and US courts with no Canadian entity found (same treatment as Parrot). HQ: YC lists Waterloo, Canada and no US office was found, so hq_city and hq_region are left empty. FUNDING: as Tutturu, the team won $50,000 in pre-seed investment at Velocity's first virtual Velocity Fund Pitch Competition (June 18, 2020; BetaKit and Waterloo SE news); the currency is not stated and is likely Canadian dollars. Standard YC deal for W'22. CB Insights (search snippet) shows $500K over 2 rounds, the latest a $0.5M convertible note dated Mar 30, 2022, with Y Combinator and Pioneer Fund as investors, consistent with the YC deal; Pioneer Fund's amount is not disclosed. In May 2021 the capstone team also won a $50,000 Palihapitiya Venture Creation Fund Award from Waterloo Engineering; its terms are not published, so it is not counted as a round. Founding year 2021 per YC (Tutturu launched in December 2019). Still active: YC lists it as Active with 3 people, and the @hyperbeam/web npm package was last published Oct 17, 2026."
+    }
+  },
+  {
+    "id": "phase-biolabs",
+    "name": "Phase Biolabs",
+    "website": "https://phasebiolabs.com",
+    "description": "Develops a gas-fermentation biocatalyst that converts CO2 and renewable hydrogen into ethanol and other chemicals. The system is designed as a bolt-on retrofit for existing plants, starting with ethanol producers, so the CO2 they vent becomes extra product for fuel, sustainable aviation fuel and chemical markets.",
+    "hq_city": "",
+    "hq_region": "",
+    "hq_country": "US",
+    "industry": "Industrial",
+    "stage": "Pre-Seed",
+    "status": "Private",
+    "founding_year": 2020,
+    "yc_batch": "W'22",
+    "icon_url": "https://framerusercontent.com/images/m9Z60HUKeMWsZEiGMBUG5bXmmQ.png",
+    "founders": [
+      {
+        "id": "david-ortega",
+        "name": "David Ortega",
+        "role": "Founder & CEO",
+        "linkedin": "https://www.linkedin.com/in/dave-ortega/",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Founder of Phase Biolabs (PHASE), serving as CEO and CTO. Holds a Bachelor of Medical Science in Biochemistry and Molecular Biology from Western University in London, Ontario, and a PhD in Industrial Biotechnology and Bioenergy from the University of Nottingham, where the doctoral research engineered microbes to turn waste into renewable chemicals and fuels. Later a QTEC BioDesign and Innovation Fellow at the University of Bristol, and a Breakthrough Energy Innovator Fellow from 2022.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "Western University",
+        "canadian_institutions": [
+          "Western University"
+        ],
+        "canadian_city": "London, ON"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2022",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 500000,
+        "amount_display": "$500K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Y Combinator"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.ycombinator.com/companies/phase-biolabs"
+        ],
+        "notes": "Standard YC deal (Winter 2022 batch)."
+      }
+    ],
+    "capital_raised_usd": 500000,
+    "capital_raised_display": "$500K",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.ycombinator.com/companies/phase-biolabs",
+        "https://phasebiolabs.com/",
+        "https://phasebiolabs.com/blog/phase-secures-1-4m-co2-to-ethanol",
+        "https://web.archive.org/web/20231218235415/https://breakthroughenergy.org/fellows/david-ortega/",
+        "https://find-and-update.company-information.service.gov.uk/company/12602104",
+        "https://find-and-update.company-information.service.gov.uk/company/12602104/filing-history",
+        "https://find-and-update.company-information.service.gov.uk/company/12602104/persons-with-significant-control",
+        "https://news.ycombinator.com/item?id=30557288"
+      ],
+      "last_verified": "",
+      "notes": "Found by the YC Winter 2022 (W'22) sweep. FOUNDER: sole founder David Ortega (Companies House: David Ortega Raymundo, Spanish national) holds a Bachelor of Medical Science in Biochemistry and Molecular Biology from Western University in Ontario, per the Breakthrough Energy Innovator Fellows profile (archived Dec 2023), which also gives a PhD in Industrial Biotechnology and Bioenergy from the University of Nottingham and a QTEC BioDesign and Innovation Fellowship at the University of Bristol. YC lists the University of Western Ontario and the University of Nottingham. No graduation year found. CAP TABLE: the operating company is Phase Biolabs Ltd (Companies House 12602104, incorporated 14 May 2020, Nottingham). Its second-filed confirmation statement (RP04, filed 3 Feb 2025, for the 13 May 2023 statement) lists the sole shareholder as 'PHASE BIOLABS, INC' holding all 1,000,000 ordinary shares, so a US-style Inc. sits above the UK company. Its state of incorporation is not confirmed (no registry queried); Delaware is likely for a YC company. The UK PSC register lists Ortega with 75% or more, consistent with indirect control through the parent. HQ LEFT EMPTY: the company and its scale-up facility are in Nottingham, UK (site footer: Unit 2 Alcester St, Harrimans Ln, Nottingham NG7 2UR); no US office found. FUNDING: only the standard $500K YC deal is itemised. The company announced on 3 Dec 2026 that it 'secured £1.4 million', made up of an Innovate UK Growth Catalyst - Investor Partnerships grant and 'matching follow-on investment from Nova Threshold'; the equity share is not disclosed, so it is not recorded as a round. Earlier non-dilutive support: a Breakthrough Energy Innovator Fellowship (2022 cohort) and Innovate UK grants. Aggregators disagree (Caplight about $1.32M total; Greyb names Transition and Asymmetry Ventures) and none was used. YC status: Active. The company now brands itself PHASE and focuses on CO2-to-ethanol (e-ethanol)."
+    }
+  },
+  {
+    "id": "seabound",
+    "name": "Seabound",
+    "website": "https://www.seabound.co",
+    "description": "Builds carbon capture equipment for ships. Its containerized system is retrofitted onto new or existing vessels and locks CO2 from engine exhaust into solid carbonate pebbles that are offloaded in port, where the carbonate is recycled and the CO2 stored or sold for fuel production. Customers are shipowners facing new emissions rules.",
+    "hq_city": "",
+    "hq_region": "",
+    "hq_country": "US",
+    "industry": "Industrial",
+    "stage": "Seed",
+    "status": "Private",
+    "founding_year": 2021,
+    "yc_batch": "W'22",
+    "icon_url": "https://www.seabound.co/config/apple-touch-icon-180.png",
+    "founders": [
+      {
+        "id": "alisha-fredriksson",
+        "name": "Alisha Fredriksson",
+        "role": "Co-Founder & CEO",
+        "linkedin": "https://www.linkedin.com/in/alishafredriksson/",
+        "x_url": "https://x.com/lishafred",
+        "wikipedia_url": "",
+        "bio": "Co-founder and CEO of Seabound. A Swedish-Canadian who grew up in British Columbia, Alisha attended Prince of Wales Secondary School's Mini School program in Vancouver, was BC's provincial rhythmic gymnastics champion six years running and a finalist for Canada's Top 20 Under 20 in 2014, then completed the IB Diploma at UWC Mahindra College in India and joined Minerva University's founding class. Before Seabound, Alisha helped build the maritime e-fuel startup Liquid Wind and ran global partnerships and a climate program at Generation, a nonprofit founded by McKinsey. Named to Forbes 30 Under 30 and MIT Technology Review's Innovators Under 35, and winner of the Nor-Shipping 2025 Young Entrepreneur Award.",
+        "canadian_connection_type": "education_citizenship",
+        "canadian_institution": "Prince of Wales Secondary School",
+        "canadian_institutions": [
+          "Prince of Wales Secondary School"
+        ],
+        "canadian_city": "Vancouver, BC"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2022",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 500000,
+        "amount_display": "$500K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Y Combinator"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.ycombinator.com/companies/seabound"
+        ],
+        "notes": "Standard YC deal (Winter 2022 batch)."
+      },
+      {
+        "date": "2022-05",
+        "round": "Seed",
+        "kind": "funding",
+        "amount_usd": 4400000,
+        "amount_display": "$4.4M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Lowercarbon Capital"
+        ],
+        "other_investors": [
+          "Eastern Pacific Shipping",
+          "Emles Venture Partners",
+          "Hawktail",
+          "Rebel Fund",
+          "Soma Capital"
+        ],
+        "source_urls": [
+          "https://techcrunch.com/2022/05/20/carbon-capture-container-ships/",
+          "https://thenextweb.com/news/uk-startup-seabound-carbon-capture-shipping"
+        ],
+        "notes": "Announced May 20, 2022 (TechCrunch). YC is not named in the round, so the YC deal is listed separately. TNW (Feb 2024) still gives $4.4M in seed funding to date and adds Lomarlabs, the venture arm of Lomar Shipping. Collaborative Fund says it first invested in 2022 through its Shared Future Fund. No valuation disclosed."
+      },
+      {
+        "date": "2024",
+        "round": "Seed Extension",
+        "kind": "funding",
+        "amount_usd": 1900000,
+        "amount_display": "$1.9M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [],
+        "source_urls": [
+          "https://siliconcanals.com/londons-seabound-nets-1-2m/",
+          "https://collabfund.com/blog/seabound-q-and-a/"
+        ],
+        "notes": "Not announced. Silicon Canals (Aug 21, 2025) says Seabound 'has raised $6.8M' from investors including Lowercarbon Capital, Y Combinator, Eastern Pacific Shipping, Elemental Impact and Collaborative Fund. This row is that total less the $4.4M seed and the standard $500K YC deal, so name, date and investors are not itemised; it falls between Feb 2024 (TNW: $4.4M to date) and Aug 2025, and Elemental Impact and a Collaborative Fund follow-on are the likely participants. Grants (£2.3M and £1.1M from the UK Clean Maritime Demonstration Competition) are excluded."
+      }
+    ],
+    "capital_raised_usd": 6800000,
+    "capital_raised_display": "$6.8M",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.ycombinator.com/companies/seabound",
+        "https://www.seabound.co/",
+        "https://opportunitydesk.org/2016/06/01/alisha-fredriksson-od-ypom-june-2016/",
+        "https://www.dagensps.se/foretag/fangar-fartygens-koldioxid-prisas-i-oslo-och-reykavik/",
+        "https://www.epo.org/en/news-events/young-inventors-prize/alisha-fredriksson",
+        "https://find-and-update.company-information.service.gov.uk/company/14170323",
+        "https://find-and-update.company-information.service.gov.uk/company/14170323/filing-history",
+        "https://find-and-update.company-information.service.gov.uk/company/14170323/persons-with-significant-control",
+        "https://techcrunch.com/2022/05/20/carbon-capture-container-ships/",
+        "https://thenextweb.com/news/uk-startup-seabound-carbon-capture-shipping",
+        "https://collabfund.com/blog/seabound-q-and-a/",
+        "https://siliconcanals.com/londons-seabound-nets-1-2m/",
+        "https://maritime-executive.com/article/alisha-fredriksson-wins-nor-shipping-2025-young-entrepreneur-awa"
+      ],
+      "last_verified": "",
+      "notes": "Found by the YC Winter 2022 (W'22) sweep. FOUNDER: CEO Alisha Fredriksson grew up in Canada and is Swedish-Canadian. Opportunity Desk's June 2016 profile ('Alisha Fredriksson from Sweden and Canada') says she was born in Hungary, ranked as British Columbia's provincial rhythmic gymnastics champion for six consecutive years, and studied 'in Vancouver at Prince of Wales Mini School (an enriched public high school program)', where she was 'one of five Canadians' given a Students on Ice Antarctic scholarship; she then did the IB Diploma at UWC Mahindra College in India and joined Minerva's founding class in 2014. Dagens PS (June 2025) calls her 'Svensk-kanadensiska' and quotes her: 'Jag är halvsvensk och halvkinesisk, men växte upp i Kanada'. The EPO Young Inventors Prize 2025 page lists her as 'Fredriksson (Sweden/Canada)'. YC lists Prince of Wales Secondary School (Mini School Program). Exact years at Prince of Wales are not published, but the six-year BC title and the multi-year Mini School program put it well beyond a single term. Companies House records her nationality as Swedish (one field only). Co-founder and former CTO Roujia Wen (Chinese national, Minerva; now an advisor, resigned as UK director April 2025) has no known Canadian link and is omitted. CAP TABLE: the UK operating company Seabound Carbon Ltd (Companies House 14170323, incorporated 14 June 2022, 124 City Road, London) lists its sole shareholder as 'SEABOUND CARBON INC.' holding all 4,066,142 ordinary shares (confirmation statement of 13 June 2025). The UK company was formed after the YC batch, consistent with a US parent formed first. State of incorporation not confirmed on a registry; Delaware is likely for a YC company. The site names only 'Seabound'. HQ LEFT EMPTY: the company is in London (YC, TechCrunch, Silicon Canals); no US office found. FUNDING: standard $500K YC deal (the seed announcement does not name YC); $4.4M seed (May 2022) led by Lowercarbon Capital with Eastern Pacific Shipping, Emles Venture Partners, Hawktail, Rebel Fund and Soma Capital (TechCrunch); TNW (Feb 2024) still gives $4.4M seed to date, adding Lomarlabs. Silicon Canals (Aug 2025) says 'To date, Seabound has raised $6.8M from world-class investors, including Lowercarbon Capital, Y Combinator, Eastern Pacific Shipping, Elemental Impact, and Collaborative Fund'; the $1.9M not itemised is recorded as one undisclosed seed extension (2024), on the assumption that the $6.8M includes YC's $500K. Collaborative Fund first invested in 2022 through its Shared Future Fund and made a later follow-on. Grants are excluded: £2.3M from earlier UK Clean Maritime Demonstration Competition rounds and £1.1M from CMDC6 (Aug 2025). Companies House shows two charges registered in 2026 and a June 2026 share allotment to the parent (capital now £6.7M), which may reflect new money not yet announced. YC status: Active."
+    }
+  },
+  {
+    "id": "valari",
+    "name": "Valari",
+    "website": "https://valari.co",
+    "description": "Embedded finance platform for Latin America. Its APIs let marketplaces, ERP, HR and payroll software, payment processors and fintechs offer financial products such as accounts, cards, payments and lending to their own business clients, starting in Mexico.",
+    "hq_city": "",
+    "hq_region": "",
+    "hq_country": "US",
+    "industry": "Fintech",
+    "stage": "Pre-Seed",
+    "status": "Inactive",
+    "founding_year": 2021,
+    "yc_batch": "W'22",
+    "icon_url": "https://cdn.prod.website-files.com/60e47bf25f1751650c19c0cf/60e8a5ea8075f9af12a6f46d_fav256-min.png",
+    "founders": [
+      {
+        "id": "sebastian-alvarado",
+        "name": "Sebastian Alvarado",
+        "role": "Co-Founder & CTO",
+        "linkedin": "https://www.linkedin.com/in/alvaradosebastian",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Co-founder and former CTO of Valari. Holds a degree in computer science with a specialization in artificial intelligence from the University of Toronto. Before Valari, was part of the founding team at Relay, a Toronto-based small-business banking platform that grew to $20M in ARR and 50,000 SMB customers; later joined Shopify.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Toronto",
+        "canadian_institutions": [
+          "University of Toronto"
+        ],
+        "canadian_city": "Toronto, ON"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2022",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 500000,
+        "amount_display": "$500K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Y Combinator"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.ycombinator.com/companies/valari"
+        ],
+        "notes": "Standard YC deal (Winter 2022 batch)."
+      }
+    ],
+    "capital_raised_usd": 500000,
+    "capital_raised_display": "$500K",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.ycombinator.com/companies/valari",
+        "https://web.archive.org/web/20221210012523/https://www.valari.co/",
+        "https://wellfound.com/company/valar1",
+        "https://www.cbinsights.com/company/valari"
+      ],
+      "last_verified": "",
+      "notes": "Found by the YC Winter 2022 (W'22) sweep. FOUNDER: co-founder and former CTO Sebastian Alvarado qualifies on a University of Toronto degree: YC's founder bio says he 'holds a degree in Computer Science with a specialization in Artificial Intelligence from the University of Toronto' (YC also lists Colegio Alberto Einstein, a Mexico City school). Before Valari he was on the founding team at Relay, a Toronto-based small-business banking platform, and he later joined Shopify. No independent second source for the degree was found (no dates), so the evidence rests on YC's bio, which names the degree and specialization. CEO Alejandro Pozo (Boston College; ex-Goldman Sachs and JP Morgan) has no known Canadian link and is omitted. CAP TABLE: an archived copy of valari.co (Dec 10, 2022) has the footer 'Valari, Inc. all rights reserved', a US-style corporation; state not confirmed (likely Delaware for a YC company). No Mexican entity was found. HQ LEFT EMPTY: YC lists Mexico City; the product targeted Mexico, Colombia, the Dominican Republic and Ecuador; no US office found. STATUS: YC lists the company as Inactive and valari.co now redirects to a domain-parking page; Alvarado's YC bio calls him the former CTO. No shutdown announcement found. FUNDING: standard $500K YC deal. CB Insights lists $600K in total with Mercury Raise Seed and SSC Venture Partners, unverified and not recorded. Icon is the company's own Webflow favicon (from the archived site), still served by Webflow's CDN."
+    }
+  },
+  {
+    "id": "stock-unlock",
+    "name": "Stock Unlock",
+    "website": "https://stockunlock.com",
+    "description": "Investment research and portfolio app for self-directed retail investors, on the web and mobile. It offers stock and ETF scores (including a valuation score), screeners, a DCF calculator, metric comparisons and alerts, and a portfolio tracker that syncs with brokerages, covering 170,000+ stocks and ETFs on 70+ exchanges with inline explanations of financial metrics. Sold by subscription.",
+    "hq_city": "New York",
+    "hq_region": "NY",
+    "hq_country": "US",
+    "industry": "Fintech",
+    "stage": "Seed",
+    "status": "Private",
+    "founding_year": 2020,
+    "yc_batch": "W'22",
+    "icon_url": "https://public-static-website-content.s3.us-east-2.amazonaws.com/faviconAssets/apple-touch-icon.png",
+    "founders": [
+      {
+        "id": "daniel-pronk",
+        "name": "Daniel Pronk",
+        "role": "Co-Founder & CFO",
+        "linkedin": "https://www.linkedin.com/in/daniel-pronk-658356133",
+        "x_url": "https://x.com/PronkDaniel",
+        "wikipedia_url": "",
+        "bio": "Co-founder and CFO of Stock Unlock, based in Calgary, Alberta. A Canadian and self-described business owner from Calgary: after high school, Daniel Pronk spent three years building and maintaining railway track across Western Canada, then photographed homes for a Calgary real estate photography firm and co-founded Calgary Pixels, a real estate photography business, with a brother. Runs an investing YouTube channel with about 285,000 subscribers and wrote the Amazon best-seller The Fundamentals of Investing (2023). Stock Unlock grew out of the stock-analysis spreadsheets made for the channel, which co-founder Jake Ruth automated in 2020.",
+        "canadian_connection_type": "citizenship",
+        "canadian_institution": "",
+        "canadian_institutions": [],
+        "canadian_city": "Calgary, AB"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2022",
+        "round": "Seed",
+        "kind": "funding",
+        "amount_usd": 1300000,
+        "amount_display": "$1.3M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [
+          "Y Combinator",
+          "Goodwater Capital"
+        ],
+        "source_urls": [
+          "https://stockunlock.com/our-story.html",
+          "https://www.ycombinator.com/companies/stock-unlock"
+        ],
+        "notes": "Includes the Winter 2022 YC investment. The company says it 'has raised over $1.3 million in seed funding from Y Combinator and Goodwater Capital' and dates the raise to March 2022; no lead is named. Recorded as one inclusive row rather than a separate standard YC row."
+      }
+    ],
+    "capital_raised_usd": 1300000,
+    "capital_raised_display": "$1.3M",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.ycombinator.com/companies/stock-unlock",
+        "https://stockunlock.com/",
+        "https://stockunlock.com/our-story.html",
+        "https://stockunlock.com/terms",
+        "https://stockunlock.com/privacy",
+        "https://apps.apple.com/app/id6751420754",
+        "https://www.danielpronk.com/about",
+        "https://www.youtube.com/@danielpronk",
+        "https://videos.feedspot.com/canadian_investment_youtube_channels/",
+        "https://spectrum.library.concordia.ca/id/eprint/993436/1/Sharma_MSc_S2024.pdf",
+        "https://news.ycombinator.com/item?id=30640295",
+        "https://foundertrace.com/companies/stock_unlock/",
+        "https://foundertrace.com/founders/jake-ruth/",
+        "https://seedtable.com/companies/stock-unlock/funding-rounds",
+        "https://pitchbook.com/profiles/company/493352-29",
+        "https://x.com/PronkDaniel"
+      ],
+      "last_verified": "",
+      "notes": "Found by the YC Winter 2022 (W'22) sweep. FOUNDER: Daniel Pronk (co-founder; CFO per YC) is Canadian on his own account, though no birthplace, citizenship statement or school name is published. His About page says that after high school he took a railroad job 'building and maintaining tracks across Western Canada' for three years while 'living at home', and that when his visa expired in Hawaii he 'had to come back to Canada', then worked in Calgary and co-founded Calgary Pixels. His YouTube channel description (as quoted by Feedspot) reads 'business owner from Calgary Alberta, Canada' and the channel's country is Canada; a 2024 Concordia MSc thesis calls him 'A renowned influencer based in Calgary, Alberta'; Stock Unlock's Our Story page says 'Daniel stays in Canada' during the remote YC batch and captions a founders photo 'Alberta, Canada'. Recorded as citizenship (inferred from that account); confirm a high school or birthplace if a source appears. Co-founders Jake Ruth (CEO; SUNY Albany B.S. 2015; New York; FounderTrace shows a PostHog role from Aug 2026) and Nick Puljic (CTO; Columbia computer science; New York; now CTO of Hanover Park) have no known Canadian link and are omitted. CAP TABLE: the Terms of Service and Privacy Policy (last updated Nov 7, 2025) name 'Stock Unlock Inc.', the terms are governed by the laws of the State of New York, and the App Store seller is Stock Unlock Inc. No jurisdiction of incorporation is published; added as a US company with the entity jurisdiction unconfirmed. HQ: YC's directory gives New York City; Jake Ruth and Nick Puljic were in New York at launch (Launch HN, March 2022) and the team is remote, with Daniel Pronk in Calgary. FUNDING: the Our Story page says the company 'has raised over $1.3 million in seed funding from Y Combinator and Goodwater Capital' and dates the raise to March 2022; that total includes YC's W22 money (the page notes YC offered '$375K MFN investments' that year), so it is one inclusive $1.3M seed row with no lead named. Seedtable also shows one $1.3M seed (Jan 2022); a PitchBook snippet shows $500K and lists Team Ignite Ventures. Founding year 2020 from the Our Story page ('founded in 2020 by Jake Ruth and Daniel Pronk'); YC says 2021."
     }
   }
 ]
