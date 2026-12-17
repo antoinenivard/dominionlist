@@ -4514,7 +4514,7 @@
     "name": "Autumn Labs",
     "website": "https://www.autumnlabs.io",
     "description": "A developer-friendly platform for monitoring and managing industrial robots and manufacturing lines with real-time data collection and secure transport.",
-    "hq_city": "Palo Alto",
+    "hq_city": "San Francisco",
     "hq_region": "CA",
     "hq_country": "US",
     "founding_year": 2023,
@@ -4526,30 +4526,47 @@
       {
         "id": "prathik-muppidi",
         "name": "Prathik Muppidi",
+        "role": "Co-Founder & CEO",
         "linkedin": "https://www.linkedin.com/in/prathikmuppidi",
-        "role": "Founder",
-        "bio": "Co-founder & CEO, Mechatronics engineer from University of Waterloo, former Google engineer, expert in manufacturing systems.",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Co-founder and CEO of Autumn Labs. Prathik Muppidi earned a Bachelor of Applied Science in honours mechatronics engineering from the University of Waterloo, graduating in 2016 with a capstone project, Ember, an autonomous robot that detects and responds to household fires, built with co-founder Sam Monga. Prathik then spent five years as a hardware and sensor hardware engineer at Google (2016 to 2021) and later earned an MBA and an MS from Harvard.",
         "canadian_connection_type": "education",
         "canadian_institution": "University of Waterloo",
         "canadian_institutions": [
           "University of Waterloo"
         ],
-        "wikipedia_url": "",
-        "x_url": ""
+        "canadian_city": "Waterloo, ON"
       },
       {
         "id": "harsh-bhatt",
         "name": "Harsh Bhatt",
+        "role": "Co-Founder & CTO",
         "linkedin": "https://www.linkedin.com/in/harshmbhatt",
-        "role": "Founder",
-        "bio": "Co-founder, Mechatronics engineer from University of Waterloo with experience at Apple on iPhone products.",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Co-founder and CTO of Autumn Labs. Harsh Bhatt earned a Bachelor of Applied Science in mechatronics engineering from the University of Waterloo in 2016, with a capstone project, SENSE, a low-cost platform for collecting real-time urban air-quality data. Harsh founded the robotics startup EdgeBotix while a student and then spent more than seven years as an embedded software engineer at Apple (2016 to 2023), working on iPhone products, before co-founding Autumn Labs.",
         "canadian_connection_type": "education",
         "canadian_institution": "University of Waterloo",
         "canadian_institutions": [
           "University of Waterloo"
         ],
+        "canadian_city": "Waterloo, ON"
+      },
+      {
+        "id": "sam-monga",
+        "name": "Sam Monga",
+        "role": "Co-Founder & CTO",
+        "linkedin": "https://www.linkedin.com/in/sammonga",
+        "x_url": "",
         "wikipedia_url": "",
-        "x_url": ""
+        "bio": "Co-founder and CTO of Autumn Labs. Sam Monga earned a Bachelor of Applied Science in mechatronics engineering from the University of Waterloo in 2016, where the capstone project with co-founder Prathik Muppidi was Ember, an autonomous firefighting robot. Sam then worked at Oculus VR as a hardware engineer (2016 to 2019), at Zoox as a hardware integration engineer, and at Meta as a hardware engineer and then senior software engineer until 2023, before co-founding Autumn Labs.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Waterloo",
+        "canadian_institutions": [
+          "University of Waterloo"
+        ],
+        "canadian_city": "Waterloo, ON"
       }
     ],
     "funding_rounds": [
@@ -4577,12 +4594,16 @@
     "metadata": {
       "sources": [
         "https://www.ycombinator.com/companies/autumn-labs",
-        "https://www.linkedin.com/in/prathik-muppidi/"
+        "https://uwaterloo.ca/capstone-design/project-abstracts/2016-projects/2016-mechatronics-engineering-projects",
+        "https://foundertrace.com/founders/sam-monga/",
+        "https://foundertrace.com/founders/harsh-bhatt/",
+        "https://foundertrace.com/founders/prathik-muppidi/",
+        "https://www.autumnlabs.io/careers"
       ],
       "last_verified": "2026-03-24T20:03:37Z",
       "valuation_usd": null,
       "valuation_display": "",
-      "notes": ""
+      "notes": "Rechecked by the YC Summer 2024 (S'24) sweep. FOUNDER: all three founders are 2016 University of Waterloo mechatronics engineering graduates; the university's 2016 Mechatronics Capstone Design page lists Prathik Muppidi and Sam Monga in the Ember group and Harsh Bhatt in the SENSE group, and the YC launch post says 'Mechatronics engineers from the University of Waterloo'. Sam Monga (Founder/CTO on YC, ex-Oculus/Meta) was missing from the entry; FounderTrace lists a Waterloo B.A.Sc. in mechatronics engineering, 2016. YC lists both Harsh Bhatt and Sam Monga as Founder/CTO. HQ: YC, Crunchbase and other directories give San Francisco; no source for Palo Alto was found. Job posts say in-office, United States. FUNDING: unchanged; the YC round's other investors are unsourced."
     },
     "capital_raised_usd": 500000,
     "capital_raised_display": "$500K",
@@ -8241,85 +8262,6 @@
       "last_verified": "2026-08-13T11:10:00-08:00",
       "notes": "Founder Huzaifa Sial (Wilfrid Laurier/Waterloo). Co-founder Ayush Tomar (Minnesota, departed) not Canadian."
     }
-  },
-  {
-    "id": "cartage",
-    "legacy_id": "250",
-    "name": "Cartage",
-    "website": "https://www.cartage.ai",
-    "description": "AI-powered autonomous freight coordination platform that automates freight operations for shippers and 3PLs, replacing traditional freight brokers with intelligent carrier matching and booking.",
-    "hq_city": "San Francisco",
-    "hq_region": "CA",
-    "hq_country": "US",
-    "founding_year": 2023,
-    "industry": "Enterprise",
-    "stage": "Seed",
-    "status": "Private",
-    "yc_batch": "S'24",
-    "icon_url": "https://cartage.ai/apple-icon.png?69c1b4dc7d56da25",
-    "founders": [
-      {
-        "id": "harman-sahota",
-        "name": "Harman Sahota",
-        "linkedin": "https://www.linkedin.com/in/harmansahota",
-        "wikipedia_url": "",
-        "x_url": "",
-        "bio": "Built Westcore Logistics from 0 to $50M+ revenue in Canada (Canada's 3rd fastest-growing company 2023). Started freight brokering at 14, founded first logistics company at 16. Canada's national water polo team.",
-        "canadian_connection_type": "birthplace",
-        "canadian_institution": "",
-        "canadian_city": "",
-        "role": "",
-        "canadian_institutions": []
-      },
-      {
-        "id": "josh-lampen",
-        "name": "Josh Lampen",
-        "linkedin": "https://www.linkedin.com/in/joshlampen",
-        "wikipedia_url": "",
-        "x_url": "",
-        "bio": "Founding engineer at Rose Rocket, former engineer at Together (YC S19). Bachelor of Commerce from Queen's University. Canada's national water polo team.",
-        "canadian_connection_type": "birthplace_education",
-        "canadian_institution": "Queen's University",
-        "canadian_city": "Kingston, ON",
-        "canadian_institutions": [
-          "Queen's University"
-        ],
-        "role": ""
-      }
-    ],
-    "funding_rounds": [
-      {
-        "date": "2024-10",
-        "round": "Seed",
-        "kind": "funding",
-        "amount_usd": 3300000,
-        "amount_display": "$3M",
-        "valuation_usd": null,
-        "valuation_display": "",
-        "lead_investors": [],
-        "other_investors": [
-          "Y Combinator",
-          "Garage Capital",
-          "Wayfinder Ventures",
-          "Pioneer Fund"
-        ],
-        "source_urls": [
-          "https://www.crunchbase.com/organization/cartage"
-        ],
-        "notes": ""
-      }
-    ],
-    "metadata": {
-      "sources": [
-        "https://www.ycombinator.com/companies/cartage"
-      ],
-      "valuation_usd": null,
-      "valuation_display": "",
-      "last_verified": "2026-09-30T16:00:00-08:00",
-      "notes": ""
-    },
-    "capital_raised_usd": 3300000,
-    "capital_raised_display": "$3.3M"
   },
   {
     "id": "causal-labs",
@@ -48653,7 +48595,7 @@
     "legacy_id": "189",
     "name": "Theseus",
     "website": "https://theseus.us",
-    "description": "Autonomous drone navigation for GPS-denied environments enabling satellite-free positioning.",
+    "description": "Builds Cyclops, software-only visual positioning for drones flying where GPS is jammed, spoofed or unavailable. It compares live camera imagery, EO by day and thermal at night, against pre-generated reference maps to estimate position and sends it to the flight controller over MAVLink, for drone makers, defense program offices and operators.",
     "hq_city": "San Francisco",
     "hq_region": "CA",
     "hq_country": "US",
@@ -48665,17 +48607,34 @@
     "icon_url": "https://cdn.prod.website-files.com/679ce8faa835bf53624cc14d/679ce8faa835bf53624cc169_webclip.png",
     "founders": [
       {
+        "id": "ian-laffey",
+        "name": "Ian Laffey",
+        "role": "Co-Founder & CEO",
+        "linkedin": "https://www.linkedin.com/in/ilaffey2",
+        "x_url": "https://x.com/ilaffey2",
+        "wikipedia_url": "",
+        "bio": "Co-founder and CEO of Theseus. Ian Laffey earned a Bachelor of Science in software engineering and economics from McGill University in Montreal (September 2018 to May 2022). At McGill, Ian wrote computer-vision software for the McGill Robotics autonomous underwater vehicle team and built a C compiler from scratch in the compiler design course, and interned on the continuous-integration team at OPAL-RT Technologies. After working as a software engineer at Exact Payments and at Founders, Inc., Ian built the camera-and-satellite-map drone prototype at a February 2024 defense tech hackathon that led to Theseus.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "McGill University",
+        "canadian_institutions": [
+          "McGill University"
+        ],
+        "canadian_city": "Montreal, QC"
+      },
+      {
         "id": "sacha-l-vy",
         "name": "Sacha Lévy",
+        "role": "Co-Founder & CTO",
         "linkedin": "https://www.linkedin.com/in/sacha-levy",
+        "x_url": "https://x.com/sachalevy3",
         "wikipedia_url": "",
-        "x_url": "",
-        "bio": "Canadian co-founder of Theseus developing autonomous drone navigation.",
-        "canadian_connection_type": "birthplace",
-        "canadian_institution": "",
-        "canadian_city": "",
-        "role": "",
-        "canadian_institutions": []
+        "bio": "Co-founder and CTO of Theseus, where Sacha Lévy develops the visual navigation software that lets drones fix their position without GPS. Sacha earned a B.Eng. in computer engineering (co-op) from McGill University in 2023, working throughout the degree as an undergraduate research assistant to Professor Reihaneh Rabbany at McGill and Mila on social media data collection and applied machine learning, including a study of partisan polarization during the COVID-19 pandemic in the US and Canada. Sacha then began a computer science PhD at Yale University, co-authored Cell2Sentence (ICML 2024) on teaching large language models the language of biology, and left to co-found Theseus.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "McGill University",
+        "canadian_institutions": [
+          "McGill University"
+        ],
+        "canadian_city": "Montreal, QC"
       }
     ],
     "funding_rounds": [
@@ -48687,14 +48646,14 @@
         "amount_display": "$500K",
         "valuation_usd": null,
         "valuation_display": "",
-        "lead_investors": [],
-        "other_investors": [
+        "lead_investors": [
           "Y Combinator"
         ],
+        "other_investors": [],
         "source_urls": [
           "https://www.ycombinator.com/companies/theseus"
         ],
-        "notes": ""
+        "notes": "Standard YC deal (Summer 2024 batch)."
       },
       {
         "date": "2025-04-01",
@@ -48712,19 +48671,29 @@
           "Lux Capital"
         ],
         "source_urls": [
-          "https://www.crunchbase.com/organization/theseus-6daa"
+          "https://techcrunch.com/2025/04/17/defense-tech-theseus-landed-y-combinator-the-us-special-forces-and-4-3m-from-a-tweet"
         ],
         "notes": "Defense tech/drone navigation."
       }
     ],
     "metadata": {
       "sources": [
-        "https://theseus.us"
+        "https://theseus.us",
+        "https://www.ycombinator.com/companies/theseus",
+        "https://theseus.us/about",
+        "https://theseus.us/privacy",
+        "https://ilaffey.com",
+        "https://raw.githubusercontent.com/ilaffey2/website/HEAD/assets/files/Ian%20Laffey%20Resume.pdf",
+        "https://politicalpolarization.github.io",
+        "https://arxiv.org/abs/2407.02807",
+        "https://foundertrace.com/founders/ian-laffey/",
+        "https://foundertrace.com/founders/sacha-levy/",
+        "https://techcrunch.com/2025/04/17/defense-tech-theseus-landed-y-combinator-the-us-special-forces-and-4-3m-from-a-tweet"
       ],
       "valuation_usd": null,
       "valuation_display": "",
       "last_verified": "2026-12-01T10:30:00-08:00",
-      "notes": "Checked 2026-12-01 in monthly sweep: no new round/exit found."
+      "notes": "Rechecked by the YC Summer 2024 (S'24) sweep. FOUNDER: both current founders qualify through McGill degrees. CEO Ian Laffey: B.Sc. in software engineering and economics, McGill University, Montreal, September 2018 to May 2022 (resume in Ian's own website repository; McGill Robotics AUV team 2019-2020; FounderTrace: McGill BS 2022); Ian is American (Whitfield School, St. Louis, 2018). CTO Sacha Lévy: B.Eng. in computer engineering (co-op), McGill, 2023 (YC bio; the Rabbany lab page calls Sacha 'an undergraduate student in Computer Engineering at McGill University'; arXiv 2407.02807 lists a McGill/Mila affiliation; FounderTrace), then a Yale CS PhD student (Cell2Sentence, ICML 2024). The old 'birthplace' claim for Sacha was unsourced, and FounderTrace lists a baccalauréat from École alsacienne in Paris, so it is replaced with education. Third hackathon teammate Carl Schoeller (Stanford mechanical engineering, INSEAD) was described as CEO by TechCrunch in April 2025 but is not on YC's founder list or the company's About page (which lists Ian Laffey as CEO); no Canadian link known. CAP TABLE: the privacy notice names 'Theseus, Inc. and its affiliates'; the YC bio names Theseus Technology Corporation; the About page calls it 'an American technology company'. HQ: San Francisco per YC. FUNDING: standard YC deal plus a $4.3M seed led by First Round Capital with Y Combinator and Lux Capital (TechCrunch, April 17, 2025)."
     },
     "capital_raised_usd": 4800000,
     "capital_raised_display": "$4.8M"
@@ -64280,6 +64249,1046 @@
       ],
       "last_verified": "",
       "notes": "Found by the YC Fall 2024 (F'24) sweep. FOUNDER: CTO Shardool Patel completed a bachelor of engineering in software engineering (embedded systems co-op) at McMaster University, class of 2021, per YC, Crunchbase and RocketReach snippets, Foundertrace and Cosign (co-op terms at ArcelorMittal Dofasco, 2019–2020, and Loadlink Technologies, 2020; Palantir from June 2021). Birthplace and citizenship were not found and are not claimed. CEO Albert Lam (George Mason University; East Rockingham High School, Virginia) has no known Canadian tie and is not listed. CAP TABLE: the Terms of Service (April 9, 2025) name Ryvn Technologies Inc. as provider, governed by Delaware law with Delaware courts; the state of incorporation is not stated, so the entity is unconfirmed, but every signal is US. HQ: New York City per YC and the careers page ('New York City. In-person.'); the San Francisco address in the privacy policy is a mailbox. FUNDING: the standard YC deal plus an undisclosed seed: the company page lists a16z Scout Fund, 468 Capital, Alumni Ventures and Transpose Platform, and Crunchbase and Tracxn list a seed round, with no amount published."
+    }
+  },
+  {
+    "id": "loombotic",
+    "name": "Loombotic",
+    "website": "https://loombotic.com",
+    "description": "Builds custom wire harnesses to order for hardware companies. Engineers design a harness in a browser editor or through a coding agent, get an instant price, and receive a harness built and tested in the company's Austin factory, in as little as a week. It entered YC as Fabricate, an AI tool for engineering drawings, and pivoted to wire harnesses in mid-2025.",
+    "hq_city": "Austin",
+    "hq_region": "TX",
+    "hq_country": "US",
+    "industry": "Industrial",
+    "stage": "Seed",
+    "status": "Private",
+    "founding_year": 2024,
+    "yc_batch": "F'24",
+    "icon_url": "https://loombotic.com/assets/logos/Loombotic%20Logo%20Orange.svg",
+    "founders": [
+      {
+        "id": "lucas-crupi",
+        "name": "Lucas Crupi",
+        "role": "Co-Founder & CEO",
+        "linkedin": "https://www.linkedin.com/in/lucas-crupi-4a7037177",
+        "x_url": "https://x.com/lucas_crupi",
+        "wikipedia_url": "",
+        "bio": "Co-founder and CEO of Loombotic. Grew up in Thunder Bay, Ontario, and attended St. Ignatius High School (2021); met co-founder Ethan Breit in Grade 10 at the Canada-Wide Science Fair. Studied mechanical engineering at the University of Toronto until 2024, including time on the University of Toronto Aerospace Team, and left to build the company. Previously a battery engineering intern at Tesla (2023).",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Toronto",
+        "canadian_institutions": [
+          "University of Toronto",
+          "St. Ignatius High School"
+        ],
+        "canadian_city": "Thunder Bay, ON"
+      },
+      {
+        "id": "ethan-breit",
+        "name": "Ethan Breit",
+        "role": "Co-Founder & CTO",
+        "linkedin": "https://www.linkedin.com/in/ethan-breit-a7ba81180",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Co-founder and CTO of Loombotic. Grew up in Toronto and graduated from Western Technical-Commercial School (2021); met co-founder Lucas Crupi in Grade 10 at the Canada-Wide Science Fair. Studied computer science and physics at McGill University until 2024 and left to build the company. Previously a machine-learning intern at Ericsson (2023–2024).",
+        "canadian_connection_type": "education",
+        "canadian_institution": "McGill University",
+        "canadian_institutions": [
+          "McGill University",
+          "Western Technical-Commercial School"
+        ],
+        "canadian_city": "Toronto, ON"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2024",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 1200000,
+        "amount_display": "$1.2M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Y Combinator"
+        ],
+        "other_investors": [
+          "Paul Graham",
+          "Theory Forge Ventures"
+        ],
+        "source_urls": [
+          "https://www.ycombinator.com/companies/loombotic",
+          "https://betakit.com/canadian-led-loombotic-nabs-5-million-usd-to-automate-wire-harness-manufacturing/"
+        ],
+        "notes": "Pre-seed, including the standard YC deal (Fall 2024 batch). BetaKit puts total funding at $6.2M USD, 'a figure that includes pre-seed financing from YC, YC co-founder Paul Graham, and Theory Forge Ventures'. This row is that total less the $5M seed, so the $700K beyond YC's $500K is derived, not stated, and the date of the non-YC pre-seed cheques is not disclosed."
+      },
+      {
+        "date": "2026-12-08",
+        "round": "Seed",
+        "kind": "funding",
+        "amount_usd": 5000000,
+        "amount_display": "$5M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Root Ventures"
+        ],
+        "other_investors": [
+          "Patrick Collison"
+        ],
+        "source_urls": [
+          "https://betakit.com/canadian-led-loombotic-nabs-5-million-usd-to-automate-wire-harness-manufacturing/",
+          "https://seedtable.com/companies/loombotic/funding-rounds/seed-2026-12"
+        ],
+        "notes": "SAFE round announced December 8, 2026 (BetaKit exclusive); it closed about a month earlier. Other angels undisclosed. No valuation disclosed."
+      }
+    ],
+    "capital_raised_usd": 6200000,
+    "capital_raised_display": "$6.2M",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.ycombinator.com/companies/loombotic",
+        "https://www.ycombinator.com/founders/1684816-lucas-crupi",
+        "https://www.ycombinator.com/founders/1690221-ethan-breit",
+        "https://betakit.com/canadian-led-loombotic-nabs-5-million-usd-to-automate-wire-harness-manufacturing/",
+        "https://seedtable.com/companies/loombotic/funding-rounds/seed-2026-12",
+        "https://loombotic.com/",
+        "https://loombotic.com/terms-of-service",
+        "https://comptroller.texas.gov/data-search/franchise-tax/32108535736",
+        "https://www.bizapedia.com/tx/fabraicate-inc-dba-loombotic.html",
+        "https://ised-isde.canada.ca/cc/lgcy/fdrlCrpDtls.html?Open=1&p=&corpId=16283705&wbdisable=true",
+        "https://foundertrace.com/founders/lucas-crupi/",
+        "https://foundertrace.com/founders/ethan-breit/",
+        "https://www.crunchbase.com/person/ethan-breit",
+        "https://www.crunchbase.com/organization/fabricate"
+      ],
+      "last_verified": "",
+      "notes": "Found by the YC Fall 2024 (F'24) sweep. FOUNDER: both co-founders qualify on Canadian schooling, though neither finished university. BetaKit (Dec 8, 2026): Lucas Crupi is 'originally from Thunder Bay' and Ethan Breit 'hails from Toronto'; they met in Grade 10 competing at the Canada-Wide Science Fair. Crupi: YC lists the University of Toronto (expected 2025) and the University of Toronto Aerospace Team; Foundertrace (LinkedIn-derived) gives a BASc in mechanical engineering ending 2024 and St. Ignatius High School (2021); a U of T professor's LinkedIn post snippet refers to Crupi's 'first year of engineering at UofT'. Breit: YC lists McGill University (expected 2025) and a McGill Desautels role; Foundertrace gives a BSc in computer science and physics at McGill ending 2024 and a high school diploma from Western Technical-Commercial School (2021), a Toronto school. YC says both 'dropped out of university to work on Fabricate', so each has about three years of Canadian university study plus Canadian high school. CAP TABLE: entity unconfirmed; added on the owner's call (16 Dec 2026) given the Austin HQ and factory and the Delaware registration. The site footer and Terms of Service (effective July 11, 2025) name 'Fabraicate, Inc.' and say only that the terms are governed by 'the laws of the state in which Company is incorporated'. Two entities carry that name. (1) Texas Comptroller franchise-tax record: 'FABRAICATE INC DBA LOOMBOTIC', state of formation DE, Texas registration effective 10/09/2026 (SOS file 6000018097), registered agent Lucas Crupi in Austin. (2) Corporations Canada: Fabraicate Inc., a Canada Business Corporations Act corporation (1628370-5) incorporated 2024-08-12 with its registered office in Toronto and Crupi and Breit as directors. Its register of individuals with significant control, confirmed 2026-10-11, lists both founders as holding 25-50% of the shares directly. So as of October 2026 the Canadian company was not a subsidiary of the Delaware one. No public source says which entity is the parent or which took the YC and Root Ventures SAFEs; recheck for a completed flip to the Delaware company. HQ: Austin, TX per YC and BetaKit ('Toronto-founded, Austin-headquartered'), and the site says 'We build your harness in our factory in Austin, Texas'. The 25-person team is split between Toronto and Austin. FUNDING: BetaKit reports a $5M USD seed SAFE led by Root Ventures, with Patrick Collison and undisclosed angels, closed about a month before the Dec 8, 2026 announcement. That brings total funding to $6.2M USD, including pre-seed money from YC, Paul Graham and Theory Forge Ventures. Because the stated total includes YC, the pre-seed is one inclusive $1.2M row (the total less the seed) and there is no separate YC row. PIVOT/RENAME: the company entered YC as Fabricate (fabraicate.com), an AI tool that generated engineering drawings. It pivoted to custom wire harness manufacturing in mid-2025 and renamed itself Loombotic; the legal name is still Fabraicate."
+    }
+  },
+  {
+    "id": "beebettor",
+    "name": "BeeBettor",
+    "website": "https://beebettor.com",
+    "description": "Sports betting research tool for US bettors: an odds screen across sportsbooks, a +EV bet feed with custom sportsbook weightings, line-movement charts and bet tracking. The company pitched a single app to bet across sportsbooks, and YC now describes it as a sports prediction market app. Relaunched in 2026 as a free, invite-only web odds screen.",
+    "hq_city": "",
+    "hq_region": "",
+    "hq_country": "US",
+    "industry": "Consumer",
+    "stage": "Pre-Seed",
+    "status": "Private",
+    "founding_year": 2023,
+    "yc_batch": "S'24",
+    "icon_url": "https://www.beebettor.com/assets/favicon-dc1cb67bd5ac3eef08ba91c31ef2c6a3e4d7b7a4c3ab66cfd9ef710930cf71da.ico",
+    "founders": [
+      {
+        "id": "jordan-murphy",
+        "name": "Jordan Murphy",
+        "role": "Co-Founder & CEO",
+        "linkedin": "https://www.linkedin.com/in/jordan-murphy-645319178",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Co-founder and CEO of BeeBettor. Graduated from the University of Waterloo with a mathematics degree (class of 2023, per YC). Became a professional sports bettor, was banned by recreational sportsbooks for winning, and automated those strategies into the first version of BeeBettor. Earlier roles listed by YC include RideCo, the Canada Revenue Agency and FBC.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Waterloo",
+        "canadian_institutions": [
+          "University of Waterloo"
+        ],
+        "canadian_city": "Waterloo, ON"
+      },
+      {
+        "id": "matthew-wolfe",
+        "name": "Matthew Wolfe",
+        "role": "Co-Founder & CTO",
+        "linkedin": "https://www.linkedin.com/in/mathyou-wolfe",
+        "x_url": "https://x.com/matthew_wolfe_",
+        "wikipedia_url": "",
+        "bio": "Co-founder and CTO of BeeBettor. A computer science graduate of the University of Waterloo, previously a software engineer at Uber and Meta, with earlier roles at Shopify, Flipp and Vretta. Friends with co-founder Jordan Murphy since first grade; the two lived together through university.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Waterloo",
+        "canadian_institutions": [
+          "University of Waterloo"
+        ],
+        "canadian_city": "Waterloo, ON"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2024",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 500000,
+        "amount_display": "$500K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Y Combinator"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.ycombinator.com/companies/beebettor"
+        ],
+        "notes": "Standard YC deal (Summer 2024 batch). No other round disclosed and no valuation."
+      }
+    ],
+    "capital_raised_usd": 500000,
+    "capital_raised_display": "$500K",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.ycombinator.com/companies/beebettor",
+        "https://www.ycombinator.com/founders/jordan-murphy",
+        "https://www.ycombinator.com/founders/matthew-wolfe",
+        "https://www.ycombinator.com/launches/LoS-beebettor-robinhood-for-sports-betting",
+        "https://www.beebettor.com/",
+        "https://www.beebettor.com/bb26/disclaimers",
+        "https://web.archive.org/web/20251110220457/https://beebettor.com/terms",
+        "https://web.archive.org/web/20251110231821/https://beebettor.com/privacy",
+        "https://web.archive.org/web/20251204012024/https://beebettor.com/",
+        "https://web.archive.org/web/20231031171801/http://www.beebettor.com/",
+        "https://apps.apple.com/us/app/beebettor/id6502918180",
+        "https://buildingbankroll.beehiiv.com/p/sports-betting-newsletter-september-27-through-october-3-2025"
+      ],
+      "last_verified": "",
+      "notes": "Found by the YC Summer 2024 (S'24) sweep. FOUNDER: both co-founders qualify on University of Waterloo degrees. CEO Jordan Murphy's YC bio cites a 'math degree from University of Waterloo' (YC school list: Waterloo, class of 2023; earlier roles at RideCo, the Canada Revenue Agency and FBC). YC's launch post calls Jordan 'a Math graduate' and CTO Matthew Wolfe 'a Computer Science graduate from the University of Waterloo'; Wolfe's YC roles include Uber, Meta, Shopify, Flipp and Vretta. The launch post says the two have been friends since first grade and lived together through university. No source outside YC was found for either degree; hometowns and citizenship are not claimed. CAP TABLE: the terms of service (effective 29 Oct 2024, archived Nov 2025) open 'Welcome to BeeBettor Inc.' and are 'governed and construed in accordance with the laws of State of Delaware'; users must be physically located in one of the 50 states or Washington, D.C. The privacy policy names BeeBettor Inc. and says data is transferred to and processed in the United States. The App Store seller was BeeBettor Inc. (search snippet; the listing now returns 404). The state of incorporation is not stated, so the entity is unconfirmed (Delaware likely); no Canadian entity was found. HQ: left empty. YC publishes no location and no office address was found (same treatment as Kaelio). STATUS: through Dec 2025 the site offered a free +EV betting tool with an iOS app ('Free Forever'). The current site is a relaunch: a 'For immediate release: 🐝's back' page and a disclaimers page saying old accounts are no longer active, it is web only and invite-only, and 'This is a passion project that I want to bring back' that 'is not my only priority'. YC still lists the company as Active and now describes it as 'Robinhood for sports prediction markets'. The original startup appears to have wound down and the brand continues as a side project; recheck. FOUNDING YEAR: 2023 rather than YC's 2024; a beebettor.com waitlist page was archived on 31 Oct 2023. FUNDING: only the standard YC deal; no other round announced."
+    }
+  },
+  {
+    "id": "comfy-deploy",
+    "name": "Comfy Deploy",
+    "website": "https://comfydeploy.com",
+    "description": "Cloud platform for teams using ComfyUI, the open-source node-based tool for image and video generation workflows. Teams share workflows and environments by link on managed GPUs, give non-technical users a simplified playground UI, and deploy workflows as versioned, auto-scaling APIs. Since September 2025 the full platform is open source, with a pay-as-you-go hosted tier.",
+    "hq_city": "San Francisco",
+    "hq_region": "CA",
+    "hq_country": "US",
+    "industry": "AI",
+    "stage": "Pre-Seed",
+    "status": "Private",
+    "founding_year": 2024,
+    "yc_batch": "S'24",
+    "icon_url": "https://www.comfydeploy.com/favicon.png",
+    "founders": [
+      {
+        "id": "nicholas-kao",
+        "name": "Nicholas Kao",
+        "role": "Co-Founder & CEO",
+        "linkedin": "https://www.linkedin.com/in/nick-kao-468540174",
+        "x_url": "https://x.com/nicholaskkao",
+        "wikipedia_url": "",
+        "bio": "Co-founder and CEO of Comfy Deploy, which grew out of an open-source ComfyUI deployment project to which Nicholas Kao was an early contributor. Studied at the University of British Columbia (class of 2022, per YC), including UBC computer science courses such as CPSC 313 and CPSC 317, and was involved in UBC Launch Pad. Earlier roles include Procurify, Ad Auris and Microsoft. Now describes the next venture as co-founder and CTO of patch.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of British Columbia",
+        "canadian_institutions": [
+          "University of British Columbia"
+        ],
+        "canadian_city": "Vancouver, BC"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2024",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 500000,
+        "amount_display": "$500K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Y Combinator"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.ycombinator.com/companies/comfy-deploy"
+        ],
+        "notes": "Standard YC deal (Summer 2024 batch). No other round disclosed and no valuation."
+      }
+    ],
+    "capital_raised_usd": 500000,
+    "capital_raised_display": "$500K",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.ycombinator.com/companies/comfy-deploy",
+        "https://www.ycombinator.com/founders/nicholas-kao",
+        "https://www.ycombinator.com/launches/LQO-comfy-deploy-comfyui-for-product-teams",
+        "https://www.comfydeploy.com/",
+        "https://www.comfydeploy.com/blog/re-open-sourcing-comfydeploy",
+        "https://www.comfydeploy.com/blog/comfy-deploy-privacy-policy",
+        "https://github.com/comfy-deploy",
+        "https://github.com/BennyKok/comfyui-deploy",
+        "https://github.com/NicholasKao1029",
+        "https://github.com/NicholasKao1029/313-assignments",
+        "https://startupintros.com/people/benny-kok",
+        "https://standout.work/companies/03242e2c-b7cd-41b3-801c-822bb10d9496"
+      ],
+      "last_verified": "",
+      "notes": "Found by the YC Summer 2024 (S'24) sweep. FOUNDER: Nicholas (Nick) Kao, YC's listed founder and CEO, studied at the University of British Columbia: YC's school field gives UBC, class of 2022, and YC lists past roles at UBC Launch Pad (the student software club), UBC, Procurify, Ad Auris and Microsoft. Second source: Kao's GitHub account (NicholasKao1029, 'Nick Kao', San Francisco; the second-largest contributor to comfyui-deploy) holds 2020 coursework repos for UBC courses 'CPSC 313 Computer Hardware and Operating Systems' and 'CPSC 317 Internet Computing', plus an Ad Auris TTS tool. The degree name is not stated. Co-founder Benny Kok, who started the open-source project in late 2023, is not on YC's page; profiles tie Kok to HKUST in Hong Kong, so no Canadian link is known. STATUS: in a 16 Sep 2025 post, 'Re: Open-sourcing ComfyDeploy', the company open-sourced its whole cloud platform, added a pay-as-you-go tier and said 'this might just not be the field for us'. Hosted service stays online 'until the last standing user' while the team explores new ideas ($29K MRR at the time). The site is still maintained (© 2026, current GPU list). Kao's YC bio now reads 'Cofounder and CTO of patch. Prev Comfy Deploy (S24)', although YC still lists Kao as CEO and the company as Active. No acquisition found. CAP TABLE: the site and privacy policy name no legal entity or jurisdiction; Startupintros calls it 'Comfy Deploy, Inc.'. HQ San Francisco per YC; entity unconfirmed. FUNDING: only the standard YC deal. Standout.work shows $500K in total with Y Combinator, Haystack and Pioneer Fund; no separate round or amount is published, so nothing else is recorded."
+    }
+  },
+  {
+    "id": "hestus",
+    "name": "Hestus",
+    "website": "https://www.hestus.co",
+    "description": "AI for mechanical engineering: an autocomplete-style assistant inside Autodesk Fusion, and SolidWorks in beta, that suggests the next sketch steps (centerlines, mirrored geometry, constraints, missing dimensions) for the engineer to accept or ignore. The company is building a foundation model for physical design and says more than 5,000 engineers use its tools.",
+    "hq_city": "San Mateo",
+    "hq_region": "CA",
+    "hq_country": "US",
+    "industry": "AI",
+    "stage": "Seed",
+    "status": "Private",
+    "founding_year": 2024,
+    "yc_batch": "S'24",
+    "icon_url": "https://www.hestus.co/apple-touch-icon-inverted.png",
+    "founders": [
+      {
+        "id": "sohrab-haghighat",
+        "name": "Sohrab Haghighat",
+        "role": "Co-Founder & CEO",
+        "linkedin": "https://www.linkedin.com/in/sohrabhaghighat",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Co-founder and CEO of Hestus and a two-time YC founder. Holds a PhD in aerospace engineering from the University of Toronto (2012, per YC) and studied mechanical engineering at the University of Waterloo (MASc, 2007). Founded SpaceRyde (YC W19), an Ontario balloon-launched rocket startup, and ran it for six years before selling its IP; before that an early Cruise employee who led planning and controls teams. Named on 13 patents and 23 technical papers.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Toronto",
+        "canadian_institutions": [
+          "University of Toronto",
+          "University of Waterloo"
+        ],
+        "canadian_city": "Toronto, ON"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2025-01",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 1500000,
+        "amount_display": "$1.5M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Liquid 2 Ventures",
+          "Rock Yard Ventures"
+        ],
+        "other_investors": [
+          "Y Combinator",
+          "Kyle Vogt",
+          "Eric Migicovsky",
+          "Benjamin Bryant"
+        ],
+        "source_urls": [
+          "https://spacenews.com/spaceryde-founders-startup-offers-cad-copilot/",
+          "https://theaiinsider.tech/2025/01/31/hestus-receives-1-5m-to-automate-cad-workflows-with-ai-powered-design-assistance/",
+          "https://www.hestus.co/media"
+        ],
+        "notes": "Announced late January 2025 as a $1.5M seed led by Liquid2 and Rock Yard Ventures; the company's Oct 2026 release calls it a pre-seed. Y Combinator is named in the round, so this one row includes the standard YC deal (Summer 2024 batch). No valuation disclosed."
+      },
+      {
+        "date": "2026-10-02",
+        "round": "Seed",
+        "kind": "funding",
+        "amount_usd": 7400000,
+        "amount_display": "$7.4M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Insight Partners"
+        ],
+        "other_investors": [
+          "Chalfen Ventures",
+          "Rock Yard Ventures",
+          "Garage Capital"
+        ],
+        "source_urls": [
+          "https://www.hestus.co/media",
+          "https://www.unite.ai/hestus-raises-7-4-million-seed-to-bring-ai-into-mechanical-engineering/",
+          "https://www.thesaasnews.com/news/hestus-raises-7-4m-seed/"
+        ],
+        "notes": "Company press release, San Mateo, Oct 2, 2026: led by Insight Partners with Chalfen Ventures, Rock Yard Ventures, Garage Capital 'and other investors'; total funding $8.9M. No valuation disclosed."
+      }
+    ],
+    "capital_raised_usd": 8900000,
+    "capital_raised_display": "$8.9M",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.ycombinator.com/companies/hestus-inc",
+        "https://www.ycombinator.com/founders/sohrab-haghighat",
+        "https://www.hestus.co/",
+        "https://www.hestus.co/team",
+        "https://www.hestus.co/media",
+        "https://www.hestus.co/careers",
+        "https://www.hestus.co/terms",
+        "https://www.hestus.co/privacy",
+        "https://www.unite.ai/hestus-raises-7-4-million-seed-to-bring-ai-into-mechanical-engineering/",
+        "https://www.thesaasnews.com/news/hestus-raises-7-4m-seed/",
+        "https://theaiinsider.tech/2025/01/31/hestus-receives-1-5m-to-automate-cad-workflows-with-ai-powered-design-assistance/",
+        "https://spacenews.com/spaceryde-founders-startup-offers-cad-copilot/",
+        "https://www.rdworldonline.com/hestus-secures-1-5m-seed-funding-to-streamline-cad-workflows-with-targeted-ai/",
+        "https://www.machinedesign.com/mechanical-motion-systems/article/21255839/engineering-sustainable-rocket-launches-from-a-balloon",
+        "https://me.sh/profile/sohrab-haghighat",
+        "https://www.ycombinator.com/companies/spaceryde"
+      ],
+      "last_verified": "",
+      "notes": "Found by the YC Summer 2024 (S'24) sweep. FOUNDER: CEO Sohrab Haghighat holds a PhD in aerospace engineering from the University of Toronto. Hestus's own Oct 2026 press release says Haghighat 'holds a doctorate in aerospace engineering from the University of Toronto'; Machine Design says the same; YC lists Toronto (2012) and Waterloo (2007). The Waterloo degree (an MASc in mechanical engineering) comes from an aggregator profile (me.sh, search snippet) as well as YC. Haghighat previously founded SpaceRyde (YC W19), an Ontario launch startup (Concord/Vaughan), ran it for six years and sold its IP. CTO Kevin Chu (PhD UCLA; Cruise, Mendaera, QBotix) has no known Canadian link and is omitted. CAP TABLE: the terms (effective 1 Sep 2024) are an agreement with 'Hestus, Inc.' governed by California law; the privacy policy names Hestus, Inc. at 2261 Market Street Suite 10668, San Francisco (a mailbox address). The state of incorporation is not stated, so the entity is unconfirmed. No Canadian entity was found. HQ: San Mateo, CA, from the company's own press release ('SAN MATEO, Calif.', 'based in San Mateo, California') and its careers page (roles in San Mateo, CA). YC still lists San Francisco. FUNDING: Jan 2025, $1.5M led by Liquid2 and Rock Yard Ventures, with Y Combinator, Kyle Vogt, Eric Migicovsky and Benjamin Bryant (SpaceNews, 29 Jan 2025; The AI Insider). Press then called it a seed; the company's Oct 2026 release calls it a pre-seed. YC is named in the round, so it is one row that includes the standard YC deal. Oct 2, 2026: $7.4M seed led by Insight Partners with Chalfen Ventures, Rock Yard Ventures and Garage Capital. The company says the total is $8.9M, which matches the two rows. No valuation disclosed."
+    }
+  },
+  {
+    "id": "pax",
+    "name": "Pax",
+    "website": "https://www.paxai.com",
+    "description": "AI-native customs broker and trade-compliance platform for importers, starting with duty drawback: it reconciles import and export records to find and file refunds of duties and tariffs, and a licensed customs broker reviews each claim. It also offers IEEPA tariff refund assistance, audits and foreign-trade zone support.",
+    "hq_city": "San Francisco",
+    "hq_region": "CA",
+    "hq_country": "US",
+    "industry": "Enterprise",
+    "stage": "Seed",
+    "status": "Private",
+    "founding_year": 2024,
+    "yc_batch": "S'24",
+    "icon_url": "https://www.paxai.com/apple-touch-icon.png",
+    "founders": [
+      {
+        "id": "chris-le",
+        "name": "Chris Le",
+        "role": "Co-Founder & CTO",
+        "linkedin": "https://www.linkedin.com/in/ctle",
+        "x_url": "https://x.com/chriiisle",
+        "wikipedia_url": "",
+        "bio": "Co-founder and CTO of Pax. Earned a bachelor's degree from Simon Fraser University's Faculty of Applied Sciences (class of 2018, per YC). Previously a software engineer on Amazon's supply chain network, built TikTok's e-commerce merchant systems, co-founded Kyros, a live-stream e-commerce platform in Singapore, and built rewards and billing systems at Brex.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "Simon Fraser University",
+        "canadian_institutions": [
+          "Simon Fraser University"
+        ],
+        "canadian_city": "Burnaby, BC"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2024",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 500000,
+        "amount_display": "$500K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Y Combinator"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.ycombinator.com/companies/pax"
+        ],
+        "notes": "Standard YC deal (Summer 2024 batch)."
+      },
+      {
+        "date": "2025-04-08",
+        "round": "Seed",
+        "kind": "funding",
+        "amount_usd": 4500000,
+        "amount_display": "$4.5M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Initialized Capital"
+        ],
+        "other_investors": [
+          "Sancus Ventures",
+          "Basis Set Ventures",
+          "Soma Capital",
+          "General Catalyst",
+          "Transpose Platform",
+          "ZVC1"
+        ],
+        "source_urls": [
+          "https://www.paxai.com/blog/pax-ai-raises-4-5m-seed-funding-duty-drawback-ai-tariff-refunds",
+          "https://www.axios.com/pro/fintech-deals/2025/04/07/pax-ai-turbotax-import-tax-tariff-war"
+        ],
+        "notes": "Company blog (Apr 8, 2025): led by Initialized Capital 'alongside Sancus, Basis Set, Soma Capital, General Catalyst, Transpose, ZVC1, and Flexport angels'. Y Combinator is not named. No valuation disclosed."
+      }
+    ],
+    "capital_raised_usd": 5000000,
+    "capital_raised_display": "$5M",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.ycombinator.com/companies/pax",
+        "https://www.ycombinator.com/founders/chris-le",
+        "https://www.ycombinator.com/launches/LXv-pax-ai-turbotax-for-import-duty-rebate",
+        "https://www.paxai.com/",
+        "https://www.paxai.com/about",
+        "https://www.paxai.com/terms",
+        "https://www.paxai.com/privacy",
+        "https://www.paxai.com/blog/pax-ai-raises-4-5m-seed-funding-duty-drawback-ai-tariff-refunds",
+        "https://www.axios.com/pro/fintech-deals/2025/04/07/pax-ai-turbotax-import-tax-tariff-war",
+        "https://humantic.ai/public-profile/chris-le-434d191882b4fd63"
+      ],
+      "last_verified": "",
+      "notes": "Found by the YC Summer 2024 (S'24) sweep. FOUNDER: co-founder and CTO Chris Le holds a bachelor's degree from Simon Fraser University. YC lists SFU (class of 2018); a Humantic profile (LinkedIn-derived) gives a bachelor's degree from SFU's Faculty of Applied Sciences, followed by Amazon (Apr 2019–Dec 2020), TikTok (2021), Kyros Live co-founder (2021) and Brex (Apr 2022–Jan 2024). The field of study is not stated. YC's launch post tags Le's bio '#Vancouver'. CEO Penny Chen (PhD MIT, National Taiwan University; Flexport, Amazon) has no known Canadian link and is omitted. CAP TABLE: the site footer reads '© 2026 Pax Solutions Inc.' with the address 51 Federal St, San Francisco, and the terms are 'governed by Delaware law'. The state of incorporation is not stated, so the entity is unconfirmed (Delaware likely). No Canadian entity was found. HQ: San Francisco (YC and the site's address). FUNDING: the standard YC deal, plus a $4.5M seed announced Apr 2025 (company blog, Apr 8; Axios, Apr 7) led by Initialized Capital with Sancus, Basis Set, Soma Capital, General Catalyst, Transpose, ZVC1 and Flexport angels. YC is not named, so the rows are separate. No later round found. STATUS: operating; the product has broadened from duty drawback to trade compliance (IEEPA refund help, audits, foreign-trade zones)."
+    }
+  },
+  {
+    "id": "rastro",
+    "name": "Rastro",
+    "website": "https://www.rastro.ai",
+    "description": "AI agents for product-catalog operations at manufacturers, distributors and retailers. From a supplier reference and price, Rastro finds the product, reads the datasheet, fills missing attributes, maps it to taxonomies such as ETIM and writes localized titles and descriptions, then exports to PIMs such as Akeneo or Salsify. The company started as a home-decor personal shopping service before pivoting.",
+    "hq_city": "",
+    "hq_region": "",
+    "hq_country": "US",
+    "industry": "AI",
+    "stage": "Pre-Seed",
+    "status": "Private",
+    "founding_year": 2024,
+    "yc_batch": "S'24",
+    "icon_url": "https://www.rastro.ai/favicon.ico",
+    "founders": [
+      {
+        "id": "papa-sougou-wele",
+        "name": "Papa Sougou Wele",
+        "role": "Co-Founder & CTO",
+        "linkedin": "https://www.linkedin.com/in/papiswele",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Co-founder and CTO of Rastro. A Canadian national living in Canada, per the UK Companies House register, and listed by YC as a Polytechnique Montréal alumnus (class of 2011). Previously worked at Shopify and Zapper.",
+        "canadian_connection_type": "education_citizenship",
+        "canadian_institution": "Polytechnique Montréal",
+        "canadian_institutions": [
+          "Polytechnique Montréal"
+        ],
+        "canadian_city": "Montreal, QC"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2024",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 500000,
+        "amount_display": "$500K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Y Combinator"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.ycombinator.com/companies/rastro"
+        ],
+        "notes": "Standard YC deal (Summer 2024 batch). No other round disclosed and no valuation."
+      }
+    ],
+    "capital_raised_usd": 500000,
+    "capital_raised_display": "$500K",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.ycombinator.com/companies/rastro",
+        "https://www.ycombinator.com/founders/baptiste-cumin",
+        "https://www.ycombinator.com/founders/papa-sougou-wele",
+        "https://www.ycombinator.com/founders/augustin-baudoin",
+        "https://www.ycombinator.com/launches/OlY-rastro-ai-launch-products-faster",
+        "https://www.ycombinator.com/launches/Lea-rastro-your-personal-interior-designer",
+        "https://www.rastro.ai/",
+        "https://www.rastro.ai/terms-of-service",
+        "https://www.rastro.ai/privacy-policy",
+        "https://find-and-update.company-information.service.gov.uk/company/16164818",
+        "https://find-and-update.company-information.service.gov.uk/company/16164818/officers",
+        "https://find-and-update.company-information.service.gov.uk/company/16164818/persons-with-significant-control",
+        "https://find-and-update.company-information.service.gov.uk/company/16164818/filing-history",
+        "https://find-and-update.company-information.service.gov.uk/company/16164818/filing-history/MzQ0OTk3MDkwOWFkaXF6a2N4/document?format=pdf&download=0",
+        "https://find-and-update.company-information.service.gov.uk/company/16164818/filing-history/MzU0NzU4ODIwOGFkaXF6a2N4/document?format=xhtml&download=1",
+        "https://github.com/baptistecumin"
+      ],
+      "last_verified": "",
+      "notes": "Found by the YC Summer 2024 (S'24) sweep. FOUNDER: CTO Papa Sougou Wele is Canadian: the UK Companies House officer register for Rastro AI Ltd lists Wele with nationality Canadian and residence Canada, and YC lists Ecole Polytechnique de Montréal (class of 2011). Wele previously worked at Shopify and Zapper, and is still an active director and a YC-listed founder, but the site's 'Our founding team' section now shows only Cumin and Baudoin. CEO Baptiste Cumin (French national, resident in Portugal per Companies House) is listed by YC as an alumnus of McGill University's Desautels Faculty of Management, class of 2017, with no other school, followed by six years at Shopify as a Staff AI Engineer on the catalog team. No second source was found for Cumin's McGill degree, so Cumin is not listed until one turns up. COO Augustin Baudoin (French) is omitted: YC lists HEC Paris (2020), Ecole polytechnique (2019) and McGill (2018). The McGill year falls inside the Polytechnique years, consistent with an exchange, and no McGill degree is evidenced. CAP TABLE: the site names no entity ('Copyright 2026 Rastro AI'). The UK operating company Rastro AI Ltd (no. 16164818, incorporated 6 Jan 2025, registered office 45 Fitzroy Street, London) is a subsidiary: its IN01 incorporation filing lists the sole initial shareholder as 'RASTRO, INC', 251 Little Falls Drive, Wilmington, Delaware (all 100 ordinary shares). Its first accounts (period to 31 Jan 2026) show three employees and net liabilities of £267,482, funded by creditors. The individual PSC (Baudoin) holds only the right to appoint directors. The top of the cap table is therefore Rastro, Inc., a Delaware corporation. HQ LEFT EMPTY: YC lists London; no US office was found, and the only US address is the Wilmington registered-agent address (Oro precedent). STATUS: operating. Rastro launched at YC as a home-decor personal shopper ('Rastro: Your personal interior designer') and pivoted to AI for product-catalog operations. FUNDING: only the standard YC deal; aggregators show the same $500K and nothing more."
+    }
+  },
+  {
+    "id": "riskangle",
+    "name": "RiskAngle",
+    "website": "https://www.riskangle.com",
+    "description": "AI tool for law firms and insurers that turns large sets of medical records into structured reports such as medical chronologies and case summaries, with citations back to the source pages. Acquired at the end of 2025 by Hiren Patel and Rewisoft, which now runs it.",
+    "hq_city": "San Francisco",
+    "hq_region": "CA",
+    "hq_country": "US",
+    "industry": "AI",
+    "stage": "Pre-Seed",
+    "status": "Acquired",
+    "founding_year": 2024,
+    "yc_batch": "S'24",
+    "icon_url": "https://www.riskangle.com/_assets/v11/0655119e8213ac5232444c62789f491c86d073ae.png",
+    "founders": [
+      {
+        "id": "bill-chen",
+        "name": "Bill Chen",
+        "role": "Co-Founder",
+        "linkedin": "https://www.linkedin.com/in/billchen99",
+        "x_url": "https://x.com/bill_gy_chen",
+        "wikipedia_url": "",
+        "bio": "Co-founder of RiskAngle. Born in Shanghai, moved to Canada at age nine and was raised primarily in Vancouver, then earned a bachelor's in computer science at Columbia (2021). Previously worked at Retool and Meta; after RiskAngle, joined OpenAI's startups team and now works on its frontier evals team.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "",
+        "canadian_institutions": [],
+        "canadian_city": "Vancouver, BC"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2024",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 500000,
+        "amount_display": "$500K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Y Combinator"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.ycombinator.com/companies/riskangle"
+        ],
+        "notes": "Standard YC deal (Summer 2024 batch)."
+      },
+      {
+        "date": "2025",
+        "round": "Acquired",
+        "kind": "event",
+        "amount_usd": null,
+        "amount_display": "Undisclosed",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.riskangle.com/about",
+          "https://www.ycombinator.com/founders/william-hu"
+        ],
+        "notes": "The company's About page: 'At the end of 2025, RiskAngle was acquired by Hiren Patel and Rewisoft.' Terms not disclosed. The product continues as RiskAngle, Inc. (A Rewisoft Company).",
+        "acquirer": "Rewisoft"
+      }
+    ],
+    "capital_raised_usd": 500000,
+    "capital_raised_display": "$500K",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.ycombinator.com/companies/riskangle",
+        "https://www.ycombinator.com/founders/bill-chen",
+        "https://www.ycombinator.com/founders/william-hu",
+        "https://chillben.com/about.html",
+        "https://billgychen.com/",
+        "https://github.com/billchen99",
+        "https://www.riskangle.com/",
+        "https://www.riskangle.com/about",
+        "https://www.riskangle.com/terms-of-service"
+      ],
+      "last_verified": "",
+      "notes": "Found by the YC Summer 2024 (S'24) sweep. FOUNDER: Bill Chen was raised in Canada. The YC bio reads 'Born in Shanghai and raised primarily in Vancouver, Canada', and Chen's own site (chillben.com, formerly billgychen.com) says 'I moved to Canada when I was 9 and got my Bachelors from Columbia' (BS computer science, Columbia, 2021). Chen therefore went through school in the Vancouver area, including high school, before Columbia; the school itself is not named in any source found, and citizenship is not claimed. Later roles: Retool and Meta; after RiskAngle, OpenAI's startups team and now its frontier evals team. Co-founder William Hu (Yale; now at Anthropic) has no known Canadian link and is omitted. STATUS: Acquired. The About page says 'At the end of 2025, RiskAngle was acquired by Hiren Patel and Rewisoft', and the footer reads '© 2026 RiskAngle, Inc. (A Rewisoft Company)'. William Hu's YC bio says 'Previously founded RiskAngle (acquired in 2025)', and YC lists the company as Inactive. Terms not disclosed; nothing was found on Rewisoft itself. CAP TABLE: RiskAngle, Inc.; the terms of service are governed by Delaware law. The state of incorporation is not stated (Delaware likely). HQ: San Francisco per YC. FUNDING: only the standard YC deal."
+    }
+  },
+  {
+    "id": "spaceium",
+    "name": "Spaceium",
+    "website": "https://spaceium.com",
+    "description": "Builds automated refueling stations in orbit that store and transfer cryogenic and non-cryogenic propellant, and plans to sell fuel as a service to launch vehicles, orbital transfer vehicles, lunar landers and satellite operators. It also offers OpenPort, an androgynous refueling and docking port that any spacecraft maker can license for $1. Its refueling actuator was demonstrated in orbit in February 2026, and an OpenPort xenon-transfer demonstration aboard the ISS is planned.",
+    "hq_city": "",
+    "hq_region": "",
+    "hq_country": "US",
+    "industry": "Industrial",
+    "stage": "Seed",
+    "status": "Private",
+    "founding_year": 2023,
+    "yc_batch": "S'24",
+    "icon_url": "https://spaceium.com/apple-icon",
+    "founders": [
+      {
+        "id": "ashi-dissanayake",
+        "name": "Ashi Dissanayake",
+        "role": "Co-Founder & CEO",
+        "linkedin": "https://www.linkedin.com/in/ashi-dissanayake",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Co-founder and CEO of Spaceium. Earned a Master of Engineering in mechanical engineering at the University of Ottawa (2019-2021), while serving as propulsion team lead for the uOttawa Rocketry team's hybrid rocket engine, after a B.S. in aerospace engineering at Syracuse University (2016). Worked as a mechanical engineer at Ranovus from 2021 to 2023 before going full-time on Spaceium.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Ottawa",
+        "canadian_institutions": [
+          "University of Ottawa"
+        ],
+        "canadian_city": "Ottawa, ON"
+      },
+      {
+        "id": "reza-fetanat",
+        "name": "Reza Fetanat",
+        "role": "Co-Founder & CTO",
+        "linkedin": "https://www.linkedin.com/in/rezafetanat",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Co-founder and CTO of Spaceium. Earned a Bachelor of Applied Science in mechanical engineering at the University of Ottawa (2018-2022), where Fetanat was co-captain and airframe lead of the uOttawa Rocketry team, which launched three rockets. Previously a mechanical design engineer at Arkalumen (2020-2022).",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Ottawa",
+        "canadian_institutions": [
+          "University of Ottawa"
+        ],
+        "canadian_city": "Ottawa, ON"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2025-01-23",
+        "round": "Seed",
+        "kind": "funding",
+        "amount_usd": 6300000,
+        "amount_display": "$6.3M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Initialized Capital"
+        ],
+        "other_investors": [
+          "Y Combinator",
+          "Zeno Ventures"
+        ],
+        "source_urls": [
+          "https://techcrunch.com/2025/01/23/space-re-fueling-startup-spacium-raises-6-3-million/",
+          "https://spaceinsider.tech/?p=27671",
+          "https://payloadspace.com/spaceium-closes-6-3m-seed-round/",
+          "https://www.gunder.com/en/news-insights/client-news/spaceium-announces-dollar63m-seed-financing-for-fueling-in-space"
+        ],
+        "notes": "Oversubscribed $6.3M seed announced 23 Jan 2025, led by Initialized Capital (TechCrunch, Payload, Gunderson). Space Insider names Y Combinator and Zeno Ventures among the participants, plus angels, so the standard YC S24 deal is treated as included in this total and not listed separately. Payload says 15 further VCs and angels took part, unnamed. CB Insights shows $6.8M over 3 rounds, which probably counts YC's $500K separately. No later round found."
+      }
+    ],
+    "capital_raised_usd": 6300000,
+    "capital_raised_display": "$6.3M",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://spaceium.com",
+        "https://spaceium.com/about-us",
+        "https://spaceium.com/news",
+        "https://spaceium.com/news/spaceium-releases-openport",
+        "https://www.ycombinator.com/companies/spaceium-inc",
+        "https://www.ycombinator.com/companies/spaceium-inc/jobs/kq3uAHj-embedded-software-engineer-canada",
+        "https://www.ycombinator.com/founders/985204-ashi-dissanayake",
+        "https://www.ycombinator.com/founders/1009478-reza-fetanat",
+        "https://job-boards.greenhouse.io/spaceium",
+        "https://tsdr.uspto.gov/statusview/sn99414908",
+        "https://obj.ca/spacecraft-refuelling-system-set-for-takeoff/",
+        "https://uottawa.ca/en/news-all/spaceium-enurgen-join-makerlaunch-startup-accelerator-uottawa",
+        "https://techcrunch.com/2025/01/23/space-re-fueling-startup-spacium-raises-6-3-million/",
+        "https://spaceinsider.tech/?p=27671",
+        "https://payloadspace.com/spaceium-closes-6-3m-seed-round/",
+        "https://www.gunder.com/en/news-insights/client-news/spaceium-announces-dollar63m-seed-financing-for-fueling-in-space"
+      ],
+      "last_verified": "",
+      "notes": "Found by the YC Summer 2024 (S'24) sweep. FOUNDER: both co-founders qualify on University of Ottawa engineering degrees. Ashi Dissanayake (CEO): MEng in mechanical engineering, Sept 2019-2021, after a Syracuse B.S. in aerospace engineering (2012-2016); Reza Fetanat (CTO): BASc in mechanical engineering, 2018-2022; both from LinkedIn-derived profile data (enrichment provider; linkedin.com not opened) and matching YC's school fields (uOttawa 2021 and 2022). The Ottawa Business Journal (15 Jul 2024) says 'Spaceium founders Reza Fetanat and Ashi Dissanayake both graduated from the University of Ottawa'; TechCrunch says they met at uOttawa; the company was in uOttawa's MakerLaunch accelerator (June 2023), which admits uOttawa engineering students and recent graduates. CAP TABLE: the site has no legal pages, but USPTO application 99414908 (SPACEIUM, filed 26 Sep 2025) names 'Spaceium Inc.', legal entity type corporation, 'State or Country Where Organized: DELAWARE', and the company's YC job post requires 'physical presence at Spaceium subsidiary located in Ottawa, Canada facility', so the Ottawa operation is a subsidiary of the Delaware parent. Gunderson Dettmer was company counsel on the seed. No Canadian entity was found in search. HQ: left empty. All work happens in Ottawa (YC location, 11 Greenhouse roles in Ottawa paid in CAD, Canadian citizens or PRs only); the only US address is the trademark owner address, 3711 Long Beach Blvd., Suite 4057 #1084, Long Beach, CA, a mailbox-style suite, also picked up by CB Insights and a 'Long Beach-based' news write-up. Same treatment as Oro AI and Alpaca. Founding year 2023 per YC and the CEO's start date; the Ottawa Business Journal says 2022, and the CTO's Spaceium role starts March 2022. STATUS: operating; refueling actuator demonstrated in orbit on Transporter-15 (announced Feb 2026), OpenPort released 10-12 Nov 2026 with an ISS xenon-transfer demo planned via Voyager Technologies. FUNDING: one inclusive $6.3M seed row (see round notes)."
+    }
+  },
+  {
+    "id": "stempad",
+    "name": "Stempad",
+    "website": "https://www.stempad.com",
+    "description": "Browser-based editor for scientific writing and note-taking that puts typed equations, chemical-structure drawing, whiteboard sketches, graphs from data and runnable code in one document. Built for students, educators and research teams, with real-time collaboration, publishing, and export to PDF, LaTeX and Markdown.",
+    "hq_city": "",
+    "hq_region": "",
+    "hq_country": "US",
+    "industry": "Consumer",
+    "stage": "Pre-Seed",
+    "status": "Private",
+    "founding_year": 2024,
+    "yc_batch": "S'24",
+    "icon_url": "https://www.stempad.com/apple-icon-180x180.png",
+    "founders": [
+      {
+        "id": "ralph-rouhana",
+        "name": "Ralph Rouhana",
+        "role": "Founder & CEO",
+        "linkedin": "https://www.linkedin.com/in/ralph-rouhana",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Founder and CEO of Stempad, which began in early 2024 as a tool for taking notes during the final year of a computer engineering degree at the University of Waterloo (2019-2024; YC lists the class of 2024). Through Waterloo co-op, Rouhana interned as a software engineer at BioRender, Paper, SipStack and CAE and as a cloud solution architect at Microsoft.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Waterloo",
+        "canadian_institutions": [
+          "University of Waterloo"
+        ],
+        "canadian_city": "Waterloo, ON"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2024",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 500000,
+        "amount_display": "$500K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Y Combinator"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.ycombinator.com/companies/stempad"
+        ],
+        "notes": "Standard YC deal (Summer 2024 batch)."
+      }
+    ],
+    "capital_raised_usd": 500000,
+    "capital_raised_display": "$500K",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.stempad.com",
+        "https://www.stempad.com/legal/terms-of-service",
+        "https://www.stempad.com/legal/privacy-policy",
+        "https://www.ycombinator.com/companies/stempad",
+        "https://www.ycombinator.com/founders/1948635-ralph-rouhana",
+        "https://archive.uwimprint.ca/?p=28547",
+        "https://www.rdworldonline.com/y-combinator-backed-stempad-tackles-challenges-in-scientific-note-taking/",
+        "https://bizfileonline.sos.ca.gov/api/report/GetImageByNum/207043038192191058218153059230139069024163123056",
+        "https://www.producthunt.com/products/stempad-yc-s24",
+        "https://ekohq.com"
+      ],
+      "last_verified": "",
+      "notes": "Found by the YC Summer 2024 (S'24) sweep. FOUNDER: sole founder Ralph Rouhana studied computer engineering at the University of Waterloo, 2019-2024: YC lists Waterloo with graduation year 2024; LinkedIn-derived profile data (enrichment provider; linkedin.com not opened) gives 'Computer Engineering, Electrical and Electronics Engineering' 2019-2024; Imprint (22 May 2024) describes a 4B (final-year) computer engineering student, and R&D World (Jul 2024) says it was built 'while studying computer and electrical electronics engineering at the University of Waterloo'. Completion of the degree is likely but not stated outright; the years of study qualify either way. CAP TABLE: the terms (updated 08/08/2024) and privacy policy name Stempad Inc., with California governing law and US copyright language. A California Statement of Information, signed by Rouhana on 24 Oct 2024, lists Stempad Inc., entity no. 6434792, formed in Delaware, business type software, agent Registered Agents Inc. This was read from search-engine indexing of bizfileonline.sos.ca.gov; the page is behind an Incapsula bot check and was not opened, so re-read it at source if possible. No Canadian entity found. HQ: left empty. YC lists Toronto with a team of one and the founder is in Canada; the only US address is the principal office on that filing, an apartment at 28 North Almaden Ave, San Jose, probably a YC-period address. STATUS: site, editor and YC page (Active) are live, but the footer still reads (c) 2025 and LinkedIn-derived data shows Rouhana as founder of 'Eko' since Jan 2025 ('Open-source customer care agents') while still listing Stempad as current. ekohq.com (an AI ad agency for e-commerce brands, Delaware governing law) says 'Backed by Y Combinator' and has no YC page of its own, so Stempad may have pivoted into Eko; not confirmed. FUNDING: standard YC deal only; nothing else announced."
+    }
+  },
+  {
+    "id": "synnax",
+    "name": "Synnax",
+    "website": "https://www.synnaxlabs.com",
+    "description": "Software for hardware test and operations teams that combines real-time control, full-rate sensor data storage, operator dashboards, automation and post-test analysis in one platform, as an alternative to stitching together tools like LabVIEW, InfluxDB and Grafana. Used on engines, batteries, valves and manufacturing lines, it integrates with OPC UA, Modbus, EtherCAT, NI and Dewesoft hardware, and the desktop app is free for any use.",
+    "hq_city": "Evergreen",
+    "hq_region": "CO",
+    "hq_country": "US",
+    "industry": "Industrial",
+    "stage": "Pre-Seed",
+    "status": "Private",
+    "founding_year": 2024,
+    "yc_batch": "S'24",
+    "icon_url": "https://www.synnaxlabs.com/favicon.svg",
+    "founders": [
+      {
+        "id": "elham-islam",
+        "name": "Elham Islam",
+        "role": "Co-Founder & CTO",
+        "linkedin": "https://www.linkedin.com/in/elham-islam-/",
+        "x_url": "https://x.com/ElhamIslam_",
+        "wikipedia_url": "",
+        "bio": "Co-founder and CTO of Synnax from 2024 to March 2025. Attended Victoria Park Collegiate Institute in Toronto from 2016 to 2020, serving as president of the school's DECA chapter, and is a fellow of the SHAD Canada enrichment program; then studied computer engineering at the University of Michigan (B.S.E., 2020-2024). Wrote flight software for the Mars Sample Return lander at NASA JPL and developed embedded control systems for laser communication at MIT Lincoln Laboratory.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "Victoria Park Collegiate Institute",
+        "canadian_institutions": [
+          "Victoria Park Collegiate Institute"
+        ],
+        "canadian_city": "Toronto, ON"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2024",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 500000,
+        "amount_display": "$500K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Y Combinator"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.ycombinator.com/companies/synnax"
+        ],
+        "notes": "Standard YC deal (Summer 2024 batch)."
+      }
+    ],
+    "capital_raised_usd": 500000,
+    "capital_raised_display": "$500K",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.synnaxlabs.com/",
+        "https://www.synnaxlabs.com/company",
+        "https://www.synnaxlabs.com/terms",
+        "https://www.synnaxlabs.com/privacy",
+        "https://www.ycombinator.com/companies/synnax",
+        "https://www.ycombinator.com/founders/2215787-elham-islam",
+        "https://www.marcusmillichap.com/properties/301413/3064-whitman-dr-evergreen-co",
+        "https://docs.synnaxlabs.com/blog/rigetti"
+      ],
+      "last_verified": "",
+      "notes": "Found by the YC Summer 2024 (S'24) sweep. FOUNDER: Elham Islam qualifies on four years at Victoria Park Collegiate Institute, a TDSB high school in Toronto (2016-2020). YC's founder page lists the school (class of 2020). LinkedIn-derived profile data (enrichment provider; linkedin.com not opened) gives 2016-2020, DECA chapter president at Victoria Park CI (2017-2020) and a SHAD Canada fellowship. No independent web source was found. Islam then took a B.S.E. in computer engineering at the University of Michigan (2020-2024). DEPARTED: the same data dates the Synnax co-founder role Jan 2024 to Mar 2025, and synnaxlabs.com/company now lists only Emiliano Bonilla (Co-founder and CEO) and Patrick Dotson (Co-founder and CTO); YC still shows Islam as Founder/CTO. Kept on the record because departure does not undo founding (as with Cloudglue and Eureka). Bonilla (aerospace engineering, ex-Firefly) and Dotson (Michigan aerospace, ex-SpaceX) have no known Canadian connection and are not listed. CAP TABLE: terms (effective 27 Oct 2026) are 'an agreement between you and Synnax Labs, Inc., a Delaware corporation', under Colorado law with Jefferson County courts. HQ: the terms, privacy policy and footer give 3064 Whitman Drive, Suite 400, Evergreen, CO 80439, a small office building whose sale listing (Marcus & Millichap, via search summary) names Synnax as a tenant; the footer says 'Proudly built in Denver, CO' and YC lists Denver. Recorded as Evergreen, CO; switch to Denver if the database prefers the metro name. STATUS: operating; Rigetti Computing announced as a customer; legal pages updated Oct-Nov 2026. FUNDING: standard YC deal only. Aggregators claim a $1M pre-seed (Startupintros, Mar 2024) and $1.55M over three rounds (CB Insights), but nothing was announced, so neither is recorded."
+    }
+  },
+  {
+    "id": "understood-care",
+    "name": "Understood Care",
+    "website": "https://understoodcare.com",
+    "description": "Matches Medicare patients with patient advocates who help them find doctors, schedule appointments, coordinate care, apply for benefits and sort out paperwork and medical bills. The service costs patients little or nothing because it is billed through Medicare's patient-navigation codes, and it pairs human advocates with AI automation across all 50 states. Formerly Ply Health, which built payer-enrollment software for behavioral health providers.",
+    "hq_city": "Irvine",
+    "hq_region": "CA",
+    "hq_country": "US",
+    "industry": "Health",
+    "stage": "Seed",
+    "status": "Private",
+    "founding_year": 2024,
+    "yc_batch": "S'24",
+    "icon_url": "https://understoodcare.com/apple-touch-icon.png",
+    "founders": [
+      {
+        "id": "samantha-wu",
+        "name": "Samantha Wu",
+        "role": "Co-Founder & CEO",
+        "linkedin": "https://www.linkedin.com/in/samanthawu/",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Co-founder and CEO of Understood Care (formerly Ply Health), known as Sam Wu in company announcements. Holds an Honours Business Administration (HBA) degree from the Ivey Business School at Western University in London, Ontario (2017), after two years in Western's BMOS finance program. Previously head of business operations at Finni Health (YC W23), director of finance at SiteRx, in strategic finance at Cedar, a private equity associate at the Carlyle Group and an investment banking analyst at Evercore.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "Western University",
+        "canadian_institutions": [
+          "Western University"
+        ],
+        "canadian_city": "London, ON"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 3400000,
+        "amount_display": "$3.4M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "1984 Ventures"
+        ],
+        "other_investors": [
+          "Y Combinator"
+        ],
+        "source_urls": [
+          "https://www.prnewswire.com/news-releases/understood-care-raises-8-4m-to-scale-ai-native-infrastructure-layer-for-patient-advocacy-302713107.html"
+        ],
+        "notes": "Disclosed in the 16 Mar 2026 announcement as part of an $8.4M total: '$3.4M in pre-seed funding led by 1984 Ventures, with participation from Ycombinator.' The standard YC S24 deal is treated as included here, so no separate YC row. Date of the pre-seed not disclosed."
+      },
+      {
+        "date": "2026-03-16",
+        "round": "Seed",
+        "kind": "funding",
+        "amount_usd": 5000000,
+        "amount_display": "$5M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Rethink Education",
+          "Zeal Capital Partners"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.prnewswire.com/news-releases/understood-care-raises-8-4m-to-scale-ai-native-infrastructure-layer-for-patient-advocacy-302713107.html",
+          "https://pulse2.com/understood-care-8-4-million-raised-for-ai-native-patient-advocacy-platform"
+        ],
+        "notes": "'A $5M seed round led by Rethink Education and Zeal Capital Partners', announced 16 Mar 2026 (PR Newswire, datelined New York). No valuation."
+      }
+    ],
+    "capital_raised_usd": 8400000,
+    "capital_raised_display": "$8.4M",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://understoodcare.com",
+        "https://understoodcare.com/hipaa-notice/",
+        "https://www.ycombinator.com/companies/understood-care",
+        "https://www.ycombinator.com/founders/1753723-samantha-wu",
+        "https://www.ycombinator.com/founders/4311795-kevin-bailey",
+        "https://www.ycombinator.com/launches/L9l-ply-health-get-providers-in-network-faster",
+        "https://www.prnewswire.com/news-releases/understood-care-raises-8-4m-to-scale-ai-native-infrastructure-layer-for-patient-advocacy-302713107.html",
+        "https://pulse2.com/understood-care-8-4-million-raised-for-ai-native-patient-advocacy-platform"
+      ],
+      "last_verified": "",
+      "notes": "Found by the YC Summer 2024 (S'24) sweep. FOUNDER: CEO Samantha (Sam) Wu holds an HBA from the Ivey Business School at Western University (2015-2017), after Western's Honours BMOS finance program (2013-2015). Sources: LinkedIn-derived profile data (enrichment provider; linkedin.com not opened) and YC's school field ('Western University', 2017), which is Western in London, Ontario. Co-founder Kevin Bailey (ex-Uber, Postmates and cPanel; earlier founded Kible, a cloud browser, and Rana Computer) lists no school on YC or LinkedIn, and no Canadian tie was found, so Bailey is omitted. Ply Health's other co-founder, David Zhang (per Crunchbase-type aggregators), no longer appears. CAP TABLE: the Terms and Privacy Policy (last updated 15 Dec 2025, published on /hipaa-notice/) say the platform is 'operated by Ply Health Inc., doing business as Understood Care', with Delaware governing law and AAA arbitration in Delaware; the footer reads '(c) 2026 Understood Care, Inc.' The state of incorporation is not stated outright. Clinical services run through 'Kible Health P.A. dba Understood Care' (the site header also says 'Previously Kible Health'). HQ: Irvine, CA per YC, where Bailey is based (Laguna Niguel); the funding release is datelined New York and the support lines are 646 numbers. PIVOT: the S24 company was Ply Health, payer-enrollment software to get behavioral health providers in-network (YC launch); it relaunched as Understood Care, Medicare patient advocacy, with patient care from March 2025. Founding year 2024 is Ply Health's (YC lists 2025 for the relaunch). FUNDING: $8.4M per the company's 16 Mar 2026 release, split into the two rows; YC's participation sits inside the $3.4M pre-seed."
+    }
+  },
+  {
+    "id": "village-labs",
+    "name": "Village Labs",
+    "website": "https://www.villagelabs.com",
+    "description": "Builds AI software for the employee stock ownership plan (ESOP) industry. Its Peninsula platform helps ESOP advisory firms, administrators and lenders keep client data, plan documents and institutional knowledge connected and run recurring workflows, alongside a repurchase-obligation forecasting app and AI advisory services. The company started out helping business owners set up and manage ESOPs.",
+    "hq_city": "New York",
+    "hq_region": "NY",
+    "hq_country": "US",
+    "industry": "Fintech",
+    "stage": "Pre-Seed",
+    "status": "Private",
+    "founding_year": 2023,
+    "yc_batch": "S'24",
+    "icon_url": "https://www.villagelabs.com/favicon.png",
+    "founders": [
+      {
+        "id": "turja-chowdhury",
+        "name": "Turja Chowdhury",
+        "role": "Co-Founder & CTO",
+        "linkedin": "https://www.linkedin.com/in/tchowd",
+        "x_url": "https://x.com/tchowd_",
+        "wikipedia_url": "",
+        "bio": "Co-founder and CTO of Village Labs, leading engineering and its Peninsula platform. Earned a BSc in computer science, with a minor in economics, at Ryerson University (now Toronto Metropolitan University); YC lists the class of 2023. Previously a software developer at Scotiabank, a software engineering consultant at KPMG Canada and an analyst at Ripple Ventures, then a developer at Alchemy, Lazer Technologies and Bitwave.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "Ryerson University",
+        "canadian_institutions": [
+          "Ryerson University"
+        ],
+        "canadian_city": "Toronto, ON"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2024",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 500000,
+        "amount_display": "$500K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Y Combinator"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.ycombinator.com/companies/village-labs"
+        ],
+        "notes": "Standard YC deal (Summer 2024 batch)."
+      }
+    ],
+    "capital_raised_usd": 500000,
+    "capital_raised_display": "$500K",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.villagelabs.com/",
+        "https://www.villagelabs.com/terms-of-service",
+        "https://www.villagelabs.com/privacy-policy",
+        "https://www.ycombinator.com/companies/village-labs",
+        "https://www.ycombinator.com/founders/954558-turja-chowdhury",
+        "https://github.com/tchowd",
+        "https://github.com/tchowd/MindTrack"
+      ],
+      "last_verified": "",
+      "notes": "Found by the YC Summer 2024 (S'24) sweep. FOUNDER: CTO Turja Chowdhury holds a Ryerson University (now TMU) BSc in computer science with a minor in economics. Sources: YC's school field (Ryerson, 2023) and LinkedIn-derived profile data (enrichment provider; linkedin.com not opened; no dates given). A December 2020 repo on Chowdhury's GitHub, MindTrack, says it was built 'for CPS530 - Web Systems Development' (CPS is Ryerson's CS course code), and the GitHub profile is located in Toronto, ON. Earlier roles were Toronto-based (Scotiabank, KPMG Canada, Ripple Ventures, Toronto Machine Learning Society). CEO Roger Cawdette studied at Harvard and left after sophomore year to co-found Finary (YC W21); no Canadian connection, not listed. CAP TABLE: entity unconfirmed. The site footer says only '(c) Village Labs'; the terms and privacy policy (April 2026) name 'Village Labs' with no Inc., no jurisdiction and no governing-law clause. US HQ, so added under the unconfirmed-entity treatment (as with Grade). HQ: the site and terms say 'based in Brooklyn, New York'; YC says New York City. DOMAIN: villagelabs.app now redirects to villagelabs.com. PIVOT: YC describes ESOP setup and management for business owners; the current site sells Peninsula, AI software for ESOP advisory firms, administrators, trustees and lenders, plus repurchase-obligation forecasting and AI advisory. Founded 2023 per the site and YC. FUNDING: standard YC deal only. Dealroom shows a $125K seed and $750K total (New York Ventures, Unpopular Ventures), unannounced, so it is not recorded; PitchBook's $16M under this name looks like a different company."
     }
   }
 ]

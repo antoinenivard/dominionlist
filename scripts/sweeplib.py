@@ -29,12 +29,12 @@ CA_SCHOOL = re.compile(
     r"brock university|memorial university|(?<!rutgers university.)(?<!rutgers.)(?<!new jersey.)new brunswick|acadia|"
     r"st\.? francis xavier|mount allison|trent university|bishop'?s university|"
     r"thompson rivers|ontario(?! christian)|qu[eé]bec|uqam|polytechnique montr|"
-    r"[eé]cole de technologie sup|c[eé]gep|coll[eè]ge (jean|de |brébeuf|notre(?!-dame de jamhour))|"
+    r"[eé]cole de technologie sup|c[eé]gep|coll[eè]ge (jean|de |brébeuf|notre(?![- ]dame de (jamhour|nazareth)))|"
     r"marianopolis|dawson college|vanier college|john abbott|"
     r"vancouver|nova scotia|canada|canadian|ivey|rotman|schulich|desautels|"
     r"sauder|(?<!h\. )smith school|haskayne|telfer|uvic|\bsfu\b|sheridan|seneca|humber|"
     r"\bbcit\b|upper canada college|brebeuf|collegiate(?! school| academy| high school)|"
-    r"(?<!senior )secondary school|st\.? lawrence college|algonquin college|"
+    r"(?<!senior )(?<!higher )secondary school|st\.? lawrence college|algonquin college|"
     r"conestoga|fanshawe|george brown|mohawk college|niagara college|"
     r"vector institute|\bmila\b", re.I)
 CA_BIO = re.compile(
