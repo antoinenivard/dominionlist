@@ -1531,10 +1531,10 @@
           "linkedin": "https://linkedin.com/in/ethan-breit-a7ba81180"
         }
       },
-      "outcome": "held",
-      "db_id": null,
+      "outcome": "added",
+      "db_id": "loombotic",
       "decided": "2026-12-16",
-      "note": "Held 16 Dec 2026: both founders qualify (Crupi: St. Ignatius HS Thunder Bay + U of T eng; Breit: Western Tech Toronto + McGill; both dropped out). Site names Fabraicate, Inc.; a Delaware Fabraicate registered in Texas 10/09/2026, but a CBCA Fabraicate Inc. (1628370-5, Toronto, 2024-08-12) lists both founders as direct 25-50% holders as of 2026-10-11, so the parent is unclear. Add if a US parent is confirmed; exclude if the Canadian corp is the parent. $6.2M raised, including a $5M seed SAFE led by Root Ventures (BetaKit, Dec 8, 2026). HQ and factory in Austin."
+      "note": "Added v1.5.10 on the owner's call (16 Dec 2026) despite the Fabraicate entity ambiguity: Delaware Fabraicate registered in Texas 10/09/2026; CBCA Fabraicate Inc. (1628370-5) listed founders as direct holders as of 2026-10-11. Recheck for a completed flip. Crupi (St. Ignatius HS + U of T) and Breit (Western Tech + McGill)."
     },
     "luthor": {
       "name": "Luthor",
