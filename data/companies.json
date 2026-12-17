@@ -5321,27 +5321,74 @@
         "image_source_page": "https://en.wikipedia.org/wiki/Eric_Migicovsky",
         "image_last_checked_at": "2026-04-12T04:43:04Z",
         "github_username": "ericmigi",
-        "role": ""
+        "role": "Co-Founder & CEO"
+      },
+      {
+        "id": "brad-murray",
+        "name": "Brad Murray",
+        "role": "Co-Founder & CTO",
+        "linkedin": "https://www.linkedin.com/in/bradtgmurray",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Co-founder and CTO of Beeper (YC S'21) from 2021 until its 2024 acquisition by Automattic, then Head of Engineering for Beeper at Automattic. Holds a BASc in Computer Engineering from the University of Waterloo (2004–2009). Previously Pebble's fourth employee, firmware engineering manager and GM of its Kitchener office, then Director of Embedded Software at Fitbit and Senior Engineering Manager at Faire.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Waterloo",
+        "canadian_institutions": [
+          "University of Waterloo"
+        ],
+        "canadian_city": "Waterloo, ON"
       }
     ],
     "funding_rounds": [
+      {
+        "date": "2021",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 125000,
+        "amount_display": "$125K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Y Combinator"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.ycombinator.com/companies/beeper"
+        ],
+        "notes": "Standard YC deal (Summer 2021 batch)."
+      },
       {
         "date": "2021",
         "round": "Series A",
         "kind": "funding",
         "amount_usd": 8000000,
         "amount_display": "$8M",
-        "valuation_usd": 125000000,
-        "valuation_display": "$125M",
-        "lead_investors": [],
-        "other_investors": [
-          "Y Combinator",
-          "Initialized Capital"
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Initialized"
         ],
+        "other_investors": [],
         "source_urls": [
+          "https://techcrunch.com/2024/04/09/wordpress-com-owner-automattic-acquires-multi-service-messaging-app-beeper-for-125m/",
           "https://www.crunchbase.com/organization/beeper"
         ],
-        "notes": ""
+        "notes": "Led by Initialized (TechCrunch, April 2024). The $125M figure earlier on this row was the reported acquisition price, not a Series A valuation."
+      },
+      {
+        "date": "",
+        "round": "Venture",
+        "kind": "funding",
+        "amount_usd": 7875000,
+        "amount_display": "$7.88M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [],
+        "source_urls": [
+          "https://techcrunch.com/2024/04/09/wordpress-com-owner-automattic-acquires-multi-service-messaging-app-beeper-for-125m/"
+        ],
+        "notes": "Not announced. TechCrunch reported that Beeper 'had raised $16 million in outside funding, including an $8 million Series A from Initialized'; this entry is that total less the Series A and the standard $125K YC deal, so its rounds, dates and investors are unknown."
       },
       {
         "date": "2024-04",
@@ -5363,7 +5410,12 @@
     "metadata": {
       "sources": [
         "https://en.wikipedia.org/wiki/Eric_Migicovsky",
-        "https://techcrunch.com/2024/04/09/wordpress-com-owner-automattic-acquires-multi-service-messaging-app-beeper-for-125m/"
+        "https://techcrunch.com/2024/04/09/wordpress-com-owner-automattic-acquires-multi-service-messaging-app-beeper-for-125m/",
+        "https://www.ycombinator.com/companies/beeper",
+        "https://resume-bradtgmurray-com.pages.dev/",
+        "https://buildfromhere.substack.com/p/brad-murray-on-building-things-that",
+        "https://wp-content.co/beeper-joins-automattic/",
+        "https://foundertrace.com/founders/brad-murray/"
       ],
       "valuation_usd": 125000000,
       "valuation_display": "$125M",
@@ -5372,10 +5424,10 @@
       "valuation_confidence": "",
       "valuation_as_of": "2024-04",
       "last_verified": "2026-03-24T20:03:37Z",
-      "notes": ""
+      "notes": "S'21 sweep (Dec 2026): added co-founder and CTO Brad Murray (University of Waterloo BASc, Computer Engineering, 2004-09, per Murray's resume and FounderTrace); Eric Migicovsky's role set to Co-Founder & CEO; the Series A valuation removed (it was the acquisition price) and Initialized set as lead; added the standard YC row and a $7.88M row for the rest of the $16M outside funding TechCrunch reported."
     },
-    "capital_raised_usd": 8125000,
-    "capital_raised_display": "$8.12M"
+    "capital_raised_usd": 16000000,
+    "capital_raised_display": "$16M"
   },
   {
     "id": "betteromics",
@@ -38779,7 +38831,7 @@
     "hq_country": "US",
     "founding_year": 2021,
     "industry": "Health",
-    "stage": "Seed",
+    "stage": "Pre-Seed",
     "status": "Inactive",
     "yc_batch": "S'21",
     "founders": [
@@ -38795,7 +38847,8 @@
           "OCAD University"
         ],
         "wikipedia_url": "",
-        "x_url": ""
+        "x_url": "",
+        "canadian_city": "Toronto, ON"
       },
       {
         "id": "geordie-graham",
@@ -38810,13 +38863,30 @@
           "OCAD University"
         ],
         "wikipedia_url": "",
-        "x_url": ""
+        "x_url": "",
+        "canadian_city": "Waterloo, ON"
+      },
+      {
+        "id": "alex-zvaniga",
+        "name": "Alex Zvaniga",
+        "role": "Co-Founder (former CTO)",
+        "linkedin": "https://www.linkedin.com/in/alexzvaniga",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Co-founder and CTO of Ruta Health (YC S'21, originally mello) from June to October 2021. Earned a Bachelor of Arts in law from Carleton University in Ottawa (2013) after attending Gordon Graydon Memorial Secondary School in Mississauga, Ontario, and later completed a web development diploma at Lighthouse Labs (2018). Earlier an executive recruiter and a junior developer at CarltonOne; since 2022 a full-stack engineer at Paystone.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "Carleton University",
+        "canadian_institutions": [
+          "Carleton University",
+          "Gordon Graydon Memorial Secondary School"
+        ],
+        "canadian_city": "Ottawa, ON"
       }
     ],
     "funding_rounds": [
       {
         "date": "2021-06",
-        "round": "Seed",
+        "round": "Pre-Seed",
         "kind": "funding",
         "amount_usd": 125000,
         "amount_display": "$125K",
@@ -38826,8 +38896,10 @@
           "Y Combinator"
         ],
         "other_investors": [],
-        "source_urls": [],
-        "notes": "YC S'21 standard deal."
+        "source_urls": [
+          "https://www.ycombinator.com/companies/ruta-health"
+        ],
+        "notes": "Standard YC deal (Summer 2021 batch)."
       }
     ],
     "capital_raised_usd": 125000,
@@ -38837,7 +38909,12 @@
       "valuation_usd": null,
       "valuation_display": "",
       "last_verified": "",
-      "notes": ""
+      "notes": "S'21 sweep (Dec 2026): added Alex Zvaniga (Carleton BA, 2013; Gordon Graydon Memorial Secondary School, Mississauga), co-founder and CTO of the company (then mello) from June to October 2021, listed as a former co-founder. The YC row relabelled as the standard Pre-Seed deal.",
+      "sources": [
+        "https://www.ycombinator.com/companies/ruta-health",
+        "https://foundertrace.com/founders/alex-zvaniga/",
+        "https://www.crunchbase.com/organization/mello"
+      ]
     }
   },
   {
@@ -44173,7 +44250,7 @@
     "id": "squire-ai",
     "name": "Squire AI",
     "website": "https://squire.ai",
-    "description": "AI-powered code review tool that writes pull request descriptions, reviews PRs, and implements code review feedback. Helps engineering teams merge PRs quickly. Formerly known as EchoLayer.",
+    "description": "AI-powered code review tool that writes pull request descriptions, reviews PRs, and implements code review feedback. Helps engineering teams merge PRs quickly. Launched as Codex, then renamed EchoLayer before Squire AI.",
     "hq_city": "San Francisco",
     "hq_region": "CA",
     "hq_country": "US",
@@ -44186,7 +44263,7 @@
       {
         "id": "saumil-patel",
         "name": "Saumil Patel",
-        "linkedin": "https://www.linkedin.com/in/saumilpatel",
+        "linkedin": "https://www.linkedin.com/in/saumilptl/",
         "role": "Co-Founder & CEO",
         "bio": "Co-Founder of Squire AI (YC S21). Computer Science from Algonquin College, Ottawa (2010-2013). Previously Co-Founder at Dignified (Toronto) and Senior Software Engineer at Scouts Canada (Ottawa). Left Squire AI Dec 2024, now Co-Founder & CTO at Envoy AI.",
         "canadian_connection_type": "education",
@@ -44210,6 +44287,21 @@
         ],
         "wikipedia_url": "",
         "x_url": "https://x.com/BrandonWaselnuk"
+      },
+      {
+        "id": "karl-clement",
+        "name": "Karl Clement",
+        "role": "Co-Founder & COO",
+        "linkedin": "https://www.linkedin.com/in/karlclement",
+        "x_url": "https://x.com/karlclement",
+        "wikipedia_url": "",
+        "bio": "Co-founder and COO of Squire AI (YC S'21), which launched as Codex, from 2020 to 2025. Holds a Bachelor of Commerce in marketing and finance from the University of Ottawa and has been a self-taught programmer since age 14. Previously a partner and co-founder at the Ottawa digital products lab Dignified and a co-founder of the GIF keyboard PopKey; now a forward deployed engineer at Sourcegraph.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Ottawa",
+        "canadian_institutions": [
+          "University of Ottawa"
+        ],
+        "canadian_city": "Ottawa, ON"
       }
     ],
     "funding_rounds": [
@@ -44255,13 +44347,16 @@
     "metadata": {
       "sources": [
         "https://squire.ai",
-        "https://www.linkedin.com/in/brandonwaselnuk",
-        "https://www.linkedin.com/in/saumilpatel"
+        "https://www.ycombinator.com/companies/squire-ai",
+        "https://venturebeat.com/business/codex-aims-to-enable-engineers-to-collaborate-within-an-ide",
+        "https://foundertrace.com/founders/karl-clement/",
+        "https://socap.ai/karl-clement/",
+        "https://karlclement.onrender.com"
       ],
       "last_verified": "2026-05-07T10:00:00-08:00",
       "valuation_usd": null,
       "valuation_display": "",
-      "notes": ""
+      "notes": "S'21 sweep (Dec 2026): added co-founder and COO Karl Clement (University of Ottawa B.Com., per YC, FounderTrace and Clement's own site; COO in VentureBeat's Dec 2021 seed coverage). Saumil Patel's LinkedIn corrected to the profile YC lists."
     },
     "capital_raised_usd": 4525000,
     "capital_raised_display": "$4.5M",
@@ -69509,6 +69604,968 @@
       ],
       "last_verified": "",
       "notes": "Found by the YC Winter 2022 (W'22) sweep. FOUNDER: Daniel Pronk (co-founder; CFO per YC) is Canadian on his own account, though no birthplace, citizenship statement or school name is published. His About page says that after high school he took a railroad job 'building and maintaining tracks across Western Canada' for three years while 'living at home', and that when his visa expired in Hawaii he 'had to come back to Canada', then worked in Calgary and co-founded Calgary Pixels. His YouTube channel description (as quoted by Feedspot) reads 'business owner from Calgary Alberta, Canada' and the channel's country is Canada; a 2024 Concordia MSc thesis calls him 'A renowned influencer based in Calgary, Alberta'; Stock Unlock's Our Story page says 'Daniel stays in Canada' during the remote YC batch and captions a founders photo 'Alberta, Canada'. Recorded as citizenship (inferred from that account); confirm a high school or birthplace if a source appears. Co-founders Jake Ruth (CEO; SUNY Albany B.S. 2015; New York; FounderTrace shows a PostHog role from Aug 2026) and Nick Puljic (CTO; Columbia computer science; New York; now CTO of Hanover Park) have no known Canadian link and are omitted. CAP TABLE: the Terms of Service and Privacy Policy (last updated Nov 7, 2025) name 'Stock Unlock Inc.', the terms are governed by the laws of the State of New York, and the App Store seller is Stock Unlock Inc. No jurisdiction of incorporation is published; added as a US company with the entity jurisdiction unconfirmed. HQ: YC's directory gives New York City; Jake Ruth and Nick Puljic were in New York at launch (Launch HN, March 2022) and the team is remote, with Daniel Pronk in Calgary. FUNDING: the Our Story page says the company 'has raised over $1.3 million in seed funding from Y Combinator and Goodwater Capital' and dates the raise to March 2022; that total includes YC's W22 money (the page notes YC offered '$375K MFN investments' that year), so it is one inclusive $1.3M seed row with no lead named. Seedtable also shows one $1.3M seed (Jan 2022); a PitchBook snippet shows $500K and lists Team Ignite Ventures. Founding year 2020 from the Our Story page ('founded in 2020 by Jake Ruth and Daniel Pronk'); YC says 2021."
+    }
+  },
+  {
+    "id": "breadcrumbs",
+    "name": "Breadcrumbs",
+    "website": "https://breadcrumbs.io",
+    "description": "Lead and account scoring software for B2B marketing and sales teams. A no-code engine scored leads on fit and engagement using CRM and product data and routed the best ones to sales. MadKudu acquired the company in October 2024 and moved its customers onto the MadKudu platform.",
+    "hq_city": "San Francisco",
+    "hq_region": "CA",
+    "hq_country": "US",
+    "industry": "Enterprise",
+    "stage": "Seed",
+    "status": "Acquired",
+    "founding_year": 2020,
+    "yc_batch": "S'21",
+    "icon_url": "https://breadcrumbs.io/wp-content/uploads/2020/04/cropped-icon-color-400x400.png",
+    "founders": [
+      {
+        "id": "gary-amaral",
+        "name": "Gary Amaral",
+        "role": "Co-Founder & CPO",
+        "linkedin": "https://www.linkedin.com/in/garyamaral/",
+        "x_url": "https://x.com/AmaralGary",
+        "wikipedia_url": "",
+        "bio": "Co-founder and CPO of Breadcrumbs, a lead scoring company acquired by MadKudu in 2024. Holds Canadian and Portuguese citizenship. Earned a B.A. (Hons) in political science from Western University in 2003 and a post-graduate diploma (Hons) in marketing management from George Brown College in 2007, with a Dean's Medal for highest GPA. Before Breadcrumbs, held marketing roles at BlackBerry (2009-2014), Canadian Tire (2015-2016) and Hootsuite (2016-2018), and was VP Marketing at Chargify (2018-2019). Later co-founded Resolut, an AI accounts-receivable startup.",
+        "canadian_connection_type": "education_citizenship",
+        "canadian_institution": "Western University",
+        "canadian_institutions": [
+          "Western University",
+          "George Brown College"
+        ],
+        "canadian_city": "London, ON"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2021",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 125000,
+        "amount_display": "$125K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Y Combinator"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.ycombinator.com/companies/breadcrumbs-io"
+        ],
+        "notes": "Standard YC deal (Summer 2021 batch)."
+      },
+      {
+        "date": "2021-05-10",
+        "round": "Seed",
+        "kind": "funding",
+        "amount_usd": 5400000,
+        "amount_display": "$5.4M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Blue Canyon"
+        ],
+        "other_investors": [
+          "Active Capital",
+          "Primo Ventures",
+          "Hustle Fund",
+          "Stormbreaker"
+        ],
+        "source_urls": [
+          "https://news.crunchbase.com/news/breadcrumbs-bakes-up-5-4m-seed-to-help-companies-grow-revenue/"
+        ],
+        "notes": "Announced May 10, 2021 (Crunchbase News), before the YC batch, with several angel investors also taking part. YC is not named in the announcement, so the YC deal is a separate row. CB Insights' total of $5.53M matches the two rows."
+      },
+      {
+        "date": "2024-10-11",
+        "round": "Acquired",
+        "kind": "event",
+        "amount_usd": null,
+        "amount_display": "Undisclosed",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [],
+        "source_urls": [
+          "https://breadcrumbs.io/blog/breadcrumbs-and-madkudu/",
+          "https://garyamaral.ca/"
+        ],
+        "notes": "MadKudu announced the acquisition on October 11, 2024; terms undisclosed. Breadcrumbs customers were to move to the MadKudu platform. Gary Amaral's site describes the exit as an asset purchase.",
+        "acquirer": "MadKudu"
+      }
+    ],
+    "capital_raised_usd": 5525000,
+    "capital_raised_display": "$5.53M",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.ycombinator.com/companies/breadcrumbs-io",
+        "https://breadcrumbs.io/",
+        "https://breadcrumbs.io/terms/",
+        "https://breadcrumbs.io/privacy-policy/",
+        "https://breadcrumbs.io/blog/breadcrumbs-and-madkudu/",
+        "https://news.crunchbase.com/news/breadcrumbs-bakes-up-5-4m-seed-to-help-companies-grow-revenue/",
+        "https://garyamaral.ca/",
+        "https://www.crunchbase.com/person/gary-amaral",
+        "https://getreditus.com/podcast/s4e12-learnings-advice-from-second-time-saas-founder-with-gary-amarall",
+        "https://www.cbinsights.com/company/breadcrumbs-1/financials"
+      ],
+      "last_verified": "",
+      "notes": "Found by the YC Summer 2021 (S'21) sweep. FOUNDER: co-founder and CPO Gary Amaral qualifies. His own site (garyamaral.ca) lists 'Citizenship Canadian & Portuguese', a B.A. (Hons) in political science from Western University (2003) and a post-graduate diploma (Hons) in marketing management from George Brown College (2007, Dean's List and Dean's Medal); YC lists George Brown College, Western University and the Canadian Securities Institute, and a Crunchbase snippet says he studied at the University of Western Ontario. Career at BlackBerry, Canadian Tire, Hootsuite and Chargify; now Ottawa-based. YC and Crunchbase give his title as CPO; his site and some podcasts say CMO. Co-founders Armando Biondi (CEO; University of Bologna) and Massimo Chieruzzi (CMO), both ex-AdEspresso, have no known Canadian link and are omitted. CAP TABLE: the Terms of Use and Privacy Notice (May 4, 2022) name Breadcrumbs.IO, Inc., with a San Francisco mailing address, California governing law and Los Angeles venue; the state of incorporation is not stated, so the entity is a US corporation with jurisdiction unconfirmed. HQ: San Francisco per YC, Crunchbase News and the legal pages. STATUS: MadKudu acquired Breadcrumbs on October 11, 2024 (company blog); the breadcrumbs.io site still runs as a blog. FUNDING: standard YC deal plus a $5.4M seed led by Blue Canyon (May 10, 2021). Founding year 2020 per YC and Crunchbase News."
+    }
+  },
+  {
+    "id": "buzzle",
+    "name": "Buzzle",
+    "website": "https://buzzle.ai",
+    "description": "Software that analysed recorded sales and customer-success calls with NLP models to surface voice-of-customer trends, competitor mentions and feature requests for product and marketing teams. Incorporated as q&ai Technologies, Inc.; the company is no longer operating.",
+    "hq_city": "Philadelphia",
+    "hq_region": "PA",
+    "hq_country": "US",
+    "industry": "Enterprise",
+    "stage": "Pre-Seed",
+    "status": "Inactive",
+    "founding_year": 2021,
+    "yc_batch": "S'21",
+    "icon_url": "https://bookface-images.s3.amazonaws.com/small_logos/2ce34f759d4f80585125720c0d1863830f0e3ca9.png",
+    "founders": [
+      {
+        "id": "bhairav-mehta",
+        "name": "Bhairav Mehta",
+        "role": "Co-Founder & CEO",
+        "linkedin": "https://www.linkedin.com/in/bhairav-mehta",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Co-founder and CEO of Buzzle (incorporated as q&ai Technologies), which mined recorded sales calls for voice-of-customer insights. Earned an M.Sc. in computer science from the Université de Montréal at Mila in 2020, supervised by Liam Paull and Christopher Pal, with a thesis on robot learning and domain randomization. Began an EECS PhD at MIT with Max Tegmark and left to found Buzzle; earlier did research at NVIDIA Research and NASA's Jet Propulsion Laboratory and completed an undergraduate degree in computer science and applied math at the University of Michigan. Now co-founder and CEO of CharacterQuilt (YC P'26).",
+        "canadian_connection_type": "education",
+        "canadian_institution": "Université de Montréal",
+        "canadian_institutions": [
+          "Université de Montréal"
+        ],
+        "canadian_city": "Montreal, QC"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2021",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 125000,
+        "amount_display": "$125K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Y Combinator"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.ycombinator.com/companies/buzzle"
+        ],
+        "notes": "Standard YC deal (Summer 2021 batch)."
+      }
+    ],
+    "capital_raised_usd": 125000,
+    "capital_raised_display": "$125K",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.ycombinator.com/companies/buzzle",
+        "https://www.ycombinator.com/launches/Gsh-buzzle-call-recordings-voice-of-customer-insights",
+        "https://web.archive.org/web/20220808221430/https://www.buzzle.ai/terms-of-service",
+        "https://web.archive.org/web/20220808214248/https://www.buzzle.ai/about-us",
+        "https://web.archive.org/web/20250425223617/http://buzzle.ai/",
+        "https://bhairavmehta95.github.io",
+        "https://bhairavmehta95.github.io/static/thesis.pdf",
+        "https://dead-startups-neon.vercel.app/companies/buzzle"
+      ],
+      "last_verified": "",
+      "notes": "Found by the YC Summer 2021 (S'21) sweep. FOUNDER: CEO Bhairav Mehta qualifies through a completed Université de Montréal M.Sc. in computer science (Informatique) at Mila, 2018-2020; the thesis title page on his site reads 'Maître ès sciences (M.Sc.) en Informatique' (June 2020). He is already in the DB as co-founder and CEO of CharacterQuilt (P'26), whose entry has the full verification. Co-founders Adithya Ramanathan (CTO) and Michael Staunton are University of Michigan alumni with no known Canadian link and are omitted. CAP TABLE: the archived Terms of Service (effective July 17, 2021) name 'q&ai Technologies, Inc. DBA Buzzle', governed by New Jersey law; the state of incorporation is not stated. Bhairav's site called q&ai 'a Creative Destruction Lab-backed startup', but nothing points to a Canadian entity, so it is treated as a US corporation with jurisdiction unconfirmed. HQ: Philadelphia, PA per YC (one aggregator says New York). STATUS: YC lists Buzzle as Inactive; buzzle.ai now resolves to a domain-auction 'sold' page (archived April 2025); an aggregator puts the wind-down around March 2023. FUNDING: only the standard YC deal is itemised. The 2022 About page says Buzzle was backed by Yoshua Bengio, YC and 'some of the best funds, operators, and angels in the valley', with no amounts; CB Insights reportedly shows $500K in total, unconfirmed. Founding year 2021 per YC, though q&ai existed by early 2021."
+    }
+  },
+  {
+    "id": "flowbo",
+    "name": "Flowbo",
+    "website": "https://www.flowbo.co",
+    "description": "Financing marketplace for online creators and e-commerce sellers. Creators uploaded signed brand-deal contracts and invoices and received an advance for a 1-4% fee instead of waiting 30 to 90 days to be paid, and Flowbo planned to package such receivables into factoring products for investors. The service was US-only and the company is no longer active.",
+    "hq_city": "Los Angeles",
+    "hq_region": "CA",
+    "hq_country": "US",
+    "industry": "Fintech",
+    "stage": "Pre-Seed",
+    "status": "Inactive",
+    "founding_year": 2021,
+    "yc_batch": "S'21",
+    "icon_url": "https://uploads-ssl.webflow.com/60cb5f56c3b31702dd6b1934/60cff87f347c3985631c1b59_Flowbo-Icon-Color.jpg",
+    "founders": [
+      {
+        "id": "daniel-kang",
+        "name": "Daniel Kang",
+        "role": "Co-Founder",
+        "linkedin": "https://www.linkedin.com/in/daniel-s-kang/",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Co-founder of Flowbo, which advanced cash to online creators against signed brand-deal invoices. Earned a Bachelor of Commerce from McGill University's Desautels Faculty of Management in 2016 and later studied public policy at the University of Oxford. Worked in consulting at BCG and Oliver Wyman, then as an investment professional at SoftBank Vision Fund focused on fintech, serving as a board observer at Auto1 Group. Grew up in a low-income immigrant family and later wrote The Super Upside Factor (Wiley, 2025).",
+        "canadian_connection_type": "education",
+        "canadian_institution": "McGill University",
+        "canadian_institutions": [
+          "McGill University"
+        ],
+        "canadian_city": "Montreal, QC"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2021",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 125000,
+        "amount_display": "$125K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Y Combinator"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.ycombinator.com/companies/flowbo-inc"
+        ],
+        "notes": "Standard YC deal (Summer 2021 batch)."
+      }
+    ],
+    "capital_raised_usd": 125000,
+    "capital_raised_display": "$125K",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.ycombinator.com/companies/flowbo-inc",
+        "https://www.flowbo.co/",
+        "https://www.flowbo.co/terms-of-service",
+        "https://www.flowbo.co/privacy-policy",
+        "https://giving.mcgill.ca/all-stories/made-share-my-voice",
+        "https://www.mcgill.ca/desautels/node/2016585",
+        "https://www.ladderworks.co/blogs/spiffys-blog/daniel-kang-new-funding-for-online-creators",
+        "https://www.producthunt.com/posts/flowbo"
+      ],
+      "last_verified": "",
+      "notes": "Found by the YC Summer 2021 (S'21) sweep. FOUNDER: Daniel Kang qualifies through a completed McGill Bachelor of Commerce: McGill's giving site lists 'Daniel Shin Un Kang, BCom'16, Co-Founder, Flowbo', and a Desautels feature calls him 'Daniel Kang (BCom'16)'. YC's bio says he studied policy and finance at Oxford and McGill; a 2021 profile and book bios say finance at McGill and a Master of Public Policy at Oxford. Co-founder Norman Yu (YC lists Stanford and Princeton) has no known Canadian link and is omitted. CAP TABLE: the Terms of Service and Privacy Policy (April 14, 2021) name Flowbo Inc, governed by California law; the service was 'only available in the US'. State of incorporation not stated, so the entity is a US corporation with jurisdiction unconfirmed. HQ: Los Angeles, CA per YC (Dealroom says Mountain View). STATUS: YC lists Flowbo as Inactive with a team of 2, and flowbo.co is an unchanged 2021 beta page with placeholder text; Daniel now writes and speaks as an author. FUNDING: only the standard YC deal is itemised. The site says Flowbo was backed by Monzo co-founder Jonas Templestein, HOF Capital and Unshackled Ventures, with no amounts; CB Insights reportedly shows $130K in total."
+    }
+  },
+  {
+    "id": "levro",
+    "name": "Levro",
+    "website": "https://www.levro.com",
+    "description": "Multicurrency business account and global payments platform. US and international companies could hold, convert and pay in 30+ currencies, send mass payouts to vendors and contractors, and collect W-8 and W-9 forms and generate 1099s, with deposit accounts and cards issued through partner banks. The company appears to have wound down around the start of 2026.",
+    "hq_city": "San Francisco",
+    "hq_region": "CA",
+    "hq_country": "US",
+    "industry": "Fintech",
+    "stage": "Pre-Seed",
+    "status": "Inactive",
+    "founding_year": 2021,
+    "yc_batch": "S'21",
+    "icon_url": "https://cdn.prod.website-files.com/644a834f2040ea6c30573a10/64514984cbf616a1b40d58b9_icon.png",
+    "founders": [
+      {
+        "id": "cathy-han",
+        "name": "Cathy Han",
+        "role": "Co-Founder (former CEO)",
+        "linkedin": "https://www.linkedin.com/in/cathyhan/",
+        "x_url": "https://x.com/cathyxhan",
+        "wikipedia_url": "",
+        "bio": "Co-founder and former CEO of Levro, a multicurrency business account and payments platform. Earned a Bachelor of Commerce in finance from the University of British Columbia's Sauder School of Business in 2011 and later an MBA from Harvard Business School. Previously co-founded 42 Technologies (YC W14), a retail analytics company that started in Canada before moving to San Francisco, and was named to Forbes 30 Under 30. Has since left Levro and now leads Tokenize as co-founder and CEO.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of British Columbia",
+        "canadian_institutions": [
+          "University of British Columbia"
+        ],
+        "canadian_city": "Vancouver, BC"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2021",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 125000,
+        "amount_display": "$125K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Y Combinator"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.ycombinator.com/companies/levro"
+        ],
+        "notes": "Standard YC deal (Summer 2021 batch)."
+      }
+    ],
+    "capital_raised_usd": 125000,
+    "capital_raised_display": "$125K",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.ycombinator.com/companies/levro",
+        "https://www.levro.com/",
+        "https://web.archive.org/web/20220625201249/https://levro.com/privacy/",
+        "https://web.archive.org/web/20260113040205/https://www.levro.com/",
+        "https://simplify.jobs/c/Levro",
+        "https://www.sauder.ubc.ca/news/sauder-student-earns-top-spot-canadian-entrepreneurial-program",
+        "https://issuu.com/sauder-viewpoints/docs/vp_2014_spring-summer_v21_web",
+        "https://www.startupfest.com/speaker/cathy-han/",
+        "https://share.transistor.fm/s/0d4f76a3",
+        "https://www.cbinsights.com/company/levro/financials"
+      ],
+      "last_verified": "",
+      "notes": "Found by the YC Summer 2021 (S'21) sweep. FOUNDER: co-founder and former CEO Cathy Han qualifies through a completed UBC Bachelor of Commerce in finance: Sauder's Viewpoints magazine (2014) calls her 'Sauder alumna Cathy Han, BCom 2011', a Sauder news item describes her as a fourth-year finance student, and YC and Startupfest bios name the UBC finance degree. Search snippets also show SHAD 2006 (a Canadian high-school enrichment program at Waterloo), but her high school is not confirmed. Her LinkedIn headline (search snippet) now reads 'Co-founder & CEO @ Tokenize | ex Levro (S21 fintech)'. Co-founder Abeer Agrawal (Carnegie Mellon; St. Columba's School, Delhi) has no known Canadian link and is omitted. CAP TABLE: the archived privacy policy (2022) names Levro, Inc. with a San Francisco address; the state of incorporation is not stated, so the entity is a US corporation with jurisdiction unconfirmed. HQ: San Francisco per YC. STATUS: YC still shows Active (team 12), but in December 2026 levro.com shows only 'Reloading...', its pricing, FAQ, legal and blog pages return 404, and Simplify states that Levro told customers to close accounts by November 15, 2025 and shut on January 1, 2026 (no primary notice found). Set to Inactive. FUNDING: only the standard YC deal is itemised. CB Insights reportedly lists $5.13M in total, including a $5M seed with Liquid 2 Ventures, Abstract, Moonfire and FOG Ventures; Simplify shows $130K. No company or press statement was found."
+    }
+  },
+  {
+    "id": "litnerd",
+    "name": "Litnerd",
+    "website": "https://litnerd.com",
+    "description": "Reading and writing club for children, sold to schools and families. It streamed actors into classrooms to act out books, and later offered ebooks, a weekly live meetup, reading tournaments and an in-app currency earned through reading. Litnerd began as TinyBroadway and became an approved vendor to the New York City Department of Education.",
+    "hq_city": "Miami",
+    "hq_region": "FL",
+    "hq_country": "US",
+    "industry": "Consumer",
+    "stage": "Pre-Seed",
+    "status": "Inactive",
+    "founding_year": 2020,
+    "yc_batch": "S'21",
+    "icon_url": "https://bookface-images.s3.amazonaws.com/small_logos/4be81c45a4c22ebb279bdcb6a14289982bd868bd.png",
+    "founders": [
+      {
+        "id": "anisa-mirza",
+        "name": "Anisa Mirza",
+        "role": "Founder & CEO",
+        "linkedin": "https://www.linkedin.com/in/anisa-mirza-2781a045/",
+        "x_url": "https://x.com/theanisamirza",
+        "wikipedia_url": "",
+        "bio": "Founder and CEO of Litnerd, a reading and writing club for kids that worked with New York City public schools. Born in Canada, Anisa moved to Italy and then Pakistan at age six and returned to Hamilton, Ontario about ten years later, then earned a bachelor's degree in psychology and neuroscience at McMaster University (2008-2011). Worked in Hamilton's nonprofit sector and in sales at Top Hat in Toronto, then co-founded Giveffect (YC W15), software for nonprofits, and was named to the 2016 Forbes 30 Under 30 list for social entrepreneurs.",
+        "canadian_connection_type": "birthplace_education",
+        "canadian_institution": "McMaster University",
+        "canadian_institutions": [
+          "McMaster University"
+        ],
+        "canadian_city": "Hamilton, ON"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2021",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 125000,
+        "amount_display": "$125K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Y Combinator"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.ycombinator.com/companies/litnerd"
+        ],
+        "notes": "Standard YC deal (Summer 2021 batch)."
+      }
+    ],
+    "capital_raised_usd": 125000,
+    "capital_raised_display": "$125K",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.ycombinator.com/companies/litnerd",
+        "https://news.ycombinator.com/item?id=28300640",
+        "https://techcrunch.com/2021/07/20/litnerd-streams-live-actors-into-the-classroom-to-help-kids-better-connect-with-reading/",
+        "https://alyssaglai.ca/illuminessence-emagazine/anisa-mirzas-call-to-millennials-give-back-in-whatever-way-you-can",
+        "https://betakit.com/canadian-forbes-top-30-under-30-winners-talk-building-a-business-and-plans-for-2016/",
+        "https://rocketreach.co/anisa-mirza-email_233501492",
+        "https://web.archive.org/web/20250711081621/https://www.litnerd.com/terms-of-service",
+        "https://web.archive.org/web/20250711084627/https://litnerd.com/",
+        "https://litnerd.com/",
+        "https://www.producthunt.com/p/litnerd/litnerd-reading-club-app"
+      ],
+      "last_verified": "",
+      "notes": "Found by the YC Summer 2021 (S'21) sweep. FOUNDER: solo founder Anisa Mirza qualifies by birthplace and education. A 2013 Illuminessence profile (republished by Alyssa Lai) says she 'was born in Canada but moved to Italy and then Pakistan when she was six' and lived there ten years 'before returning to Hamilton'; YC lists McMaster University and a RocketReach snippet gives a McMaster bachelor's in psychology and neuroscience, 2008-2011. BetaKit included her in its 2016 feature on Canadian Forbes 30 Under 30 honourees. CAP TABLE: the Terms of Service (effective June 23, 2020, archived July 2025) name Litnerd Inc., governed by New York law with Eastern District of New York venue; the state of incorporation is not stated, so the entity is a US corporation with jurisdiction unconfirmed. HQ: Miami, FL per YC; TechCrunch (2021) described a New York City company. STATUS: YC still lists Litnerd as Active (team 6), but litnerd.com returns a Wix 'ConnectYourDomain' 404 in every archive capture since September 2025, app.litnerd.com returns an error, and no 2025-26 activity was found; a RocketReach snippet lists Anisa at a stealth startup. Set to Inactive. FUNDING: only the standard YC deal is itemised. The Launch HN thread (Aug 2021) mentions closing a seed round; aggregators disagree (CB Insights $130K with Winklevoss Capital, VentureSouq, Scout Fund and K3 Diversity Ventures; VCBacked $1.5M) and no company or press figure was found. Founding year 2020 from the Litnerd Inc. terms and privacy policy effective June 23, 2020; YC says 2021."
+    }
+  },
+  {
+    "id": "rootly",
+    "name": "Rootly",
+    "website": "https://rootly.com",
+    "description": "Incident management and on-call platform for engineering teams: paging and on-call schedules, incident response run from Slack with automated workflows, status pages and retrospectives, plus an AI SRE agent that helps investigate incidents. Customers include NVIDIA, LinkedIn, Figma and Dropbox.",
+    "hq_city": "",
+    "hq_region": "",
+    "hq_country": "US",
+    "industry": "Enterprise",
+    "stage": "Series A",
+    "status": "Private",
+    "founding_year": 2020,
+    "yc_batch": "S'21",
+    "icon_url": "https://rootly.com/apple-touch-icon.png",
+    "founders": [
+      {
+        "id": "jj-tang",
+        "name": "JJ Tang",
+        "role": "Co-Founder & CEO",
+        "linkedin": "https://www.linkedin.com/in/jjrichardtang/",
+        "x_url": "https://x.com/jjrichardtang",
+        "wikipedia_url": "",
+        "bio": "Co-founder and CEO of Rootly. Born in Canada and spent early childhood with grandparents in Inner Mongolia; later earned a bachelor's degree at Western University (the University of Western Ontario) in London, Ontario, and was a research assistant at its Ivey Business School. Before Rootly, was a senior product manager on Instacart's enterprise business, building offerings responsible for more than 20% of company GMV, and earlier worked at IBM. Named to the Forbes 30 Under 30 2024 list for enterprise technology.",
+        "canadian_connection_type": "birthplace_education",
+        "canadian_institution": "University of Western Ontario",
+        "canadian_institutions": [
+          "University of Western Ontario"
+        ],
+        "canadian_city": "London, ON"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2021-07-08",
+        "round": "Seed",
+        "kind": "funding",
+        "amount_usd": 3200000,
+        "amount_display": "$3.2M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "XYZ Venture Capital"
+        ],
+        "other_investors": [
+          "8VC",
+          "Y Combinator"
+        ],
+        "source_urls": [
+          "https://rootly.com/blog/rootly-announces-3-2-million-in-seed-funding-from-xyz-venture-capital-8vc-y-combinator",
+          "https://techcrunch.com/2021/07/08/rootly-nabs-3-2m-seed-to-build-sre-incident-management-solution-inside-slack/",
+          "https://www.ycombinator.com/companies/rootly"
+        ],
+        "notes": "Led by Ross Fubini at XYZ Venture Capital with 8VC, Y Combinator and angels including Jason Warner, Bharat Mediratta, Max Mullen, Brandon Leonardo, John Lilly and Akshay Kothari. Names YC as an investor and the company's $15.2M total counts YC, so this row includes the Summer 2021 YC deal and there is no separate YC row."
+      },
+      {
+        "date": "2023-08-10",
+        "round": "Series A",
+        "kind": "funding",
+        "amount_usd": 12000000,
+        "amount_display": "$12M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Renegade Partners"
+        ],
+        "other_investors": [
+          "Gradient Ventures",
+          "XYZ Venture Capital"
+        ],
+        "source_urls": [
+          "https://rootly.com/blog/rootly-raises-12-million-from-renegade-partners-google-gradient-ventures-xyz-ventures",
+          "https://techcrunch.com/2023/08/10/incident-response-management-platform-rootly-secures-12m/"
+        ],
+        "notes": "Led by Renegade Partners (Roseanne Wincek joined the board) with Google's Gradient Ventures and XYZ Ventures. The company says this 'brings our total funding to date to $15.2M ($20M CAD)'. No valuation disclosed."
+      }
+    ],
+    "capital_raised_usd": 15200000,
+    "capital_raised_display": "$15.2M",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.ycombinator.com/companies/rootly",
+        "https://rootly.com",
+        "https://rootly.com/legal/terms",
+        "https://rootly.com/legal/privacy",
+        "https://rootly.com/blog/rootly-announces-3-2-million-in-seed-funding-from-xyz-venture-capital-8vc-y-combinator",
+        "https://rootly.com/blog/rootly-raises-12-million-from-renegade-partners-google-gradient-ventures-xyz-ventures",
+        "https://techcrunch.com/2021/07/08/rootly-nabs-3-2m-seed-to-build-sre-incident-management-solution-inside-slack/",
+        "https://techcrunch.com/2023/08/10/incident-response-management-platform-rootly-secures-12m/",
+        "https://mercury.com/blog/founder-stories/memory-bank-jj-tang-rootly",
+        "https://theorg.com/org/rootly/org-chart/jj-tang",
+        "https://redmonk.com/blog/2025/01/15/rmc-jj-tang-on-incident-management/",
+        "https://ised-isde.canada.ca/cc/lgcy/fdrlCrpDtls.html?corpId=16600344",
+        "https://www.deloitte.com/content/dam/assets-zone3/ca/en/docs/about/2025/ca-technology-fast-50-program-winners-2025-en-aoda.pdf",
+        "https://pitchbook.com/profiles/company/469740-34"
+      ],
+      "last_verified": "",
+      "notes": "Found by the YC Summer 2021 (S'21) sweep. FOUNDER: CEO JJ Tang was born in Canada (Mercury founder feature, in Tang's words: 'I was born in Canada but immediately moved back to inner Mongolia') and holds a bachelor's degree from Western University (University of Western Ontario), per YC's school list and TheOrg, which also lists an Ivey Business School research-assistant role; LinkedIn snippets place Tang in Toronto. Co-founder and CTO Quentin Rousseau (Telecom Bretagne; YC bio 'Originally from France') has no known Canadian link and is not listed. CAP TABLE: the terms are 'a binding contract between you and ROOTLY INC.' (California law; 1390 Market Street #2126, San Francisco), and the privacy policy says Rootly, Inc. is certified under the EU-U.S. Data Privacy Framework and subject to the US FTC, a program open only to US organisations. The jurisdiction is not stated, but the Canadian subsidiary Rootly Canada Inc. (CBCA, incorporated 2024-12-17) lists Quentin Rousseau as holding its shares 'Indirectly', with a Wilmington, Delaware registered-agent address for service, consistent with a Delaware parent. HQ: left empty. The only US address, 1390 Market Street #2126, San Francisco, appears on the legal pages and nowhere else; Deloitte's 2025 Canadian Technology Fast 50 lists 'Rootly – Toronto ON' (No. 8, 6,119% growth), a program that requires Canadian headquarters, and the CEO and a Rootly office are in Toronto (Mundo AI precedent). FUNDING: $3.2M seed (July 8, 2021) led by XYZ Venture Capital with 8VC and Y Combinator, recorded as one row that includes the YC deal, and a $12M Series A (Aug 10, 2023) led by Renegade Partners with Gradient Ventures and XYZ; the company gives the total as '$15.2M ($20M CAD)', and PitchBook also shows the Series A as the latest deal. A Better Stack comparison claims a $62M Series B led by Insight Partners in 2025; that matches incident.io's round, not Rootly's, and is not recorded. Founding year 2020 per YC (some directories say January 2021)."
+    }
+  },
+  {
+    "id": "truss",
+    "name": "Truss",
+    "website": "https://trusspayments.com",
+    "description": "Banking and payments platform for US construction businesses: business deposit accounts and Visa charge cards through Thread Bank, bill pay for subcontractors and vendors, invoicing and receivables, and accounting integrations that automate reconciliation. Formerly MazumaGo.",
+    "hq_city": "",
+    "hq_region": "",
+    "hq_country": "US",
+    "industry": "Fintech",
+    "stage": "Seed",
+    "status": "Private",
+    "founding_year": 2018,
+    "yc_batch": "S'21",
+    "icon_url": "https://cdn.prod.website-files.com/67c6ba2c65db234784dea6b9/67c6bb1809bc47efdefe01dc_Truss%20Webclip.png",
+    "founders": [
+      {
+        "id": "matthew-smith",
+        "name": "Matthew Smith",
+        "role": "Founder & CEO",
+        "linkedin": "https://www.linkedin.com/in/matthew-smith250/",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Founder and CEO of Truss. Started the company as MazumaGo in Victoria, BC, in 2018, first as a payments service for small businesses and then for construction. After Baseline Payments bought MazumaGo's Canadian operations in November 2022, the company focused on the US market and took the name Truss in March 2023. Studied computer science in the University of Victoria's B.Sc. program and also attended Camosun College in Victoria.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Victoria",
+        "canadian_institutions": [
+          "University of Victoria",
+          "Camosun College"
+        ],
+        "canadian_city": "Victoria, BC"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2021",
+        "round": "Seed",
+        "kind": "funding",
+        "amount_usd": 635000,
+        "amount_display": "$635K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "eFund"
+        ],
+        "other_investors": [
+          "Mother Trucker Capital",
+          "Ryan Holmes"
+        ],
+        "source_urls": [
+          "https://ncfacanada.org/?p=59123"
+        ],
+        "notes": "Raised as MazumaGo (Victoria, BC): 'over $800,000 led by Angel Investment Fund eFund', with Mother Trucker Capital and Hootsuite's Ryan Holmes (NCFA Canada, April 1, 2021). Currency not stated; taken as CAD and converted at about 0.79 USD/CAD (early 2021). Caplight dates the round Mar 23, 2021. eFund and Ryan Holmes still appear among Truss's investors."
+      },
+      {
+        "date": "2024-10-25",
+        "round": "Seed",
+        "kind": "funding",
+        "amount_usd": 5000000,
+        "amount_display": "$5M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Bonfire Ventures"
+        ],
+        "other_investors": [
+          "Crosslink Capital",
+          "Y Combinator"
+        ],
+        "source_urls": [
+          "https://www.bonfirevc.com/news/why-we-invested-in-truss"
+        ],
+        "notes": "Bonfire Ventures: 'Truss has raised $5M in seed funding led by Bonfire Ventures, with participation from Crosslink Capital, Y Combinator, and others' (post dated October 25, 2024). Names YC, so per the S'21 convention this row includes the Summer 2021 YC deal and there is no separate YC row. Caplight shows a $4M seed on Oct 21, 2022 that may be part of this total."
+      }
+    ],
+    "capital_raised_usd": 5635000,
+    "capital_raised_display": "$5.63M",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.ycombinator.com/companies/truss",
+        "https://www.ycombinator.com/companies/truss/jobs/fy6QCnu-senior-full-stack-engineer-ai-native",
+        "https://www.ycombinator.com/companies/truss/jobs/4MGN4uw-growth-engineer",
+        "https://trusspayments.com",
+        "https://trusspayments.com/legal/terms-of-service",
+        "https://trusspayments.com/legal/privacy-policy",
+        "https://trusspayments.com/blog-posts/new-look-new-style-new-name-same-great-product",
+        "https://www.fintech.ca/2022/11/09/baseline-acquisition-mazumago/",
+        "https://ncfacanada.org/?p=59123",
+        "https://techcouver.com/2021/06/11/startup-of-the-week-mazumago/",
+        "https://www.bonfirevc.com/news/why-we-invested-in-truss",
+        "https://www.caplight.com/company/trusspayments",
+        "https://startupgeek.com/funded/truss",
+        "https://tracxn.com/d/companies/truss/__BCW8_XC7S6wncWbZH0TZGMOIl7UalcqWdCERb9U_Nxs/funding-and-investors",
+        "https://theorg.com/org/new-ventures-bc/org-chart/matthew-smith",
+        "https://ised-isde.canada.ca/cbr/srch/api/v1/search?q=Truss%20Payments",
+        "https://www.usestable.com/locations/san-francisco-ca",
+        "https://foundertrace.com/founders/matthew-smith/",
+        "https://www.f6s.com/member/matthewsmith20",
+        "https://www.youtube.com/watch?v=_Isl2ZXmUuc"
+      ],
+      "last_verified": "",
+      "notes": "Found by the YC Summer 2021 (S'21) sweep. FOUNDER: Matthew Smith, the only founder YC lists, has the University of Victoria and Camosun College on YC, and TheOrg says Smith is 'pursuing a degree in Bachelor of Science (B.Sc.) in Computer Science at the University of Victoria'. FounderTrace says Smith studied Computer Science at the University of Victoria (B.Sc. program) and economics at Camosun College, f6s says Smith 'Studied economics and computer science' at UVic, and a MazumaGo interview dates Smith's computer science studies at UVic to 2013. No completed degree is published, but several years in a UVic degree program qualify; Smith built MazumaGo in Victoria from 2018. CAP TABLE: the terms of service are an agreement with 'Truss Payments Inc.', governed by Delaware law with exclusive venue in the Delaware Court of Chancery; the footer reads '© 2026 Truss Payments Inc.' Ontario's registry lists TRUSS PAYMENTS INC. as an extra-provincially registered 'EP FOREIGN WITH SHARE' (non-Canadian) corporation (registered 2024-10-29, since ceased in Ontario), and a separate Truss Payments Canada Inc. was incorporated in Ontario on 2026-08-24, consistent with a Delaware parent and a Canadian subsidiary. Delaware incorporation itself is not stated on the site. MazumaGo's Canadian operations were sold to Baseline Payments in November 2022 'so Smith and his team can focus on the US market' (fintech.ca), and the MazumaGo brand ('the remnant of our previous business in Canada') was retired for Truss on March 13, 2023. HQ: left empty. YC says San Francisco, but the only US address is the terms notice address, 2261 Market St #4415, San Francisco, a Stable virtual-mailbox location (same building as Units); the team works in Calgary (YC job: 'option to work in person with the team in Calgary'), and the one San Francisco engineering role is paid in CAD and can be done remotely in Canada. San Francisco, CA is the alternative if the owner prefers YC's value. FUNDING: MazumaGo's 2021 seed, 'over $800,000' led by eFund (taken as CAD, about US$635K), and a $5M seed led by Bonfire Ventures with Crosslink Capital and Y Combinator (Bonfire, Oct 25, 2024), recorded as including the YC deal. Caplight and Startup Geek also list a $4M seed (Oct 2022) and a $3M round on Apr 27, 2026 (E-Fund lead per Startup Geek, Bonfire per Crustdata); neither has a primary announcement and the 2022 amount may be inside the $5M, so they are not itemised. Aggregator totals range from $4.77M (Tracxn) to $8.15M (Caplight). Founding year 2018 (fintech.ca: 'MazumaGo was founded in Victoria in 2018'); YC says 2019."
+    }
+  },
+  {
+    "id": "evidence",
+    "name": "Evidence",
+    "website": "https://evidence.dev",
+    "description": "Business intelligence as code: data teams write reports, dashboards and decision tools in SQL and Markdown with the open-source Evidence framework (Evidence Core). Evidence Studio is the company's enterprise BI platform built on it, adding an AI analytics agent, embedded analytics, access control and governance.",
+    "hq_city": "",
+    "hq_region": "",
+    "hq_country": "US",
+    "industry": "Enterprise",
+    "stage": "Seed",
+    "status": "Private",
+    "founding_year": 2021,
+    "yc_batch": "S'21",
+    "icon_url": "https://evidence.dev/apple-touch-icon.png",
+    "founders": [
+      {
+        "id": "adam-mcaskill",
+        "name": "Adam McAskill",
+        "role": "Co-Founder & CEO",
+        "linkedin": "https://www.linkedin.com/in/adam-mcaskill-74515720/",
+        "x_url": "https://x.com/AdamMcaskill",
+        "wikipedia_url": "",
+        "bio": "Co-founder and CEO of Evidence. Earned a Bachelor of Commerce (Honours) at Queen's University in Kingston (2008–2012). Spent about five years at the Toronto private equity firm Birch Hill Equity Partners, moving from analyst and associate to director of data science, and built the firm's data science team with co-founder Sean Hughes before starting Evidence in 2021.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "Queen's University",
+        "canadian_institutions": [
+          "Queen's University"
+        ],
+        "canadian_city": "Kingston, ON"
+      },
+      {
+        "id": "sean-hughes",
+        "name": "Sean Hughes",
+        "role": "Co-Founder & COO",
+        "linkedin": "https://www.linkedin.com/in/hughessean",
+        "x_url": "https://x.com/SeanHughes92",
+        "wikipedia_url": "",
+        "bio": "Co-founder and COO of Evidence. Studied at Western University from 2010 and completed an Honors Business Administration (HBA) with distinction at the Ivey Business School in 2014. Was director of data science at Birch Hill Equity Partners in Toronto (2020–2021), where the two founders built the data science team, before starting Evidence in 2021.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "Ivey Business School at Western University",
+        "canadian_institutions": [
+          "Ivey Business School at Western University"
+        ],
+        "canadian_city": "London, ON"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2023-09-14",
+        "round": "Seed",
+        "kind": "funding",
+        "amount_usd": 2100000,
+        "amount_display": "$2.1M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "A.Capital"
+        ],
+        "other_investors": [
+          "SV Angel",
+          "Y Combinator",
+          "Tristan Handy",
+          "Joe Morrissey",
+          "Tido Carriero"
+        ],
+        "source_urls": [
+          "https://evidence.dev/blog/fundraise-and-cloud/",
+          "https://techcrunch.com/2023/09/13/evidence-business-intelligence-open-source-code/"
+        ],
+        "notes": "'We've raised a $2.1 million seed round led by A.Capital, with participation from SV Angel, Y Combinator, Tristan Handy of dbt, Joe Morrissey, Tido Carriero, and several other angel investors' (company blog, Sep 14, 2023). Names YC, so this row includes the Summer 2021 YC deal and there is no separate YC row. Aggregators show a $125K YC pre-seed (Aug 2021) plus a $2.08M seed, about $2.2M in total."
+      }
+    ],
+    "capital_raised_usd": 2100000,
+    "capital_raised_display": "$2.1M",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.ycombinator.com/companies/evidence",
+        "https://evidence.dev",
+        "https://evidence.dev/about",
+        "https://evidence.dev/jobs",
+        "https://evidence.dev/legal/terms",
+        "https://evidence.dev/legal/privacy",
+        "https://evidence.dev/blog/fundraise-and-cloud/",
+        "https://techcrunch.com/2023/09/13/evidence-business-intelligence-open-source-code/",
+        "https://theorg.com/org/evidence/org-chart/adam-mcaskill",
+        "https://village.ai/person/sean-hughes-NjIxMDA1ODA",
+        "https://ised-isde.canada.ca/cc/lgcy/fdrlCrpDtls.html?corpId=13248038",
+        "https://www.usestable.com/locations/new-york-ny"
+      ],
+      "last_verified": "",
+      "notes": "Found by the YC Summer 2021 (S'21) sweep. FOUNDER: CEO Adam McAskill: YC lists Queen's University, and TheOrg gives a Bachelor of Commerce (Honours), Queen's University, 2008–2012, then Birch Hill Equity Partners from 2016 (analyst, associate, director of data science). COO Sean Hughes: YC lists Ivey Business School at Western University, and a Village profile (search snippet; the page itself is behind a bot check) gives an Ivey HBA with Distinction (2012–2014) after Western University study from 2010, then director of data science at Birch Hill (Feb 2020 – Jun 2021). The About page says the two 'built the data science team at Canada's leading private equity fund'. CAP TABLE: the terms are 'made between Evidence Technologies, Inc., a Delaware corporation' and the customer, under Delaware law; the footer reads '© 2026 Evidence Technologies, Inc.' The Canadian operating company, Evidence Technologies Canada, Inc. (CBCA 1324803-8, Toronto), was incorporated on 2021-08-09 as 'EVIDENCE TECHNOLOGIES, INC.' and renamed on 2021-09-30; its register lists both founders as having control 'without owning any shares', consistent with ownership by the Delaware parent. HQ: left empty. YC lists Toronto, both open roles (Software Engineer, Founding GTM Lead) are in Toronto, and the only US address is the privacy-policy contact, 169 Madison Ave #2110, New York, a Stable virtual-mailbox location. FUNDING: $2.1M seed announced Sep 14, 2023, led by A.Capital with SV Angel, Y Combinator, Tristan Handy (dbt) and other angels, recorded as one row that includes the YC deal. No later round found; the product line now includes Evidence Studio with an AI analytics agent."
+    }
+  },
+  {
+    "id": "freterium",
+    "name": "Freterium",
+    "website": "https://freterium.ai",
+    "description": "AI transport management system (TMS) for shippers, distributors and logistics providers. One platform takes in orders (including from emails and PDFs), plans and dispatches long-haul and last-mile trips, tracks in-house and outsourced fleets in real time, manages vehicles and drivers, and automates billing. Customers are mainly in Morocco, Saudi Arabia, the UAE and Tunisia.",
+    "hq_city": "",
+    "hq_region": "",
+    "hq_country": "US",
+    "industry": "Enterprise",
+    "stage": "Seed",
+    "status": "Private",
+    "founding_year": 2018,
+    "yc_batch": "S'21",
+    "icon_url": "https://freterium.ai/apple-icon-180x180.png",
+    "founders": [
+      {
+        "id": "mehdi-cherif-alami",
+        "name": "Mehdi Cherif Alami",
+        "role": "Co-Founder & CEO",
+        "linkedin": "https://www.linkedin.com/in/mehdi-ca/",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Co-founder and CEO of Freterium. Earned a Bachelor of Engineering in civil engineering and applied mechanics from McGill University in 2012 and a master's in strategy and management from ESSEC Business School in 2015. Before Freterium, worked as an engagement manager at Strategy&, PwC's strategy consulting arm (2015–2018), advising clients in the Middle East and Africa, after engineering roles at SNC-Lavalin, SGTM and Bouygues Construction.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "McGill University",
+        "canadian_institutions": [
+          "McGill University"
+        ],
+        "canadian_city": "Montreal, QC"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2022-02",
+        "round": "Seed",
+        "kind": "funding",
+        "amount_usd": 4000000,
+        "amount_display": "$4M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Partech"
+        ],
+        "other_investors": [
+          "Y Combinator",
+          "Flexport",
+          "CDG Invest",
+          "Swiss Founders Fund",
+          "Outlierz Ventures"
+        ],
+        "source_urls": [
+          "https://partechpartners.com/news/freterium-raises-4m-seed-round-disrupt-4-trillion-trucking-industry",
+          "https://techmoran.com/2022/02/17/moroccan-startup-freterium-raises-4m-to-expand-across-the-middle-east-and-north-africa/",
+          "https://www.ycombinator.com/companies/freterium"
+        ],
+        "notes": "$4M seed announced February 17, 2022 (closed December 2021), led by Partech with Y Combinator, Flexport, CDG Invest, Swiss Founders Fund, Outlierz Ventures and angels from the US, Europe, Asia and Africa. The announcement names Y Combinator among the investors, so the standard YC deal (Summer 2021 batch) is treated as part of this row and not listed separately. No valuation disclosed."
+      }
+    ],
+    "capital_raised_usd": 4000000,
+    "capital_raised_display": "$4M",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.ycombinator.com/companies/freterium",
+        "https://freterium.ai/",
+        "https://freterium.ai/privacy",
+        "https://apps.apple.com/us/app/freterium/id6447266118",
+        "https://icis.corp.delaware.gov/ecorp/entitysearch/NameSearch.aspx",
+        "https://www.wearetech.africa/fr/fils/tech-stars/le-marocain-mehdi-cherif-alami-assure-la-communication-entre-les-acteurs-du-secteur-de-la-logistique",
+        "https://moroccan-capital-intelligence.com/en/data/founders/mehdi-cherif-alami",
+        "https://foundertrace.com/founders/mehdi-cherif-alami/",
+        "https://partechpartners.com/companies/freterium",
+        "https://partechpartners.com/news/freterium-raises-4m-seed-round-disrupt-4-trillion-trucking-industry",
+        "https://techmoran.com/2022/02/17/moroccan-startup-freterium-raises-4m-to-expand-across-the-middle-east-and-north-africa/"
+      ],
+      "last_verified": "",
+      "notes": "Found by the YC Summer 2021 (S'21) sweep. FOUNDER: CEO Mehdi Cherif Alami earned a B.Eng. in civil engineering and applied mechanics at McGill University in 2012 (We Are Tech Africa; Moroccan Capital Intelligence; Crustdata via FounderTrace), a full degree rather than an exchange, then an M.Sc. in strategy and management at ESSEC (2015). His work history includes a 2009 field-engineer stint at SNC-Lavalin. Startup Intros describes his consulting years as McKinsey; Crustdata lists Strategy& (2015 to Dec 2018), which is used here. Co-founder and CPO Omar El Kouhene (CentraleSupélec, Lycée Sainte-Geneviève) has no Canadian link and is omitted. CAP TABLE: Delaware ICIS shows FRETERIUM, INC. (file 6020009), a domestic corporation incorporated June 22, 2021, during the YC batch, and the App Store lists the seller of the Freterium driver app as 'FRETERIUM INC'. The site's terms page is a placeholder and the privacy policy names only 'Freterium'; the Moroccan operating company and its link to the Inc. are not documented, so the parent relationship rests on the Delaware filing and the app publisher. HQ: YC lists Casablanca; the CEO is based in Dubai and the company opened a UAE office in 2021. No US office, so HQ is empty (operations abroad). CB Insights gives 340 South Lemon Avenue, Walnut, CA, a widely used virtual address, not treated as an office. Founding year 2018 per YC and Dealroom; Partech says the product launched in Morocco in 2020. FUNDING: the $4M seed (Partech lead) names YC, so it is one inclusive row. CB Insights shows $4.46M over 5 rounds; the difference is not stated by the company and is not added."
+    }
+  },
+  {
+    "id": "solarmente",
+    "name": "SolarMente",
+    "website": "https://solarmente.es",
+    "description": "Installed rooftop solar panels, batteries and heat pumps for homeowners in Spain with no upfront cost, financed as a monthly subscription paid from energy savings, and offered an app to manage home energy use. The Spanish operating company filed for insolvency in February 2026 and is being liquidated.",
+    "hq_city": "",
+    "hq_region": "",
+    "hq_country": "US",
+    "industry": "Consumer",
+    "stage": "Seed",
+    "status": "Inactive",
+    "founding_year": 2019,
+    "yc_batch": "S'21",
+    "icon_url": "https://bookface-images.s3.amazonaws.com/small_logos/035806d60dbc442073a8d4315d8dc5c0672ee021.png",
+    "founders": [
+      {
+        "id": "victor-gardrinier",
+        "name": "Victor Gardrinier",
+        "role": "Co-Founder",
+        "linkedin": "https://www.linkedin.com/in/victor-gardrinier/",
+        "x_url": "https://x.com/GrdrVictor",
+        "wikipedia_url": "",
+        "bio": "Co-founded SolarMente in 2019 and ran its finance, operations and technology until 2025, growing it to about $10M in annual recurring revenue. Holds a BBA in financial engineering from HEC Montréal, where Gardrinier co-founded the student entrepreneurship hub YEP, and was an associate at Front Row Ventures, the Montreal-based student-run venture fund (2017–2018). Earlier interned at Microsoft (2015) and built an Ethereum-based peer-to-peer solar energy app with a ConsenSys grant. Joined Mio as a founding engineer in 2026.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "HEC Montréal",
+        "canadian_institutions": [
+          "HEC Montréal"
+        ],
+        "canadian_city": "Montreal, QC"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2021",
+        "round": "Seed",
+        "kind": "funding",
+        "amount_usd": 2000000,
+        "amount_display": "$2M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [
+          "Y Combinator"
+        ],
+        "source_urls": [
+          "https://techcrunch.com/2024/03/11/solarmente-solar-energy-spain-dicaprio/",
+          "https://www.ycombinator.com/companies/solarmente"
+        ],
+        "notes": "Gardrinier told TechCrunch (March 2024): 'with our YC round, the first $2 million seed round'. The first seed is stated to include the YC round, so the standard YC deal (Summer 2021 batch) is treated as part of this row and not listed separately. Lead and exact date not disclosed."
+      },
+      {
+        "date": "",
+        "round": "Seed",
+        "kind": "funding",
+        "amount_usd": 3000000,
+        "amount_display": "$3M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [
+          "Leonardo DiCaprio",
+          "Climate Capital",
+          "Soma Capital",
+          "Plug and Play"
+        ],
+        "source_urls": [
+          "https://www.ycombinator.com/companies/solarmente",
+          "https://techcrunch.com/2024/03/11/solarmente-solar-energy-spain-dicaprio/",
+          "https://www.trysignalbase.com/news/funding/empowerment-through-clean-energy-solarmente-closes-2m-seed-funding-round"
+        ],
+        "notes": "Not announced. The company says it raised $5M in equity from YC, Climate Capital, Soma Capital, Plug & Play, Leonardo DiCaprio and others (YC profile; Gardrinier's YC bio says the same). This row is that total less the $2M first seed, so the round names, dates and split are undisclosed. It includes the 2024 seed round in which DiCaprio invested (TechCrunch, March 11, 2024; amount not disclosed); Signalbase reported that round as €2M in October 2024, which the company has not confirmed. Debt raised to finance installations (about $50M per the company) is not counted."
+      },
+      {
+        "date": "2026-02",
+        "round": "Wind Down",
+        "kind": "event",
+        "amount_usd": null,
+        "amount_display": "—",
+        "valuation_usd": null,
+        "valuation_display": "Inactive",
+        "lead_investors": [],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.lavanguardia.com/economia/20260424/11521284/fotovoltaica-solarmente-entra-concurso-acreedores.html",
+          "https://asest.es/story/startup-fotovoltaica-concurso-acreedores/"
+        ],
+        "notes": "The Spanish operating company, SolarMente SL, filed for insolvency (concurso de acreedores) in early February 2026 at Barcelona Commercial Court No. 11 with about €197,000 of debt. It was declared under the micro-enterprise procedure with no business activity, and residual assets are being liquidated (La Vanguardia, April 24, 2026). CEO Wouter Draijer announced his departure in August 2025 and Gardrinier left the same month. The status of the Delaware parent is not known."
+      }
+    ],
+    "capital_raised_usd": 5000000,
+    "capital_raised_display": "$5M",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.ycombinator.com/companies/solarmente",
+        "https://solarmente.es",
+        "https://icis.corp.delaware.gov/ecorp/entitysearch/NameSearch.aspx",
+        "https://www.boe.es/borme/dias/2022/03/24/pdfs/BORME-A-2022-58-08.pdf",
+        "https://infonif.economia3.com/ficha-empresa/solarmente-sl",
+        "https://www.crunchbase.com/organization/solarmente",
+        "https://startupintros.com/people/victor-gardrinier",
+        "https://foundertrace.com/founders/victor-gardrinier/",
+        "https://socap.ai/victor-gardrinier/",
+        "https://techcrunch.com/2024/03/11/solarmente-solar-energy-spain-dicaprio/",
+        "https://www.lavanguardia.com/economia/20260424/11521284/fotovoltaica-solarmente-entra-concurso-acreedores.html",
+        "https://asest.es/story/startup-fotovoltaica-concurso-acreedores/",
+        "https://www.thenewbarcelonapost.com/en/solarmente-reaches-profitability-and-will-close-this-year-with-7-3-million-in-revenue/",
+        "https://www.trysignalbase.com/news/funding/empowerment-through-clean-energy-solarmente-closes-2m-seed-funding-round"
+      ],
+      "last_verified": "",
+      "notes": "Found by the YC Summer 2021 (S'21) sweep. FOUNDER: Victor Gardrinier (co-founder; finance, operations and technology) studied economics, finance and mathematics at HEC Montréal (Crustdata via FounderTrace); Startup Intros gives the credential as a BBA in financial engineering. No graduation year was found, but the Montreal ties span years: he co-founded YEP, an entrepreneurship hub at HEC Montréal (SoCap), and was an associate at Front Row Ventures in Montreal from February 2017 to January 2018 (LinkedIn search snippet); SoCap also lists studies at Universidad Adolfo Ibáñez, consistent with an outbound exchange from HEC. TechCrunch (2024) calls him a French national who studied at HEC Montréal and Stanford; La Vanguardia and The New Barcelona Post call him Canadian. Citizenship is not confirmed, so the connection is recorded as education. Co-founder and former CEO Wouter Draijer (Dutch; Pompeu Fabra, Utrecht, Rotterdam Business School) has no Canadian link and is omitted. CAP TABLE: Delaware ICIS shows SOLARMENTE, INC. (file 5996909), a domestic corporation incorporated June 11, 2021. The official BORME of March 24, 2022 (act 130034) records for SOLARMENTE S.L. (CIF B67493056, Barcelona) 'DECLARACION DE UNIPERSONALIDAD. SOCIO UNICO: SOLARMENTE INC.', and no later loss of single-shareholder status appears in the registry history. Crunchbase gives the legal name as Solarmente Inc. US parent documented. HQ: YC lists Barcelona; the SL moved to L'Hospitalet de Llobregat in December 2024. No US office, so HQ is empty (operations abroad). STATUS: YC marks the company Inactive; the SL filed for insolvency in February 2026 with no business activity and is being liquidated; solarmente.es no longer serves the site (HTTPS fails, HTTP returns 404), so the icon is the YC directory logo. Founding year 2019: the SL was registered in August 2019 and began operations on September 1, 2019 (BORME); press says 2020 and YC says 2021. FUNDING: $2M first seed including the YC round (Gardrinier to TechCrunch), plus a $3M 'not announced' row to reach the company-stated $5M equity total. Debt is not tracked."
+    }
+  },
+  {
+    "id": "whaly",
+    "name": "Whaly",
+    "website": "https://whaly.io",
+    "description": "Data and AI platform for consumer-goods and retail sales teams. It connects CRM, store and other company data, then provides sales-performance tracking, retail-execution and perfect-store alerts, a self-service BI layer, a custom app builder and an AI copilot that suggests next actions. It started as a self-service business intelligence tool.",
+    "hq_city": "",
+    "hq_region": "",
+    "hq_country": "US",
+    "industry": "Enterprise",
+    "stage": "Seed",
+    "status": "Private",
+    "founding_year": 2021,
+    "yc_batch": "S'21",
+    "icon_url": "https://whaly.io/favicon.png",
+    "founders": [
+      {
+        "id": "florian-buguet",
+        "name": "Florian Buguet",
+        "role": "Co-Founder & COO",
+        "linkedin": "https://www.linkedin.com/in/florian-buguet-a1150812/",
+        "x_url": "https://x.com/flobbgt",
+        "wikipedia_url": "",
+        "bio": "Co-founder and COO of Whaly. Earned a BBA in finance and management from HEC Montréal in 2010, with a 2009 analyst internship at the Montreal strategy firm SECOR, then an MSc in business analytics from Warwick Business School (2012). Previously worked in restructuring at Deloitte (2014–2016) and spent four years at the data-marketing platform mediarithmics, rising to head of customer success (2016–2020).",
+        "canadian_connection_type": "education",
+        "canadian_institution": "HEC Montréal",
+        "canadian_institutions": [
+          "HEC Montréal"
+        ],
+        "canadian_city": "Montreal, QC"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2022-07",
+        "round": "Seed",
+        "kind": "funding",
+        "amount_usd": 1900000,
+        "amount_display": "$1.9M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Redalpine"
+        ],
+        "other_investors": [
+          "Y Combinator",
+          "Kima Ventures"
+        ],
+        "source_urls": [
+          "https://www.redalpine.com/post/whaly-raises-a-1-9m-seed-round-to-transform-business-intelligence",
+          "https://www.thesaasnews.com/news/whaly-raises-1-9-million-in-seed-round/",
+          "https://www.ycombinator.com/companies/whaly"
+        ],
+        "notes": "$1.9M seed announced July 11, 2022, led by Redalpine (Redalpine Capital VI) with Y Combinator, Kima Ventures and others. The announcement names Y Combinator, so the standard YC deal (Summer 2021 batch) is treated as part of this row and not listed separately. No valuation disclosed."
+      }
+    ],
+    "capital_raised_usd": 1900000,
+    "capital_raised_display": "$1.9M",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.ycombinator.com/companies/whaly",
+        "https://whaly.io/en-us",
+        "https://policies.whaly.io/policies/customer-terms-of-service",
+        "https://policies.whaly.io/policies/privacy-policy",
+        "https://www.pappers.fr/entreprise/whaly-891899718",
+        "https://www.pappers.fr/entreprise/whaly-891899718/comptes/whaly%20-%20Comptes%20sociaux%202021%2014-10-2022.pdf",
+        "https://icis.corp.delaware.gov/ecorp/entitysearch/NameSearch.aspx",
+        "https://foundertrace.com/founders/florian-buguet/",
+        "https://www.redalpine.com/post/whaly-raises-a-1-9m-seed-round-to-transform-business-intelligence",
+        "https://www.thesaasnews.com/news/whaly-raises-1-9-million-in-seed-round/"
+      ],
+      "last_verified": "",
+      "notes": "Found by the YC Summer 2021 (S'21) sweep. FOUNDER: COO Florian Buguet earned a BBA in finance and management at HEC Montréal, finishing in 2010 (Crustdata via FounderTrace; the LinkedIn search snippet lists 'HEC Montreal. BBA Finance and Management.'). He interned at SECOR in Montreal in summer 2009 during the program, so this is a full degree, not an exchange term. He then took an MSc in business analytics at Warwick (2012). CEO Emilien Sanchez (Arts et Métiers, Grenoble EM) and CTO Pierre de Poulpiquet (ENSTA Paris) have no Canadian link and are omitted. Pappers lists Buguet's directeur général mandate at Whaly SAS as a past link; his LinkedIn headline still reads Co-Founder & COO. CAP TABLE: the customer terms and privacy policy name Whaly SAS (SIREN 891 899 718, Montreuil), though the terms are governed by California law with San Francisco venue. Whaly SAS's 2021 annual accounts on Pappers (quoted in a search snippet; the PDF itself returns 403) state that its sole shareholder is 'la société de droit américain « WHALY Inc »'. Delaware ICIS shows WHALY, INC. (file 6031985), a domestic corporation incorporated June 25, 2021, during the YC batch. US parent documented. HQ: YC lists Paris and the SAS is in Montreuil; no US office (CB Insights says New York and ZoomInfo gives a Claymont, DE agent-style address, neither confirmed), so HQ is empty (operations abroad). Founding year 2021 per YC and Redalpine ('founded in January 2021'); the SAS was registered on December 10, 2020. FUNDING: the $1.9M Redalpine-led seed (July 2022) names YC, so it is one inclusive row. CB Insights ($2.4M over 3 rounds) and Seedtable/Caplight (about $2.03M) show slightly more, not stated by the company."
     }
   }
 ]
