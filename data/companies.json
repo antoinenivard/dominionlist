@@ -12285,9 +12285,9 @@
     "id": "decoda-health",
     "name": "Decoda Health",
     "website": "https://decodahealth.com",
-    "description": "AI-powered healthcare platform that automates medical practice operations including patient scheduling, billing, coding, and administrative tasks.",
-    "hq_city": "San Francisco",
-    "hq_region": "CA",
+    "description": "Decoda Health makes an EMR and practice-management platform for med spas, wellness clinics and other elective-care practices. It combines scheduling, charting, payments, memberships, inventory and analytics with AI tools, including a phone front desk that books patients and an ambient scribe that drafts clinical notes.",
+    "hq_city": "",
+    "hq_region": "",
     "hq_country": "US",
     "founding_year": 2023,
     "industry": "Health",
@@ -12326,48 +12326,61 @@
     ],
     "funding_rounds": [
       {
-        "date": "",
+        "date": "2023",
         "round": "Pre-Seed",
         "kind": "funding",
         "amount_usd": 500000,
         "amount_display": "$500K",
         "valuation_usd": null,
         "valuation_display": "",
-        "lead_investors": [],
-        "other_investors": [
+        "lead_investors": [
           "Y Combinator"
         ],
+        "other_investors": [],
         "source_urls": [
-          "https://www.crunchbase.com/organization/decoda-health"
+          "https://www.ycombinator.com/companies/decoda-health"
         ],
-        "notes": ""
+        "notes": "Standard YC deal (Summer 2023 batch)."
       },
       {
-        "date": "",
-        "round": "Pre-Seed",
+        "date": "2025-11",
+        "round": "Seed",
         "kind": "funding",
         "amount_usd": 4500000,
         "amount_display": "$4.5M",
         "valuation_usd": null,
         "valuation_display": "",
-        "lead_investors": [],
-        "other_investors": [],
-        "source_urls": [
-          "https://www.crunchbase.com/organization/decoda-health"
+        "lead_investors": [
+          "Y Combinator"
         ],
-        "notes": ""
+        "other_investors": [
+          "The Fintech Fund",
+          "Graphene Ventures"
+        ],
+        "source_urls": [
+          "https://decodahealth.com/blog/announcing-decoda"
+        ],
+        "notes": "Announced Nov 11, 2025 as a $4.5M seed round led by Y Combinator, with The Fintech Fund, Graphene Ventures and healthcare operators. The post does not say whether the 2023 YC deal is included; if it is, the total is $4.5M."
       }
     ],
     "metadata": {
-      "sources": [],
+      "sources": [
+        "https://www.ycombinator.com/companies/decoda-health",
+        "https://decodahealth.com/terms-conditions",
+        "https://decodahealth.com/blog/announcing-decoda",
+        "https://jobs.ashbyhq.com/decodahealth",
+        "https://ised-isde.canada.ca/cbr/srch/api/v1/search?q=Decoda%20Health",
+        "https://corp.delaware.gov/remoteagts.shtml",
+        "https://betakit.com/meet-the-y-combinator-summer-2023-cohort-startups-with-canadian-connections/"
+      ],
       "last_verified": "2026-09-30T16:00:00-08:00",
       "valuation_usd": null,
       "valuation_display": "",
-      "notes": ""
+      "notes": "Found again by the YC Summer 2023 (S'23) sweep. FOUNDER: Daniyal Afzal and Kevin Cheng (University of Waterloo, not rechecked); BetaKit's Sept 2023 Demo Day roundup calls both Canadians. CAP TABLE: the Terms of Service (updated March 26, 2024) say Decoda Health is 'a company registered in DE, USA' at 1111B S Governors Ave STE 6317, Dover, DE, a registered-agent address (First State Corporate Services). Canada's Business Registries show an Ontario subsidiary, DECODA HEALTH CA INC. (incorporated 2023-10-20, Toronto); the 'CA' name suggests a subsidiary of the US company. An unrelated-looking DECODA LABS INC. (Ontario, 2026-01-01, Toronto) also exists; its link to the company is unconfirmed. HQ: YC now lists Toronto, Canada, and all open roles are 'Toronto Office'. The only US address is the Dover registered agent, so hq_city and hq_region are left empty. FUNDING: standard $500K YC deal (2023) and a $4.5M seed round led by Y Combinator with The Fintech Fund and Graphene Ventures, announced Nov 11, 2025 on the company blog."
     },
-    "capital_raised_usd": 5500000,
-    "capital_raised_display": "$5.5M",
-    "icon_url": "https://decodahealth.com/favicon.ico?favicon.0im2qv5qd8oj3.ico?dpl=dpl_ByAkGSGv5KaKcCNpucTrszTofUBc"
+    "capital_raised_usd": 5000000,
+    "capital_raised_display": "$5M",
+    "icon_url": "https://decodahealth.com/favicon.ico"
   },
   {
     "id": "definite-ai",
@@ -23178,11 +23191,11 @@
     "id": "letter-ai",
     "name": "Letter AI",
     "website": "https://www.letter.ai",
-    "description": "AI-powered legal document automation.",
+    "description": "Letter AI is a revenue-enablement platform for B2B sales teams. It uses generative AI to create and personalise sales collateral and training, runs AI role-play simulations for coaching, and analyses real sales calls to give deal-specific guidance.",
     "hq_city": "Chicago",
     "hq_region": "IL",
     "hq_country": "US",
-    "founding_year": 2020,
+    "founding_year": 2023,
     "industry": "Enterprise",
     "stage": "Series B",
     "status": "Private",
@@ -23247,7 +23260,7 @@
       "last_verified": "2026-08-14T12:00:00-08:00",
       "valuation_usd": null,
       "valuation_display": "",
-      "notes": "Checked 2026-08-14 in full financing sweep — no new round/exit found."
+      "notes": "Checked 2026-08-14 in full financing sweep — no new round/exit found. YC Summer 2023 sweep (17 Dec 2026): description corrected from legal document automation to sales enablement; founding year 2023 per YC. Co-founder Ali Akhtar (UChicago, Michigan Ross) has no Canadian tie."
     },
     "capital_raised_usd": 50600000,
     "capital_raised_display": "$50.6M",
@@ -36329,13 +36342,13 @@
     "name": "RecipeUI",
     "website": "https://recipeui.com",
     "description": "RecipeUI is an open source API testing tool that provides a collaborative experience for developers, product managers, QA, and operations teams to manage API workflows.",
-    "hq_city": "New York",
-    "hq_region": "NY",
+    "hq_city": "San Francisco",
+    "hq_region": "CA",
     "hq_country": "US",
     "founding_year": 2023,
     "industry": "Enterprise",
     "stage": "Seed",
-    "status": "Private",
+    "status": "Inactive",
     "yc_batch": "S'23",
     "founders": [
       {
@@ -36355,34 +36368,33 @@
     ],
     "funding_rounds": [
       {
-        "date": "",
-        "round": "Seed",
+        "date": "2023",
+        "round": "Pre-Seed",
         "kind": "funding",
-        "amount_usd": null,
-        "amount_display": "",
+        "amount_usd": 500000,
+        "amount_display": "$500K",
         "valuation_usd": null,
         "valuation_display": "",
-        "lead_investors": [],
-        "other_investors": [
+        "lead_investors": [
           "Y Combinator"
         ],
+        "other_investors": [],
         "source_urls": [
-          "https://www.crunchbase.com/organization/recipeui"
+          "https://www.ycombinator.com/companies/recipeui"
         ],
-        "notes": ""
+        "notes": "Standard YC deal (Summer 2023 batch)."
       }
     ],
     "metadata": {
       "sources": [
-        "https://www.ycombinator.com/companies/recipeui",
-        "https://www.linkedin.com/in/samuelsan/"
+        "https://www.ycombinator.com/companies/recipeui"
       ],
       "last_verified": "2026-03-24T20:03:37Z",
       "valuation_usd": null,
       "valuation_display": "",
-      "notes": ""
+      "notes": "Found again by the YC Summer 2023 (S'23) sweep. FOUNDER: Samuel San studied software engineering at the University of Waterloo (YC bio), not rechecked. Co-founder Jeane (named in the YC launch) is not listed by YC and was not checked. HQ: YC lists San Francisco; the earlier New York value had no source. STATUS: the open-source RecipeUI repo is archived (last push 2024-01-05), and recipeui.com renders only the word 'RecipeUI' with its old meta description, so the product appears dormant even though YC still shows Active. CAP TABLE: entity unconfirmed; no Canadian registry hit for RecipeUI. FUNDING: standard YC deal only."
     },
-    "icon_url": "https://bookface-images.s3.amazonaws.com/small_logos/7580790de28f6334e2dd731c6927dfdedd2ba02a.png",
+    "icon_url": "https://recipeui.com/icon.svg",
     "capital_raised_usd": 500000,
     "capital_raised_display": "$500K"
   },
@@ -37740,51 +37752,85 @@
     "id": "reworkd",
     "name": "Reworkd",
     "website": "https://www.reworkd.ai",
-    "description": "An AI automation platform providing a no-code interface for businesses to build AI agents that eliminate tedious and repetitive tasks.",
+    "description": "Building an operating system for law firms in which AI agents carry out legal work for lawyers to review, under the name Docket on YC. The company began as Reworkd, maker of the open-source AgentGPT and later an AI web-scraping platform that was shut down in February 2025.",
     "hq_city": "San Francisco",
     "hq_region": "CA",
     "hq_country": "US",
     "founding_year": 2023,
     "industry": "Enterprise",
     "stage": "Seed",
-    "status": "Inactive",
+    "status": "Private",
     "yc_batch": "S'23",
     "founders": [
       {
+        "id": "srijan-subedi",
+        "name": "Srijan Subedi",
+        "role": "Co-Founder",
+        "linkedin": "https://www.linkedin.com/in/srijansubedi",
+        "x_url": "https://x.com/SrijanSubedii",
+        "wikipedia_url": "",
+        "bio": "Co-founder and COO of Reworkd. Earned a BSc with a combined major in science at the University of British Columbia in Vancouver. Previously a clinical researcher at STEMCELL Technologies and the Centre for Heart Lung Innovation. After the Reworkd product was sunset in February 2025, the company's YC profile was renamed Docket, listing Subedi as its sole founder.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of British Columbia",
+        "canadian_institutions": [
+          "University of British Columbia"
+        ],
+        "canadian_city": "Vancouver, BC"
+      },
+      {
         "id": "asim-shrestha",
         "name": "Asim Shrestha",
+        "role": "Co-Founder (former CEO)",
         "linkedin": "https://www.linkedin.com/in/a-shrestha",
-        "role": "Founder",
-        "bio": "Co-founder & CEO, Mechatronics engineer from University of Waterloo, previously worked at AWS, started with open-source AgentGPT.",
+        "x_url": "https://x.com/asimdotshrestha",
+        "wikipedia_url": "",
+        "bio": "Co-founder and CEO of Reworkd, which grew out of the open-source AgentGPT project. Studied computer science at Simon Fraser University and graduated. Held an AI-related role at the BC Cancer Research Institute, then worked as a software engineer at Amazon Web Services before co-founding Reworkd.",
         "canadian_connection_type": "education",
         "canadian_institution": "Simon Fraser University",
         "canadian_institutions": [
           "Simon Fraser University"
         ],
+        "canadian_city": "Burnaby, BC"
+      },
+      {
+        "id": "adam-watkins",
+        "name": "Adam Watkins",
+        "role": "Co-Founder (former CTO)",
+        "linkedin": "",
+        "x_url": "",
         "wikipedia_url": "",
-        "x_url": "https://x.com/asimdotshrestha"
+        "bio": "Co-founder and CTO of Reworkd. Studied computer science at Simon Fraser University and graduated. Held an AI-related role at the BC Cancer Research Institute, then worked as a software engineer at Article before co-founding Reworkd.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "Simon Fraser University",
+        "canadian_institutions": [
+          "Simon Fraser University"
+        ],
+        "canadian_city": "Burnaby, BC"
       }
     ],
     "funding_rounds": [
       {
-        "date": "",
+        "date": "2023-05",
         "round": "Pre-Seed",
         "kind": "funding",
         "amount_usd": 1250000,
         "amount_display": "$1.25M",
         "valuation_usd": null,
         "valuation_display": "",
-        "lead_investors": [],
+        "lead_investors": [
+          "Panache Ventures"
+        ],
         "other_investors": [
           "Y Combinator"
         ],
         "source_urls": [
-          "https://www.crunchbase.com/organization/reworkd"
+          "https://betakit.com/yc-backed-reworkd-secures-1-65-million-cad-to-build-ai-agents-for-business-tasks/",
+          "https://techcrunch.com/2024/07/24/reworkd-paul-graham-nat-friedman-daniel-gross-scrape-ai-agents/"
         ],
-        "notes": ""
+        "notes": "Announced July 18, 2023: CA$1.65M (US$1.25M) from Panache Ventures and Y Combinator (BetaKit). The CEO said Panache led the round. YC is named, so the standard YC deal (Summer 2023 batch) is treated as part of this round, with no separate row."
       },
       {
-        "date": "",
+        "date": "2024-07-24",
         "round": "Seed",
         "kind": "funding",
         "amount_usd": 2750000,
@@ -37792,26 +37838,40 @@
         "valuation_usd": null,
         "valuation_display": "",
         "lead_investors": [],
-        "other_investors": [],
-        "source_urls": [
-          "https://www.crunchbase.com/organization/reworkd"
+        "other_investors": [
+          "Paul Graham",
+          "AI Grant",
+          "SV Angel",
+          "General Catalyst",
+          "Panache Ventures"
         ],
-        "notes": ""
+        "source_urls": [
+          "https://techcrunch.com/2024/07/24/reworkd-paul-graham-nat-friedman-daniel-gross-scrape-ai-agents/"
+        ],
+        "notes": "Announced July 24, 2024 (TechCrunch, exclusive). No lead named. TechCrunch puts total funding at $4M."
       }
     ],
     "metadata": {
       "sources": [
         "https://www.ycombinator.com/companies/reworkd",
-        "https://www.linkedin.com/in/asim-shrestha/"
+        "https://www.ycombinator.com/companies/docket-2",
+        "https://www.ycombinator.com/founders/srijan-subedi",
+        "https://www.reworkd.ai/",
+        "https://www.reworkd.ai/terms",
+        "https://www.reworkd.ai/privacy",
+        "https://medium.com/nwplusubc/meet-reworkd-ai-2d821bb455bd",
+        "https://betakit.com/yc-backed-reworkd-secures-1-65-million-cad-to-build-ai-agents-for-business-tasks/",
+        "https://techcrunch.com/2024/07/24/reworkd-paul-graham-nat-friedman-daniel-gross-scrape-ai-agents/",
+        "https://www.crunchbase.com/person/srijan-subedi"
       ],
       "last_verified": "2026-03-24T20:03:37Z",
       "valuation_usd": null,
       "valuation_display": "",
-      "notes": ""
+      "notes": "Found again by the YC Summer 2023 (S'23) sweep under its new name. RENAME: ycombinator.com/companies/reworkd redirects to /companies/docket-2. The record ('Docket', S'23) keeps Reworkd's LinkedIn, X handle, launches and news. Reworkd's web-scraping product was sunset on Feb 6, 2025, per a banner on reworkd.ai. Docket is building an operating system for law firms run by AI agents, and was hiring a founding engineer in San Francisco in December 2026. FOUNDER: Srijan Subedi, now the only founder YC lists, studied in UBC's Combined Major in Science program (YC bio; BetaKit says Subedi 'focused on science at the University of British Columbia'); degree completion unconfirmed. Co-founder and former CEO Asim Shrestha studied computer science at Simon Fraser University (BetaKit) but is no longer listed by YC. Co-founder Adam Watkins (SFU computer science) now works at ClickUp. CAP TABLE: Reworkd's privacy policy names Reworkd AI, Inc. with no jurisdiction stated; Canada's Business Registries have no Reworkd entity; footer address 550 15th St, San Francisco. Entity unconfirmed. HQ: San Francisco (YC, job post). FUNDING: USD $1.25M pre-seed (Panache Ventures, YC; closed May 2023) and $2.75M seed (July 2024), $4M total per TechCrunch. FOUNDERS (from the docket-2 screen): CEO Asim Shrestha and CTO Adam Watkins both studied computer science at Simon Fraser University and graduated (BetaKit; nwPlus calls both 'SFU grad'); the earlier bio's Waterloo mechatronics claim is not supported. COO Srijan Subedi is a UBC grad with a BSc combined major in science (nwPlus, BetaKit, YC, Crunchbase snippet). Watkins mentions incorporating in the US 'as a Canadian citizen' (nwPlus interview). TechCrunch notes all three were living in Canada when AgentGPT took off. CAP TABLE: the terms (June 9, 2023) name Reworkd AI, Inc., 2261 Market Street #5228, San Francisco, governed by Delaware law; the site footer reads '© Reworkd AI, Inc.' HQ: San Francisco per YC and BetaKit ('Canadian-founded, San Francisco-headquartered'). FUNDING: a US$1.25M (CA$1.65M) pre-seed from Panache Ventures (lead) and Y Combinator (July 2023), with YC named so no separate row, and a $2.75M seed (July 2024) from Paul Graham, AI Grant, SV Angel, General Catalyst and Panache. Total $4M per TechCrunch; the previous $4.5M total did not match its own rounds. STATUS: reworkd.ai announced the product sunset on February 6, 2025; kept Inactive although YC shows the renamed Docket profile as Active. NAME: kept as Reworkd because the DB already has a different Docket (docketqa.com, P'25)."
     },
-    "capital_raised_usd": 4500000,
-    "capital_raised_display": "$4.5M",
-    "icon_url": "https://www.reworkd.ai/apple-touch-icon.png"
+    "capital_raised_usd": 4000000,
+    "capital_raised_display": "$4M",
+    "icon_url": "https://bookface-images.s3.amazonaws.com/small_logos/2b4a23a8b8faf14c756369b5ba1634b5f3724a3f.png"
   },
   {
     "id": "rigetti-computing",
@@ -38639,66 +38699,65 @@
   },
   {
     "id": "roundtable",
-    "name": "Roundtable",
-    "website": "https://www.roundtable.ai",
-    "description": "An API-based bot detection and human verification platform providing invisible human identification with best-in-class accuracy for fraud prevention.",
+    "name": "Proof of Human",
+    "website": "https://poh.org",
+    "description": "Proof of Human offers an API that checks in real time whether a website's users are people, bots or AI agents by analysing behaviour such as typing, mouse movement and scrolling, without CAPTCHAs. It is used for fraud prevention and to screen survey and market-research responses, and the company says it collects no personal data.",
     "hq_city": "San Francisco",
     "hq_region": "CA",
     "hq_country": "US",
     "founding_year": 2023,
     "industry": "Enterprise",
-    "stage": "Series A",
+    "stage": "Pre-Seed",
     "status": "Private",
     "yc_batch": "S'23",
     "founders": [
       {
         "id": "matt-hardy",
         "name": "Matt Hardy",
+        "role": "Co-Founder & CTO",
         "linkedin": "https://www.linkedin.com/in/mdahardy",
-        "role": "Founder",
-        "bio": "Co-founder & CTO, Princeton PhD using ML and behavioral experiments to study decision-making, majored in Statistics and Economics at Toronto.",
+        "x_url": "https://x.com/mdahardy",
+        "wikipedia_url": "",
+        "bio": "Co-founder and CTO of Proof of Human (formerly Roundtable, YC S23), a public benefit corporation that builds an API for telling human users apart from bots and AI agents. Matt Hardy completed a PhD in Tom Griffiths' Computational Cognitive Science Lab at Princeton, using machine learning and behavioral experiments to study decision-making, and interned at Microsoft Research. Before the PhD, Hardy majored in statistics and economics, with a minor in math, at the University of Toronto, and spent two summers at MIT working in econometrics.",
         "canadian_connection_type": "education",
         "canadian_institution": "University of Toronto",
         "canadian_institutions": [
           "University of Toronto"
         ],
-        "wikipedia_url": "",
-        "x_url": ""
+        "canadian_city": "Toronto, ON"
       }
     ],
     "funding_rounds": [
       {
-        "date": "2023-03-20",
-        "round": "Series A",
+        "date": "2023",
+        "round": "Pre-Seed",
         "kind": "funding",
-        "amount_usd": 3200000,
-        "amount_display": "$3.2M",
+        "amount_usd": 500000,
+        "amount_display": "$500K",
         "valuation_usd": null,
         "valuation_display": "",
-        "lead_investors": [],
-        "other_investors": [
-          "Y Combinator",
-          "100 business angels (via Roundtable platform)"
+        "lead_investors": [
+          "Y Combinator"
         ],
+        "other_investors": [],
         "source_urls": [
-          "https://techcrunch.com/2023/03/20/roundtable-raises-funding-round-on-roundtable/"
+          "https://www.ycombinator.com/companies/proof-of-human"
         ],
-        "notes": "€3M raised on own platform"
+        "notes": "Standard YC deal (Summer 2023 batch)."
       }
     ],
     "metadata": {
       "sources": [
-        "https://www.ycombinator.com/companies/roundtable",
-        "https://www.linkedin.com/in/matthardy/"
+        "https://www.ycombinator.com/companies/roundtable"
       ],
       "last_verified": "2026-09-30T16:00:00-08:00",
       "valuation_usd": null,
       "valuation_display": "",
-      "notes": ""
+      "notes": "Found again by the YC Summer 2023 (S'23) sweep under its new name. RENAME: Roundtable is now Proof of Human. ycombinator.com/companies/roundtable redirects to /companies/proof-of-human (same S'23 batch and logo), and roundtable.ai redirects to poh.org. FOUNDER: CTO Matt Hardy majored in statistics and economics (minor in math) at the University of Toronto, per Hardy's own site and YC bio, before a Princeton PhD. CEO Mayank Agrawal (Princeton PhD) has no Canadian tie on record and is omitted. CAP TABLE: the Terms of Service (updated Oct 13, 2026) say 'We are registered in Delaware, USA', and the company describes itself as a public benefit corporation (LinkedIn handle proofofhumanpbc). HQ: 251 Post St. Suite 610, San Francisco, per the Terms; YC and job posts say San Francisco. FUNDING: only the standard $500K YC deal is documented. The earlier $3.2M row came from a TechCrunch story about a different company (the European angel platform Roundtable) and was removed."
     },
-    "capital_raised_usd": 3700000,
-    "capital_raised_display": "$3.7M",
-    "icon_url": "https://bookface-images.s3.amazonaws.com/small_logos/2b427f260d9fc4b16ea2dd80662ee50a49dc6fee.png"
+    "capital_raised_usd": 500000,
+    "capital_raised_display": "$500K",
+    "icon_url": "https://poh.org/images/webclip.png"
   },
   {
     "name": "Runner",
@@ -43803,68 +43862,6 @@
     "capital_raised_display": "$47M"
   },
   {
-    "id": "spine-ai",
-    "name": "Spine AI",
-    "website": "https://www.getspine.ai",
-    "description": "A visual workspace platform where AI agents work in parallel to automate complex workflows, conduct research, and build data-driven insights.",
-    "hq_city": "San Francisco",
-    "hq_region": "CA",
-    "hq_country": "US",
-    "founding_year": 2023,
-    "industry": "Enterprise",
-    "stage": "Series A",
-    "status": "Private",
-    "yc_batch": "S'23",
-    "founders": [
-      {
-        "id": "akshay-budhkar",
-        "name": "Akshay Budhkar",
-        "linkedin": "https://www.linkedin.com/in/akshay-budhkar-06259041",
-        "role": "Founder",
-        "bio": "Co-founder & CEO, friend of co-founder for 10+ years, University of Waterloo alumnus, hit $600K revenue with 4-person team.",
-        "canadian_connection_type": "education",
-        "canadian_institution": "University of Waterloo",
-        "canadian_institutions": [
-          "University of Waterloo"
-        ],
-        "wikipedia_url": "",
-        "x_url": "https://x.com/budhkarakshay"
-      }
-    ],
-    "funding_rounds": [
-      {
-        "date": "",
-        "round": "Seed",
-        "kind": "funding",
-        "amount_usd": 500000,
-        "amount_display": "$500K",
-        "valuation_usd": null,
-        "valuation_display": "",
-        "lead_investors": [],
-        "other_investors": [
-          "Y Combinator"
-        ],
-        "source_urls": [
-          "https://www.crunchbase.com/organization/spine-ai"
-        ],
-        "notes": ""
-      }
-    ],
-    "metadata": {
-      "sources": [
-        "https://www.ycombinator.com/companies/spine-ai",
-        "https://www.linkedin.com/in/akshay-budhkar/"
-      ],
-      "last_verified": "2026-09-30T16:00:00-08:00",
-      "valuation_usd": null,
-      "valuation_display": "",
-      "notes": ""
-    },
-    "capital_raised_usd": 1000000,
-    "capital_raised_display": "$1M",
-    "icon_url": "https://www.getspine.ai/favicon.png"
-  },
-  {
     "id": "sponge",
     "legacy_id": "261",
     "name": "Sponge",
@@ -45826,48 +45823,68 @@
     "yc_batch": "S'23",
     "founders": [
       {
-        "id": "william-zeng",
-        "name": "William Zeng",
-        "linkedin": "https://www.linkedin.com/in/william-zeng",
-        "role": "Founder",
-        "bio": "Co-founder, youngest senior ML engineer at Roblox, Carnegie Mellon graduate, helped develop Sweep AI coding assistant.",
+        "id": "kevin-lu",
+        "name": "Kevin Lu",
+        "role": "Co-Founder & CTO",
+        "linkedin": "https://www.linkedin.com/in/kevinlu1248",
+        "x_url": "https://x.com/kevinlu1248",
+        "wikipedia_url": "",
+        "bio": "Co-founder and CTO of Sweep (YC S23), which makes an AI autocomplete and coding agent for JetBrains IDEs. Kevin Lu studied computer science at the University of Waterloo, where Lu's YC profile says Lu was top of the class, and left the program without a degree to start Sweep. Earlier, Lu was a machine learning engineer at Roblox, building an ML model that generates skin weights for user-made avatars, and did NLP research on commonsense reasoning. Lu also wrote PyATE, an open-source Python package for automated term extraction.",
         "canadian_connection_type": "education",
         "canadian_institution": "University of Waterloo",
         "canadian_institutions": [
           "University of Waterloo"
         ],
-        "wikipedia_url": "",
-        "x_url": "https://x.com/wwzeng1"
+        "canadian_city": "Waterloo, ON"
       }
     ],
     "funding_rounds": [
       {
-        "date": "",
+        "date": "2023",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 500000,
+        "amount_display": "$500K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Y Combinator"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.ycombinator.com/companies/sweep"
+        ],
+        "notes": "Standard YC deal (Summer 2023 batch)."
+      },
+      {
+        "date": "2023-11",
         "round": "Seed",
         "kind": "funding",
         "amount_usd": 2000000,
         "amount_display": "$2M",
-        "valuation_usd": null,
-        "valuation_display": "",
+        "valuation_usd": 25000000,
+        "valuation_display": "$25M",
         "lead_investors": [],
         "other_investors": [
-          "Y Combinator"
+          "Goat Capital",
+          "Amjad Masad",
+          "Michele Catasta",
+          "Exceptional Capital"
         ],
         "source_urls": [
-          "https://www.crunchbase.com/organization/sweep"
+          "https://techcrunch.com/2023/11/02/sweep-aims-to-automate-basic-dev-tasks-using-large-language-models/"
         ],
-        "notes": ""
+        "notes": "TechCrunch: $2M at a $25M post-money valuation; round stage not named. TechCrunch puts the total raised to date at $2.8M, so about $300K is not itemised."
       }
     ],
     "metadata": {
       "sources": [
-        "https://www.ycombinator.com/companies/sweep",
-        "https://www.linkedin.com/in/william-zeng/"
+        "https://www.ycombinator.com/companies/sweep"
       ],
       "last_verified": "2026-09-30T16:00:00-08:00",
-      "valuation_usd": null,
-      "valuation_display": "",
-      "notes": ""
+      "valuation_usd": 25000000,
+      "valuation_display": "$25M",
+      "notes": "Found again by the YC Summer 2023 (S'23) sweep. FOUNDER: CTO Kevin Lu qualifies through University of Waterloo computer science study, about 2021 to 2023, left without a degree. Lu's site says 'I dropped out of computer science at the University of Waterloo to start Sweep'. The YC bio says 'top of class at UWaterloo CS', the GitHub profile says 'UWaterloo CS', and a MATH 145 (Waterloo first-year algebra) coursework repo dates from October 2021. Lu's high-school-era repos (an IB Math IA, a Canadian Computing Competition workshop in February 2020, nwHacks 2019) suggest a Canadian high school, but the school is not named. CEO William Zeng studied statistics/ML at Carnegie Mellon; no Canadian tie was found, so Zeng is omitted (the earlier entry wrongly gave Zeng a Waterloo tie). CAP TABLE: entity unconfirmed. The JetBrains Marketplace vendor record (Sweep AI) lists the United States and a San Francisco address; the legal terms (sweep.dev/tos.pdf) could not be read because sweep.dev did not resolve in DNS on 2026-12-17. HQ: San Francisco per YC and the JetBrains vendor record. FUNDING: standard $500K YC deal and a $2M round (Nov 2023) from Goat Capital, Amjad Masad, Michele Catasta and Exceptional Capital at a $25M post-money valuation (TechCrunch, which gives $2.8M total raised). Not to be confused with the New York CRM-agent company also called Sweep that raised $22.5M from Insight Partners."
     },
     "capital_raised_usd": 2500000,
     "capital_raised_display": "$2.5M",
@@ -65795,6 +65812,890 @@
       ],
       "last_verified": "",
       "notes": "Found by the YC Winter 2024 (W'24) sweep. FOUNDER: Jay Xiao (Co-Founder & President) studied at Queen's University from 2013, starting in commerce and computer science, then focusing on computer science, and graduated in 2018 (Tech Times; HackerNoon); YC lists Queen's University and the Smith School of Business, both 2018. He then worked about three years at Google in Canada. The exact degree name is not published. CEO Bruce Chi (University of Chicago, ex-McKinsey and Indeed) has no known Canadian connection and is omitted. CAP TABLE: the footer, privacy policy and licenses page name 'Nomad Insurance Agency, Inc' (DBA SuretyNow), licensed in 49 states and DC, with a postal address at 1106 Clayton Lane, Suite 548W, Austin, TX; the state of incorporation is not published, so the entity is unconfirmed. HQ: Austin, Texas per YC and the About page ('offices in Austin, Dallas and Los Angeles'). FUNDING: only the standard YC deal is recorded. A June 2024 Tech Times profile labelled 'Sponsored Insight' says Xiao raised $450K from angels before YC (undated, no investors named), and Employbl shows $950K in total; a sponsored profile is not enough to record the round. YC lists founding year 2023; CB Insights says 2022."
+    }
+  },
+  {
+    "id": "artie",
+    "name": "Artie",
+    "website": "https://www.artie.com",
+    "description": "Real-time data replication: Artie uses change data capture to stream changes from production databases such as Postgres, MySQL, SQL Server and MongoDB into warehouses and lakes like Snowflake, BigQuery, Databricks and Redshift. It handles backfills, merges and schema changes and monitors the pipelines. It also offers managed Kafka and a free data catalog.",
+    "hq_city": "San Francisco",
+    "hq_region": "CA",
+    "hq_country": "US",
+    "industry": "Enterprise",
+    "stage": "Series A",
+    "status": "Private",
+    "founding_year": 2023,
+    "yc_batch": "S'23",
+    "icon_url": "https://www.artie.com/apple-icon.png",
+    "founders": [
+      {
+        "id": "robin-tang",
+        "name": "Robin Tang",
+        "role": "Co-Founder & CTO",
+        "linkedin": "https://www.linkedin.com/in/tang8330",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Co-founder and CTO of Artie. Earned an honours BSc in computer science (co-op) and an honours BBA with a finance specialization at Wilfrid Laurier University in Waterloo, Ontario (2010-2015). Previously a software engineer at Opendoor from 2019, working on marketing infrastructure and the consumer organization. Before that, a staff software engineer at Zendesk (2017-2019) on the original Outbound team, with earlier engineering roles at DoctorBase (now Kareo) and Advent Software. Also an advisor to Very Good Security.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "Wilfrid Laurier University",
+        "canadian_institutions": [
+          "Wilfrid Laurier University"
+        ],
+        "canadian_city": "Waterloo, ON"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2023",
+        "round": "Seed",
+        "kind": "funding",
+        "amount_usd": 3300000,
+        "amount_display": "$3.3M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Exponent Founders Capital"
+        ],
+        "other_investors": [
+          "General Catalyst",
+          "Y Combinator"
+        ],
+        "source_urls": [
+          "https://techcrunch.com/2024/02/14/artie-helps-companies-put-data-to-work-faster-with-real-time-syncing/",
+          "https://www.ycombinator.com/companies/artie"
+        ],
+        "notes": "Closed at the end of September 2023 and announced February 14, 2024 (TechCrunch). Y Combinator is named among the investors, so the standard YC deal (Summer 2023 batch) is treated as part of this round, with no separate row. Industry angels also took part."
+      },
+      {
+        "date": "2026",
+        "round": "Series A",
+        "kind": "funding",
+        "amount_usd": 12000000,
+        "amount_display": "$12M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Standard Capital"
+        ],
+        "other_investors": [
+          "Y Combinator",
+          "Pathlight Ventures"
+        ],
+        "source_urls": [
+          "https://www.artie.com/blogs/artie-series-a-real-time-data-streaming-platform",
+          "https://www.businesswire.com/news/home/20260122504863/en",
+          "https://www.axios.com/pro/enterprise-software-deals/2026/01/22/data-streaming-artie-12-million-standard-capital"
+        ],
+        "notes": "Announced January 22, 2026. Led by Dalton Caldwell at Standard Capital, with Y Combinator, Pathlight Ventures and angels (e.g., Arash Ferdowsi, Benn Stancil, Chris Best)."
+      }
+    ],
+    "capital_raised_usd": 15300000,
+    "capital_raised_display": "$15.3M",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.ycombinator.com/companies/artie",
+        "https://www.ycombinator.com/founders/robin-tang",
+        "http://robintang.com/",
+        "https://github.com/Tang8330",
+        "https://www.artie.com/",
+        "https://www.artie.com/about",
+        "https://www.artie.com/docs/legal/terms-of-service",
+        "https://www.artie.com/privacy",
+        "https://techcrunch.com/2024/02/14/artie-helps-companies-put-data-to-work-faster-with-real-time-syncing/",
+        "https://www.artie.com/blogs/artie-series-a-real-time-data-streaming-platform",
+        "https://www.businesswire.com/news/home/20260122504863/en",
+        "https://www.axios.com/pro/enterprise-software-deals/2026/01/22/data-streaming-artie-12-million-standard-capital",
+        "https://www.crunchbase.com/person/robin-tang"
+      ],
+      "last_verified": "",
+      "notes": "Found by the YC Summer 2023 (S'23) sweep. FOUNDER: CTO Robin Tang earned two honours degrees at Wilfrid Laurier University, Sept 2010 to Apr 2015: an HBSc in computer science (co-op) and an HBBA with a finance specialization (his own site, robintang.com). YC's founder profile lists Laurier with a 2015 graduation, and a Crunchbase search snippet describes a Laurier dual degree in finance and computer science. The site is tied to the same person by its Opendoor/Zendesk/Outbound/VGS history, which matches the GitHub profile Tang8330 (company @artie-labs). Co-founder and CEO Jacqueline Cheong (UC Berkeley, 2017; ex-Balyasny, BofA Merrill Lynch) has no Canadian link found and is omitted. CAP TABLE: the terms of service and privacy policy (updated Dec 8, 2026) name Artie Technologies Inc., 180 Sansome St, Floor 12, San Francisco, CA 94104, governed by California law. The state of incorporation is not stated, so the entity is unconfirmed; added under the US-HQ rule. HQ: San Francisco per YC and the legal pages. FUNDING: a $3.3M seed closed in September 2023 (announced Feb 2024) led by Exponent Founders Capital with General Catalyst and Y Combinator; YC is named, so it has no separate row. A $12M Series A followed on Jan 22, 2026, led by Standard Capital with YC and Pathlight Ventures. Total $15.3M. YC status: Active."
+    }
+  },
+  {
+    "id": "constructable",
+    "name": "Constructable",
+    "website": "https://constructable.ai",
+    "description": "Construction management software for mid-size commercial general contractors, covering a project from bidding to closeout. RFIs, submittals, drawings, daily logs, punch lists and change orders sit in one system, with AI search across project documents. It is positioned as an alternative to Procore, Autodesk and Fieldwire.",
+    "hq_city": "Santa Barbara",
+    "hq_region": "CA",
+    "hq_country": "US",
+    "industry": "Industrial",
+    "stage": "Seed",
+    "status": "Private",
+    "founding_year": 2023,
+    "yc_batch": "S'23",
+    "icon_url": "https://constructable.ai/favicon.ico",
+    "founders": [
+      {
+        "id": "emma-nazim",
+        "name": "Emma Nazim",
+        "role": "Co-Founder & CEO",
+        "linkedin": "https://www.linkedin.com/in/emmamedjuck",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Co-founder and CEO of Constructable. Earned a BComm in business and math at McGill University in Montreal (2008), then an MS in Management Science and Engineering at Stanford (2011). Spent about a decade at AppFolio (2013-2023), rising to VP of Product and leading AppFolio Investment Manager from launch to 1,500 customers. Earlier worked at Circle of Moms and, after its acquisition, at Popsugar. Formerly known as Emma Medjuck.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "McGill University",
+        "canadian_institutions": [
+          "McGill University"
+        ],
+        "canadian_city": "Montreal, QC"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2023",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 500000,
+        "amount_display": "$500K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Y Combinator"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.ycombinator.com/companies/constructable"
+        ],
+        "notes": "Standard YC deal (Summer 2023 batch)."
+      },
+      {
+        "date": "2024",
+        "round": "Seed",
+        "kind": "funding",
+        "amount_usd": 2500000,
+        "amount_display": "$2.5M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Khosla Ventures"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://unicorner.beehiiv.com/p/constructable",
+          "https://www.caplight.com/company/constructable",
+          "https://constructable.ai/"
+        ],
+        "notes": "Reported by the Unicorner newsletter on January 22, 2024 ('Raised $2.5 million seed round from Khosla Ventures'). Caplight dates a seed round to the same day. No press release from the company was found. The site's 'Proudly backed by' row lists Y Combinator, Khosla Ventures and Waybury Capital; Waybury's round and amount are undisclosed. CB Insights and VCBacked show only the $500K YC deal."
+      }
+    ],
+    "capital_raised_usd": 3000000,
+    "capital_raised_display": "$3M",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.ycombinator.com/companies/constructable",
+        "https://www.ycombinator.com/founders/emma-nazim",
+        "https://www.slideshare.net/sblank/mammoptics-e245-final-presentation-7879356",
+        "https://www.crunchbase.com/person/emma-nazim",
+        "https://village.ai/person/emma-nazim-ODU3NjMxOTc",
+        "https://share.transistor.fm/s/510615e7",
+        "https://constructable.ai/",
+        "https://www.constructable.ai/terms-of-service",
+        "https://www.constructable.ai/privacy-policy",
+        "https://unicorner.beehiiv.com/p/constructable",
+        "https://www.caplight.com/company/constructable",
+        "https://www.vcbacked.co/company/constructable"
+      ],
+      "last_verified": "",
+      "notes": "Found by the YC Summer 2023 (S'23) sweep. FOUNDER: CEO Emma Nazim, formerly Emma Medjuck, holds a McGill BComm in business/math. The team slide of the MammOptics deck from Stanford's E245 class (Winter 2011) reads 'Emma Medjuck ... BComm Business/Math, McGill U. ... MS MS&E (candidate)'. YC's founder profile lists McGill (2008) and Stanford (2011), and a village.ai search snippet also lists a McGill BCom. The names are tied by Crunchbase's alias 'Emma (Medjuck) Nazim' (search snippet), the YC LinkedIn slug emmamedjuck, and the matching AppFolio career. Co-founders Molly Abbott (CPO; Cal Poly San Luis Obispo) and John Yoder (CTO; UCSB) have no Canadian link found and are omitted. CAP TABLE: the terms of service name the provider as 'Patera, Inc. DBA Constructable', governed by Delaware law with Delaware courts. The privacy policy gives Patera, Inc., 2451 Borton Dr, Santa Barbara, CA 93109. The incorporation state is not stated outright; Delaware governing law suggests a Delaware corporation, but this is unconfirmed. HQ: Santa Barbara, CA per YC and the privacy policy. FUNDING: standard YC deal (2023), plus a $2.5M seed from Khosla Ventures reported by Unicorner (Jan 22, 2024; no company press release found). Waybury Capital is also listed as a backer on the site, amount undisclosed. Total $3M. YC status: Active."
+    }
+  },
+  {
+    "id": "corgea",
+    "name": "Corgea",
+    "website": "https://corgea.com",
+    "description": "Application security platform that uses AI to find and validate vulnerabilities in code and dependencies, cut false positives, and generate code fixes that developers apply in their existing workflow. It also offers AI penetration testing and secrets, container and infrastructure-as-code scanning.",
+    "hq_city": "San Francisco",
+    "hq_region": "CA",
+    "hq_country": "US",
+    "industry": "Enterprise",
+    "stage": "Seed",
+    "status": "Private",
+    "founding_year": 2023,
+    "yc_batch": "S'23",
+    "icon_url": "https://corgea.com/favicon.png",
+    "founders": [
+      {
+        "id": "ahmad-sadeddin",
+        "name": "Ahmad Sadeddin",
+        "role": "Founder & CEO",
+        "linkedin": "https://www.linkedin.com/in/asadeddin",
+        "x_url": "https://x.com/asadeddin",
+        "wikipedia_url": "",
+        "bio": "Founder and CEO of Corgea, a third startup. Earned a Bachelor of Commerce at Carleton University in Ottawa (2006-2009), then a master's in insurance and risk management at MIB School of Management (2010). Earlier founded Riskopy, a supplier-risk analytics company acquired by Coupa in 2017. Stayed at Coupa as a director of product management, spending the last three years there leading the payments product. Earlier roles include AXA Corporate Solutions.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "Carleton University",
+        "canadian_institutions": [
+          "Carleton University"
+        ],
+        "canadian_city": "Ottawa, ON"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2024",
+        "round": "Seed",
+        "kind": "funding",
+        "amount_usd": 2600000,
+        "amount_display": "$2.6M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Shorooq Partners"
+        ],
+        "other_investors": [
+          "Y Combinator",
+          "Propeller",
+          "Decacorn Capital",
+          "Unbound Ventures"
+        ],
+        "source_urls": [
+          "https://en.incarabia.com/shorooq-partners-leads-corgea%E2%80%99s-us26-million-seed-round-694875.html",
+          "https://corgea.com/newsroom",
+          "https://www.ycombinator.com/companies/corgea"
+        ],
+        "notes": "Announced November 2024. Y Combinator is named among the investors, so the standard YC deal (Summer 2023 batch) is treated as part of this round, with no separate row. Angels include Jawed Karim and Sam Kassoumeh. Forbes Middle East reported the round as $2.5M; Inc. Arabia and FinTech Global (both linked from Corgea's newsroom) give $2.6M."
+      }
+    ],
+    "capital_raised_usd": 2600000,
+    "capital_raised_display": "$2.6M",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.ycombinator.com/companies/corgea",
+        "https://www.ycombinator.com/founders/ahmad-sadeddin",
+        "https://www.crunchbase.com/person/ahmad-sadeddin",
+        "https://corgea.com/",
+        "https://corgea.com/about",
+        "https://corgea.com/newsroom",
+        "https://www.iubenda.com/app/privacy-policy/61167775/legal",
+        "https://en.incarabia.com/shorooq-partners-leads-corgea%E2%80%99s-us26-million-seed-round-694875.html",
+        "https://www.coupa.com/newsroom/coupa-acquires-riskopy-for-advanced-data-aggregation-engine/"
+      ],
+      "last_verified": "",
+      "notes": "Found by the YC Summer 2023 (S'23) sweep. FOUNDER: solo founder and CEO Ahmad Sadeddin earned a Bachelor of Commerce at Carleton University, Ottawa: Crunchbase (search snippet) gives 'Carleton University, Bachelor's, Commerce, 2006-2009', and YC's founder profile lists Carleton with a 2009 graduation. A master's in insurance and risk management at MIB School of Management (2010) followed. No dedicated Carleton record (convocation list or thesis) was found; the degree rests on YC plus Crunchbase. CAP TABLE: corgea.com has no terms page. The corgea.app privacy policy (iubenda) names 'Corgea Inc.' with an address at #204, 6748 Mission St, Daly City, CA 94014, which looks like a mailbox. The state of incorporation is unconfirmed; added under the US-HQ rule. HQ: San Francisco per YC and the seed coverage ('San Francisco-headquartered'). FUNDING: a $2.6M seed (Nov 2024) led by Shorooq Partners with Y Combinator, Propeller, Decacorn Capital and Unbound Ventures. YC is named, so it has no separate row. No later round found. YC status: Active."
+    }
+  },
+  {
+    "id": "energent-ai",
+    "name": "Energent.ai",
+    "website": "https://energent.ai",
+    "description": "AI data analyst that works on a secure desktop: it reads documents and engineering drawings, cleans data, writes code and builds charts, then a second, independent agent audits the output against the source files and flags claims that do not hold up. Sold to engineering and finance teams; the company, formerly CambioML, also makes the AnyParser document parser and the HappyCAD hardware-design assistant.",
+    "hq_city": "San Francisco",
+    "hq_region": "CA",
+    "hq_country": "US",
+    "industry": "AI",
+    "stage": "Pre-Seed",
+    "status": "Private",
+    "founding_year": 2023,
+    "yc_batch": "S'23",
+    "icon_url": "https://www.energent.ai/logo-512.png",
+    "founders": [
+      {
+        "id": "rachel-hu",
+        "name": "Rachel Hu",
+        "role": "Co-Founder & CEO",
+        "linkedin": "https://www.linkedin.com/in/rachelsonghu",
+        "x_url": "https://x.com/rachelhuml",
+        "wikipedia_url": "",
+        "bio": "Co-founder and CEO of Energent.ai (formerly CambioML). Earned a bachelor's degree in mathematics at the University of Waterloo, then a master's in statistics at UC Berkeley. Previously an applied scientist at AWS AI, building LLMs and helping lead the open-source Dive into Deep Learning (D2L) textbook used at 500+ universities, with talks at NVIDIA GTC, KDD and AWS re:Invent; earlier a quant developer at Periscope Capital and a quant intern at the Canada Pension Plan Investment Board.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Waterloo",
+        "canadian_institutions": [
+          "University of Waterloo"
+        ],
+        "canadian_city": "Waterloo, ON"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2023",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 500000,
+        "amount_display": "$500K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Y Combinator"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.ycombinator.com/companies/energent-ai"
+        ],
+        "notes": "Standard YC deal (Summer 2023 batch)."
+      }
+    ],
+    "capital_raised_usd": 500000,
+    "capital_raised_display": "$500K",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.ycombinator.com/companies/energent-ai",
+        "https://www.ycombinator.com/launches/NML-energent-ai-your-ai-teammate-co-working-with-you-to-get-things-done",
+        "https://energent.ai",
+        "https://www.energent.ai/en/company",
+        "https://www.energent.ai/en/terms-and-conditions",
+        "https://www.energent.ai/en/privacy-policy",
+        "https://www.rachelhu.com/",
+        "https://podcasts.apple.com/us/podcast/tech-trends-explained/id1645183414",
+        "https://mena.entrepreneur.com/entrepreneurs/future-100-2025-winner-energent-ai",
+        "https://www.cbinsights.com/company/cambioml/financials"
+      ],
+      "last_verified": "",
+      "notes": "Found by the YC Summer 2023 (S'23) sweep. FOUNDER: CEO Rachel Hu qualifies on education: a 2023 podcast bio says she 'recieved her masters degree of statistics from University of California Berkeley and her bachelors of math from the University of Waterloo'; her own site (rachelhu.com) says 'San Francisco ⇄ Abu Dhabi, by way of Waterloo' and lists Toronto roles as a quant developer at Periscope Capital (age 19) and a quant intern at CPPIB (age 21). A Village.ai aggregator snippet gives the Waterloo major as financial engineering and statistics; the exact major is not confirmed by a primary source. Co-founder and CTO Kimi (Lingjie) Kong (Stanford M.S., ex-Google DeepMind) appears in YC launch posts but not on the current YC founder list; no Canadian link found, omitted. CAP TABLE: the footer, terms and privacy policy name Cambio Corp. (the terms' governing-law clause defers to the user's country); no state of incorporation is published. The company is a Hub71 (Abu Dhabi) company with an office at Al Khatem Tower, Abu Dhabi, and Entrepreneur Middle East's Future 100 (Oct 2026) lists it as located in Abu Dhabi, founded 2025; no ADGM or other non-US entity was found. Entity unconfirmed, added on the US HQ. HQ: San Francisco per YC and the CEO's site; the company site also lists a 'Silicon Valley Office' at 3101 Park Blvd, Palo Alto. FUNDING: only the standard YC deal is recorded. CB Insights shows $560K over 3 rounds (YC, Gaingels, Samsung NEXT, Agile Angel, and a $60K Hub71 Access Programme convertible note on Feb 12, 2025); none of these was announced, so they are not itemised."
+    }
+  },
+  {
+    "id": "lysto",
+    "name": "Lysto",
+    "website": "https://lysto.ai",
+    "description": "Revenue intelligence software for startups: it connects to a company's sales data and generates automatic insights and answers about the revenue pipeline without manual reporting. The YC company was first called Awning AI.",
+    "hq_city": "New York",
+    "hq_region": "NY",
+    "hq_country": "US",
+    "industry": "AI",
+    "stage": "Pre-Seed",
+    "status": "Inactive",
+    "founding_year": 2023,
+    "yc_batch": "S'23",
+    "icon_url": "https://lysto.ai/favicon.ico",
+    "founders": [
+      {
+        "id": "egor-gagin",
+        "name": "Egor Gagin",
+        "role": "Co-Founder",
+        "linkedin": "https://www.linkedin.com/in/egorgagin",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Co-founder of Lysto (originally Awning AI). Earned a bachelor's degree in finance and economics at McGill University (2011-2015) and grew up in Canada. Previously led AR/VR products at Meta, was a product manager at Big Health on Daylight, a digital therapeutic for anxiety, worked in global marketing strategy and operations at Google, and began as a consumer equity research analyst at Goldman Sachs.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "McGill University",
+        "canadian_institutions": [
+          "McGill University"
+        ],
+        "canadian_city": "Montreal, QC"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2023",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 500000,
+        "amount_display": "$500K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Y Combinator"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.ycombinator.com/companies/lysto"
+        ],
+        "notes": "Standard YC deal (Summer 2023 batch)."
+      }
+    ],
+    "capital_raised_usd": 500000,
+    "capital_raised_display": "$500K",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.ycombinator.com/companies/lysto",
+        "https://lysto.ai",
+        "https://lysto.ai/terms",
+        "https://egorgagin.com/story",
+        "https://egorgagin.com/"
+      ],
+      "last_verified": "",
+      "notes": "Found by the YC Summer 2023 (S'23) sweep. FOUNDER: Egor Gagin qualifies on education: his own site lists '2011 - 2015 Bachelor's, Finance and Economics - McGill University (Canada)', and his YC bio says he 'grew up in Canada' (high school not identified, so recorded as education only). CEO Kyle Archie (Stanford CS, ex-Meta) and CTO Manuel Diaz-Granados (CMU M.S. ECE) have no known Canadian link and are omitted. CAP TABLE: the lysto.ai Master Subscription Terms (Dec 13, 2023) are with 'AWNING TECHNOLOGIES, INC., a Delaware corporation'; the privacy policy (updated 01/26/2025) and footer ('© 2025 Awning Technologies Inc. \"Lysto AI\"') name the same entity. HQ: New York City per YC. STATUS: YC lists the company as Inactive and all three founders as former founders; ycombinator.com/companies/awning-ai redirects to the Lysto page. lysto.ai still serves its app shell; no shutdown announcement found. FUNDING: only the standard YC deal; no other round found."
+    }
+  },
+  {
+    "id": "paradedb",
+    "name": "ParadeDB",
+    "website": "https://www.paradedb.com",
+    "description": "Open-source Postgres extension and managed platform that adds full-text search, vector search, filtering, faceting and analytical aggregations inside Postgres, so teams can avoid running Elasticsearch alongside their database. Customers include Alibaba Cloud, Bilt Rewards and Modern Treasury.",
+    "hq_city": "San Francisco",
+    "hq_region": "CA",
+    "hq_country": "US",
+    "industry": "Enterprise",
+    "stage": "Series A",
+    "status": "Private",
+    "founding_year": 2023,
+    "yc_batch": "S'23",
+    "icon_url": "https://www.paradedb.com/favicon.ico",
+    "founders": [
+      {
+        "id": "philippe-no-l",
+        "name": "Philippe Noël",
+        "role": "Co-Founder & CEO",
+        "linkedin": "https://www.linkedin.com/in/philippemnoel",
+        "x_url": "https://x.com/philippemnoel",
+        "wikipedia_url": "",
+        "bio": "Co-founder and CEO of ParadeDB. Earned the International Baccalaureate diploma at the Cégep de Rivière-du-Loup in Québec around 2015, after attending Collège Notre-Dame de Rivière-du-Loup, and was born and raised in Québec; then studied computer science at Harvard (class of 2020), where a cégep research project on anaerobic digestion became a TEDxHarvardCollege talk. Previously worked at Microsoft on Azure Windows Server and co-founded Whist, a cloud-hybrid browser startup, with ParadeDB co-founder Ming Ying.",
+        "canadian_connection_type": "birthplace_education",
+        "canadian_institution": "Cégep de Rivière-du-Loup",
+        "canadian_institutions": [
+          "Cégep de Rivière-du-Loup",
+          "Collège Notre-Dame de Rivière-du-Loup"
+        ],
+        "canadian_city": "Rivière-du-Loup, QC"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2023",
+        "round": "Seed",
+        "kind": "funding",
+        "amount_usd": 2000000,
+        "amount_display": "$2M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [
+          "Y Combinator",
+          "Susa Ventures"
+        ],
+        "source_urls": [
+          "https://paradedb.com/blog/series-a-announcement",
+          "https://www.ycombinator.com/companies/paradedb",
+          "https://www.bouncewatch.com/explore/startup/paradedb",
+          "https://startupintros.com/news/2023-08-01-paradedb-seed"
+        ],
+        "notes": "Inclusive of the standard YC deal (Summer 2023 batch). Amount is the company's stated $14M total (Series A post, which names YC as an existing investor) less the $12M Series A. Round name, date and investors are from aggregators: Bouncewatch lists a Sept 2023 seed with Susa Ventures, Y Combinator, Lynett Capital, Paul Graham and Liz Wessel; StartupIntros lists $2M (Aug 2023). No standalone seed announcement found."
+      },
+      {
+        "date": "2025-07-14",
+        "round": "Series A",
+        "kind": "funding",
+        "amount_usd": 12000000,
+        "amount_display": "$12M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Craft Ventures"
+        ],
+        "other_investors": [
+          "Y Combinator"
+        ],
+        "source_urls": [
+          "https://paradedb.com/blog/series-a-announcement",
+          "https://techcrunch.com/2025/07/15/paradedb-takes-on-elasticsearch-as-interest-in-postgres-explodes-amid-ai-boom/"
+        ],
+        "notes": "Led by Craft Ventures with existing investors including Y Combinator; brings total raised to $14M. Valuation undisclosed."
+      }
+    ],
+    "capital_raised_usd": 14000000,
+    "capital_raised_display": "$14M",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.ycombinator.com/companies/paradedb",
+        "https://www.paradedb.com",
+        "https://paradedb.com/terms",
+        "https://www.paradedb.com/careers",
+        "https://paradedb.com/blog/series-a-announcement",
+        "https://techcrunch.com/2025/07/15/paradedb-takes-on-elasticsearch-as-interest-in-postgres-explodes-amid-ai-boom/",
+        "https://www.bouncewatch.com/explore/startup/paradedb",
+        "https://startupintros.com/news/2023-08-01-paradedb-seed",
+        "https://sessionize.com/philippemnoel/",
+        "https://www.biogasworld.com/news/help-biogas-enter-harvard-tedx/",
+        "https://www.theodysseyonline.com/profile-philippe-noel",
+        "https://me.sh/profile/philippe-noel"
+      ],
+      "last_verified": "",
+      "notes": "Found by the YC Summer 2023 (S'23) sweep. FOUNDER: CEO Philippe Noël qualifies on birthplace and education. YC: 'Harvard CS'20. From Québec.' Sessionize: 'originally from Québec, Canada, studied computer science at Harvard'. A July 2016 BiogasWorld article describes Philippe Noël, 'a student from Rivière-du-Loup in Quebec', as a 'recent graduate of the Diploma in the International Baccalaureate Programme of the Cegep of Rivière-du-Loup' about to start at Harvard in fall 2016 (consistent with Harvard '20); a Dec 2016 Odyssey profile of the same Harvard freshman calls him 'Canadian' and 'Born and raised in Quebec'. The me.sh profile of the ParadeDB CEO lists an IB Diploma and a CEGEP Diploma from Cégep de Rivière-du-Loup and a high school diploma from Collège Notre-Dame de Rivière-du-Loup, tying the 2016 student to the founder. The cégep IB programme is a two-year DEC; recorded as birthplace_education on the Odyssey wording. Co-founder and CTO Ming Ying (Harvard) has no known Canadian link and is omitted. CAP TABLE: the Terms of Service are with 'ParadeDB, Inc.', governed by California law, with a legal-notice address at 2261 Market Street STE 80275, San Francisco (a mailbox-style suite); the footer reads '© 2026 ParadeDB, Inc.'. State of incorporation not published; entity unconfirmed, added on the US HQ. HQ: San Francisco per YC; the careers page says 'We're a distributed team with a small office in San Francisco' and posts roles as 'San Francisco or remote (United States)'. The site's structured data lists 169 Madison Avenue #2470, New York (also a mailbox-style address), and Bouncewatch places the company in New York. FUNDING: $12M Series A (July 14, 2025) led by Craft Ventures with YC participating; the company says this brings total capital raised to $14M, so the earlier $2M (seed incl. the YC deal) is recorded as one inclusive row. No later round found as of Dec 2026."
+    }
+  },
+  {
+    "id": "skyvern",
+    "name": "Skyvern",
+    "website": "https://www.skyvern.com",
+    "description": "Open-source AI agent, offered through an API and a cloud product, that automates browser-based workflows using LLMs and computer vision instead of brittle scripts. Companies use it to download invoices from vendor portals, fill out multi-step forms and quotes, and do procurement and data entry; successful runs can be compiled into Playwright scripts that repair themselves when a site changes.",
+    "hq_city": "San Francisco",
+    "hq_region": "CA",
+    "hq_country": "US",
+    "industry": "AI",
+    "stage": "Seed",
+    "status": "Private",
+    "founding_year": 2023,
+    "yc_batch": "S'23",
+    "icon_url": "https://www.skyvern.com/apple-touch-icon.png",
+    "founders": [
+      {
+        "id": "suchintan-singh",
+        "name": "Suchintan Singh",
+        "role": "Co-Founder & CEO",
+        "linkedin": "https://www.linkedin.com/in/suchintansingh",
+        "x_url": "https://x.com/suchintan",
+        "wikipedia_url": "",
+        "bio": "Co-founder and CEO of Skyvern. Earned a bachelor's degree in engineering at the University of Waterloo (2010-2015), with early software roles at GENBAND and the Canadian Medical Association during the degree. Previously founded the machine-learning infrastructure team at Faire and the search engineering team at Gopuff, and worked at Veeva Systems, Hearsay Systems and Zynga; Skyvern is the third pivot of a company that entered YC as Wyvern AI, a marketplace product-ranking tool.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Waterloo",
+        "canadian_institutions": [
+          "University of Waterloo"
+        ],
+        "canadian_city": "Waterloo, ON"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2023",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 500000,
+        "amount_display": "$500K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Y Combinator"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.ycombinator.com/companies/skyvern"
+        ],
+        "notes": "Standard YC deal (Summer 2023 batch)."
+      },
+      {
+        "date": "2025-12-18",
+        "round": "Seed",
+        "kind": "funding",
+        "amount_usd": 2700000,
+        "amount_display": "$2.7M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.skyvern.com/blog/skyvern-we-raised-2-7m-to-fix-browser-automation-open-source/"
+        ],
+        "notes": "Announced by Suchintan Singh on the Skyvern blog; investors not named and valuation undisclosed. The post does not say whether the $2.7M includes the YC deal; Standout.work shows a $2.7M total, so the true total may be $2.7M rather than $3.2M."
+      }
+    ],
+    "capital_raised_usd": 3200000,
+    "capital_raised_display": "$3.2M",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.ycombinator.com/companies/skyvern",
+        "https://www.ycombinator.com/founders/suchintan-singh",
+        "https://www.ycombinator.com/companies/skyvern/jobs/YFDIaHd-ai-agent-builder-workflow-wizard",
+        "https://www.ycombinator.com/launches/IvI-wyvern-ai-increase-revenue-in-marketplaces-with-better-product-ranking",
+        "https://www.skyvern.com",
+        "https://www.skyvern.com/terms",
+        "https://www.skyvern.com/privacy",
+        "https://www.skyvern.com/blog/skyvern-we-raised-2-7m-to-fix-browser-automation-open-source/",
+        "https://dealroom.co/people/suchintan-singh/",
+        "https://happenstance.ai/u/suchintan",
+        "https://apisyouwonthate.com/podcast/apis-for-websites-that-dont-have-apis-with-suchintan-singh-from-skyvern/",
+        "https://www.everydev.ai/developers/ikonomos-inc"
+      ],
+      "last_verified": "",
+      "notes": "Found by the YC Summer 2023 (S'23) sweep. FOUNDER: Suchintan Singh qualifies on education: his YC founder page says 'Alumnus of University of Waterloo' and Dealroom lists 'University of Waterloo Bachelor · Engineering · 2010 – 2015', with 2011-2012 roles at GENBAND, the Canadian Medical Association and Mechatronic Systems. A search snippet of unknown origin gives Systems Design Engineering; the program is not confirmed. Title: YC lists him only as 'Founder'; co-founder Shuchang Zheng calls himself CTO on YC, and everydev.ai lists Singh as CEO & Co-founder, so CEO is likely but not confirmed by the company. Co-founder and CTO Shuchang Zheng (CMU; Dalian University of Technology; ex-Lyft, Patreon) has no known Canadian link and is omitted; a third co-founder mentioned in a podcast is not identified. CAP TABLE: terms and privacy policy name 'Ikonomos Inc., doing business as Skyvern' (footer '© 2026 Ikonomos Inc.'); the terms are governed by Delaware law with binding arbitration. State of incorporation not stated; entity unconfirmed but the Delaware governing-law clause points to a US corporation. HQ: San Francisco per YC. The company is remote-first; Singh's Happenstance profile places him in Guelph, ON, and YC job posts pay in CAD for 'CA / Remote (CA)' roles. FUNDING: standard YC deal plus a $2.7M seed announced Dec 18, 2025 with no investors named. CB Insights shows $730K over 2 rounds (convertible notes incl. YC), likely the YC deal plus a small note; not itemised."
+    }
+  },
+  {
+    "id": "vizly",
+    "name": "Vizly",
+    "website": "https://vizly.ai",
+    "description": "AI data analyst that turns uploaded data into interactive charts, statistical analyses and written insights from plain-English requests, aimed at researchers, professors, analysts and business teams. Acquired by Aggregate Intelligence in October 2025; Vizly.ai continues as a stand-alone product and is being built into the acquirer's travel and real-estate data products.",
+    "hq_city": "San Francisco",
+    "hq_region": "CA",
+    "hq_country": "US",
+    "industry": "AI",
+    "stage": "Pre-Seed",
+    "status": "Acquired",
+    "founding_year": 2023,
+    "yc_batch": "S'23",
+    "icon_url": "https://vizly.ai/apple-touch-icon.png",
+    "founders": [
+      {
+        "id": "ali-shobeiri",
+        "name": "Ali Shobeiri",
+        "role": "Co-Founder & CEO",
+        "linkedin": "https://www.linkedin.com/in/ali-shobeiri",
+        "x_url": "https://x.com/Ali_Shobeiri",
+        "wikipedia_url": "",
+        "bio": "Co-founder and CEO of Vizly (2023-2025). Earned a B.Eng. in honours electrical engineering, with distinction, at McGill University. Previously a machine learning engineer on Apple's Proactive Intelligence team and a software engineer at Microsoft, with internships at Unity Labs, Ubisoft La Forge, Behaviour Interactive, Plotly and SAP; co-built the YouTube Party Chrome extension, which reached 300,000 weekly users and was acquired in 2021. After Vizly, joined Perplexity and then OpenAI as a member of technical staff.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "McGill University",
+        "canadian_institutions": [
+          "McGill University"
+        ],
+        "canadian_city": "Montreal, QC"
+      },
+      {
+        "id": "sami-sahnoune",
+        "name": "Sami Sahnoune",
+        "role": "Co-Founder",
+        "linkedin": "https://www.linkedin.com/in/samisahnoune",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Co-founder of Vizly (2023-2025). Earned a B.Sc. in computer science with a minor in physics at McGill University. Previously built mission-critical data systems at NASA's Jet Propulsion Laboratory, data-visualization libraries at Splunk and lab-instrumentation tools at Plotly, and co-built the YouTube Party Chrome extension; now a senior software engineer at NVIDIA.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "McGill University",
+        "canadian_institutions": [
+          "McGill University"
+        ],
+        "canadian_city": "Montreal, QC"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2023",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 500000,
+        "amount_display": "$500K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Y Combinator"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.ycombinator.com/companies/vizly"
+        ],
+        "notes": "Standard YC deal (Summer 2023 batch)."
+      },
+      {
+        "date": "2025-10-22",
+        "round": "Acquired",
+        "kind": "event",
+        "amount_usd": null,
+        "amount_display": "Undisclosed",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [],
+        "source_urls": [
+          "https://aggregateintelligence.com/aggregate-intelligence-announces-the-acquisition-of-vizly-ai/",
+          "https://samisahnoune.com/"
+        ],
+        "notes": "Aggregate Intelligence (Southfield, MI) announced the acquisition of Vizly.ai on Oct 22, 2025; terms undisclosed. Vizly.ai stays a stand-alone platform and is being integrated into FareTrack and StorTrack.",
+        "acquirer": "Aggregate Intelligence"
+      }
+    ],
+    "capital_raised_usd": 500000,
+    "capital_raised_display": "$500K",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.ycombinator.com/companies/vizly",
+        "https://www.ycombinator.com/launches/JNS-vizly-chat-with-your-data",
+        "https://vizly.ai",
+        "https://vizly.ai/terms",
+        "https://aggregateintelligence.com/aggregate-intelligence-announces-the-acquisition-of-vizly-ai/",
+        "https://alishobeiri.com",
+        "https://github.com/alishobeiri",
+        "https://samisahnoune.com/",
+        "https://github.com/samisahn",
+        "https://aaaste.org/speakers/sami-sahnoune/",
+        "https://startups.rip/company/vizly",
+        "https://pitchbook.com/profiles/company/534560-77"
+      ],
+      "last_verified": "",
+      "notes": "Found by the YC Summer 2023 (S'23) sweep. FOUNDER: both founders qualify on education. Ali Shobeiri (CEO per own site) lists 'McGill University B.Eng, Honours Electrical Engineering, with distinction'; GitHub repos include a McGill COMP 551 final project (2018) and a McHacks 6 project (2019), and Montreal internships at Ubisoft La Forge and Behaviour Interactive. Sami Sahnoune lists 'McGill University B.Sc. Computer Science, Minor in Physics' on samisahnoune.com; the AAASTE speaker bio and the GitHub bio ('prev: @nasajpl, @plotly, @mcgillu') agree. CAP TABLE: the original operating entity is not published (YC's LinkedIn link points to a 'squaredtechnologiesinc' company page; not verified). Post-acquisition, the vizly.ai terms (June 25, 2026) name 'Vizly Labs, Inc.' and the footer reads 'Vizly.ai An Aggregate Intelligence Company'. Entity unconfirmed, added on the US HQ. HQ: San Francisco per YC and PitchBook; one aggregator reportedly lists Montreal (not verified). The original domain vizly.fyi now fails (expired SSL certificate), so the website and icon use vizly.ai. STATUS: YC lists Vizly as Inactive with both founders as former founders; startups.rip describes a quiet 2024 shutdown and says only the domain went to an unrelated buyer, but Aggregate Intelligence's Oct 22, 2025 release describes Vizly.ai as 'Founded in 2023 and seed funded by YCombinator' and Sahnoune's site says 'Acquired in 2025', so recorded as Acquired. FUNDING: only the standard YC deal (PitchBook also shows $500K raised); acquisition terms undisclosed."
+    }
+  },
+  {
+    "id": "xeol",
+    "name": "Xeol",
+    "website": "https://www.xeol.io",
+    "description": "Detects end-of-life and outdated open-source dependencies across a company's software stack, using a database of EOL data on more than 100,000 packages, so security teams can find and remediate unsupported software. Acquired by HeroDevs in February 2025 and now run as XEOL, a HeroDevs division.",
+    "hq_city": "New York",
+    "hq_region": "NY",
+    "hq_country": "US",
+    "industry": "Enterprise",
+    "stage": "Seed",
+    "status": "Acquired",
+    "founding_year": 2023,
+    "yc_batch": "S'23",
+    "icon_url": "https://cdn.prod.website-files.com/65af8f02f12662528cdc93d6/67a228fdef076f7768a01d90_XEOL%20Webclip.png",
+    "founders": [
+      {
+        "id": "shihan-wan",
+        "name": "ShiHan Wan",
+        "role": "Co-Founder & CEO",
+        "linkedin": "https://www.linkedin.com/in/shihanwan",
+        "x_url": "https://x.com/shihanwan",
+        "wikipedia_url": "",
+        "bio": "Co-founder and CEO of Xeol, which raised $3.2M and was acquired by HeroDevs in 2025. Earned a B.Sc. in computer science at the University of Toronto. Previously the first backend engineer at Toronto-based Ada, building the first version of its AI support agent, and director of engineering for the platform organization at Electric; earlier worked on CIBC's ETF trading desk.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Toronto",
+        "canadian_institutions": [
+          "University of Toronto"
+        ],
+        "canadian_city": "Toronto, ON"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2023-12-12",
+        "round": "Seed",
+        "kind": "funding",
+        "amount_usd": 3200000,
+        "amount_display": "$3.2M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Shield Capital"
+        ],
+        "other_investors": [
+          "Y Combinator",
+          "468 Capital"
+        ],
+        "source_urls": [
+          "https://web.archive.org/web/20240813182245/https://www.xeol.io/post/announcing-our-3-2m-seed-round",
+          "https://www.ycombinator.com/companies/xeol",
+          "https://www.prnewswire.com/news-releases/herodevs-acquires-xeol-to-help-users-of-end-of-life-open-source-software-secure-their-applications-and-protect-their-data-302367290.html"
+        ],
+        "notes": "One inclusive row: the seed announcement names Y Combinator as a participant, so the standard YC deal (Summer 2023 batch) is treated as part of the $3.2M. HeroDevs' release also says Xeol 'had previously raised $3.2 million in funding from Shield Capital, Y Combinator, and 468 Capital'. Valuation undisclosed."
+      },
+      {
+        "date": "2025-02-04",
+        "round": "Acquired",
+        "kind": "event",
+        "amount_usd": null,
+        "amount_display": "Undisclosed",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.prnewswire.com/news-releases/herodevs-acquires-xeol-to-help-users-of-end-of-life-open-source-software-secure-their-applications-and-protect-their-data-302367290.html",
+          "https://devops.com/life-after-death-herodevs-acquires-xeol-to-remediate-unsupported-software-zombies/"
+        ],
+        "notes": "Acquired by HeroDevs (Salt Lake City); terms undisclosed. Xeol now operates as XEOL, a HeroDevs division.",
+        "acquirer": "HeroDevs"
+      }
+    ],
+    "capital_raised_usd": 3200000,
+    "capital_raised_display": "$3.2M",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.ycombinator.com/companies/xeol",
+        "https://www.xeol.io/",
+        "https://web.archive.org/web/20240813182245/https://www.xeol.io/post/announcing-our-3-2m-seed-round",
+        "https://www.prnewswire.com/news-releases/herodevs-acquires-xeol-to-help-users-of-end-of-life-open-source-software-secure-their-applications-and-protect-their-data-302367290.html",
+        "https://devops.com/life-after-death-herodevs-acquires-xeol-to-remediate-unsupported-software-zombies/",
+        "https://www.shihanwan.com/me",
+        "https://www.shihanwan.com/work",
+        "https://github.com/shihanwan",
+        "https://www.crunchbase.com/person/shihan-wan-5986"
+      ],
+      "last_verified": "",
+      "notes": "Found by the YC Summer 2023 (S'23) sweep. FOUNDER: ShiHan Wan (Co-founder and CEO per HeroDevs' release) qualifies on education: shihanwan.com/me reads 'CS @ University of Toronto' and lists Montréal and Toronto among cities lived in; Crunchbase and RocketReach snippets give a B.Sc. in Computer Science (ZoomInfo adds University of St. Michael's College). Work history includes Toronto's Ada (first backend engineer, 2016) and CIBC's ETF desk (2016). Graduation year not confirmed. YC lists no other founders. CAP TABLE: the site footer has read 'Copyright © 2023 Xeol, Inc.' since 2023 (now '© 2026 Xeol, Inc.'); the archived terms load through an embed and no state of incorporation was found. Entity unconfirmed, added on the US HQ. HQ: New York City per YC and HeroDevs ('a New York City startup'). FUNDING: $3.2M seed announced Dec 12, 2023, led by Shield Capital with Y Combinator and 468 Capital (one inclusive row because YC is named). ACQUIRED: HeroDevs announced the acquisition on Feb 4, 2025, terms undisclosed; YC lists the company as Acquired and xeol.io now reads 'XEOL, a HeroDevs Division'."
+    }
+  },
+  {
+    "id": "coba",
+    "name": "Coba",
+    "website": "https://www.coba.ai",
+    "description": "Business accounts and payments between the US and Mexico: companies hold dollars and pesos, receive pesos through a Mexican CLABE without setting up a Mexican entity, and pay suppliers, carriers and staff in Mexico, with peso transfers that settle in about 40 seconds on any day. Also sells a payouts API for fintechs and Ferry, a bank account for AI agents; banking services come from regulated partners. It began as dual-currency accounts for Mexican remote workers paid in US dollars and now serves mostly cross-border logistics and trucking companies.",
+    "hq_city": "",
+    "hq_region": "",
+    "hq_country": "US",
+    "industry": "Fintech",
+    "stage": "Seed",
+    "status": "Private",
+    "founding_year": 2022,
+    "yc_batch": "S'23",
+    "icon_url": "https://www.coba.ai/favicon.svg",
+    "founders": [
+      {
+        "id": "carlos-medell-n",
+        "name": "Carlos Medellín",
+        "role": "Co-Founder & CEO",
+        "linkedin": "https://www.linkedin.com/in/camego",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Co-founder and CEO of Coba. Completed Humber College's Ontario Graduate Certificate in Global Business Management, a multi-semester postgraduate program in Toronto, in 2022. Earlier earned a finance degree at Tecnológico de Monterrey and, in 2013, master's degrees from Copenhagen Business School and EGADE Business School. Was CFO of the software firm Icalia Labs from 2017 to 2021 and co-founded several businesses in Mexico before starting Coba.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "Humber College",
+        "canadian_institutions": [
+          "Humber College"
+        ],
+        "canadian_city": "Toronto, ON"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2023",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 500000,
+        "amount_display": "$500K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Y Combinator"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.ycombinator.com/companies/coba"
+        ],
+        "notes": "Standard YC deal (Summer 2023 batch)."
+      },
+      {
+        "date": "2024-01",
+        "round": "Seed",
+        "kind": "funding",
+        "amount_usd": 2200000,
+        "amount_display": "$2.2M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Alaya Capital",
+          "Switch VC"
+        ],
+        "other_investors": [
+          "Banco BASE founding family",
+          "Topaz"
+        ],
+        "source_urls": [
+          "https://blog.coba.ai/post/coba-secures-a-2-2m-seed-round-to-simplify-cross-border-financial-services-in-latam",
+          "https://www.descubre.vc/en/news/coba-announces-2-2m-seed-round-for-cross-border-finance-2024-02-10"
+        ],
+        "notes": "Announced on Coba's blog (byline Jan 30, 2024; page dated Feb 8, 2024). The announcement mentions YC only as the program Coba completed, not as an investor, so the YC deal is listed separately. Aggregators (Preqin, others) also list Goodwater Capital, Acacia Venture Capital and K Street Capital as participants; not in the company's announcement. No valuation disclosed."
+      }
+    ],
+    "capital_raised_usd": 2700000,
+    "capital_raised_display": "$2.7M",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.ycombinator.com/companies/coba",
+        "https://www.ycombinator.com/launches/J3h-coba-dual-currency-accounts-for-latam",
+        "https://www.coba.ai/",
+        "https://www.coba.ai/company.html",
+        "https://www.coba.ai/legal.html",
+        "https://blog.coba.ai/post/coba-secures-a-2-2m-seed-round-to-simplify-cross-border-financial-services-in-latam",
+        "https://www.descubre.vc/en/news/coba-announces-2-2m-seed-round-for-cross-border-finance-2024-02-10",
+        "https://www.preqin.com/data/profile/asset/coba-technologies--inc-/625471",
+        "https://foundertrace.com/companies/coba/",
+        "https://foundertrace.com/founders/carlos-alberto-medellin-gonzalez/",
+        "https://foundertrace.com/founders/eduardo-lopez-de-leon/",
+        "https://business.humber.ca/programs/global-business-management.html"
+      ],
+      "last_verified": "",
+      "notes": "Found by the YC Summer 2023 (S'23) sweep. FOUNDER: CEO Carlos Medellín (YC: Carlos Alberto Medellin Gonzalez) completed an Ontario Graduate Certificate in Global Business Management at Humber College, Toronto, in 2022 (FounderTrace/Crustdata record: 'Ontario Graduate Certificate, Global Business Management, 2022'; YC lists Humber College). Humber's own pages list the program as four semesters (seen in search snippets; humber.ca refused direct fetch), so it is a full program, not an exchange term. The evidence is LinkedIn-derived; no Humber or press confirmation found. Co-founder and CPO Eduardo López De León lists 'BS, Computer Science, 2011' at Western University alongside a Tec de Monterrey BS (2012); the one-year offset looks like an exchange year, so he is omitted as unconfirmed. CTO Abraham Kuri Vargas (Tec de Monterrey, UNSW) has no Canadian link. CAP TABLE: the Legal page (updated Feb 1, 2025) says the terms are 'governed by the laws of the State of Delaware, United States' with AAA arbitration; the site names no entity. Preqin's profile names 'Coba Technologies, Inc.', based in Texas. State of incorporation not confirmed on a registry (OpenCorporates returned 403). HQ: YC gives Monterrey, Mexico; Preqin and people databases place the company and the CPO in Austin, TX, and the product serves US and Mexican businesses. Left HQ city/region empty per the non-US-operations rule; Austin, TX is the alternative if the owner prefers. Founding year 2022 per YC and Preqin (the company page says 2023). FUNDING: standard $500K YC deal plus a $2.2M seed (Jan 2024) led by Alaya Capital and Switch VC with the Banco BASE founding family and Topaz; total $2.7M. No later round found. YC status: Active."
     }
   }
 ]
