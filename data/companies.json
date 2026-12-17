@@ -51953,66 +51953,6 @@
     "capital_raised_display": "$1M"
   },
   {
-    "id": "wild-moose",
-    "name": "Wild Moose",
-    "website": "https://wildmoose.ai",
-    "description": "Wild Moose is an AI-powered Site Reliability Engineering platform that automates incident response and root cause analysis in real-time.",
-    "hq_city": "New York",
-    "hq_region": "NY",
-    "hq_country": "US",
-    "founding_year": 2023,
-    "industry": "Enterprise",
-    "stage": "Seed",
-    "status": "Private",
-    "yc_batch": "W'23",
-    "founders": [
-      {
-        "id": "roei-schuster",
-        "name": "Roei Schuster",
-        "linkedin": "https://www.linkedin.com/in/roei-schuster-0ba818aa",
-        "role": "Founder",
-        "bio": "CTO and co-founder with PhD from Cornell, specializing in Large Language Models and AI security.",
-        "canadian_connection_type": "education",
-        "canadian_institution": "",
-        "canadian_institutions": [],
-        "wikipedia_url": "",
-        "x_url": "https://x.com/roeischuster"
-      }
-    ],
-    "funding_rounds": [
-      {
-        "date": "",
-        "round": "Seed",
-        "kind": "funding",
-        "amount_usd": 7000000,
-        "amount_display": "$7M",
-        "valuation_usd": null,
-        "valuation_display": "",
-        "lead_investors": [],
-        "other_investors": [
-          "Y Combinator"
-        ],
-        "source_urls": [
-          "https://www.crunchbase.com/organization/wild-moose"
-        ],
-        "notes": ""
-      }
-    ],
-    "metadata": {
-      "sources": [
-        "https://www.ycombinator.com/companies/wild-moose",
-        "https://www.linkedin.com/in/roei-schuster/"
-      ],
-      "last_verified": "2026-09-30T16:00:00-08:00",
-      "valuation_usd": null,
-      "valuation_display": "",
-      "notes": ""
-    },
-    "capital_raised_usd": 7500000,
-    "capital_raised_display": "$7.5M",
-    "icon_url": "https://cdn.prod.website-files.com/673321a9408a76b8c4b4d0c2/675b20226c2bbea11a685525_favicon-wm-big.png"
-  },
-  {
     "id": "willow-ai",
     "legacy_id": "200",
     "name": "Willow AI",
@@ -66696,6 +66636,908 @@
       ],
       "last_verified": "",
       "notes": "Found by the YC Summer 2023 (S'23) sweep. FOUNDER: CEO Carlos Medellín (YC: Carlos Alberto Medellin Gonzalez) completed an Ontario Graduate Certificate in Global Business Management at Humber College, Toronto, in 2022 (FounderTrace/Crustdata record: 'Ontario Graduate Certificate, Global Business Management, 2022'; YC lists Humber College). Humber's own pages list the program as four semesters (seen in search snippets; humber.ca refused direct fetch), so it is a full program, not an exchange term. The evidence is LinkedIn-derived; no Humber or press confirmation found. Co-founder and CPO Eduardo López De León lists 'BS, Computer Science, 2011' at Western University alongside a Tec de Monterrey BS (2012); the one-year offset looks like an exchange year, so he is omitted as unconfirmed. CTO Abraham Kuri Vargas (Tec de Monterrey, UNSW) has no Canadian link. CAP TABLE: the Legal page (updated Feb 1, 2025) says the terms are 'governed by the laws of the State of Delaware, United States' with AAA arbitration; the site names no entity. Preqin's profile names 'Coba Technologies, Inc.', based in Texas. State of incorporation not confirmed on a registry (OpenCorporates returned 403). HQ: YC gives Monterrey, Mexico; Preqin and people databases place the company and the CPO in Austin, TX, and the product serves US and Mexican businesses. Left HQ city/region empty per the non-US-operations rule; Austin, TX is the alternative if the owner prefers. Founding year 2022 per YC and Preqin (the company page says 2023). FUNDING: standard $500K YC deal plus a $2.2M seed (Jan 2024) led by Alaya Capital and Switch VC with the Banco BASE founding family and Topaz; total $2.7M. No later round found. YC status: Active."
+    }
+  },
+  {
+    "id": "ariglad",
+    "name": "Ariglad",
+    "website": "https://www.ariglad.com",
+    "description": "AI software that keeps enterprise knowledge bases and help centres accurate. It reads support tickets, Slack threads and release notes, then drafts new articles, updates to existing ones and merges of duplicates for a support team to approve, working with tools such as Zendesk, Salesforce, Jira and Intercom. Zendesk acquired the team and licensed the technology in November 2026.",
+    "hq_city": "",
+    "hq_region": "",
+    "hq_country": "US",
+    "industry": "AI",
+    "stage": "Seed",
+    "status": "Acquired",
+    "founding_year": 2020,
+    "yc_batch": "W'23",
+    "icon_url": "https://cdn.prod.website-files.com/6a6100c3ffb54780d41c57e4/6afd221009fb34b816564580_Untitled%20Design%20(53).png",
+    "founders": [
+      {
+        "id": "ali-avci",
+        "name": "Ali Avci",
+        "role": "Co-Founder & CTO",
+        "linkedin": "https://www.linkedin.com/in/aiavci",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Co-founder and CTO of Ariglad. Earned an engineering degree in computer systems engineering at Carleton University in Ottawa in 2015. As a Carleton undergraduate researcher, won the 2015 Wib Cowie Innovation award for an electronic swim coach for blind athletes, which began as a 2013–14 fourth-year systems engineering project. Before Ariglad, worked as a developer at Case IQ (i-Sight), Qudot Photonics and The Ottawa Hospital, then as a senior software engineer at CloudMD. Moved to Zendesk with the Ariglad team in November 2026.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "Carleton University",
+        "canadian_institutions": [
+          "Carleton University"
+        ],
+        "canadian_city": "Ottawa, ON"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2022-11",
+        "round": "Seed",
+        "kind": "funding",
+        "amount_usd": 960000,
+        "amount_display": "$960K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Y Combinator"
+        ],
+        "other_investors": [
+          "January Ventures",
+          "The Fund",
+          "TNT Ventures"
+        ],
+        "source_urls": [
+          "https://betakit.com/ariglad-raises-1-3-million-to-help-hr-teams-communicate-better-fulfill-ticket-systems/",
+          "https://www.ycombinator.com/companies/ariglad"
+        ],
+        "notes": "Raised as C$1.3M, closed in November 2022 and announced by BetaKit on Apr 12, 2023; recorded here in USD at the late-2022 rate (Tracxn shows $964K). BetaKit names Y Combinator (the largest cheque), January Ventures, The Fund and TNT Ventures and does not name the round. YC is named in the round, so it is treated as including the standard YC deal. Crunchbase also lists Palm Drive Capital among five investors. No valuation disclosed."
+      },
+      {
+        "date": "2026-11-17",
+        "round": "Acquired",
+        "kind": "event",
+        "amount_usd": null,
+        "amount_display": "Undisclosed",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.zendesk.com/blog/product-news/ariglad-joins-zendesk/"
+        ],
+        "notes": "Zendesk announced it 'acquired the Ariglad team and licensed the technology', a transaction 'structured as a non-exclusive license agreement' (an acqui-hire plus licence, not a stated share purchase). Terms undisclosed. YC lists Ariglad as Acquired.",
+        "acquirer": "Zendesk"
+      }
+    ],
+    "capital_raised_usd": 960000,
+    "capital_raised_display": "$960K",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.ycombinator.com/companies/ariglad",
+        "https://www.ariglad.com/",
+        "https://www.ariglad.com/about-us",
+        "https://www.ariglad.com/privacy-policy",
+        "https://www.ariglad.com/terms-and-conditions",
+        "https://www.zendesk.com/blog/product-news/ariglad-joins-zendesk/",
+        "https://betakit.com/ariglad-raises-1-3-million-to-help-hr-teams-communicate-better-fulfill-ticket-systems/",
+        "https://foundertrace.com/founders/ali-avci/",
+        "https://foundertrace.com/founders/sophie-wyne/",
+        "https://www.sce.carleton.ca/faculty/green/green.php?page=research&showAll=1",
+        "https://carleton.ca/senate/wp-content/uploads/sites/187/App3-SQAPC-Data_Science_and_Analytics_Binder.pdf",
+        "https://avci.ca/",
+        "https://www.crunchbase.com/organization/spotlight-3661",
+        "https://tracxn.com/d/companies/ariglad/__RMu2G5FfupWNiXNVaRsmGQzQ7FsEXk7ri60pLs7GvGw",
+        "https://ised-isde.canada.ca/cbr/srch/api/v1/search?q=ariglad"
+      ],
+      "last_verified": "",
+      "notes": "Found by the YC Winter 2023 (W'23) sweep. FOUNDER: CTO Ali Avci holds a Carleton University engineering degree in computer systems engineering (2015, per Foundertrace/Crustdata); Carleton's SCE pages corroborate study there: a 2013–14 SYSC4907 fourth-year project (electronic swimming coach for blind athletes) and the 2015 Wib Cowie Innovation award as an undergraduate researcher. Co-founder and CEO Sophie Wyne studied at Roskilde University (Denmark); no Canadian credential, birthplace or citizenship found, and living in Vancouver does not count, so she is omitted. CAP TABLE: older site footers read 'Ariglad Inc, 2024' (search snippets); the privacy policy and terms name no entity or jurisdiction. Search-result snippets of the company's LinkedIn page give its headquarters as 8 The Green, Suite #14907, Dover, Delaware (a registered-agent address), and Crunchbase and Revelio also place it in Dover, DE. Canada's Business Registries (federal, BC and other provinces) returns no entity named Ariglad. That points to a Delaware corporation, the same treatment as Patent Watch; no legal page confirms it. HQ: left empty. The team is in Vancouver (About page: 'a small team in Vancouver'; BetaKit: 'Canadian home base') and the only US address is the Dover registered-agent address. FUNDING: one C$1.3M (about US$960K) round closed November 2022 including YC (BetaKit). ACQUISITION: Zendesk announced on Nov 17, 2026 that it acquired the team and licensed the technology under a non-exclusive licence; Sophie Wyne is now a principal product manager at Zendesk. Founding year 2020 (BetaKit: launched in 2020 as an anonymous HR reporting tool; Foundertrace: May 2020); the current About page says 2023."
+    }
+  },
+  {
+    "id": "double-bot",
+    "name": "Double",
+    "website": "https://double.bot",
+    "description": "AI coding assistant for VS Code, built as an alternative to GitHub Copilot. It offers a chat sidebar on frontier models such as Claude and GPT-4o, tab autocomplete from a custom low-latency model, and inline edits applied in the editor, with free and paid plans for individual developers and teams. The company first launched in 2023 with internet-connected GPT bots for web research and sales-prospect qualification.",
+    "hq_city": "San Francisco",
+    "hq_region": "CA",
+    "hq_country": "US",
+    "industry": "AI",
+    "stage": "Pre-Seed",
+    "status": "Private",
+    "founding_year": 2022,
+    "yc_batch": "W'23",
+    "icon_url": "https://docs.double.bot/mintlify-assets/_mintlify/favicons/double/arBPo4v0dkYTGz1I/_generated/favicon/apple-touch-icon.png",
+    "founders": [
+      {
+        "id": "wesley-yue",
+        "name": "Wesley Yue",
+        "role": "Co-Founder",
+        "linkedin": "https://www.linkedin.com/in/wesleyyue/",
+        "x_url": "https://x.com/WesleyYue",
+        "wikipedia_url": "",
+        "bio": "Co-founder of Double. Earned a BASc in mechatronics engineering at the University of Waterloo in 2020, and is also listed as having studied mechatronics engineering at Simon Fraser University. Worked as an engineer at Anki, Zee Aero (Kitty Hawk), Waymo and Kodiak Robotics. In 2020 co-founded Ninja Delivery as CEO, a Waterloo startup that began in last-mile delivery robotics and became a 10-minute grocery delivery service in Waterloo and Toronto; Ninja raised $2.8 million in 2022 and was acquired that year.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Waterloo",
+        "canadian_institutions": [
+          "University of Waterloo",
+          "Simon Fraser University"
+        ],
+        "canadian_city": "Waterloo, ON"
+      },
+      {
+        "id": "gonzalo-espinoza-graham",
+        "name": "Gonzalo Espinoza Graham",
+        "role": "Co-Founder (former)",
+        "linkedin": "",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Co-founder of Double from 2023 to October 2024. Earned an honours co-op BASc at the University of Waterloo, where Gonzalo founded the Waterloo Submarine Racing Team (2014–2019) and co-founded the WatFly flying-car project. Interned at Tesla and Clearpath Robotics, co-founded Ninja Delivery with Wesley Yue, and was a product manager at ecobee before Double. After Double, worked as an engineer at Lucid Motors and, from July 2026, at Meta.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Waterloo",
+        "canadian_institutions": [
+          "University of Waterloo"
+        ],
+        "canadian_city": "Waterloo, ON"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2023",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 500000,
+        "amount_display": "$500K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Y Combinator"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.ycombinator.com/companies/double-coding-copilot"
+        ],
+        "notes": "Standard YC deal (Winter 2023 batch)."
+      }
+    ],
+    "capital_raised_usd": 500000,
+    "capital_raised_display": "$500K",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.ycombinator.com/companies/double-coding-copilot",
+        "https://docs.double.bot/introduction",
+        "https://docs.double.bot/legal/tos",
+        "https://docs.double.bot/legal/privacy",
+        "https://docs.double.bot/about/change_log.md",
+        "https://uwaterloo.ca/mechanical-mechatronics-engineering/news/waterloo-based-company-raises-28-million-expand",
+        "https://foundertrace.com/founders/wesley-yue/",
+        "https://foundertrace.com/founders/gonzalo-espinoza-graham/",
+        "https://fondo.com/blog/double-launches",
+        "https://www.crunchbase.com/person/wesley-yue-3c68",
+        "https://www.caplight.com/company/double-bot",
+        "https://ised-isde.canada.ca/cbr/srch/api/v1/search?q=double%20technologies"
+      ],
+      "last_verified": "",
+      "notes": "Found by the YC Winter 2023 (W'23) sweep. Not related to Polished (formerly Double Finance, id 'pillar'). FOUNDER: Wesley Yue qualifies through a University of Waterloo BASc in mechatronics engineering (2020, per Foundertrace/Crustdata); Waterloo's mechanical and mechatronics engineering department calls Yue 'a mechatronics engineering alumni' (Apr 13, 2022), and YC's bio says 'Engineering at Waterloo'. YC and Foundertrace also list Simon Fraser University (mechatronics engineering), likely before Waterloo; no dates found for it. Former co-founder Gonzalo Espinoza Graham also qualifies (Waterloo BASc, honours co-op, per Foundertrace; Fondo's launch post says the team 'studied engineering at Waterloo'); Foundertrace shows Gonzalo at Double from 2023 to October 2024, and YC's profile now lists only Yue. CAP TABLE: the Terms of Service and Privacy Policy name 'Double Technologies Inc' with no jurisdiction or address; Canada's Business Registries has no entity of that name. HQ San Francisco per YC (a search snippet puts Yue in Mountain View); jurisdiction unconfirmed. FUNDING: only the standard YC deal is known (Caplight shows $500K, Apr 2023); no other round announced. STATUS: YC lists it as Active, but the public changelog was last updated Feb 25, 2025 ('We're working on something big'), so activity is unclear."
+    }
+  },
+  {
+    "id": "kivo-health",
+    "name": "Kivo Health",
+    "website": "https://kivohealth.com",
+    "description": "Virtual care for seniors with chronic disease, starting with COPD and other chronic lung disease. Kivo ships patients a kit with a cellular iPad, a pulse oximeter and exercise equipment, runs a nine-week pulmonary rehabilitation program of live, therapist-led video sessions, and follows patients with an AI-supported care platform. It works with health plans, health systems and physician groups, including Stanford Health Care, Optum and Priority Health.",
+    "hq_city": "Seattle",
+    "hq_region": "WA",
+    "hq_country": "US",
+    "industry": "Health",
+    "stage": "Series A",
+    "status": "Private",
+    "founding_year": 2021,
+    "yc_batch": "W'23",
+    "icon_url": "https://cdn.prod.website-files.com/62c50d36253c368e3568b584/62c8625a2c86477f1c58e662_Webclip.png",
+    "founders": [
+      {
+        "id": "vaughn-koch",
+        "name": "Vaughn Koch",
+        "role": "Co-Founder & CTO",
+        "linkedin": "https://www.linkedin.com/in/vaughnkoch",
+        "x_url": "https://x.com/vaughnkoch",
+        "wikipedia_url": "",
+        "bio": "Co-founder and CTO of Kivo Health and a serial founder. Earned a B.A.Sc. in computer engineering at the University of Toronto (1996–2000). Was a software development manager at Expedia and at Microsoft's Bing, founded InstantVIP, co-founded Movity (YC W10), which exited to Trulia, where Koch then led engineering until 2013, and founded Datamode (YC W19) before starting Kivo in 2021.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Toronto",
+        "canadian_institutions": [
+          "University of Toronto"
+        ],
+        "canadian_city": "Toronto, ON"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2023",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 500000,
+        "amount_display": "$500K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Y Combinator"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.ycombinator.com/companies/kivo-health"
+        ],
+        "notes": "Standard YC deal (Winter 2023 batch)."
+      },
+      {
+        "date": "",
+        "round": "Seed",
+        "kind": "funding",
+        "amount_usd": 5500000,
+        "amount_display": "$5.5M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [],
+        "source_urls": [
+          "https://kivohealth.com/newsroom/kivo-health-raises-10m-series-a"
+        ],
+        "notes": "Not announced. The Series A release says the round 'brings Kivo's total funding to more than $16 million'; this entry is that total less the $10M Series A and the standard $500K YC deal, so the round name, date and investors are undisclosed and the amount is a floor. Caplight (search snippet) shows only $10.5M."
+      },
+      {
+        "date": "2026-10-27",
+        "round": "Series A",
+        "kind": "funding",
+        "amount_usd": 10000000,
+        "amount_display": "$10M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Allumia Ventures"
+        ],
+        "other_investors": [
+          "Corewell Health Ventures",
+          "Y Combinator",
+          "Heuristic Capital",
+          "MassMutual Ventures"
+        ],
+        "source_urls": [
+          "https://kivohealth.com/newsroom/kivo-health-raises-10m-series-a",
+          "https://www.geekwire.com/2026/seattles-kivo-health-raises-10m-to-bring-lung-disease-rehab-into-patients-homes/",
+          "https://www.mobihealthnews.com/news/kivo-health-raises-10m-virtual-copd-care",
+          "https://www.axios.com/pro/health-tech-deals/2026/10/23/kivo-health-10m-lung-disease-copd"
+        ],
+        "notes": "Oversubscribed $10M Series A led by Allumia Ventures, announced Oct 27, 2026 (Business Wire; Axios Pro reported it Oct 23). No valuation disclosed."
+      }
+    ],
+    "capital_raised_usd": 16000000,
+    "capital_raised_display": "$16M",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.ycombinator.com/companies/kivo-health",
+        "https://kivohealth.com/",
+        "https://kivohealth.com/about",
+        "https://kivohealth.com/privacy",
+        "https://kivohealth.com/newsroom",
+        "https://kivohealth.com/newsroom/kivo-health-raises-10m-series-a",
+        "https://kivohealth.com/newsroom/kivo-health-launches-backed-by-ycombinator",
+        "https://www.geekwire.com/2026/seattles-kivo-health-raises-10m-to-bring-lung-disease-rehab-into-patients-homes/",
+        "https://www.mobihealthnews.com/news/kivo-health-raises-10m-virtual-copd-care",
+        "https://www.hmenews.com/article/kivo-health-closes-new-round-of-funding-for-virtual-copd-program",
+        "https://www.businesswire.com/news/home/20261027473247/en/Kivo-Health-Raises-Oversubscribed-%2410M-Series-A-Led-by-Allumia-Ventures-to-Scale-AI-Powered-Care-for-Seniors-With-Chronic-Lung-Disease",
+        "https://www.axios.com/pro/health-tech-deals/2026/10/23/kivo-health-10m-lung-disease-copd",
+        "https://foundertrace.com/founders/vaughn-koch/",
+        "https://www.crunchbase.com/person/vaughn-koch",
+        "https://seattleflow.org/person/vaughn-koch/organizations",
+        "https://www.caplight.com/company/kivohealth"
+      ],
+      "last_verified": "",
+      "notes": "Found by the YC Winter 2023 (W'23) sweep. FOUNDER: CTO Vaughn Koch qualifies through a University of Toronto B.A.Sc. in computer engineering (1996–2000), given with dates by Foundertrace (Crustdata), Seattleflow and Crunchbase (search snippet: 'University of Toronto Bachelor's Degree Computer Engineering 1996 2000'). Co-founder and CEO Victor Sadauskas, MD (Stanford residency; Illinois, Notre Dame) has no known Canadian link and is omitted. CAP TABLE: the site footer reads '© 2026 Kivo Health, Inc.'; the privacy policy pairs Kivo Health, Inc. with US professional entities (Kivo Medical CA, PC; Kivo Medical NJ, PC; Kivo Medical FL, PLLC), a standard US telehealth structure. Jurisdiction of Kivo Health, Inc. unconfirmed. HQ: Seattle per YC, GeekWire ('Seattle-based') and the release dateline; Caplight's San Francisco is stale. FUNDING: standard YC deal; a $10M Series A led by Allumia Ventures (Oct 27, 2026) with Corewell Health Ventures, Y Combinator, Heuristic Capital and MassMutual Ventures; the company says total funding is more than $16M, and the unitemised $5.5M remainder is recorded as one undisclosed round. Founding year 2021 per YC and Foundertrace (Koch from Apr 2021); GeekWire says the company launched in 2023."
+    }
+  },
+  {
+    "id": "rubber-ducky-labs",
+    "name": "Rubber Ducky Labs",
+    "website": "https://www.rubberduckylabs.io",
+    "description": "Built AI tools that helped e-commerce teams improve product discovery: a team uploaded its product catalogue as a CSV and used multimodal models to tag product metadata. The company started with operational analytics for recommender systems, letting merchandising teams inspect and adjust what their recommendation engines showed shoppers. YC now lists it as inactive and its site is offline.",
+    "hq_city": "San Francisco",
+    "hq_region": "CA",
+    "hq_country": "US",
+    "industry": "AI",
+    "stage": "Seed",
+    "status": "Inactive",
+    "founding_year": 2022,
+    "yc_batch": "W'23",
+    "icon_url": "https://bookface-images.s3.amazonaws.com/small_logos/80d1f55be06d00fd52db1ea9553e87aa6f8ac9d1.png",
+    "founders": [
+      {
+        "id": "georgia-hong",
+        "name": "Georgia Hong",
+        "role": "Co-Founder & CTO",
+        "linkedin": "https://www.linkedin.com/in/georgiahong",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Co-founder and CTO of Rubber Ducky Labs. Earned a bachelor's degree in software engineering at the University of Waterloo (2015–2020), completing six co-op terms at companies including Datadog, Cockroach Labs, Instagram and SigOpt. After graduating, worked on security and high-scale infrastructure at Meta, then co-founded Rubber Ducky Labs with Alexandra Johnson, a former SigOpt engineer; later joined Netflix.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Waterloo",
+        "canadian_institutions": [
+          "University of Waterloo"
+        ],
+        "canadian_city": "Waterloo, ON"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2023",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 500000,
+        "amount_display": "$500K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Y Combinator"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.ycombinator.com/companies/rubber-ducky-labs"
+        ],
+        "notes": "Standard YC deal (Winter 2023 batch)."
+      },
+      {
+        "date": "2023-06-22",
+        "round": "Seed",
+        "kind": "funding",
+        "amount_usd": 1500000,
+        "amount_display": "$1.5M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Bain Capital Ventures"
+        ],
+        "other_investors": [
+          "Cadenza Ventures",
+          "Brad Klingenberg",
+          "Patrick Hayes",
+          "Dave Aronchick"
+        ],
+        "source_urls": [
+          "https://www.businesswire.com/news/home/20230622519399/en/Rubber-Ducky-Labs-Raises-1.5-Million-to-Build-Operational-Analytics-for-Recommender-Systems/",
+          "https://www.martechcube.com/rubber-ducky-labs-raises-1-5-million-seed-investment/",
+          "https://techcrunch.com/2023/06/27/rubber-ducky-labs-keeps-ai-engines-afloat/"
+        ],
+        "notes": "Announced June 22, 2023 (Business Wire) as a $1.5M seed led by Bain Capital Ventures, with Cadenza Ventures and angels Brad Klingenberg (ex-Stitch Fix), Patrick Hayes (SigOpt co-founder) and Dave Aronchick; TechCrunch covered it June 27, 2023. Y Combinator is not named among the investors, so the YC deal is recorded separately. CB Insights shows about $2M total, matching the two rows."
+      }
+    ],
+    "capital_raised_usd": 2000000,
+    "capital_raised_display": "$2M",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.ycombinator.com/companies/rubber-ducky-labs",
+        "https://www.ycombinator.com/founders/1298927-georgia-hong",
+        "https://www.ycombinator.com/launches/Hyi-rubber-ducky-labs-stop-recommending-ski-jackets-in-june",
+        "https://web.archive.org/web/20230627031106/https://www.rubberduckylabs.io/team",
+        "https://www.crunchbase.com/person/georgia-hong",
+        "https://www.stackforce.co/talent/69f198d2449ee4f37518594e",
+        "https://foundertrace.com/companies/rubber-ducky-labs/",
+        "https://www.businesswire.com/news/home/20230622519399/en/Rubber-Ducky-Labs-Raises-1.5-Million-to-Build-Operational-Analytics-for-Recommender-Systems/",
+        "https://www.martechcube.com/rubber-ducky-labs-raises-1-5-million-seed-investment/",
+        "https://techcrunch.com/2023/06/27/rubber-ducky-labs-keeps-ai-engines-afloat/",
+        "https://www.cbinsights.com/company/rubber-ducky-labs"
+      ],
+      "last_verified": "",
+      "notes": "Found by the YC Winter 2023 (W'23) sweep. FOUNDER: CTO Georgia Hong qualifies through a completed software engineering degree at the University of Waterloo. The company's own team page (archived June 2023) says she 'got her degree in software engineering from the University of Waterloo' with six co-ops; YC's founder bio says the same; Crunchbase (search snippet) lists 'Bachelor's Software Engineering 2015 2020'; a LinkedIn search snippet shows 'Education: University of Waterloo' and a current location of Vancouver. CEO Alexandra Johnson (Kissel on YC; Carnegie Mellon CS, ex-Polyvore and SigOpt) has no known Canadian link and is omitted. CAP TABLE: entity unconfirmed; the archived site (Squarespace) shows only 'San Francisco, CA' and no legal pages were captured. HQ: San Francisco per YC, the archived team page and TechCrunch ('a San Francisco-based startup'). STATUS: YC lists the company as Inactive with both founders as former founders; rubberduckylabs.io returns 404 (Dec 17, 2026). The last archived blog post is from July 2024 and an Orrick interview with the CEO ran in Oct 2024; no shutdown or acquisition announcement was found. ICON: the site is down, so the icon is YC's logo. FUNDING: standard YC deal plus the $1.5M seed announced June 2023; $2M total."
+    }
+  },
+  {
+    "id": "serial",
+    "name": "Serial",
+    "website": "https://www.serial.io",
+    "description": "Made traceability software for hardware manufacturers. It pulled data from production lines (test results, dimensional measurements, lot codes, operators and stations) into an as-built record for every serial number, with digital work instructions and analysis tools for root-causing quality problems in complex electromechanical assemblies. YC now lists it as inactive and its site is offline.",
+    "hq_city": "San Francisco",
+    "hq_region": "CA",
+    "hq_country": "US",
+    "industry": "Industrial",
+    "stage": "Pre-Seed",
+    "status": "Inactive",
+    "founding_year": 2023,
+    "yc_batch": "W'23",
+    "icon_url": "https://bookface-images.s3.amazonaws.com/small_logos/a8354b5bea40df992c6f00ba3131da07c65e1300.png",
+    "founders": [
+      {
+        "id": "tak-alguire",
+        "name": "Tak Alguire",
+        "role": "Co-Founder & CEO",
+        "linkedin": "https://www.linkedin.com/in/tak-alguire",
+        "x_url": "https://x.com/tak_alguire",
+        "wikipedia_url": "",
+        "bio": "Co-founder and CEO of Serial. Studied electrical engineering at the University of Waterloo, earning a Bachelor of Applied Science (2015–2021). Worked in manufacturing at Apple and Google before co-founding Serial, and later moved to Lumafield, a maker of industrial CT scanners, to lead its product team.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Waterloo",
+        "canadian_institutions": [
+          "University of Waterloo"
+        ],
+        "canadian_city": "Waterloo, ON"
+      },
+      {
+        "id": "devon-copeland",
+        "name": "Devon Copeland",
+        "role": "Co-Founder & CTO",
+        "linkedin": "https://www.linkedin.com/in/devonkcopeland",
+        "x_url": "https://x.com/devonkcopeland",
+        "wikipedia_url": "",
+        "bio": "Co-founder and CTO of Serial. Earned a Bachelor of Applied Science in mechatronics engineering at the University of Waterloo (2014–2019), where Devon was mechanical lead for the 2018 Midnight Sun solar car. Worked in hardware engineering at Aeryon Labs, a Waterloo drone maker, then at Tesla on the Model 3 and at Apple on the Apple Watch Ultra, before co-founding Serial.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Waterloo",
+        "canadian_institutions": [
+          "University of Waterloo"
+        ],
+        "canadian_city": "Waterloo, ON"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2023",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 500000,
+        "amount_display": "$500K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Y Combinator"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.ycombinator.com/companies/serial"
+        ],
+        "notes": "Standard YC deal (Winter 2023 batch)."
+      }
+    ],
+    "capital_raised_usd": 500000,
+    "capital_raised_display": "$500K",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.ycombinator.com/companies/serial",
+        "https://www.ycombinator.com/launches/I8L-serial-unify-your-manufacturing-data",
+        "https://web.archive.org/web/20241229082033/https://www.serial.io/",
+        "https://web.archive.org/web/20250116085942/https://www.serial.io/blog/manufacturing-traceability",
+        "https://web.archive.org/web/20240730233249/https://www.serial.io/blog/case-study-forcen",
+        "https://www.thewave.engineer/articles.html/44_podcasts/devon-copeland-working-for-apple-and-tesla-and-building-a-better-manufacturing-execution-system-mes-r15/",
+        "https://uwaterloo.ca/news/engineering-alumni/midnight-sun-builds-winning-past",
+        "https://uwaterloo.ca/daily-bulletin/2019-07-29",
+        "https://www.crunchbase.com/person/tak-alguire",
+        "https://www.facebook.com/Tak.Alguire/",
+        "https://www.vcbacked.co/company/serial"
+      ],
+      "last_verified": "",
+      "notes": "Found by the YC Winter 2023 (W'23) sweep. FOUNDER: both founders qualify through University of Waterloo engineering degrees, and the YC launch says 'We are Waterloo grads'. CEO Tak Alguire: Crunchbase (search snippet) lists 'Bachelor of Applied Science Electrical Engineering 2015 2021' at Waterloo, a LinkedIn search snippet gives 'University of Waterloo - 2015 - 2021', and a Facebook snippet says 'Studied Electrical Engineering at University of Waterloo'; Serial's archived blog bylines him 'Co-founder & CEO of Serial'. CTO Devon Copeland: a LinkedIn search snippet lists 'University of Waterloo. B.A.Sc. in Mechatronics Engineering. 2014 - 2019'; Waterloo News (Feb 2019) calls him 'a Waterloo mechatronics engineering student' and mechanical lead of the 2018 Midnight Sun solar car; on The Wave podcast he says he studied engineering at Waterloo. His LinkedIn snippet now shows Burnaby, BC (CTO at Brittle Fluid). CAP TABLE: entity unconfirmed; the archived site has no footer entity or legal pages. HQ: San Francisco per YC only; no address was published. STATUS: YC lists the company as Inactive with both founders as former founders; serial.io no longer resolves (Dec 17, 2026), the last archived blog posts date from 2024, and Tak Alguire's YC bio says he now leads product at Lumafield. No shutdown or acquisition announcement was found. ICON: the site is down, so the icon is YC's logo. FUNDING: standard YC deal only; VCBacked shows $500K total from Y Combinator."
+    }
+  },
+  {
+    "id": "untether-labs",
+    "name": "Untether Labs",
+    "website": "https://www.untetherlabs.com",
+    "description": "AI workforce management software for telehealth companies and health systems. It builds clinician schedules around state licenses, payer enrollment, contracts and skills, forecasts visit demand, fills callouts and open shifts from internal float pools, and runs time off, timekeeping and the payroll handoff, with a mobile app for care teams. Customers include Iris Telehealth and Dialogue.",
+    "hq_city": "San Francisco",
+    "hq_region": "CA",
+    "hq_country": "US",
+    "industry": "Health",
+    "stage": "Pre-Seed",
+    "status": "Private",
+    "founding_year": 2022,
+    "yc_batch": "W'23",
+    "icon_url": "https://www.untetherlabs.com/apple-icon.png",
+    "founders": [
+      {
+        "id": "aditya-sharma",
+        "name": "Aditya Sharma",
+        "role": "Founder & CEO",
+        "linkedin": "https://linkedin.com/in/sharmaed",
+        "x_url": "https://x.com/sharmaed",
+        "wikipedia_url": "",
+        "bio": "Founder and CEO of Untether Labs. Earned a BASc in mechatronics engineering with honours and distinction at the University of Waterloo in 2011, with awards in autonomous robotics. Led product at Uber and built the first telehealth infrastructure at Headspace, and over a longer career founded and scaled healthcare and marketplace companies.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Waterloo",
+        "canadian_institutions": [
+          "University of Waterloo"
+        ],
+        "canadian_city": "Waterloo, ON"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2023",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 500000,
+        "amount_display": "$500K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Y Combinator"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.ycombinator.com/companies/untether-labs"
+        ],
+        "notes": "Standard YC deal (Winter 2023 batch)."
+      }
+    ],
+    "capital_raised_usd": 500000,
+    "capital_raised_display": "$500K",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.ycombinator.com/companies/untether-labs",
+        "https://www.ycombinator.com/launches/IF6-untether-labs-smart-scheduling-for-digital-clinics",
+        "https://www.ycombinator.com/founders/aditya-sharma",
+        "https://www.untetherlabs.com/",
+        "https://www.untetherlabs.com/terms",
+        "https://www.untetherlabs.com/terms-of-service",
+        "https://www.untetherlabs.com/privacy",
+        "https://www.sharmaed.com/",
+        "https://foundertrace.com/founders/aditya-sharma/",
+        "https://socap.ai/aditya-sharma/",
+        "https://pitchbook.com/profiles/company/523204-03",
+        "https://www.vcbacked.co/company/untether-labs"
+      ],
+      "last_verified": "",
+      "notes": "Found by the YC Winter 2023 (W'23) sweep. FOUNDER: Aditya Sharma, the only founder YC lists, qualifies through a completed University of Waterloo mechatronics engineering degree. His own site says 'I studied Mechatronics Engineering at the University of Waterloo, graduating with honors and distinction'; FounderTrace lists 'BASc (Honours and Distinction), Mechatronics Engineering, 2011'; the YC launch calls him 'Waterloo eng'. Earlier schooling was in the UAE and Delhi, so the tie is education only. CAP TABLE: the Master Subscription Agreement (last updated Aug 1, 2026) is with 'Untether Labs Inc., a Delaware corporation', 250 King Street, Unit 900, San Francisco; the Terms of Service apply California law. HQ: San Francisco per YC and the MSA address; YC job posts also list remote roles in Boston and Toronto. STATUS: YC lists the company as Active. FUNDING: standard YC deal only. PitchBook (search snippet) shows $500K raised and lists Opal Ventures, Pioneer Fund, Rebel Fund and Tournon Ventures alongside YC, but no round was announced."
+    }
+  },
+  {
+    "id": "upfront",
+    "name": "Upfront",
+    "website": "https://tryupfront.com",
+    "description": "Ran a text-based assistant that matched homeowners with a curated set of local home-service professionals for home projects. The company began by helping online retailers of heat pumps, EV chargers and other clean-energy products show government and utility rebates on product pages and at checkout, then support buyers through installation and rebate paperwork. YC now lists it as inactive and its domain has lapsed.",
+    "hq_city": "San Francisco",
+    "hq_region": "CA",
+    "hq_country": "US",
+    "industry": "Consumer",
+    "stage": "Pre-Seed",
+    "status": "Inactive",
+    "founding_year": 2022,
+    "yc_batch": "W'23",
+    "icon_url": "https://bookface-images.s3.amazonaws.com/small_logos/64bc7d2ab06b73e7323c804eee3a9f3f49bba2e6.png",
+    "founders": [
+      {
+        "id": "andrew-hoskins",
+        "name": "Andrew Hoskins",
+        "role": "Co-Founder & CTO",
+        "linkedin": "https://www.linkedin.com/in/andrew-r-hoskins",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Co-founder and CTO of Upfront. Earned a Bachelor of Engineering (co-op) in computer engineering at the University of Alberta, and worked at TELUS, Garmin, Mesosphere and Shopify. Spent 2018–2022 as a senior software engineer at Affirm, building servicing and payments systems, before co-founding Upfront in 2022 with Thomas Stephens; later worked in engineering at Block.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Alberta",
+        "canadian_institutions": [
+          "University of Alberta"
+        ],
+        "canadian_city": "Edmonton, AB"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2023",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 1000000,
+        "amount_display": "$1M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Y Combinator"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://techcrunch.com/2024/01/14/climate-tech-incentives/",
+          "https://www.ycombinator.com/companies/upfront"
+        ],
+        "notes": "Cumulative pre-seed, including the standard YC deal (Winter 2023 batch). TechCrunch (Jan 14, 2024) reports 'The company has raised about $1 million in pre-seed funding', per co-founder Thomas Stephens, without naming investors; this row treats that total as including YC's $500K. CB Insights lists Climate Capital, Collaborative Fund and Mission One Capital as investors but shows only $500K; those names are not confirmed by an announcement."
+      }
+    ],
+    "capital_raised_usd": 1000000,
+    "capital_raised_display": "$1M",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.ycombinator.com/companies/upfront",
+        "https://www.ycombinator.com/launches/I8q-upfront-turning-rebates-into-instantly-lower-prices",
+        "https://techcrunch.com/2024/01/14/climate-tech-incentives/",
+        "https://web.archive.org/web/20240416010130/https://www.tryupfront.com/",
+        "https://web.archive.org/web/20240518014141/https://tryupfront.com/terms-conditions/",
+        "https://foundertrace.com/founders/andrew-hoskins/",
+        "https://www.crunchbase.com/person/andrew-hoskins-f511",
+        "https://rocketreach.co/andrew-hoskins-email_716439086",
+        "https://www.facebook.com/andrew.hoskins/",
+        "https://www.cbinsights.com/company/upfront",
+        "https://www.vcbacked.co/company/upfront-san-francisco"
+      ],
+      "last_verified": "",
+      "notes": "Found by the YC Winter 2023 (W'23) sweep. FOUNDER: CTO Andrew Hoskins qualifies through a University of Alberta Bachelor of Engineering (co-op) in computer engineering: Crunchbase and RocketReach snippets ('Bachelor of Engineering (B.E.) Co-op in Computer Engineering @ University of Alberta'), FounderTrace ('studied Computer Engineering at University of Alberta'), and a Facebook snippet ('Studied Computer Engineering at University of Alberta'); a LinkedIn search snippet also shows University of Alberta. Graduation year not found. CEO Thomas Stephens (Stanford B.S./M.S., Collegiate School in New York, ex-DoorDash) has no known Canadian link and is omitted. CAP TABLE: entity unconfirmed; the archived site (May 2024) shows only '576 Sacramento St, FL3 San Francisco, CA' and the terms page body was not captured. HQ: San Francisco per YC and the archived site. STATUS: YC lists the company as Inactive with both founders as former founders; tryupfront.com does not resolve and was a parked domain by April 2025. Andrew Hoskins's timeline puts his Upfront tenure at 2022-2024. No acquisition was found. Founding year 2022 from FounderTrace ('co-founded Upfront (YC W23) in 2022'); YC says 2023. ICON: the site is down, so the icon is YC's logo. FUNDING: about $1M pre-seed per TechCrunch, treated as inclusive of the YC deal."
+    }
+  },
+  {
+    "id": "variance",
+    "name": "Variance",
+    "website": "https://www.variance.com",
+    "description": "Builds AI agents that run fraud, identity and financial-crime investigations for banks, fintechs, marketplaces and Fortune 500 companies, covering know-your-customer, know-your-business, transaction-monitoring and customer-due-diligence reviews from L1 to L3. The agents gather evidence across a customer's data and return documented decisions with cited sources and audit trails. Formerly Intrinsic, a trust-and-safety tooling company.",
+    "hq_city": "San Francisco",
+    "hq_region": "CA",
+    "hq_country": "US",
+    "industry": "Fintech",
+    "stage": "Series A",
+    "status": "Private",
+    "founding_year": 2022,
+    "yc_batch": "W'23",
+    "icon_url": "https://www.variance.com/apple-touch-icon.png",
+    "founders": [
+      {
+        "id": "karine-mellata",
+        "name": "Karine Mellata",
+        "role": "Co-Founder & CEO",
+        "linkedin": "https://www.linkedin.com/in/karinemellata",
+        "x_url": "https://x.com/karine_exe",
+        "wikipedia_url": "",
+        "bio": "Co-founder and CEO of Variance (formerly Intrinsic). Earned a Bachelor of Engineering in computer engineering at McGill University (2016–2020). Worked as an engineer at Shopify and Uber, then on Apple's fraud engineering and algorithmic risk team, where the Variance co-founders met. BetaKit's 2025 Most Ambitious list named Mellata among 'The Expats', Canadians making a mark outside Canada.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "McGill University",
+        "canadian_institutions": [
+          "McGill University"
+        ],
+        "canadian_city": "Montreal, QC"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2023-12",
+        "round": "Seed",
+        "kind": "funding",
+        "amount_usd": 3100000,
+        "amount_display": "$3.1M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [
+          "Urban Innovation Fund",
+          "Y Combinator",
+          "645 Ventures",
+          "Okta Ventures"
+        ],
+        "source_urls": [
+          "https://techcrunch.com/2023/12/21/y-combinator-backed-intrinsic-is-building-infrastructure-for-trust-and-safety-teams/",
+          "https://www.finsmes.com/2024/01/intrinsic-raises-3-1m-in-seed-funding.html"
+        ],
+        "notes": "Raised as Intrinsic. TechCrunch (Dec 21, 2023) says the company 'recently raised $3.1 million in a seed round' with participation from Urban Innovation Fund, Y Combinator, 645 Ventures and Okta; no lead is named. Because YC is named among the investors, this one row includes the standard YC deal (Winter 2023 batch)."
+      },
+      {
+        "date": "2026-03-31",
+        "round": "Series A",
+        "kind": "funding",
+        "amount_usd": 21500000,
+        "amount_display": "$21.5M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Ten Eleven Ventures"
+        ],
+        "other_investors": [
+          "645 Ventures",
+          "Y Combinator",
+          "Urban Innovation Fund",
+          "Okta Ventures"
+        ],
+        "source_urls": [
+          "https://www.businesswire.com/news/home/20260331771752/en/Variance-Raises-%2421.5M-Series-A-to-Transform-Risk-Workflows-with-AI-Agents",
+          "https://pulse2.com/variance-21-5-million-raised-for-ai-risk-and-compliance-workflow-platform/amp/",
+          "https://www.axios.com/pro/fintech-deals/2026/03/31/variance-21-5m-series-a-ai-compliance-agents",
+          "https://ventureburn.com/variance-raises-21-5m-to-expand-ai-risk-investigation-platform/"
+        ],
+        "notes": "Announced Mar 31, 2026 (Business Wire, Axios, Pulse 2.0): $21.5M Series A led by Ten Eleven Ventures with 645 Ventures, Y Combinator, Urban Innovation Fund and Okta Ventures. Coverage says the company 'has now raised $26 million to date'; the itemised rounds sum to $24.6M, and the other ~$1.4M is not itemised in any announcement."
+      }
+    ],
+    "capital_raised_usd": 24600000,
+    "capital_raised_display": "$24.6M",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.ycombinator.com/companies/variance",
+        "https://www.ycombinator.com/launches/IAW-intrinsic-safety-tooling-for-trust-safety-teams",
+        "https://www.variance.com/",
+        "https://www.variance.com/terms-of-use",
+        "https://www.variance.com/privacy",
+        "https://www.variance.com/press",
+        "https://techcrunch.com/2023/12/21/y-combinator-backed-intrinsic-is-building-infrastructure-for-trust-and-safety-teams/",
+        "https://www.finsmes.com/2024/01/intrinsic-raises-3-1m-in-seed-funding.html",
+        "https://www.businesswire.com/news/home/20260331771752/en/Variance-Raises-%2421.5M-Series-A-to-Transform-Risk-Workflows-with-AI-Agents",
+        "https://www.axios.com/pro/fintech-deals/2026/03/31/variance-21-5m-series-a-ai-compliance-agents",
+        "https://pulse2.com/variance-21-5-million-raised-for-ai-risk-and-compliance-workflow-platform/amp/",
+        "https://ventureburn.com/variance-raises-21-5m-to-expand-ai-risk-investigation-platform/",
+        "https://www.thesaasnews.com/news/variance-raises-21-5m-series-a",
+        "https://fintech.global/2026/04/07/variance-bags-21-5m-to-power-ai-compliance-agents/",
+        "https://betakit.com/the-expats/",
+        "https://www.crunchbase.com/person/karine-mellata",
+        "https://www.opalsearchpartners.com/clients",
+        "https://foundertrace.com/founders/karine-mellata/",
+        "https://www.okta.com/blog/company-and-culture/founders-in-focus-karine-mellata-of-intrinsic/"
+      ],
+      "last_verified": "",
+      "notes": "Found by the YC Winter 2023 (W'23) sweep. FOUNDER: CEO Karine Mellata qualifies through a completed McGill University B.Eng. in computer engineering: Crunchbase (search snippet) lists 'McGill University B.Eng Computer Engineering 2016 2020'; Opal Search Partners writes 'Karine holds a B.Eng. in Computer Engineering from McGill University'; a LinkedIn search snippet shows 'McGill University. Bachelor of Engineering (B.Eng.)' (it also lists The University of Hong Kong, likely an exchange). BetaKit's 2025 'The Expats: Meet the Canadians making a mark outside of Canada' lists her as CEO of Variance, which suggests Canadian citizenship, but no explicit statement was found, so the tie is recorded as education. X handle @karine_exe from search results; YC still lists @karinemellata. Co-founder Michael Lin (Georgia Tech) has no known Canadian link and is omitted. CAP TABLE: the Terms of Use (effective Sept 12, 2023) are with 'DECOY TECHNOLOGIES, INC.', address 570 Pacific Avenue Floor 3, San Francisco, under California law; jurisdiction of incorporation not stated, so unconfirmed. HQ: San Francisco per YC, the terms and privacy address, and press ('San Francisco-based'). STATUS: YC lists the company as Active. Founding year 2022 per YC; the Series A release says 2023. FUNDING: $3.1M seed (Dec 2023, YC named among investors, so one inclusive row) and $21.5M Series A (Mar 31, 2026); $24.6M itemised versus the $26M to-date figure in coverage."
+    }
+  },
+  {
+    "id": "zudo",
+    "name": "Zudo",
+    "website": "https://zudo.work",
+    "description": "Builds AI workers for warranty and extended-service-contract administrators in the auto and home markets. Its voice and agentic agents handle customer calls, coverage questions, claims, authorizations, renewals and sales across phone, email and text, working inside the administration systems a company already uses. The YC company started as Nucleus, an LLM search tool over B2B sales-call transcripts.",
+    "hq_city": "San Francisco",
+    "hq_region": "CA",
+    "hq_country": "US",
+    "industry": "AI",
+    "stage": "Pre-Seed",
+    "status": "Private",
+    "founding_year": 2022,
+    "yc_batch": "W'23",
+    "icon_url": "https://zudo.work/favicon-96x96.png",
+    "founders": [
+      {
+        "id": "akash-gupta",
+        "name": "Akash Gupta",
+        "role": "Co-Founder & CEO",
+        "linkedin": "https://www.linkedin.com/in/akash-gupta-sf",
+        "x_url": "https://x.com/jee_cash",
+        "wikipedia_url": "",
+        "bio": "Co-founder and CEO of Zudo. Earned a chemical engineering degree with distinction at the University of Alberta in 2018. Interned as a process engineer in Shell's energy and GHG group, then spent 2017–2021 at RBC Capital Markets as a global markets analyst and later an associate strategist on the commodities team. Co-founded Nucleus, an LLM search tool for sales calls, in 2022 and took it through Y Combinator before the pivot to Zudo.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Alberta",
+        "canadian_institutions": [
+          "University of Alberta"
+        ],
+        "canadian_city": "Edmonton, AB"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2023",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 500000,
+        "amount_display": "$500K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Y Combinator"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.ycombinator.com/companies/zudo"
+        ],
+        "notes": "Standard YC deal (Winter 2023 batch)."
+      }
+    ],
+    "capital_raised_usd": 500000,
+    "capital_raised_display": "$500K",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.ycombinator.com/companies/zudo",
+        "https://www.ycombinator.com/founders/583810-akash-gupta",
+        "https://www.ycombinator.com/launches/Kti-nucleus-llm-search-across-sales-transcripts-for-product-marketing-teams",
+        "https://www.ycombinator.com/companies/zudo/jobs/9SpnZlu-forward-deployed-engineer-ai-agents",
+        "https://zudo.work/",
+        "https://zudo.work/terms",
+        "https://zudo.work/privacy",
+        "https://foundertrace.com/founders/akash-gupta/",
+        "https://rocketreach.co/akash-gupta-email_455639600",
+        "https://theorg.com/org/zudo-work/person/akash-gupta",
+        "https://tracxn.com/d/companies/nucleus/__JF4egxbLlDTg38Q2c_qxrgdR7zUORaCFrOAUhmZb8jY"
+      ],
+      "last_verified": "",
+      "notes": "Found by the YC Winter 2023 (W'23) sweep. FOUNDER: Akash Gupta qualifies through a completed University of Alberta chemical engineering degree: FounderTrace lists 'Engineer's Degree, Chemical Engineering, 2018' at the University of Alberta, a RocketReach snippet gives 'University of Alberta. Engineer's Degree (Chemical Engineering). 2014-2018', and a LinkedIn search snippet shows 'Co-founder, Zudo (YC W23)' with University of Alberta; YC's bio says he 'graduated with distinction in chemical engineering'. The same sources list a 2014 diploma from Westwood Community High School (likely Fort McMurray, AB; not confirmed). Role: The Org describes him as co-founder and CEO; YC lists him as the only current founder. The original Nucleus co-founders, Nikhil Kulkarni and Anirudh Gubba (YC launch, Apr 2024), are no longer on the YC page and were not checked for Canadian ties. YC still lists LinkedIn slug akash-gupta-86580677; the draft uses akash-gupta-sf from search results. CAP TABLE: the site footer reads 'Zudo.work is a product operated by Nucleus API Inc.'; the terms and privacy policy (Nov 4, 2026) name the same entity, under California law with San Francisco courts, but state no jurisdiction of incorporation, so unconfirmed. HQ: San Francisco per YC; no address is published and the YC job post says the team works remotely from the US or Canada. STATUS: YC lists the company as Active. Founding year 2022 (Nucleus, per FounderTrace and Tracxn); YC lists 2025 for the Zudo brand. FUNDING: standard YC deal only. zudo.work lists Kindred Ventures, Pioneer Fund and Uncommon Projects as backers, but no round or amount has been announced."
+    }
+  },
+  {
+    "id": "poplarml",
+    "name": "PoplarML",
+    "website": "https://poplarml.com",
+    "description": "PoplarML offered a command-line tool that deployed custom machine-learning models built with TensorFlow, PyTorch or JAX to a fleet of GPUs as autoscaling REST API endpoints. It was aimed at teams adding models to their products without building their own serving infrastructure.",
+    "hq_city": "San Francisco",
+    "hq_region": "CA",
+    "hq_country": "US",
+    "industry": "AI",
+    "stage": "Pre-Seed",
+    "status": "Inactive",
+    "founding_year": 2022,
+    "yc_batch": "W'23",
+    "icon_url": "https://web.archive.org/web/20230320214416id_/https://poplarml.com/images/webclip.png",
+    "founders": [
+      {
+        "id": "danna-liu",
+        "name": "Danna Liu",
+        "role": "Co-Founder",
+        "linkedin": "https://www.linkedin.com/in/dnaliu",
+        "x_url": "https://x.com/dnaliu17",
+        "wikipedia_url": "",
+        "bio": "Co-founder of PoplarML (YC W23), a tool for deploying machine-learning models to GPUs with one command. Holds a Bachelor of Science in computer science from Carleton University in Ottawa. Before PoplarML, held short software engineering stints at PagerDuty, Microsoft, Coinbase and Stripe in 2021-2022 and was a research engineer at Snap. Joined Proximal, a company that builds coding data for AI labs, in June 2026.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "Carleton University",
+        "canadian_institutions": [
+          "Carleton University"
+        ],
+        "canadian_city": "Ottawa, ON"
+      },
+      {
+        "id": "evan-chu",
+        "name": "Evan Chu",
+        "role": "Co-Founder",
+        "linkedin": "https://www.linkedin.com/in/evan-j-chu",
+        "x_url": "https://x.com/evan_j_chu",
+        "wikipedia_url": "",
+        "bio": "Co-founder of PoplarML (YC W23). Holds a Bachelor of Applied Science in computer engineering from the University of Waterloo, and YC also lists Carleton University. Before PoplarML, worked as a software development engineer at Amazon Web Services and interned at Amazon and Stripe. Joined Proximal as a member of technical staff in March 2026.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Waterloo",
+        "canadian_institutions": [
+          "University of Waterloo",
+          "Carleton University"
+        ],
+        "canadian_city": "Waterloo, ON"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2023",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 500000,
+        "amount_display": "$500K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Y Combinator"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.ycombinator.com/companies/poplarml"
+        ],
+        "notes": "Standard YC deal (Winter 2023 batch)."
+      }
+    ],
+    "capital_raised_usd": 500000,
+    "capital_raised_display": "$500K",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.ycombinator.com/companies/poplarml",
+        "https://www.ycombinator.com/launches/I47-poplarml-deploy-machine-learning-models-with-one-command",
+        "https://web.archive.org/web/20240224095027/https://www.poplarml.com/",
+        "https://web.archive.org/cdx/search/cdx?url=poplarml.com&output=json&fl=timestamp,statuscode,original",
+        "https://foundertrace.com/founders/danna-liu/",
+        "https://foundertrace.com/founders/evan-chu/",
+        "https://www.crunchbase.com/person/danna-liu-2666",
+        "https://www.crunchbase.com/person/evan-chu-37d6",
+        "https://www.cbinsights.com/company/poplarml/financials",
+        "https://x.com/dnaliu17",
+        "https://sacra.com/c/proximal/",
+        "https://ised-isde.canada.ca/cbr/srch/api/v1/search?q=PoplarML"
+      ],
+      "last_verified": "",
+      "notes": "Found by the YC Winter 2023 (W'23) sweep. FOUNDER: Danna Liu studied computer science at Carleton University, Ottawa. A LinkedIn search snippet reads 'Carleton University. Bachelor of Science - BS Computer Science', FounderTrace/Crustdata gives 'Bachelor of Science, BS, Computer Science', and YC and Crunchbase list Carleton. No graduation year is published; internships at Microsoft, Coinbase, Stripe and Snap in 2021-2022 fit a co-op program. Evan Chu holds a BASc in computer engineering from the University of Waterloo: a LinkedIn search snippet reads 'Bachelor of Applied Science - BASc, Computer Engineering', and FounderTrace agrees. YC and Crunchbase also list Carleton University for him. Neither founder's role is given (YC says 'Founder' for both), so both are recorded as Co-Founder, with Liu first as in YC's listing and the launch post. STATUS: recorded as Inactive, although YC still shows Active. www.poplarml.com has returned 404 since September 2024 (Wayback CDX). poplarml.com now serves an S3 'NoSuchBucket' error behind a TLS certificate that expired on Feb 7, 2025. Both founders moved to Proximal: Chu in March 2026 and Liu in June 2026 (Liu's X: 'I joined @ProximalHQ 3 months ago'). Proximal is a separate company, founded in fall 2025 by Calvin Chen and Justus Mattern (Sacra), so this is not a rename or pivot. CAP TABLE: the entity is unconfirmed. The archived site's footer was an unedited Webflow template ('© 2022 Company name') with placeholder Terms and Privacy links, and Canada's Business Registries has no hit for PoplarML. HQ: San Francisco per YC. FUNDING: only the standard YC deal. CB Insights shows $500K total, recorded as a $0.5M convertible note on Feb 20, 2023 from Y Combinator, and also lists Twenty Two Ventures as an investor with no date or amount. No other round was announced."
     }
   }
 ]
