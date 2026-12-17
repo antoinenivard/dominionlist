@@ -91,6 +91,7 @@ def main(argv):
     dry = "--dry-run" in argv
     form_d = "--form-d" in argv  # opt-in: queries efts.sec.gov
     ids, by_dom, by_name, people = load_db()
+    dom_of = {i: d for d, i in by_dom.items()}  # DB id -> website domain
     slugs, n_mirror, n_fresh = batch_slugs(batch)
     print(f"{batch}: {len(slugs)} companies (mirror {n_mirror}, {n_fresh} sitemap slugs newer than the mirror)")
 
@@ -106,7 +107,17 @@ def main(argv):
                 entry.update(outcome="left-batch", note=f"YC now lists {c.get('batch_name')}")
                 report["moved"].append(f"{slug} -> {c.get('batch_name')}")
             continue
-        db_id = (slug if slug in ids else None) or by_dom.get(domain(c.get("website")))
+        # A YC slug equal to a DB id is a match only if the websites agree (or one is missing):
+        # YC's kite (kite.video), fern (buildwithfern.com) and reflex (reflex.dev) are not our
+        # Kite (gokite.ai), Fern (fern.bot) or Reflex/Abstract (abstract.inc).
+        slug_hit = slug if slug in ids else None
+        yc_dom = domain(c.get("website"))
+        if slug_hit and yc_dom and dom_of.get(slug_hit) and dom_of[slug_hit] != yc_dom:
+            if entry is None or not entry.get("db_id"):
+                report["name_only"].append(f"{slug} ({c.get('website')}) shares its slug with DB entry {slug_hit} "
+                                           f"({dom_of[slug_hit]}) but not its website; check by hand")
+            slug_hit = None
+        db_id = slug_hit or by_dom.get(yc_dom)
         # A shared name alone is not a match (YC S26's Mosaic, mosaic.inc, is not our Mosaic, mosaic.pe):
         # report it for a manual check instead of logging the company as already in the DB.
         name_match = None if db_id else by_name.get((c.get("name") or "").lower())
