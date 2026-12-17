@@ -37704,7 +37704,7 @@
     "legacy_id": "185",
     "name": "Revyl",
     "website": "https://revyl.com",
-    "description": "AI-powered debugging platform using machine learning to identify microservices and UI bugs automatically.",
+    "description": "Verification infrastructure for AI coding agents. Revyl builds each code change on cloud runners, runs it on live iOS, Android, browser or macOS machines, and posts screenshots, a replay and a verdict on the pull request. Customers include Tinder, Zillow and Faire.",
     "hq_city": "San Francisco",
     "hq_region": "CA",
     "hq_country": "US",
@@ -37716,49 +37716,111 @@
     "icon_url": "https://revyl.com/favicon.png",
     "founders": [
       {
+        "id": "landseer-enga",
+        "name": "Landseer Enga",
+        "role": "Co-Founder & CEO",
+        "linkedin": "https://www.linkedin.com/in/landseerenga",
+        "x_url": "https://x.com/landseerenga",
+        "wikipedia_url": "",
+        "bio": "Co-founder and CEO of Revyl. Studied computer science and business at the University of British Columbia from 2019 to 2024, where the two co-founders met and lived together. Revyl and BetaKit describe both founders as Canadian.",
+        "canadian_connection_type": "education_citizenship",
+        "canadian_institution": "University of British Columbia",
+        "canadian_institutions": [
+          "University of British Columbia"
+        ],
+        "canadian_city": "Vancouver, BC"
+      },
+      {
         "id": "anam-hira",
         "name": "Anam Hira",
+        "role": "Co-Founder & CTO",
         "linkedin": "https://www.linkedin.com/in/anam-h-5b37a2125",
+        "x_url": "https://x.com/anamhira",
         "wikipedia_url": "",
-        "x_url": "",
-        "bio": "Canadian co-founder and CTO of Revyl.",
-        "canadian_connection_type": "birthplace",
-        "canadian_institution": "",
-        "canadian_city": "",
-        "role": "",
-        "canadian_institutions": []
+        "bio": "Co-founder and CTO of Revyl. Holds a B.Sc. in computer science and statistics from the University of British Columbia. Built the first version of DragonCrawl, Uber's LLM-driven mobile testing framework, during an internship at Uber, then worked on it as a machine learning engineer before starting Revyl in 2024.",
+        "canadian_connection_type": "education_citizenship",
+        "canadian_institution": "University of British Columbia",
+        "canadian_institutions": [
+          "University of British Columbia"
+        ],
+        "canadian_city": "Vancouver, BC"
       }
     ],
     "funding_rounds": [
       {
-        "date": "2024-10",
+        "date": "2024-09",
         "round": "Pre-Seed",
         "kind": "funding",
         "amount_usd": 1100000,
-        "amount_display": "$1M",
+        "amount_display": "$1.1M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Panache Ventures"
+        ],
+        "other_investors": [
+          "Feld Ventures",
+          "Y Combinator",
+          "Juan Lopez Marcano"
+        ],
+        "source_urls": [
+          "https://betakit.com/canadian-founded-yc-backed-revyl-closes-1-5-million-cad-to-help-companies-catch-bugs-with-ai/",
+          "https://thelogic.co/briefing/software-bug-catching-startup-revyl-closes-1-5m-pre-seed-round/",
+          "https://www.thesaasnews.com/news/revyl-raises-1-1-million-in-funding",
+          "https://revyl.com/company/about/"
+        ],
+        "notes": "$1.1M USD ($1.5M CAD) pre-seed, closed in late September 2024 as Revyl joined YC's Fall 2024 batch (BetaKit, Oct 28, 2024; The Logic, Oct 29, 2024). Led by Panache Ventures with Feld Ventures, Y Combinator and angels from Uber and Facebook. YC is named in the round, so it is treated as including the standard YC deal."
+      },
+      {
+        "date": "",
+        "round": "Seed",
+        "kind": "funding",
+        "amount_usd": null,
+        "amount_display": "Undisclosed",
         "valuation_usd": null,
         "valuation_display": "",
         "lead_investors": [],
         "other_investors": [
-          "Y Combinator"
+          "Felicis",
+          "General Catalyst"
         ],
         "source_urls": [
-          "https://www.crunchbase.com/organization/revyl"
+          "https://revyl.com/company/about/",
+          "https://revyl.com/company/careers/software-engineer/",
+          "https://www.ycombinator.com/companies/revyl/jobs/E3sb54p-software-engineer"
         ],
-        "notes": ""
+        "notes": "Not announced. Revyl's About page lists Felicis and General Catalyst as investors, and its careers page and YC job posts say it is 'backed by Felicis, General Catalyst, and Y Combinator'. Neither firm was in the 2024 pre-seed, so this is a later raise whose round name, date and amount are undisclosed."
       }
     ],
     "metadata": {
       "sources": [
-        "https://revyl.ai"
+        "https://www.ycombinator.com/companies/revyl",
+        "https://www.ycombinator.com/companies/revyl/jobs",
+        "https://www.ycombinator.com/companies/revyl/jobs/E3sb54p-software-engineer",
+        "https://www.ycombinator.com/launches/a1Y-revyl-verification-infrastructure-for-cloud-agents",
+        "https://revyl.com/",
+        "https://revyl.com/company/about/",
+        "https://revyl.com/company/careers/software-engineer/",
+        "https://revyl.com/terms/",
+        "https://revyl.com/privacy/",
+        "https://revyl.com/dpa/",
+        "https://betakit.com/canadian-founded-yc-backed-revyl-closes-1-5-million-cad-to-help-companies-catch-bugs-with-ai/",
+        "https://thelogic.co/briefing/software-bug-catching-startup-revyl-closes-1-5m-pre-seed-round/",
+        "https://www.thesaasnews.com/news/revyl-raises-1-1-million-in-funding",
+        "https://theventurecodex.com/companies/revyl",
+        "https://foundinghunt.com/jobs/founding-gtm-engineer-revyl/",
+        "https://www.uber.com/blog/generative-ai-for-high-quality-mobile-testing/",
+        "https://bizfileonline.sos.ca.gov/api/report/GetImageByNum/099146156138104083227003245229075084198074037050",
+        "https://www.crunchbase.com/person/landseer-enga",
+        "https://www.crunchbase.com/person/anam-hira"
       ],
       "valuation_usd": null,
       "valuation_display": "",
       "last_verified": "2026-09-30T16:00:00-08:00",
-      "notes": ""
+      "notes": "Updated by the YC Fall 2024 (F'24) sweep. FOUNDER: both co-founders qualify. CEO Landseer Enga studied computer science and business at UBC (Crunchbase and RocketReach snippets: Sep 2019 to May 2024). CTO Anam Hira's YC bio reads 'UBC cs + stat', and a Crunchbase snippet gives a B.Sc. in computer science and statistics; graduation year not found. BetaKit calls them 'two Canadians who studied and lived together while attending the University of British Columbia', and Revyl's About page says 'friends from UBC and both Canadian'. The old 'birthplace' type for Hira had no source and is replaced by education_citizenship. Enga was added; the entry previously listed only Hira. CAP TABLE: the Terms of Service are with Revyl, Inc., under California law with San Francisco venue; a search snippet of a California Secretary of State filing (Oct 2024) reads 'Revyl, Inc. ... Formed In DELAWARE'. HQ: San Francisco per YC, the job posts and the press; the founders moved from Canada for YC. FUNDING: a $1.1M USD ($1.5M CAD) pre-seed led by Panache Ventures with Feld Ventures, YC and angels, treated as including the YC deal (the old entry showed $1.6M against a $1.1M row). Felicis and General Catalyst are named as investors on the company's site, so a later undisclosed round is recorded without an amount. PRODUCT: began in 2024 as AI end-to-end testing for mobile apps; YC now lists it as verification infrastructure for cloud agents. revyl.ai and www.revyl.com redirect to revyl.com."
     },
-    "capital_raised_usd": 1600000,
-    "capital_raised_display": "$1.6M"
+    "capital_raised_usd": 1100000,
+    "capital_raised_display": "$1.1M"
   },
   {
     "id": "reworkd",
@@ -64030,6 +64092,194 @@
       ],
       "last_verified": "2026-12-16T11:01:00-08:00",
       "notes": "Found by the YC Winter 2025 (W'25) sweep. FOUNDER: CTO Raj Lad qualifies through University of Waterloo engineering: YC lists the University of Waterloo as his school, the company's About and Careers pages end his bio with \"Waterloo Engineering.\", Crunchbase (per a search-result summary) lists a Bachelor of Applied Science from Waterloo, and a profile aggregator lists him as an academic class representative for the Class of 2018. No primary source gives the degree dates. CEO Nikhil Srinivasan (Rensselaer Polytechnic Institute; ex-Sardine, ex-Coinbase via the Distributed Systems acquisition) has no known Canadian link and is omitted. Krisan Nichani, named by the CEO in a July 2026 press quote as a co-founder, is listed by the company as Chief Compliance Officer and its first hire (Nov 2025); not checked for a Canadian link. CAP TABLE: the Terms of Service are provided by \"Infinite Agents, Inc.\", deem the Service \"solely based in the State of Delaware\" and are governed by Delaware law; the state of incorporation is not stated outright. US services are provided by Infinite Pay, LLC (NMLS 2829860). HQ: San Francisco per YC; the site says the team works from the Presidio, and the Terms give 2261 Market Street STE 22797, San Francisco (a mailbox address). FUNDING: only the standard YC deal is itemised. The company names Bessemer Venture Partners, Y Combinator, 468 Capital, Rebel Fund, Coinbase Ventures, Trousdale Ventures and Orrick as backers, plus angels, but no round amount or date has been announced; Standout.work shows $6M total at Seed (aggregator, unverified). Stage set to Seed on the strength of the named institutional investors."
+    }
+  },
+  {
+    "id": "autocomputer",
+    "name": "AutoComputer",
+    "website": "https://www.autocomputer.ai",
+    "description": "Infrastructure and services for data and post-training research. Labs and AI companies use it to turn proprietary data into environments for evaluating and post-training models. It started in YC's Fall 2024 batch as a desktop automation tool built on computer-use agents; YC now lists the company as acquired.",
+    "hq_city": "San Francisco",
+    "hq_region": "CA",
+    "hq_country": "US",
+    "industry": "AI",
+    "stage": "Pre-Seed",
+    "status": "Acquired",
+    "founding_year": 2024,
+    "yc_batch": "F'24",
+    "icon_url": "https://bookface-images.s3.amazonaws.com/small_logos/22437c4b2babed8d2f89a2761165b5fa935cd154.png",
+    "founders": [
+      {
+        "id": "madhav-singhal",
+        "name": "Madhav Singhal",
+        "role": "Co-Founder & CEO",
+        "linkedin": "https://www.linkedin.com/in/ms337/",
+        "x_url": "https://x.com/madhavsinghal_",
+        "wikipedia_url": "",
+        "bio": "Co-founder and CEO of AutoComputer. Earned an Honours BSc in computer science at Western University in London, Ontario (class of 2022), after The Doon School in Dehradun, India, and did undergraduate physics research there. Previously one of the first engineers on Replit's AI team (2022–2024), working on its code models and Replit Agent.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "Western University",
+        "canadian_institutions": [
+          "Western University"
+        ],
+        "canadian_city": "London, ON"
+      },
+      {
+        "id": "rick-sugden",
+        "name": "Rick Sugden",
+        "role": "Co-Founder",
+        "linkedin": "https://www.linkedin.com/in/rick-sugden-4a427b180/",
+        "x_url": "https://x.com/RickJSugden",
+        "wikipedia_url": "",
+        "bio": "Co-founder of AutoComputer; YC now lists Sugden as a former founder. Earned a BMSc in medical biophysics at Western University in London, Ontario (2017–2021), then started a PhD in medical biophysics at the University of Toronto and left it to co-found the company. Earlier research trained deep-learning models on EEG data, including HEROIC, a platform for remote EEG collection with consumer brain wearables.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "Western University",
+        "canadian_institutions": [
+          "Western University",
+          "University of Toronto"
+        ],
+        "canadian_city": "London, ON"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2024",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 500000,
+        "amount_display": "$500K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Y Combinator"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.ycombinator.com/companies/autocomputer"
+        ],
+        "notes": "Standard YC deal (Fall 2024 batch)."
+      }
+    ],
+    "capital_raised_usd": 500000,
+    "capital_raised_display": "$500K",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.ycombinator.com/companies/autocomputer",
+        "https://www.ycombinator.com/founders/331625-madhav-singhal",
+        "https://www.ycombinator.com/founders/828468-rick-sugden",
+        "https://www.ycombinator.com/launches/MFQ-autocomputer-zero-setup-ai-automation-for-your-computer",
+        "https://www.autocomputer.ai/",
+        "http://web.archive.org/web/20260817203207/https://www.autocomputer.ai/",
+        "http://web.archive.org/web/20260817203449/https://www.autocomputer.ai/privacy-policy",
+        "https://www.msinghal.dev/about/",
+        "https://physics.uwo.ca/~msingh/students_and_scientists/index.html",
+        "https://westerngazette.ca/culture/freestyle-arts-festival-brings-spontaneity-to-the-stage/article_2097353e-20c0-11e8-9317-4746f7ff4d6f.html",
+        "https://foundertrace.com/founders/madhav-singhal/",
+        "https://www.crunchbase.com/person/madhav-singhal",
+        "https://orcid.org/0000-0003-3642-0042",
+        "https://news.westernu.ca/2021/04/proteus-innovation-record-entries/",
+        "https://tracxn.com/d/companies/autocomputer/__CwrLPLCkVFRDCzXhky-2nI2fVrkDUPY96GFUYyHykcw/funding-and-investors"
+      ],
+      "last_verified": "",
+      "notes": "Found by the YC Fall 2024 (F'24) sweep. FOUNDER: CEO Madhav Singhal completed a Western University degree: YC lists Western (class of 2022) after The Doon School (2017); Foundertrace and a Crunchbase snippet give an Honours BSc in computer science with a minor in math; Western's physics department lists Singhal as an undergraduate researcher (April 2017 to August 2018); and the Western Gazette carried a Singhal byline in March 2018. Singhal is from India and studied in Canada as an international student. Co-founder Rick Sugden also qualifies: ORCID lists a BMSc in medical biophysics at Western (2017–2021) and a University of Toronto medical biophysics PhD from 2021, which YC says Sugden left; Western News (2021) lists Sugden in Health Sciences. YC now marks Sugden as a former founder. CAP TABLE: the privacy policy (April 1, 2025, archived) and the footer name AutoComputer, Inc., with no state of incorporation; HQ is San Francisco, so the entity is unconfirmed but US-based. HQ: San Francisco per YC. FUNDING: only the standard YC deal; Tracxn lists YC as the only institutional investor. STATUS: YC's directory lists the company as Acquired (checked Dec 16, 2026), with no buyer, date or terms; no announcement was found, so no acquisition row is recorded. The live site sits behind a Vercel security checkpoint and was read only through the Wayback Machine and search snippets; it now describes data and post-training research services, a pivot from the desktop automation product of its November 2024 YC launch. The icon is YC's logo for the company."
+    }
+  },
+  {
+    "id": "ryvn",
+    "name": "Ryvn",
+    "website": "https://ryvn.ai",
+    "description": "Deployment platform for software vendors that run their products inside customers' own cloud accounts or on-premises. One control plane connects AWS, GCP, Azure or on-prem environments, ships updates and configuration changes without the customer's DevOps team, and gives engineers logs and infrastructure state for debugging. It is aimed at vendors selling into regulated industries such as healthcare, finance and defense.",
+    "hq_city": "New York",
+    "hq_region": "NY",
+    "hq_country": "US",
+    "industry": "Enterprise",
+    "stage": "Seed",
+    "status": "Private",
+    "founding_year": 2024,
+    "yc_batch": "F'24",
+    "icon_url": "https://ryvn.ai/favicon.ico",
+    "founders": [
+      {
+        "id": "shardool-patel",
+        "name": "Shardool Patel",
+        "role": "Co-Founder & CTO",
+        "linkedin": "https://www.linkedin.com/in/sp97/",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Co-founder and CTO of Ryvn. Earned a bachelor of engineering in software engineering (embedded systems, co-op) at McMaster University in Hamilton, Ontario, in 2021, with co-op terms at ArcelorMittal Dofasco and Loadlink Technologies. Previously a software engineer and then engineering team lead at Palantir in New York (2021–2024), working on its internal deployment platform.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "McMaster University",
+        "canadian_institutions": [
+          "McMaster University"
+        ],
+        "canadian_city": "Hamilton, ON"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2024",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 500000,
+        "amount_display": "$500K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Y Combinator"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.ycombinator.com/companies/ryvn"
+        ],
+        "notes": "Standard YC deal (Fall 2024 batch)."
+      },
+      {
+        "date": "",
+        "round": "Seed",
+        "kind": "funding",
+        "amount_usd": null,
+        "amount_display": "Undisclosed",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [
+          "a16z Scout Fund",
+          "468 Capital",
+          "Alumni Ventures",
+          "Transpose Platform"
+        ],
+        "source_urls": [
+          "https://ryvn.ai/company",
+          "https://www.crunchbase.com/organization/ryvn"
+        ],
+        "notes": "Not announced. Ryvn's company page lists a16z Scout Fund, 468 Capital, Alumni Ventures and Transpose Platform as backers alongside YC, and Crunchbase and Tracxn list a seed round (Tracxn dates it 2024); no amount or lead has been published."
+      }
+    ],
+    "capital_raised_usd": 500000,
+    "capital_raised_display": "$500K",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.ycombinator.com/companies/ryvn",
+        "https://www.ycombinator.com/founders/682648-shardool-patel",
+        "https://www.ycombinator.com/founders/1690248-albert-lam",
+        "https://ryvn.ai/",
+        "https://ryvn.ai/company",
+        "https://ryvn.ai/careers",
+        "https://ryvn.ai/terms",
+        "https://ryvn.ai/privacy",
+        "https://ryvn.ai/blog/introducing-ryvn",
+        "https://www.crunchbase.com/person/shardool-patel",
+        "https://www.crunchbase.com/organization/ryvn",
+        "https://foundertrace.com/founders/shardool-patel/",
+        "https://cosign.co/sp97",
+        "https://tracxn.com/d/companies/ryvn/__OfXkWWuP2iajbLMRITGMRX8JO6KaABW3izSaWUR5QnI"
+      ],
+      "last_verified": "",
+      "notes": "Found by the YC Fall 2024 (F'24) sweep. FOUNDER: CTO Shardool Patel completed a bachelor of engineering in software engineering (embedded systems co-op) at McMaster University, class of 2021, per YC, Crunchbase and RocketReach snippets, Foundertrace and Cosign (co-op terms at ArcelorMittal Dofasco, 2019–2020, and Loadlink Technologies, 2020; Palantir from June 2021). Birthplace and citizenship were not found and are not claimed. CEO Albert Lam (George Mason University; East Rockingham High School, Virginia) has no known Canadian tie and is not listed. CAP TABLE: the Terms of Service (April 9, 2025) name Ryvn Technologies Inc. as provider, governed by Delaware law with Delaware courts; the state of incorporation is not stated, so the entity is unconfirmed, but every signal is US. HQ: New York City per YC and the careers page ('New York City. In-person.'); the San Francisco address in the privacy policy is a mailbox. FUNDING: the standard YC deal plus an undisclosed seed: the company page lists a16z Scout Fund, 468 Capital, Alumni Ventures and Transpose Platform, and Crunchbase and Tracxn list a seed round, with no amount published."
     }
   }
 ]
