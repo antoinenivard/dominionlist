@@ -7900,58 +7900,103 @@
   },
   {
     "name": "Capsule AI",
-    "website": "https://capsuleai.ai",
-    "description": "Social shopping app — snap screenshots of products on any social media platform and instantly get shoppable links using ML. Buy anything you find on social media.",
-    "hq_city": "San Francisco",
-    "hq_region": "CA",
+    "website": "https://gocapsule.ai",
+    "description": "AI platform for pharmaceutical and biotech strategy teams that covers 200+ medical congresses live, tracks clinical, regulatory and market signals including Chinese-language sources, and runs primary research with doctors and patients through a voice agent. It deploys inside a customer's own cloud and data systems and links every output back to its source.",
+    "hq_city": "",
+    "hq_region": "",
     "hq_country": "US",
-    "founding_year": 2022,
-    "industry": "Consumer",
-    "stage": "Seed",
+    "founding_year": 2025,
+    "industry": "AI",
+    "stage": "Pre-Seed",
     "status": "Private",
-    "yc_batch": "S'22",
-    "icon_url": "https://capsuleai.ai/lovable-uploads/d0a324c6-d034-429e-bd97-1da75673f228.png",
-    "capital_raised_usd": 500000,
-    "capital_raised_display": "$500K",
+    "yc_batch": "",
+    "icon_url": "https://gocapsule.ai/apple-touch-icon.png",
+    "capital_raised_usd": null,
+    "capital_raised_display": "",
     "founders": [
       {
         "id": "billy-wang",
         "name": "Billy Wang",
+        "role": "Co-Founder & CEO",
         "linkedin": "https://www.linkedin.com/in/wbilly",
-        "bio": "Co-Founder. BSc Chemical Engineering from University of Alberta (Co-op). MS Chemical Engineering from MIT (David H. Koch Fellow). Previously at Exelixis, Charles River Associates.",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Co-founder and CEO of Capsule AI. Earned a BSc in chemical engineering (co-op) at the University of Alberta and an M.S. in chemical engineering at MIT as a David H. Koch Fellow. Spent 7+ years in life-science strategy and commercialization at Exelixis and Charles River Associates.",
         "canadian_connection_type": "education",
         "canadian_institution": "University of Alberta",
-        "canadian_city": "Edmonton, AB",
         "canadian_institutions": [
           "University of Alberta"
         ],
+        "canadian_city": "Edmonton, AB"
+      },
+      {
+        "id": "bill-huang",
+        "name": "Bill Huang",
+        "role": "Co-Founder & Chief AI Officer",
+        "linkedin": "https://www.linkedin.com/in/yichenbillhuang",
         "x_url": "",
         "wikipedia_url": "",
-        "role": ""
+        "bio": "Co-founder and Chief AI Officer of Capsule AI. Earned a BASc in computer engineering (co-op) at the University of Waterloo (2013–2018), with five co-op terms and an exchange semester at Lund University. Previously a software engineer at Amazon (intern through SDE III) and at Meta, working on voice agents, home robotics and retail commerce.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Waterloo",
+        "canadian_institutions": [
+          "University of Waterloo"
+        ],
+        "canadian_city": "Waterloo, ON"
+      },
+      {
+        "id": "yubo-han",
+        "name": "Yubo Han",
+        "role": "Co-Founder & CTO",
+        "linkedin": "https://www.linkedin.com/in/yubohan",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Co-founder and CTO of Capsule AI. Earned a BASc in computer engineering at the University of Waterloo and, per a public profile snippet, attended Western Canada High School in Calgary. Spent 10+ years building production AI systems and infrastructure, including at Google and as a systems software engineer at NVIDIA.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Waterloo",
+        "canadian_institutions": [
+          "University of Waterloo",
+          "Western Canada High School"
+        ],
+        "canadian_city": "Waterloo, ON"
       }
     ],
     "funding_rounds": [
       {
-        "date": "2022",
-        "round": "Seed",
+        "date": "2026",
+        "round": "Accelerator",
         "kind": "funding",
-        "amount_usd": 500000,
-        "amount_display": "$500K",
+        "amount_usd": null,
+        "amount_display": "Undisclosed",
         "valuation_usd": null,
         "valuation_display": "",
         "lead_investors": [
-          "Y Combinator"
+          "Betaworks"
         ],
         "other_investors": [],
-        "source_urls": [],
-        "notes": "YC S22 batch"
+        "source_urls": [
+          "https://www.betaworks.com/writing/spring-2026-camp-agent-systems",
+          "https://www.betaworks.com/apply"
+        ],
+        "notes": "Betaworks Spring 2026 Camp (Agent Systems); Camp founders receive 'a guaranteed investment of up to $500k'. Exact amount not disclosed. Cohort co-investors (Felicis, Mozilla Ventures, White Star Capital, Offline, Fermont Capital) are not confirmed for Capsule specifically. Replaces the incorrect YC S'22 row."
       }
     ],
     "metadata": {
-      "last_verified": "2026-05-05T17:26:00-08:00",
+      "last_verified": "",
       "valuation_usd": null,
       "valuation_display": "",
-      "notes": ""
+      "notes": "Corrected by the YC Summer 2022 (S'22) sweep: this entry previously mixed YC S'22 CAPSULE (shopcapsule.ai, a social-shopping app by Michele Van Ruiten and Kelsey Pedersen, YC Inactive, no Canadian link), the unrelated capsuleai.ai (Concordia Capital LLC dba Capsule AI, a Nevada LLC doing M&A advisory) and Billy Wang's company. FOUNDER: Bill Huang (Chief AI Officer) completed a BASc in computer engineering (co-op) at Waterloo, 2013-2018 (his site billhuang.me; the company team page). Yubo Han (CTO) holds a Waterloo BASc in computer engineering (team page; a LinkedIn search snippet and a Facebook snippet also give Waterloo and Western Canada High School, Calgary). CEO Billy Wang's University of Alberta BSc comes from the previous entry and is not confirmed by a second source; the team page lists only his MIT M.S. CAP TABLE: Terms say 'registered in Delaware, United States', registered office 84 W Santa Clara Street, Suite 700, San Jose; the Privacy Policy names Capsule AI Corp. HQ: none published; careers page says 'a fully remote team across San Francisco and New York', so hq_city is left empty. FUNDING: Betaworks Spring 2026 Agent Systems Camp (up to $500K guaranteed, amount undisclosed); not a YC company.",
+      "sources": [
+        "https://gocapsule.ai/",
+        "https://gocapsule.ai/terms-of-service",
+        "https://gocapsule.ai/privacy-policy",
+        "https://gocapsule.ai/careers",
+        "https://www.betaworks.com/writing/spring-2026-camp-agent-systems",
+        "https://www.betaworks.com/apply",
+        "https://billhuang.me/",
+        "https://www.ycombinator.com/companies/capsule",
+        "https://capsuleai.ai/"
+      ]
     },
     "id": "capsule-ai",
     "legacy_id": "431"
@@ -21896,94 +21941,6 @@
     },
     "capital_raised_usd": null,
     "capital_raised_display": ""
-  },
-  {
-    "id": "julius-ai",
-    "name": "Julius AI",
-    "website": "https://julius.ai",
-    "description": "AI-powered data analyst that enables users to analyze large datasets, create visualizations, and generate insights without coding.",
-    "hq_city": "San Francisco",
-    "hq_region": "CA",
-    "hq_country": "US",
-    "founding_year": 2022,
-    "industry": "AI",
-    "stage": "Seed",
-    "status": "Private",
-    "yc_batch": "S'22",
-    "founders": [
-      {
-        "id": "veer-bhatia",
-        "name": "Veer Bhatia",
-        "linkedin": "https://www.linkedin.com/in/veerbhatia",
-        "role": "Founder",
-        "bio": "",
-        "canadian_connection_type": "education",
-        "canadian_institution": "University of British Columbia",
-        "canadian_institutions": [
-          "University of British Columbia",
-          "McGill University"
-        ],
-        "wikipedia_url": "",
-        "x_url": "https://x.com/veerbia"
-      }
-    ],
-    "funding_rounds": [
-      {
-        "date": "2022-09-07",
-        "round": "Pre-Seed",
-        "kind": "funding",
-        "amount_usd": 500000,
-        "amount_display": "$500K",
-        "valuation_usd": null,
-        "valuation_display": "",
-        "lead_investors": [
-          "Y Combinator",
-          "Karman Ventures"
-        ],
-        "other_investors": [],
-        "source_urls": [
-          "https://www.crunchbase.com/funding_round/julius-ai-pre-seed--816ff2a6"
-        ],
-        "notes": ""
-      },
-      {
-        "date": "2025-07-29",
-        "round": "Seed",
-        "kind": "funding",
-        "amount_usd": 10000000,
-        "amount_display": "$10M",
-        "valuation_usd": null,
-        "valuation_display": "",
-        "lead_investors": [
-          "Bessemer Venture Partners"
-        ],
-        "other_investors": [
-          "Horizon VC",
-          "8VC",
-          "Y Combinator",
-          "AI Grant"
-        ],
-        "source_urls": [
-          "https://techcrunch.com/2025/07/28/ai-data-analyst-startup-julius-nabs-10m-seed-round/"
-        ],
-        "notes": "Angel investors include Perplexity CEO Aravind Srinivas, Vercel CEO Guillermo Rauch, Twilio co-founder Jeff Lawson"
-      }
-    ],
-    "metadata": {
-      "sources": [
-        "https://www.crunchbase.com/organization/julius-ai"
-      ],
-      "last_verified": "2026-09-30T16:00:00-08:00",
-      "valuation_usd": null,
-      "valuation_display": "",
-      "valuation_type": "post_money",
-      "valuation_confidence": "medium",
-      "valuation_source_url": "https://www.crunchbase.com/organization/julius-ai",
-      "notes": ""
-    },
-    "capital_raised_usd": 10500000,
-    "capital_raised_display": "$10.5M",
-    "icon_url": "https://julius.ai/favicon.ico"
   },
   {
     "id": "kaaro",
@@ -67538,6 +67495,576 @@
       ],
       "last_verified": "",
       "notes": "Found by the YC Winter 2023 (W'23) sweep. FOUNDER: Danna Liu studied computer science at Carleton University, Ottawa. A LinkedIn search snippet reads 'Carleton University. Bachelor of Science - BS Computer Science', FounderTrace/Crustdata gives 'Bachelor of Science, BS, Computer Science', and YC and Crunchbase list Carleton. No graduation year is published; internships at Microsoft, Coinbase, Stripe and Snap in 2021-2022 fit a co-op program. Evan Chu holds a BASc in computer engineering from the University of Waterloo: a LinkedIn search snippet reads 'Bachelor of Applied Science - BASc, Computer Engineering', and FounderTrace agrees. YC and Crunchbase also list Carleton University for him. Neither founder's role is given (YC says 'Founder' for both), so both are recorded as Co-Founder, with Liu first as in YC's listing and the launch post. STATUS: recorded as Inactive, although YC still shows Active. www.poplarml.com has returned 404 since September 2024 (Wayback CDX). poplarml.com now serves an S3 'NoSuchBucket' error behind a TLS certificate that expired on Feb 7, 2025. Both founders moved to Proximal: Chu in March 2026 and Liu in June 2026 (Liu's X: 'I joined @ProximalHQ 3 months ago'). Proximal is a separate company, founded in fall 2025 by Calvin Chen and Justus Mattern (Sacra), so this is not a rename or pivot. CAP TABLE: the entity is unconfirmed. The archived site's footer was an unedited Webflow template ('© 2022 Company name') with placeholder Terms and Privacy links, and Canada's Business Registries has no hit for PoplarML. HQ: San Francisco per YC. FUNDING: only the standard YC deal. CB Insights shows $500K total, recorded as a $0.5M convertible note on Feb 20, 2023 from Y Combinator, and also lists Twenty Two Ventures as an investor with no date or amount. No other round was announced."
+    }
+  },
+  {
+    "id": "cambio",
+    "name": "Cambio",
+    "website": "https://www.cambio.ai",
+    "description": "AI software for commercial real estate investors that gathers building data from utility bills, permits, invoices, energy audits and other documents and turns it into capital planning, retrofit and compliance analysis across large portfolios. Customers include institutional managers such as Nuveen Real Estate, BGO, LaSalle Investment Management and Oxford Properties.",
+    "hq_city": "San Francisco",
+    "hq_region": "CA",
+    "hq_country": "US",
+    "industry": "AI",
+    "stage": "Series A",
+    "status": "Private",
+    "founding_year": 2022,
+    "yc_batch": "S'22",
+    "icon_url": "https://cdn.prod.website-files.com/694ab718895f06aea6ac2792/694ad421a293ec78614edd22_apple-touch.png",
+    "founders": [
+      {
+        "id": "leia-de-guzman",
+        "name": "Leia de Guzman",
+        "role": "Co-Founder & Co-CEO",
+        "linkedin": "https://www.linkedin.com/in/leia-de-guzman",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Co-founder and co-CEO of Cambio, leading product. Earned a joint bachelor's degree in environmental science and commerce at Queen's University in Kingston, graduating in 2013; as a Queen's student, served as business manager of Team Ontario (Queen's, Carleton and Algonquin College) in the 2013 U.S. Department of Energy Solar Decathlon. Spent seven years at Oxford Properties Group / OMERS, latterly as Director of Investments for Europe and Asia-Pacific, and also invested in climate tech at G2 Venture Partners. Holds an MBA from Stanford GSB (2022), where Cambio started, and the CFA charter.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "Queen's University",
+        "canadian_institutions": [
+          "Queen's University"
+        ],
+        "canadian_city": "Kingston, ON"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2022",
+        "round": "Seed",
+        "kind": "funding",
+        "amount_usd": 4000000,
+        "amount_display": "$4M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Y Combinator"
+        ],
+        "other_investors": [
+          "Great Wave Ventures"
+        ],
+        "source_urls": [
+          "https://www.ycombinator.com/companies/cambio-2",
+          "https://news.crunchbase.com/real-estate-property-tech/cambio-cre-ai-asset-management-saas-software-funding/",
+          "https://www.greatwave.vc/portfolio/cambio"
+        ],
+        "notes": "Not announced as a round. Crunchbase News (Jan 22, 2026) reports $22M raised in total including the $18M Series A; this row is the $4M remainder, which includes the standard YC deal (Summer 2022 batch). Dates and other terms of the pre-Series A money are undisclosed. Great Wave Ventures lists Cambio in its portfolio and is not named in the Series A, so it is placed here."
+      },
+      {
+        "date": "2026-01-22",
+        "round": "Series A",
+        "kind": "funding",
+        "amount_usd": 18000000,
+        "amount_display": "$18M",
+        "valuation_usd": 100000000,
+        "valuation_display": "$100M",
+        "lead_investors": [
+          "Maverick Ventures"
+        ],
+        "other_investors": [
+          "Y Combinator",
+          "Adverb Ventures",
+          "Peterson Ventures"
+        ],
+        "source_urls": [
+          "https://www.cambio.ai/news/series-a",
+          "https://news.crunchbase.com/real-estate-property-tech/cambio-cre-ai-asset-management-saas-software-funding/",
+          "https://www.bisnow.com/news/national/ai/ai-powered-cre-ops-platform-cambio-raises-18m-132860"
+        ],
+        "notes": "Announced with the public launch. Angels include executives from Procore, OpenAI, Anthropic, Vanta, Vercel, ServiceNow, Notion and Amplitude. Crunchbase News reports a $100M valuation without saying pre- or post-money."
+      }
+    ],
+    "capital_raised_usd": 22000000,
+    "capital_raised_display": "$22M",
+    "metadata": {
+      "valuation_usd": 100000000,
+      "valuation_display": "$100M",
+      "sources": [
+        "https://www.ycombinator.com/companies/cambio-2",
+        "https://www.ycombinator.com/founders/1069893-leia-de-guzman",
+        "https://www.cambio.ai/",
+        "https://www.cambio.ai/company",
+        "https://www.cambio.ai/news/series-a",
+        "https://www.cambio.ai/terms-of-use",
+        "https://www.cambio.ai/privacy",
+        "https://cambio.ai/news/cambio-co-founder-leia-is-named-a-business-insider-rising-star-of-commercial-real-estate",
+        "https://news.crunchbase.com/real-estate-property-tech/cambio-cre-ai-asset-management-saas-software-funding/",
+        "https://www.bisnow.com/news/national/ai/ai-powered-cre-ops-platform-cambio-raises-18m-132860",
+        "https://www.gsb.stanford.edu/experience/news-history/leia-de-guzman-mba-22-cleaning-world-one-building-time",
+        "https://ecopreneurship.stanford.edu/learning-journey/leia-de-guzman/",
+        "https://www.insideottawavalley.com/news/home-to-be-featured-in-u-s-competition-team-ontario-show-off-solar-house-in/article_f7439452-1b15-5a6d-8545-332812810de4.html",
+        "https://www.greatwave.vc/portfolio/cambio"
+      ],
+      "last_verified": "",
+      "notes": "Found by the YC Summer 2022 (S'22) sweep. FOUNDER: Leia de Guzman (co-CEO) completed a joint bachelor's in environmental science and commerce at Queen's University: Stanford GSB says she was 'pursuing a joint bachelor's degree ... at Canada's Queen's University' in 2013, a March 2013 Ottawa Valley news story calls her a 'Queen's student' and business manager of Team Ontario (Queen's/Carleton/Algonquin) in the DOE Solar Decathlon, and the Business Insider profile Cambio reposted says 'After graduating in 2013' she joined Oxford Properties. YC also lists 'Winston Churchill High School' and the Royal Conservatory of Music; which Winston Churchill school (Calgary, Lethbridge, Scarborough, Vancouver, St. Catharines...) could not be determined and is not relied on. Co-founder and co-CEO Stephanie Grayson (Harvard, Stanford) has no known Canadian link. CTO Leon Chen (Bachelor of Computer Science, University of Waterloo, ex-Faire) appears under 'Founding team' on the About page but is not a co-founder per YC and the Series A release, so is not listed. CAP TABLE: Terms of Use name 'Cambio AI Inc. and its affiliates', governed by New York law, DMCA agent at 133 W 25th Street, New York; the Privacy Notice names Cambio AI, Inc.; state of incorporation not stated. HQ: San Francisco per YC, the Series A release dateline and Crunchbase News ('The San Francisco-based company'); a London office opened in 2025-26. FUNDING: $18M Series A (Jan 22, 2026) led by Maverick Ventures at a reported $100M valuation; Crunchbase News gives $22M total, so the $4M pre-A remainder (including YC's standard deal) is one row. A $110K Stanford Impact Founder Fellowship in 2022 is not itemised and may sit inside the $4M."
+    }
+  },
+  {
+    "id": "eugit-therapeutics",
+    "name": "Eugit Therapeutics",
+    "website": "https://www.eugittx.com",
+    "description": "Biotech developing TAGHOME, a platform that uses T cell receptors to carry drugs to diseased tissue instead of throughout the body, with the aim of lowering toxicity and improving efficacy. The first target is inflammatory bowel disease; an NSF-funded SBIR Phase I project tests gut-targeting agents in macaques. Co-founded with Harvard geneticist George Church.",
+    "hq_city": "San Carlos",
+    "hq_region": "CA",
+    "hq_country": "US",
+    "industry": "Health",
+    "stage": "Pre-Seed",
+    "status": "Private",
+    "founding_year": 2022,
+    "yc_batch": "S'22",
+    "icon_url": "https://www.eugittx.com/assets/eugit-logo.webp",
+    "founders": [
+      {
+        "id": "nizar-batada",
+        "name": "Nizar Batada",
+        "role": "Co-Founder & CEO",
+        "linkedin": "https://www.linkedin.com/in/nizar-batada",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Co-founder and CEO of Eugit Therapeutics, started in 2022 with George Church. Grew up in Toronto and earned a B.Sc. in biochemistry at Carleton University in Ottawa (1993–1997), then an M.S. in control and dynamical systems at Caltech and a PhD in biophysics at Stanford, followed by a postdoc at Harvard. Led a research group at the Ontario Institute for Cancer Research with a cross-appointment at the University of Toronto, was a senior lecturer and Chancellor's Fellow at the University of Edinburgh and a senior computational biologist at 23andMe, and has been a principal scientist at Gilead Sciences since 2024.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "Carleton University",
+        "canadian_institutions": [
+          "Carleton University"
+        ],
+        "canadian_city": "Ottawa, ON"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2022",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 500000,
+        "amount_display": "$500K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Y Combinator"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.ycombinator.com/companies/eugit-therapeutics"
+        ],
+        "notes": "Standard YC deal (Summer 2022 batch)."
+      },
+      {
+        "date": "2024-08-12",
+        "round": "Grant",
+        "kind": "funding",
+        "amount_usd": 275000,
+        "amount_display": "$275K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "National Science Foundation"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.nsf.gov/awardsearch/show-award/?AWD_ID=2423571",
+          "https://api.nsf.gov/services/v1/awards/2423571.json"
+        ],
+        "notes": "NSF SBIR Phase I award 2423571, 'Tissue specific delivery of payloads', PI Nizar Batada; non-dilutive. Awarded Aug 12, 2024, expiring Jul 31, 2026."
+      }
+    ],
+    "capital_raised_usd": 775000,
+    "capital_raised_display": "$775K",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.ycombinator.com/companies/eugit-therapeutics",
+        "https://www.ycombinator.com/founders/588526-nizar-batada",
+        "https://www.eugittx.com/",
+        "https://orcid.org/0000-0002-8007-1487",
+        "https://pub.orcid.org/v3.0/0000-0002-8007-1487/educations",
+        "https://www.cshl.edu/wp-content/uploads/2026/08/URP_Alumni_to_2026.pdf",
+        "https://www.newspapers.com/newspage/466774922/",
+        "https://www.nsf.gov/awardsearch/show-award/?AWD_ID=2423571",
+        "https://api.nsf.gov/services/v1/awards/2423571.json",
+        "https://churchlab.hms.harvard.edu/church-lab-member/nizar-batada",
+        "https://edwebprofiles.ed.ac.uk/profile/nizar-batada",
+        "https://scholar.google.com/citations?user=p4aaNkIAAAAJ&hl=en"
+      ],
+      "last_verified": "",
+      "notes": "Found by the YC Summer 2022 (S'22) sweep. FOUNDER: Nizar Batada (CEO) completed a B.Sc. in biochemistry at Carleton University, Sept 1993 to Dec 1997, per his ORCID record (0000-0002-8007-1487); a 1997 Ottawa newspaper Dean's List page and the CSHL Undergraduate Research Program roster ('Nizar Batada. Carleton University.') corroborate it. YC's bio says he grew up in Toronto (no school named). Later Canadian work (OICR 2008-2015, University of Toronto cross-appointment 2013-2016) is employment, not counted. Co-founder Yoshi Fukazawa (VP Research; PhD Kyoto, postdoc OHSU) and scientific co-founder George Church (Harvard) have no known Canadian link. CAP TABLE: NSF award 2423571 names EUGIT THERAPEUTICS, INC., 930 Brittan Ave, San Carlos, CA; SBIR awards go to US small businesses, but the state of incorporation is not published. HQ: San Carlos, CA (MBC Biolabs) per the site footer and the NSF record; YC lists San Francisco. FUNDING: standard YC deal plus a $275K NSF SBIR Phase I grant (Aug 2024); Tracxn and PitchBook also show about $500K and the NSF grant, nothing else. STATUS: YC Active and the site lists the team, but ORCID shows Batada as a principal scientist at Gilead Sciences from 2024 while still listing Eugit with no end date; YC team size 2. The site has no favicon, so icon_url is the logo image on eugittx.com (YC's square logo is https://bookface-images.s3.amazonaws.com/small_logos/a88b74cc086730f852f068c605f2dcaa54b40a16.png if preferred)."
+    }
+  },
+  {
+    "id": "polymath-robotics",
+    "name": "Polymath Robotics",
+    "website": "https://www.polymathrobotics.com",
+    "description": "Autonomy and safety software that lets off-highway industrial vehicles such as tractors, dozers and mining equipment drive themselves, handling path planning, obstacle detection and an auto-stop safety layer. Operators and equipment makers command the vehicles through a REST API; customers are in agriculture, mining, construction and defense.",
+    "hq_city": "San Francisco",
+    "hq_region": "CA",
+    "hq_country": "US",
+    "industry": "Industrial",
+    "stage": "Seed",
+    "status": "Private",
+    "founding_year": 2021,
+    "yc_batch": "S'22",
+    "icon_url": "https://cdn.prod.website-files.com/62c8ad6737aca1ee35a094f3/62d19893fe997323a05a4d4f_Polymath%20logo%20webclip.png",
+    "founders": [
+      {
+        "id": "ilia-baranov",
+        "name": "Ilia Baranov",
+        "role": "Co-Founder & CTO",
+        "linkedin": "https://www.linkedin.com/in/iliabaranov",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Co-founder and CTO of Polymath Robotics. Graduated from the University of Waterloo in 2013 with a Bachelor of Applied Science in electrical engineering (mechatronics option). Was an early employee and later engineering manager at Clearpath Robotics in Kitchener-Waterloo, led robotics teams at Amazon Lab126 working on software for the Astro home robot, and took over the PR2 ROS repository after Willow Garage shut down.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Waterloo",
+        "canadian_institutions": [
+          "University of Waterloo"
+        ],
+        "canadian_city": "Waterloo, ON"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2022",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 500000,
+        "amount_display": "$500K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Y Combinator"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.ycombinator.com/companies/polymath-robotics"
+        ],
+        "notes": "Standard YC deal (Summer 2022 batch)."
+      },
+      {
+        "date": "2023-06-22",
+        "round": "Strategic",
+        "kind": "funding",
+        "amount_usd": null,
+        "amount_display": "Undisclosed",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Samsara Ventures"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.polymathrobotics.com/blog/polymath-robotics-announces-investment-from-samsara-ventures"
+        ],
+        "notes": "Announced on the company blog; Polymath was one of Samsara Ventures' first portfolio companies and integrated with Samsara's platform. Amount not disclosed."
+      }
+    ],
+    "capital_raised_usd": 500000,
+    "capital_raised_display": "$500K",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.ycombinator.com/companies/polymath-robotics",
+        "https://www.ycombinator.com/founders/920849-ilia-baranov",
+        "https://www.polymathrobotics.com/",
+        "https://www.polymathrobotics.com/team/ilia",
+        "https://www.polymathrobotics.com/legal/terms-of-service",
+        "https://www.polymathrobotics.com/legal/privacy-policy",
+        "https://www.polymathrobotics.com/blog/polymath-robotics-announces-investment-from-samsara-ventures",
+        "http://www.eng.uwaterloo.ca/~ibaranov/",
+        "http://www.eng.uwaterloo.ca/~ibaranov/IliaBaranov.html",
+        "https://techcrunch.com/2022/07/29/polymath-robotics-launches-to-bring-plug-and-play-autonomy-software-to-any-industrial-vehicle/",
+        "https://www.therobotreport.com/polymath-robotics-to-share-lessons-learned-at-a-saas-based-startup-at-robobusiness/",
+        "https://www.businessinsider.com/the-30-early-stage-startups-in-2026-most-likely-to-become-techs-next-unicorns-2026-3",
+        "https://www.youtube.com/watch?v=6yzc8pPXG78"
+      ],
+      "last_verified": "",
+      "notes": "Found by the YC Summer 2022 (S'22) sweep. FOUNDER: Ilia Baranov (CTO) completed a BASc in electrical engineering, mechatronics option, at the University of Waterloo (Sept 2008 to 2013) per his uwaterloo.ca pages; Polymath's team page calls him 'UWaterloo-trained' and notes Amazon Lab126, Clearpath Robotics and the PR2 ROS repo. A Robot Report piece (Aug 2024) once called him CEO, but its own photo caption, Business Insider (Mar 2026) and the company say CTO. Co-founder and CEO Stefan Seltz-Axmacher (Drexel, NTU; ex-Starsky Robotics) has no known Canadian link. CAP TABLE: footer and legal pages name Polymath Robotics, Inc.; the terms are governed by 'the laws of United States' with no state given; jurisdiction unconfirmed. HQ: San Francisco per YC, TechCrunch and The Robot Report. FUNDING: only the standard YC deal has a known amount. Samsara Ventures invested an undisclosed sum (blog, Jun 22, 2023). Business Insider (Mar 2026) lists total raised as undisclosed with investors TRAC.vc, Thursday Ventures, Y Combinator and SOMA; PitchBook, Tracxn and CB Insights show about $500K. No priced round announced."
+    }
+  },
+  {
+    "id": "substrate",
+    "name": "Substrate",
+    "website": "https://substrateco.xyz",
+    "description": "Open-source workspace where teams and AI agents share messages, tasks, tables, routines and internal apps. An agent mentioned in a thread can turn the conversation into assigned tasks, log a customer call, run scheduled checks or build a dashboard, and each item links back to the thread it came from. Teams can self-host it and build their own agents on top; formerly Blockscope, a Web3 data platform.",
+    "hq_city": "",
+    "hq_region": "",
+    "hq_country": "US",
+    "industry": "AI",
+    "stage": "Pre-Seed",
+    "status": "Private",
+    "founding_year": 2022,
+    "yc_batch": "S'22",
+    "icon_url": "https://substrateco.xyz/favicon.svg",
+    "founders": [
+      {
+        "id": "adit-patel",
+        "name": "Adit Patel",
+        "role": "Co-Founder & CEO",
+        "linkedin": "https://www.linkedin.com/in/pateladit",
+        "x_url": "https://x.com/aditpatel14",
+        "wikipedia_url": "",
+        "bio": "Co-founder and CEO of Substrate (formerly Blockscope, YC S22). Immigrated to Canada from India as a young child and earned a software engineering degree specializing in embedded systems design at McMaster University in Hamilton. Previously a software engineer at Microsoft (2019–2022) building real-time data pipelines and big-data infrastructure, after roles at Bell and on the MAC Formula Electric team; also founded Peernet before Blockscope.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "McMaster University",
+        "canadian_institutions": [
+          "McMaster University"
+        ],
+        "canadian_city": "Hamilton, ON"
+      },
+      {
+        "id": "maharshi-patel",
+        "name": "Maharshi Patel",
+        "role": "Co-Founder & CTO",
+        "linkedin": "https://www.linkedin.com/in/maharshipatel1997",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Co-founder and CTO of Substrate (formerly Blockscope, YC S22). Completed the International Baccalaureate programme at Moira Secondary School in Belleville, Ontario, in 2015 and earned a Bachelor of Engineering in electrical engineering at McMaster University in 2019. Previously a backend engineer at Citi from 2019, most recently as an assistant vice president in issuer services, after engineering internships at Amphenol Canada; also worked on Peernet with Adit Patel in 2021.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "McMaster University",
+        "canadian_institutions": [
+          "McMaster University",
+          "Moira Secondary School"
+        ],
+        "canadian_city": "Hamilton, ON"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2022",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 500000,
+        "amount_display": "$500K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Y Combinator"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.ycombinator.com/companies/substrateco"
+        ],
+        "notes": "Standard YC deal (Summer 2022 batch)."
+      }
+    ],
+    "capital_raised_usd": 500000,
+    "capital_raised_display": "$500K",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.ycombinator.com/companies/substrateco",
+        "https://www.ycombinator.com/founders/245828-adit-patel",
+        "https://www.ycombinator.com/launches/IkX-blockscope-easy-to-use-crypto-tools-for-all",
+        "https://substrateco.xyz/",
+        "https://substrateco.xyz/tos/",
+        "https://substrateco.xyz/privacy-policy/",
+        "https://www.bizprofile.net/ca/san-francisco/blockscope-inc",
+        "https://leadbay.ai/company/blockscope.co",
+        "https://ised-isde.canada.ca/cbr/srch/api/v1/search?q=Blockscope",
+        "https://blockchainnorth.ca/immigrants-lead-canadian-blockchain-adit-patel/",
+        "https://foundertrace.com/founders/adit-patel/",
+        "https://foundertrace.com/founders/maharshi-patel/",
+        "https://www.crunchbase.com/person/adit-patel-1fb1",
+        "https://www.cbinsights.com/company/blockscope/financials",
+        "https://www.vcbacked.co/company/blockscope",
+        "https://tracxn.com/d/companies/blockscope/__7NTH8ry5hOawC20Jhi_xggFJMoWOiB_avQ8SX7jPpv0",
+        "https://x.com/aditpatel14"
+      ],
+      "last_verified": "",
+      "notes": "Found by the YC Summer 2022 (S'22) sweep. FOUNDER: Both founders qualify through McMaster University. CEO Adit Patel immigrated to Canada from India as a young child and earned a software engineering degree specializing in embedded systems design at McMaster (Blockchain North profile; FounderTrace and Crunchbase list McMaster; YC lists him as a McMaster alumnus). CTO Maharshi Patel earned a B.Eng. in electrical engineering at McMaster in 2019 and completed the IB programme at Moira Secondary School, Belleville, Ontario, in 2015 (FounderTrace from public profile data; McMaster also in a LinkedIn search snippet). CAP TABLE: The Terms of Service say 'Substrate Co is a product of Blockscope Inc.' and are governed by 'the laws of United States' (a template clause); the privacy policy (effective Dec 8, 2026) also names Blockscope Inc. California Secretary of State data (doc. 5848955, filed Aug 4, 2023, via bizprofile.net and Leadbay) records Blockscope Inc. as a stock corporation formed in Delaware, CEO Adit Patel. Canada's Business Registries show only BLOCKSCOPE CANADA INC., an Ontario corporation incorporated 2022-07-29 during the batch, consistent with a Canadian subsidiary under the Delaware parent. Delaware's own registry was not checked. HQ: YC lists Toronto (aggregators earlier showed San Francisco or New York). The only US address is 2261 Market St #4845, San Francisco, a mailbox used as the California filing address, so hq_city and hq_region are empty. FUNDING: Only the standard $500K YC deal is known (CB Insights records it as a $0.5M convertible note on Sep 7, 2022; VCBacked shows $500K Pre-Seed, Aug 2022). Creative Destruction Lab programs and gumi Cryptos Capital appear as investors on aggregators with no amounts disclosed. Formerly Blockscope, a Web3 data and crypto-forensics platform; the old YC URL /companies/blockscope now redirects to /companies/substrateco."
+    }
+  },
+  {
+    "id": "bitstack",
+    "name": "Bitstack",
+    "website": "https://www.bitstack-app.com",
+    "description": "Bitcoin savings app for European consumers. It rounds card purchases up to the nearest euro and invests the spare change in bitcoin, and runs recurring bitcoin savings plans from €1. It is adding a euro account with a French IBAN and a Visa debit card that pays bitcoin back on purchases, under a MiCA crypto-asset licence from France's AMF.",
+    "hq_city": "",
+    "hq_region": "",
+    "hq_country": "US",
+    "industry": "Crypto",
+    "stage": "Series A",
+    "status": "Private",
+    "founding_year": 2021,
+    "yc_batch": "S'22",
+    "icon_url": "https://www.bitstack-app.com/icon.png",
+    "founders": [
+      {
+        "id": "alexandre-roubaud",
+        "name": "Alexandre Roubaud",
+        "role": "Co-Founder & CEO",
+        "linkedin": "https://www.linkedin.com/in/alexandreroubaud",
+        "x_url": "https://x.com/alexroubaud",
+        "wikipedia_url": "",
+        "bio": "Co-founder and CEO of Bitstack. Originally from France, Roubaud earned a Bachelor of Commerce at McGill University in Montreal, where the two Bitstack co-founders met and worked on bitcoin projects through McGill's X-1 incubator and the Blockchain at McGill club. Roubaud then led product at Moka, a Montreal saving and investing app later acquired by Mogo, before returning to France in 2021 to found Bitstack.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "McGill University",
+        "canadian_institutions": [
+          "McGill University"
+        ],
+        "canadian_city": "Montreal, QC"
+      },
+      {
+        "id": "kabir-sethi",
+        "name": "Kabir Sethi",
+        "role": "Co-Founder & CTO",
+        "linkedin": "https://www.linkedin.com/in/kabir-set",
+        "x_url": "https://x.com/setkabir",
+        "wikipedia_url": "",
+        "bio": "Co-founder and CTO of Bitstack. Earned a Bachelor of Engineering at McGill University in Montreal, where Sethi co-founded the student club Blockchain at McGill in 2018 and served as its president from 2019 to 2020. After an advanced-aerodynamics internship at Bombardier in 2020, Sethi co-founded Bitstack with Alexandre Roubaud in 2021. Attended UWC Dilijan College (International Baccalaureate) before McGill.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "McGill University",
+        "canadian_institutions": [
+          "McGill University"
+        ],
+        "canadian_city": "Montreal, QC"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2022-05",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 1050000,
+        "amount_display": "$1.05M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Founders Future"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.pymnts.com/news/investment-tracker/2022/bitstack-secures-1m-to-advance-bitcoin-savings/",
+          "https://www.lequotidiendesentreprises.fr/secteurs/finances/bitstack-leve-1-million-deuros-pour-developper-lepargne-bitcoin/"
+        ],
+        "notes": "€1 million announced May 11, 2022 at the app's launch, led by Founders Future with unnamed French and international funds and business angels. PYMNTS converts it to $1.05M. Raised before the YC batch."
+      },
+      {
+        "date": "2023-04",
+        "round": "Seed",
+        "kind": "funding",
+        "amount_usd": 2200000,
+        "amount_display": "$2.2M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Founders Future"
+        ],
+        "other_investors": [
+          "Y Combinator",
+          "Kima Ventures",
+          "Goodwater Capital",
+          "FoundersX Ventures",
+          "Soma Capital",
+          "Sharpstone Capital",
+          "Lightning Ventures"
+        ],
+        "source_urls": [
+          "https://finyear.com/bitstack-leve-2-millions-deuros_a49348.html",
+          "https://www.usine-digitale.fr/article/bitstack-leve-2-millions-d-euros-pour-democratiser-l-epargne-en-bitcoin.N2121411",
+          "https://www.ycombinator.com/companies/bitstack"
+        ],
+        "notes": "€2 million announced April 18, 2023 (about $2.2M at the time), led by Founders Future. The announcement names Y Combinator among the investors, so the standard YC deal (Summer 2022 batch) is treated as part of this row and not listed separately."
+      },
+      {
+        "date": "2024-12",
+        "round": "Seed",
+        "kind": "funding",
+        "amount_usd": 5250000,
+        "amount_display": "$5.25M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Stillmark"
+        ],
+        "other_investors": [
+          "Serena",
+          "Plug and Play",
+          "Y Combinator",
+          "Founders Future",
+          "STATION F"
+        ],
+        "source_urls": [
+          "https://www.bitstack-app.com/en-FR/blog/bitstack-raises-5-million-euros-to-reinvent-the-bank-of-tomorrow"
+        ],
+        "notes": "€5 million announced December 12, 2024 (about $5.25M at the time), led by Stillmark. The company does not name the stage; recorded as Seed because it precedes the Series A."
+      },
+      {
+        "date": "2025-12",
+        "round": "Series A",
+        "kind": "funding",
+        "amount_usd": 15000000,
+        "amount_display": "$15M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "13books Capital"
+        ],
+        "other_investors": [
+          "AG2R La Mondiale",
+          "Plug and Play Ventures",
+          "Serena",
+          "Stillmark",
+          "Y Combinator"
+        ],
+        "source_urls": [
+          "https://www.eu-startups.com/2025/12/paris-based-bitstack-expands-its-bitcoin-savings-suite-with-fresh-e12-9-million-funding-round/",
+          "https://13bookscapital.com/bitstack-lands-15m-for-bitcoin-saving-app/",
+          "https://www.lesechos.fr/start-up/deals/french-tech-bitstack-leve-15-millions-de-dollars-pour-deployer-son-epargne-bitcoin-en-europe-2202095"
+        ],
+        "notes": "$15M (€12.9M) Series A announced December 2, 2025, led by 13books Capital with existing investors. No valuation disclosed."
+      },
+      {
+        "date": "2026-03",
+        "round": "Crowdfund",
+        "kind": "funding",
+        "amount_usd": 4500000,
+        "amount_display": "$4.5M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.bitstack-app.com/en-FR/blog/bitstack-opens-its-capital",
+          "https://www.crowdcube.com/companies/bitstack/pitches/lmON1b",
+          "https://bitcoin.fr/bitstack-leve-45-millions-de-dollars-aupres-de-particuliers/"
+        ],
+        "notes": "Equity crowdfunding on Crowdcube, announced March 25, 2026, on the same terms as the Series A. The target was $2M; it was expanded to $4.5M and closed with more than 8,000 retail investors. Crowdcube shows a pre-money valuation of €51,828,539 (not converted). Zero Bullshit puts the amount at €3.8M and says investors came in through the UK nominee Bitstack Crowd Limited."
+      }
+    ],
+    "capital_raised_usd": 28000000,
+    "capital_raised_display": "$28M",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.bitstack-app.com",
+        "https://www.bitstack-app.com/en-FR/terms",
+        "https://www.bitstack-app.com/en-FR/privacy",
+        "https://www.ycombinator.com/companies/bitstack",
+        "https://www.workatastartup.com/companies/bitstack",
+        "https://www.investinprovence.com/en/news/after-stint-canada-he-returned-to-provence-to-create-bitcoin-savings-fintech",
+        "https://13bookscapital.com/portfolio/bitstack/",
+        "https://foundertrace.com/founders/kabir-sethi/",
+        "https://www.crunchbase.com/organization/bitstack",
+        "https://www.zero-bullshit.fr/p/green-got-3e-crowdequity-en-3-ans",
+        "https://find-and-update.company-information.service.gov.uk/company/17100222",
+        "https://find-and-update.company-information.service.gov.uk/company/17100222/persons-with-significant-control",
+        "https://recherche-entreprises.api.gouv.fr/search?q=bitstack",
+        "https://www.pymnts.com/news/investment-tracker/2022/bitstack-secures-1m-to-advance-bitcoin-savings/",
+        "https://www.lequotidiendesentreprises.fr/secteurs/finances/bitstack-leve-1-million-deuros-pour-developper-lepargne-bitcoin/",
+        "https://finyear.com/bitstack-leve-2-millions-deuros_a49348.html",
+        "https://www.bitstack-app.com/en-FR/blog/bitstack-raises-5-million-euros-to-reinvent-the-bank-of-tomorrow",
+        "https://www.eu-startups.com/2025/12/paris-based-bitstack-expands-its-bitcoin-savings-suite-with-fresh-e12-9-million-funding-round/",
+        "https://13bookscapital.com/bitstack-lands-15m-for-bitcoin-saving-app/",
+        "https://www.lesechos.fr/start-up/deals/french-tech-bitstack-leve-15-millions-de-dollars-pour-deployer-son-epargne-bitcoin-en-europe-2202095",
+        "https://www.bitstack-app.com/en-FR/blog/bitstack-opens-its-capital",
+        "https://www.crowdcube.com/companies/bitstack/pitches/lmON1b",
+        "https://bitcoin.fr/bitstack-leve-45-millions-de-dollars-aupres-de-particuliers/"
+      ],
+      "last_verified": "",
+      "notes": "Found by the YC Summer 2022 (S'22) sweep. FOUNDER: CEO Alexandre Roubaud (originally from France) graduated from McGill University with a Bachelor of Commerce (YC founder bio). Invest in Provence (Jan 2022) says Roubaud went to college and started a career in Canada, and that the two co-founders met at McGill University in Montreal. Roubaud then led product at Moka, a Montreal saving and investing app acquired by Mogo. CTO Kabir Sethi holds a McGill Bachelor of Engineering (Crustdata, via FounderTrace). Sethi co-founded Blockchain at McGill (2018) and was its president (2019-2020), which 13books Capital and FounderTrace both confirm. No graduation year was found for either founder. CAP TABLE: the site footer and legal pages name only the French operating company, Bitstack Digital Assets SAS (RCS Aix-en-Provence 899 125 090, registered office Meyreuil). It is AMF-licensed as a CASP under MiCA (A2025-003) and is an ACPR-registered agent of Xpollens. The US parent is documented by three sources. Crunchbase gives the legal name as 'Bitstack Inc.'. The French newsletter Zero Bullshit (2026) says the March 2026 Crowdcube investors bought into a Delaware entity, not the French company ('une obscure LLC du Delaware'), through a UK SPV; its footnotes name 'Bitstack Inc.' and 'Bitstack Crowd Limited'. UK Companies House shows Bitstack Crowd Limited (no. 17100222, incorporated 18 Mar 2026) with Crowdcube Limited as its initial controlling PSC, the Crowdcube nominee setup. The newsletter calls the entity an 'LLC' while naming it 'Bitstack Inc.', so treat Delaware as likely. The state of incorporation is not confirmed on a registry (Delaware ICIS not queried). Two newer French entities (Bitstack SAS, Jan 2026; Bitstack Payments SAS, Feb 2026, both Neuilly-sur-Seine, president Roubaud) appear to be subsidiaries. HQ LEFT EMPTY: the company is in Paris (STATION F) and no US office was found. FUNDING: €1M pre-seed (May 2022, led by Founders Future); €2M seed (Apr 2023, led by Founders Future, with Y Combinator named), so the standard YC deal is not listed separately; €5M (Dec 2024, led by Stillmark); $15M Series A (Dec 2025, led by 13books Capital); $4.5M Crowdcube round (Mar 2026, €51.8M pre-money). Euro rounds are converted at the rate of the announcement month. YC status: Active."
     }
   }
 ]
