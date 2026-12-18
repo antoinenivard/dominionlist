@@ -37751,24 +37751,26 @@
         "notes": "$1.1M USD ($1.5M CAD) pre-seed, closed in late September 2024 as Revyl joined YC's Fall 2024 batch (BetaKit, Oct 28, 2024; The Logic, Oct 29, 2024). Led by Panache Ventures with Feld Ventures, Y Combinator and angels from Uber and Facebook. YC is named in the round, so it is treated as including the standard YC deal."
       },
       {
-        "date": "",
+        "date": "2026-12-16",
         "round": "Seed",
         "kind": "funding",
-        "amount_usd": null,
-        "amount_display": "Undisclosed",
+        "amount_usd": 9500000,
+        "amount_display": "$9.5M",
         "valuation_usd": null,
         "valuation_display": "",
         "lead_investors": [],
         "other_investors": [
           "Felicis",
-          "General Catalyst"
+          "General Catalyst",
+          "Y Combinator"
         ],
         "source_urls": [
-          "https://revyl.com/company/about/",
-          "https://revyl.com/company/careers/software-engineer/",
-          "https://www.ycombinator.com/companies/revyl/jobs/E3sb54p-software-engineer"
+          "https://x.com/LandseerEnga/status/2133255419640631575",
+          "https://www.finsmes.com/2026/12/revyl-raises-9-5m-in-seed-funding.html",
+          "https://www.ycombinator.com/companies/revyl",
+          "https://revyl.com/company/about/"
         ],
-        "notes": "Not announced. Revyl's About page lists Felicis and General Catalyst as investors, and its careers page and YC job posts say it is 'backed by Felicis, General Catalyst, and Y Combinator'. Neither firm was in the 2024 pre-seed, so this is a later raise whose round name, date and amount are undisclosed."
+        "notes": "Announced by CEO Landseer Enga on X on Dec 16, 2026. FinSMEs (Dec 17) calls it seed funding backed by Felicis, General Catalyst and Y Combinator; no lead is named. Felicis and General Catalyst were already listed as investors on Revyl's site before the announcement, so the money may have closed earlier. YC's page says 'We've raised $9.5M from Felicis, General Catalyst and Y Combinator', which could be read as a total; it is recorded as the seed alone because the 2024 pre-seed's lead, Panache Ventures, is not named in it."
       }
     ],
     "metadata": {
@@ -37791,15 +37793,17 @@
         "https://www.uber.com/blog/generative-ai-for-high-quality-mobile-testing/",
         "https://bizfileonline.sos.ca.gov/api/report/GetImageByNum/099146156138104083227003245229075084198074037050",
         "https://www.crunchbase.com/person/landseer-enga",
-        "https://www.crunchbase.com/person/anam-hira"
+        "https://www.crunchbase.com/person/anam-hira",
+        "https://x.com/LandseerEnga/status/2133255419640631575",
+        "https://www.finsmes.com/2026/12/revyl-raises-9-5m-in-seed-funding.html"
       ],
       "valuation_usd": null,
       "valuation_display": "",
       "last_verified": "2026-09-30T16:00:00-08:00",
-      "notes": "Updated by the YC Fall 2024 (F'24) sweep. FOUNDER: both co-founders qualify. CEO Landseer Enga studied computer science and business at UBC (Crunchbase and RocketReach snippets: Sep 2019 to May 2024). CTO Anam Hira's YC bio reads 'UBC cs + stat', and a Crunchbase snippet gives a B.Sc. in computer science and statistics; graduation year not found. BetaKit calls them 'two Canadians who studied and lived together while attending the University of British Columbia', and Revyl's About page says 'friends from UBC and both Canadian'. The old 'birthplace' type for Hira had no source and is replaced by education_citizenship. Enga was added; the entry previously listed only Hira. CAP TABLE: the Terms of Service are with Revyl, Inc., under California law with San Francisco venue; a search snippet of a California Secretary of State filing (Oct 2024) reads 'Revyl, Inc. ... Formed In DELAWARE'. HQ: San Francisco per YC, the job posts and the press; the founders moved from Canada for YC. FUNDING: a $1.1M USD ($1.5M CAD) pre-seed led by Panache Ventures with Feld Ventures, YC and angels, treated as including the YC deal (the old entry showed $1.6M against a $1.1M row). Felicis and General Catalyst are named as investors on the company's site, so a later undisclosed round is recorded without an amount. PRODUCT: began in 2024 as AI end-to-end testing for mobile apps; YC now lists it as verification infrastructure for cloud agents. revyl.ai and www.revyl.com redirect to revyl.com."
+      "notes": "Updated by the YC Fall 2024 (F'24) sweep. FOUNDER: both co-founders qualify. CEO Landseer Enga studied computer science and business at UBC (Crunchbase and RocketReach snippets: Sep 2019 to May 2024). CTO Anam Hira's YC bio reads 'UBC cs + stat', and a Crunchbase snippet gives a B.Sc. in computer science and statistics; graduation year not found. BetaKit calls them 'two Canadians who studied and lived together while attending the University of British Columbia', and Revyl's About page says 'friends from UBC and both Canadian'. The old 'birthplace' type for Hira had no source and is replaced by education_citizenship. Enga was added; the entry previously listed only Hira. CAP TABLE: the Terms of Service are with Revyl, Inc., under California law with San Francisco venue; a search snippet of a California Secretary of State filing (Oct 2024) reads 'Revyl, Inc. ... Formed In DELAWARE'. HQ: San Francisco per YC, the job posts and the press; the founders moved from Canada for YC. FUNDING: a $1.1M USD ($1.5M CAD) pre-seed led by Panache Ventures with Feld Ventures, YC and angels, treated as including the YC deal (the old entry showed $1.6M against a $1.1M row). A $9.5M seed from Felicis, General Catalyst and YC was announced on Dec 16, 2026. PRODUCT: began in 2024 as AI end-to-end testing for mobile apps; YC now lists it as verification infrastructure for cloud agents. revyl.ai and www.revyl.com redirect to revyl.com."
     },
-    "capital_raised_usd": 1100000,
-    "capital_raised_display": "$1.1M"
+    "capital_raised_usd": 10600000,
+    "capital_raised_display": "$10.6M"
   },
   {
     "id": "reworkd",
@@ -74556,6 +74560,1289 @@
       ],
       "last_verified": "",
       "notes": "Found by the YC Winter 2019 (W'19) sweep. FOUNDER: both co-founders qualify on education. Waterloo Engineering lists Manmeet Maggu as 'BASc '13 – mechatronics engineering' and Rahul Udasi as 'BASc '14 – mechatronics engineering'. Maggu also has a Rotman MBA (U of T's MIE department said in June 2017 that Maggu 'graduates this week'). Udasi studied for a master's in engineering at the University of Toronto (the company's About page, BetaKit, TechCrunch); completion was not confirmed. CAP TABLE: the US site's terms (Sep 8, 2026) name 'Trexo Robotics Holdings, Inc. (\"Trexo\", \"we\", \"us\"), a Delaware corporation'. The EU site's privacy policy (Aug 14, 2026) says the Canadian and Polish companies 'are sibling entities under Trexo Robotics Holdings Inc. (US), which is the parent holding company'. Delaware's registry shows TREXO ROBOTICS HOLDINGS, INC., file 7228877, incorporated 1/8/2019, at the start of the YC batch. Holdings also owns the US TREXO trademark application (filed Feb 2022) and is the firm named in an FDA warning letter of Feb 7, 2024. CONFLICT: the operating company, Trexo Robotics Inc., is a federal CBCA corporation (983909-7, incorporated 2016-07-21, Mississauga), and its register of individuals with significant control, confirmed 2026-09-19, lists Maggu as holding 50-75% and Udasi 25-50% of the shares directly since 2016. That does not fit a wholly owned subsidiary; the filing may never have been updated, or the founders may hold a separate share class, but neither is documented. The US terms call the Canadian company an 'affiliate', not a subsidiary. The entry relies on the company's own statement that Holdings is the parent. HQ: left empty. The team and manufacturing are in Mississauga, Ontario (YC lists Toronto), and the only US address, in Covina, CA, is a VirtualPostMail virtual-mailbox location. FUNDING: $150K YC deal, $720K seed reported Feb 2019 and $300K (taken as CAD) from UCeed in 2020. CB Insights gives $720K in total over six rounds, including a June 2024 Mobility Unlimited Hub accelerator round with no amount. A BC limited partnership named AIoT Health SPV 7 Trexo (July 2021) suggests another investment, but no amount or announcement was found. REGULATORY: the Feb 2024 FDA warning letter concerned the earlier Trexo Home and Trexo Plus devices; Trexo Theo was later cleared under 510(k) K254198 (Sep 2, 2026, per a search summary of FDA's database)."
+    }
+  },
+  {
+    "id": "berbix",
+    "name": "Berbix",
+    "website": "",
+    "description": "Identity verification software that checked photo IDs in real time for marketplaces, age-restricted retail, micromobility and fintech companies, sold through developer SDKs and an API. Founded by two former Airbnb Trust & Safety leaders. Acquired by Socure in 2023, which folded the document-checking engine into its own product.",
+    "hq_city": "San Francisco",
+    "hq_region": "CA",
+    "hq_country": "US",
+    "industry": "Enterprise",
+    "stage": "Series A",
+    "status": "Acquired",
+    "founding_year": 2018,
+    "yc_batch": "S'18",
+    "icon_url": "https://bookface-images.s3.amazonaws.com/small_logos/338d0bd017de21261fbe5bf2009d4e4e4a4b1ff3.png",
+    "founders": [
+      {
+        "id": "steve-kirkham",
+        "name": "Steve Kirkham",
+        "role": "Co-Founder",
+        "linkedin": "https://www.linkedin.com/in/skirkham",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Co-founder of Berbix and its CEO at the time of the 2020 Series A. Holds a BSc in Psychology and a BSc in Computer Science from the University of Alberta. Was a product manager at Google (2008-2012), then led Trust & Safety product at Airbnb (2012-2017), launching its Verified ID feature. Now coaches founders and consults with product teams.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Alberta",
+        "canadian_institutions": [
+          "University of Alberta"
+        ],
+        "canadian_city": "Edmonton, AB"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2019-07",
+        "round": "Seed",
+        "kind": "funding",
+        "amount_usd": 2500000,
+        "amount_display": "$2.5M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [
+          "Y Combinator",
+          "Initialized Capital",
+          "Fika Ventures",
+          "Dream Machine",
+          "Liquid 2 Ventures"
+        ],
+        "source_urls": [
+          "https://fintech.global/2019/07/18/online-id-platform-berbix-closes-seed-round-on-2-5m/"
+        ],
+        "notes": "Seed round reported July 18, 2019; no lead named. The report names Y Combinator among the investors, so this row includes the standard $120K YC deal (Summer 2018 batch) and there is no separate YC row. The article blocks automated fetches and was read through search results."
+      },
+      {
+        "date": "2020-08-27",
+        "round": "Series A",
+        "kind": "funding",
+        "amount_usd": 9000000,
+        "amount_display": "$9M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Mayfield"
+        ],
+        "other_investors": [
+          "Initialized Capital",
+          "Y Combinator",
+          "Fika Ventures"
+        ],
+        "source_urls": [
+          "https://techcrunch.com/2020/08/27/berbix-raises-9m-for-its-identity-verification-platform/",
+          "https://web.archive.org/web/20200827220727/https://blog.berbix.com/announcing-our-series-a/"
+        ],
+        "notes": "Led by Mayfield, whose partner Patrick Salyer joined the board. Valuation undisclosed."
+      },
+      {
+        "date": "2023-06-27",
+        "round": "Acquired",
+        "kind": "event",
+        "amount_usd": 70000000,
+        "amount_display": "$70M",
+        "valuation_usd": 70000000,
+        "valuation_display": "$70M",
+        "lead_investors": [],
+        "other_investors": [],
+        "source_urls": [
+          "https://techcrunch.com/2023/06/27/socure-acquires-identity-verification-startup-berbix-for-70m/",
+          "https://siliconangle.com/2023/06/27/identity-fraud-prevention-provider-socure-acquires-berbix-70m/"
+        ],
+        "notes": "About $70M in cash and stock; Socure's first acquisition.",
+        "acquirer": "Socure"
+      }
+    ],
+    "capital_raised_usd": 11500000,
+    "capital_raised_display": "$11.5M",
+    "metadata": {
+      "valuation_usd": 70000000,
+      "valuation_display": "$70M",
+      "valuation_source_url": "https://techcrunch.com/2023/06/27/socure-acquires-identity-verification-startup-berbix-for-70m/",
+      "valuation_type": "acquisition",
+      "valuation_as_of": "2023-06",
+      "sources": [
+        "https://www.ycombinator.com/companies/berbix",
+        "https://foundertrace.com/founders/steve-kirkham/",
+        "https://www.crunchbase.com/person/steve-kirkham",
+        "https://stevekirkham.com/",
+        "https://web.archive.org/web/20200827210734/https://www.berbix.com/about-us",
+        "https://web.archive.org/web/20190824025716/https://terms.berbix.com/terms/service",
+        "https://icis.corp.delaware.gov/ecorp/entitysearch/NameSearch.aspx",
+        "https://fintech.global/2019/07/18/online-id-platform-berbix-closes-seed-round-on-2-5m/",
+        "https://techcrunch.com/2020/08/27/berbix-raises-9m-for-its-identity-verification-platform/",
+        "https://web.archive.org/web/20200827220727/https://blog.berbix.com/announcing-our-series-a/",
+        "https://techcrunch.com/2023/06/27/socure-acquires-identity-verification-startup-berbix-for-70m/",
+        "https://siliconangle.com/2023/06/27/identity-fraud-prevention-provider-socure-acquires-berbix-70m/"
+      ],
+      "last_verified": "",
+      "notes": "Found by the YC Summer 2018 (S'18) sweep. FOUNDER: Steve Kirkham qualifies through two University of Alberta degrees, a BSc in Psychology and a BSc in Computer Science (FounderTrace, a third-party aggregator; no dates given). A Crunchbase search snippet also shows a University of Alberta BSc, and YC lists the school. No university page was found. Co-founder Eric Levine (UC San Diego, CS; CEO at the time of the sale) has no known Canadian link and is omitted. TechCrunch (Aug 2020) calls Kirkham CEO and co-founder. CAP TABLE: the terms (Mar 2019, archived) name Berbix Inc.; Delaware's registry shows BERBIX INC., file 6743680, a domestic corporation incorporated 2/5/2018. A BERBIX LLC (file 7283901) also exists and was not looked into. HQ: San Francisco per YC and the archived About page. FUNDING: $2.5M seed (YC included) and $9M Series A. TechCrunch and SiliconANGLE, citing Crunchbase, give $11.6M in total; the extra $120K is the YC deal counted separately. StartupIntros gives $3M for the seed. STATUS: acquired by Socure, announced June 27, 2023. The website field is empty on purpose: berbix.com has changed hands and now redirects to an unrelated site. The icon is YC's logo."
+    }
+  },
+  {
+    "id": "ixora",
+    "name": "Ixora",
+    "website": "",
+    "description": "Cloud software that generated detailed, photorealistic outdoor environments, such as forests and landscapes, for film, TV, games and VR, aimed at creators without technical skills. It reached private beta in 2018. The company is no longer active.",
+    "hq_city": "San Francisco",
+    "hq_region": "CA",
+    "hq_country": "US",
+    "industry": "Enterprise",
+    "stage": "Pre-Seed",
+    "status": "Inactive",
+    "founding_year": 2018,
+    "yc_batch": "S'18",
+    "icon_url": "https://bookface-images.s3.amazonaws.com/logos/f0c33fe2600dc5d1975dfd30785210dbf70ee7b7.png",
+    "founders": [
+      {
+        "id": "holly-dale",
+        "name": "Holly Dale",
+        "role": "Co-Founder",
+        "linkedin": "https://www.linkedin.com/in/holly-dale-797343162",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Co-founder of Ixora (YC S18). Earned an MSc in Physics and Astronomy from the University of Calgary in 2014, with a thesis on how pattern and form emerge from constraints on growth, co-supervised by Przemyslaw Prusinkiewicz of the Algorithmic Botany group. Previously a software developer at the visual effects studio Weta Digital.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Calgary",
+        "canadian_institutions": [
+          "University of Calgary"
+        ],
+        "canadian_city": "Calgary, AB"
+      },
+      {
+        "id": "steven-longay",
+        "name": "Steven Longay",
+        "role": "Co-Founder",
+        "linkedin": "",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Co-founder of Ixora (YC S18). Earned a PhD in Computer Science from the University of Calgary in 2014, with a thesis on interactive procedural modelling of trees and landscapes in Przemyslaw Prusinkiewicz's Algorithmic Botany group, and built TreeSketch, a tablet app for modelling trees.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Calgary",
+        "canadian_institutions": [
+          "University of Calgary"
+        ],
+        "canadian_city": "Calgary, AB"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2018",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 120000,
+        "amount_display": "$120K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Y Combinator"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.ycombinator.com/companies/ixora"
+        ],
+        "notes": "Standard YC deal (Summer 2018 batch)."
+      }
+    ],
+    "capital_raised_usd": 120000,
+    "capital_raised_display": "$120K",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.ycombinator.com/companies/ixora",
+        "https://web.archive.org/web/20190524232027/https://www.ixora.org/",
+        "https://web.archive.org/web/20180425024640/http://www.ixora.org/",
+        "https://web.archive.org/web/20250818110612/https://www.ixora.org/",
+        "http://hdl.handle.net/11023/1758",
+        "https://prism.ucalgary.ca/handle/11023/1773",
+        "https://algorithmicbotany.org/papers/longay.th2014.html",
+        "https://www.crunchbase.com/person/holly-dale",
+        "https://techcrunch.com/2018/08/21/all-59-startups-that-launched-today-at-y-combinators-s18-demo-day-2/",
+        "https://icis.corp.delaware.gov/ecorp/entitysearch/NameSearch.aspx",
+        "https://ised-isde.canada.ca/cbr/srch/api/v1/search?q=ixora"
+      ],
+      "last_verified": "",
+      "notes": "Found by the YC Summer 2018 (S'18) sweep. FOUNDER: both co-founders qualify on University of Calgary graduate degrees. Holly Dale: MSc, Physics and Astronomy, thesis issued Sept 15, 2014 (university repository; supervisors Prusinkiewicz and Hobill). Steven Longay: doctoral thesis dated Sept 19, 2014 (university repository; algorithmicbotany.org). The match is secure: Ixora's own site (archived 2018-2021) lists 'Steve Longay ... Ph.D. in Computer Science' and 'Holly Dale ... M.Sc. in Physics', past work at Algorithmic Botany and Weta Digital, and the TreeSketch software that came out of Longay's research. The LinkedIn URL for Dale comes from a search result titled 'Co-Founder at Ixora.org'; none was found for Longay. An archived Aug 2025 copy of the site lists only Dale. CAP TABLE: entity unconfirmed. The site names no legal entity. Delaware shows IXORA INC., file 6874775, incorporated 5/7/2018, just before the batch, but no document ties it to this company. Canada's registry search shows Ixora-named companies, none matched to these founders. Added on the US HQ. HQ: San Francisco per YC. FUNDING: standard YC deal only; no other round found. STATUS: YC lists it as Inactive; ixora.org still loaded in Aug 2025 (archive) but now returns a hosting error (absent billing account), so the website field is empty. The icon is YC's copy of the logo. Founding year 2018 from Tracxn and the site, which was live by Apr 2018; YC gives none."
+    }
+  },
+  {
+    "id": "kinside",
+    "name": "Kinside",
+    "website": "https://www.kinside.com",
+    "description": "Childcare marketplace that helps parents find and book openings at licensed daycares and preschools, offered to employers as a family benefit. It began with software that handled dependent-care FSA claims for working parents. Acquired by UrbanSitter in 2025 and now part of its platform.",
+    "hq_city": "San Francisco",
+    "hq_region": "CA",
+    "hq_country": "US",
+    "industry": "Consumer",
+    "stage": "Series A",
+    "status": "Acquired",
+    "founding_year": 2018,
+    "yc_batch": "S'18",
+    "icon_url": "https://bookface-images.s3.amazonaws.com/small_logos/70ca1a8a7c946397f4ff4c2f6fb41d8ea5ebf33e.png",
+    "founders": [
+      {
+        "id": "abe-han",
+        "name": "Abe Han",
+        "role": "Co-Founder & CTO",
+        "linkedin": "https://www.linkedin.com/in/abehan",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Co-founder and CTO of Kinside. Comes from Vancouver and holds a BSc in Interactive Arts from Simon Fraser University (2005) and a BSc in Molecular Biology from the University of British Columbia (1998). Worked as a designer and software developer, co-founded the artist-portfolio platform Works.io in 2013 and was its CEO, then was lead front-end engineer at HoneyBook (2016-2018).",
+        "canadian_connection_type": "education",
+        "canadian_institution": "Simon Fraser University",
+        "canadian_institutions": [
+          "Simon Fraser University",
+          "University of British Columbia"
+        ],
+        "canadian_city": "Burnaby, BC"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2018",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 120000,
+        "amount_display": "$120K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Y Combinator"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.ycombinator.com/companies/kinside"
+        ],
+        "notes": "Standard YC deal (Summer 2018 batch)."
+      },
+      {
+        "date": "",
+        "round": "Seed",
+        "kind": "funding",
+        "amount_usd": 880000,
+        "amount_display": "$880K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [],
+        "source_urls": [
+          "https://techcrunch.com/2019/12/11/childcare-benefits-startup-kinside-launches-with-4-million-from-investors-including-initialized-capital/"
+        ],
+        "notes": "Not announced. TechCrunch (Dec 11, 2019) puts the total raised since the founding about 18 months earlier at $4M. This row is that total less the $3M round and the $120K YC deal; its date and investors are undisclosed."
+      },
+      {
+        "date": "2019-12-11",
+        "round": "Seed",
+        "kind": "funding",
+        "amount_usd": 3000000,
+        "amount_display": "$3M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Initialized Capital"
+        ],
+        "other_investors": [
+          "Haystack",
+          "Precursor Ventures",
+          "Kairos",
+          "Jane VC",
+          "Escondido Ventures"
+        ],
+        "source_urls": [
+          "https://techcrunch.com/2019/12/11/childcare-benefits-startup-kinside-launches-with-4-million-from-investors-including-initialized-capital/"
+        ],
+        "notes": "Announced with the public launch, led by Initialized Capital. TechCrunch lists the other names as Kinside's other investors, so some may have invested earlier. YC is not named as an investor in this round. A 2022 TechCrunch article describes the money as a $4M seed, which is the total to that date."
+      },
+      {
+        "date": "2022-06-07",
+        "round": "Series A",
+        "kind": "funding",
+        "amount_usd": 12000000,
+        "amount_display": "$12M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Wellington Access Ventures",
+          "Magnify Ventures",
+          "Initialized Capital",
+          "Maven Ventures"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://techcrunch.com/2022/06/07/kinside-helps-parents-find-and-afford-quality-pre-screened-childcare/"
+        ],
+        "notes": "TechCrunch says the round was led entirely by mothers and names partners at these four firms; Preqin credits Wellington Management alone as lead. TechCrunch puts total funding at $16M after this round, which matches the rows."
+      },
+      {
+        "date": "2025-05-13",
+        "round": "Acquired",
+        "kind": "event",
+        "amount_usd": null,
+        "amount_display": "Undisclosed",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [],
+        "source_urls": [
+          "https://blog.urbansitter.com/?p=27995",
+          "https://www.ycombinator.com/companies/kinside"
+        ],
+        "notes": "UrbanSitter's release, datelined San Francisco, May 13, 2025, says it merged with Kinside; co-founder Shadiah Sigala's YC bio says Kinside was sold to UrbanSitter. Terms not disclosed. The release blocks automated fetches and was read through search results.",
+        "acquirer": "UrbanSitter"
+      }
+    ],
+    "capital_raised_usd": 16000000,
+    "capital_raised_display": "$16M",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.ycombinator.com/companies/kinside",
+        "https://www.works.io/about",
+        "https://foundertrace.com/founders/abe-han/",
+        "https://www.crunchbase.com/person/abe-han",
+        "https://amt-lab.org/reviews/2013/05/online-portfolio-management-tool-works-io",
+        "https://techcrunch.com/2019/12/11/childcare-benefits-startup-kinside-launches-with-4-million-from-investors-including-initialized-capital/",
+        "https://techcrunch.com/2022/06/07/kinside-helps-parents-find-and-afford-quality-pre-screened-childcare/",
+        "https://blog.urbansitter.com/?p=27995",
+        "https://www.preqin.com/data/profile/asset/kinside--inc-/313318",
+        "https://www.cbinsights.com/company/kinside/financials",
+        "https://icis.corp.delaware.gov/ecorp/entitysearch/NameSearch.aspx",
+        "https://ised-isde.canada.ca/cbr/srch/api/v1/search?q=kinside"
+      ],
+      "last_verified": "",
+      "notes": "Found by the YC Summer 2018 (S'18) sweep. FOUNDER: Abe Han (CTO) qualifies on two Canadian degrees. The Works.io team page, from Han's earlier company, says Han comes from Vancouver and earned a degree from the School of Interactive Arts & Technology, which is at Simon Fraser University. FounderTrace (an aggregator) gives an SFU BSc in Interactive Arts (2005) and a UBC BSc in Molecular Biology (1998); YC and a Crunchbase snippet list both schools. Co-founders Shadiah Sigala (CEO; Pomona, Harvard) and Brittney Barrett (CMO; education not found) have no known Canadian link and are omitted. CAP TABLE: jurisdiction unconfirmed. Preqin and TheCompanyCheck name Kinside, Inc.; Delaware's registry shows no Kinside, Inc., and Canada's registry search has no match. The site's legal pages now redirect to UrbanSitter and block automated fetches, and the Internet Archive timed out. Added on the US HQ. HQ: San Francisco per YC; aggregators also give Claremont and Oakland, CA. FUNDING: the rows add up to TechCrunch's $16M. CB Insights shows $17.38M over 7 rounds and Wellfound $16.3M; neither is itemised. Kinside itself bought the childcare enrolment startup LegUp in Aug 2022. STATUS: acquired by UrbanSitter, announced May 13, 2025; FounderTrace ends Han's CTO role in Nov 2025. kinside.com redirects to daycare.urbansitter.com. The icon is YC's logo."
+    }
+  },
+  {
+    "id": "mylk-guys",
+    "name": "Mylk Guys",
+    "website": "https://mylkguys.com",
+    "description": "Online vegan grocery store that shipped plant-based groceries nationwide, with about 1,300 products including cheeses, meat alternatives, snacks and pantry goods. It also gave the brands it carried data on what its customers bought. The company has shut down.",
+    "hq_city": "San Francisco",
+    "hq_region": "CA",
+    "hq_country": "US",
+    "industry": "Consumer",
+    "stage": "Seed",
+    "status": "Inactive",
+    "founding_year": 2018,
+    "yc_batch": "S'18",
+    "icon_url": "https://bookface-images.s3.amazonaws.com/small_logos/ba5aba95e2650735ce66141f5a8e408c53f4f7c3.png",
+    "founders": [
+      {
+        "id": "gaurav-maken",
+        "name": "Gaurav Maken",
+        "role": "Co-Founder & CEO",
+        "linkedin": "https://www.linkedin.com/in/Gaurav-Maken",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Co-founder and CEO of Mylk Guys (YC S18), an online vegan grocery store that closed around the start of 2020. Earned a bachelor's degree in electrical and computer engineering from the University of Toronto in 2010. Worked as a software engineer and technical program manager at Amazon (2011-2015), as a senior product manager at Instacart (2015-2017) and as head of product at b8ta before Mylk Guys. Later co-founded Full Future and became a community partner at Pioneer Fund in 2025.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Toronto",
+        "canadian_institutions": [
+          "University of Toronto"
+        ],
+        "canadian_city": "Toronto, ON"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2018",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 120000,
+        "amount_display": "$120K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Y Combinator"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.ycombinator.com/companies/mylk-guys"
+        ],
+        "notes": "Standard YC deal (Summer 2018 batch)."
+      },
+      {
+        "date": "2019-07-19",
+        "round": "Seed",
+        "kind": "funding",
+        "amount_usd": 2500000,
+        "amount_display": "$2.5M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [
+          "Khosla Ventures",
+          "Pear VC",
+          "Fifty Years"
+        ],
+        "source_urls": [
+          "https://techcrunch.com/2019/07/19/mylk-guys-wants-to-be-the-online-vegan-grocery-store-that-non-vegans-can-love/",
+          "https://www.grocerydive.com/news/vegan-e-grocer-eyes-innovation-sustainability/559166/"
+        ],
+        "notes": "TechCrunch, July 19, 2019: the company 'has raised $2.5 million' from investors including Khosla Ventures, Pear Ventures (now Pear VC) and Fifty Years, and had 'new capital' to spend. No lead or round name was given. YC is not named as an investor, so the YC deal is a separate row; if the $2.5M was a running total, it may already include it."
+      }
+    ],
+    "capital_raised_usd": 2620000,
+    "capital_raised_display": "$2.62M",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.ycombinator.com/companies/mylk-guys",
+        "https://foundertrace.com/founders/gaurav-maken/",
+        "https://foundertrace.com/companies/mylk_guys/",
+        "https://techcrunch.com/2019/07/19/mylk-guys-wants-to-be-the-online-vegan-grocery-store-that-non-vegans-can-love/",
+        "https://www.grocerydive.com/news/vegan-e-grocer-eyes-innovation-sustainability/559166/",
+        "https://mylkguys.com/",
+        "https://web.archive.org/web/20190820060009/https://www.mylkguys.com/legal/terms",
+        "https://web.archive.org/web/20190820055346/https://www.mylkguys.com/about",
+        "https://web.archive.org/web/20191229090448/https://www.mylkguys.com/",
+        "https://web.archive.org/web/20200511011135/https://mylkguys.com/",
+        "https://icis.corp.delaware.gov/ecorp/entitysearch/NameSearch.aspx",
+        "https://ised-isde.canada.ca/cbr/srch/api/v1/search?q=mylk%20guys"
+      ],
+      "last_verified": "",
+      "notes": "Found by the YC Summer 2018 (S'18) sweep. FOUNDER: CEO Gaurav Maken qualifies through a University of Toronto bachelor's in Electrical and Computer Engineering, 2010 (FounderTrace, from the public profile; YC lists Toronto). Both records probably come from Maken's own profiles, and no university page was found. The profile also lists San Diego State University (2008). Co-founder Jinesh Shah (New York University, University of Mumbai) has no known Canadian link and is omitted. CAP TABLE: MYLK GUYS, INC. is a Delaware corporation, file 6865599, incorporated May 17, 2018, and the site's 2019 footer names Mylk Guys, Inc. Canada's federal business registry search has no match. HQ: San Francisco per YC. FUNDING: the standard YC deal plus the $2.5M TechCrunch reported in July 2019; CB Insights (search snippet) shows only $420K. STATUS: YC lists it as Inactive. The site had paused all orders by December 29, 2019, and the shutdown notice, signed by Maken, was up by May 11, 2020 and is still there; it cites thin margins and shipping costs. FounderTrace ends Maken's role in February 2020. No rebrand or sale was found. Founding year 2018 per TechCrunch and the Delaware filing; FounderTrace says 2017."
+    }
+  },
+  {
+    "id": "numericcal-inc",
+    "name": "numericcal",
+    "website": "",
+    "description": "AI software for monitoring and optimizing industrial operations, covering anomaly detection, asset detection and tracking, and workforce management for manufacturers and automotive companies. It ran machine learning on video and audio across on-site devices and the cloud to lower processing costs. It began as a set of tools for running neural networks on edge devices and is no longer active.",
+    "hq_city": "San Francisco",
+    "hq_region": "CA",
+    "hq_country": "US",
+    "industry": "AI",
+    "stage": "Pre-Seed",
+    "status": "Inactive",
+    "founding_year": 2015,
+    "yc_batch": "S'18",
+    "icon_url": "https://bookface-images.s3.amazonaws.com/small_logos/ccfbd600952a8de3c7c0c9a881996760a17d89c4.png",
+    "founders": [
+      {
+        "id": "shaoyi-cheng",
+        "name": "Shaoyi Cheng",
+        "role": "Co-Founder & CTO",
+        "linkedin": "https://www.linkedin.com/in/shaoyi-cheng-b2b72219",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Co-founder and CTO of numericcal (YC S18). Earned a B.A.Sc. in electrical and computer engineering from the University of Toronto in 2009, then a PhD in computer science from UC Berkeley in 2016, supervised by John Wawrzynek, with a dissertation on generating FPGA accelerators for CPU+FPGA systems. Worked as a software engineer at Altera (2007-2008) and Xilinx (2015).",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Toronto",
+        "canadian_institutions": [
+          "University of Toronto"
+        ],
+        "canadian_city": "Toronto, ON"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2018",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 120000,
+        "amount_display": "$120K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Y Combinator"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.ycombinator.com/companies/numericcal-inc"
+        ],
+        "notes": "Standard YC deal (Summer 2018 batch)."
+      }
+    ],
+    "capital_raised_usd": 120000,
+    "capital_raised_display": "$120K",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.ycombinator.com/companies/numericcal-inc",
+        "https://web.archive.org/web/20191014210118/https://www.numericcal.com/about-us/",
+        "https://foundertrace.com/founders/shaoyi-cheng/",
+        "https://foundertrace.com/companies/numericcal-inc/",
+        "https://alumnius.net/university_of_toront-862-444",
+        "https://www2.eecs.berkeley.edu/Pubs/TechRpts/2016/EECS-2016-205.html",
+        "https://web.archive.org/web/20191213041747/https://www.numericcal.com/",
+        "https://web.archive.org/web/20231208033053/https://numericcal.com/",
+        "https://www.crunchbase.com/organization/numericcal/financial_details",
+        "https://icis.corp.delaware.gov/ecorp/entitysearch/NameSearch.aspx",
+        "https://ised-isde.canada.ca/cbr/srch/api/v1/search?q=numericcal"
+      ],
+      "last_verified": "",
+      "notes": "Found by the YC Summer 2018 (S'18) sweep. FOUNDER: CTO Shaoyi Cheng qualifies through a completed University of Toronto bachelor's in electrical and computer engineering, stated on the company's About page (archived October 2019). FounderTrace gives a B.A.Sc., 2009, and Alumnius gives 2004-2009. Co-founder and CEO Ranko Sredojevic (University of Belgrade, MIT) and early COO Zach Thigpen (2017-2018, per FounderTrace) have no known Canadian link and are omitted. CAP TABLE: NUMERICCAL INC. is a Delaware corporation, file 5704590, incorporated March 24, 2015; the site's 2019 footer reads 'numericcal, inc.' Canada's federal business registry search has no match. HQ: San Francisco per YC; the archived site gives no address. FUNDING: standard YC deal only. Crunchbase (search snippet) lists seed rounds led by Berkeley SkyDeck with amounts hidden, and no announcement was found, so they are not recorded. STATUS: YC lists it as Inactive. FounderTrace ends Sredojevic's role in 2021. The company's own site was still up in December 2023, but pages archived from 2024 on are unrelated and the domain no longer loads, so the website is left blank and the icon is YC's logo. Founding year 2015 per the About page and the Delaware filing; FounderTrace says 2017."
+    }
+  },
+  {
+    "id": "passenger-ai",
+    "name": "Passenger AI",
+    "website": "",
+    "description": "Remote monitoring software for robotaxi operators. It used cameras and machine learning to watch the cabins of driverless cars and shuttles, detect incidents and passenger behavior, and help an operator's staff resolve them. The company is no longer active.",
+    "hq_city": "",
+    "hq_region": "",
+    "hq_country": "US",
+    "industry": "AI",
+    "stage": "Pre-Seed",
+    "status": "Inactive",
+    "founding_year": 2018,
+    "yc_batch": "S'18",
+    "icon_url": "https://bookface-images.s3.amazonaws.com/logos/c317461a8b49a3b7dcb69d5ad925f6d00e129618.png",
+    "founders": [
+      {
+        "id": "martin-shen",
+        "name": "Martin Shen",
+        "role": "Co-Founder & CEO",
+        "linkedin": "https://www.linkedin.com/in/martinshen/",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Co-founder and CEO of Passenger AI. Canadian and originally from Toronto, Martin Shen completed the IB Diploma at Upper Canada College in Toronto (2007) and a BS in entrepreneurship at Babson College (2011). Shen co-founded the San Francisco events guide UpOut and was its CEO, then was head of business development at Smartcar and worked on connected-car products at Volkswagen of America before starting Passenger AI in 2018. Joined the checkout-free retail company Zippin in 2020 as director of sales and GM of Canada.",
+        "canadian_connection_type": "education_citizenship",
+        "canadian_institution": "Upper Canada College",
+        "canadian_institutions": [
+          "Upper Canada College"
+        ],
+        "canadian_city": "Toronto, ON"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2018",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 120000,
+        "amount_display": "$120K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Y Combinator"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.ycombinator.com/companies/passenger-ai"
+        ],
+        "notes": "Standard YC deal (Summer 2018 batch)."
+      }
+    ],
+    "capital_raised_usd": 120000,
+    "capital_raised_display": "$120K",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.ycombinator.com/companies/passenger-ai",
+        "https://foundertrace.com/founders/martin-shen/",
+        "https://foundertrace.com/founders/aaron-friedman/",
+        "https://news.ycombinator.com/item?id=2905171",
+        "https://news.ycombinator.com/item?id=2956877",
+        "https://news.ycombinator.com/item?id=16738100",
+        "https://news.ycombinator.com/item?id=18354546",
+        "https://news.ycombinator.com/user?id=martinshen",
+        "https://icis.corp.delaware.gov/ecorp/entitysearch/NameSearch.aspx",
+        "https://ised-isde.canada.ca/cc/lgcy/fdrlCrpDtls.html?corpId=10677493",
+        "https://ised-isde.canada.ca/cbr/srch/api/v1/search?q=Passenger%20AI",
+        "https://search.open.canada.ca/grants/record/nrc-cnrc%2C172-2019-2020-Q4-946133%2Ccurrent",
+        "https://betakit.com/blackberry-l-spark-announce-second-cohort-of-joint-accelerator/",
+        "https://www.prnewswire.com/news-releases/l-spark-and-blackberry-announce-second-accelerator-cohort-to-develop-connected-vehicle-technologies-300970490.html",
+        "https://web.archive.org/web/20191213081459/http://passenger.ai/",
+        "https://pitchbook.com/profiles/company/234716-23"
+      ],
+      "last_verified": "",
+      "notes": "Found by the YC Summer 2018 (S'18) sweep. FOUNDER: CEO Martin Shen attended Upper Canada College, a Toronto high school, finishing the IB Diploma in 2007 (FounderTrace, from the public profile; YC lists the school too), then earned a BS at Babson College (2011). Shen's own public posts (Hacker News, 2011) also say Shen is Canadian and originally from Toronto. Co-founder Aaron Friedman (head of product, Apr 2018 to Apr 2019; University of Oregon; ex-Lyft), who is not on YC's founder list, has no known Canadian link and is omitted. CAP TABLE: Delaware's registry lists PASSENGER AI INC. (file 6786413), a domestic corporation incorporated March 12, 2018, agent Corporation Service Company. On the same day, March 12, 2018, 'Passenger AI Canada Inc.' was incorporated federally in Canada (1067749-3), with Martin Shen as sole director. The shared date and the 'Canada' in the name point to a Canadian subsidiary of the Delaware company, the same pattern as Substrate (formerly Blockscope, S'22), but no document states the ownership. The Canadian company has no significant-control filing on record (it was dissolved before those filings were public), so nothing contradicts this. The archived site names no entity and had no terms page. HQ: left empty. YC lists Toronto, the 2018-2019 job posts were all for on-site work in Toronto, and no US office was found. FUNDING: only the YC deal is itemised. Shen wrote in 2018 that the company was 'backed by a leading VC in the AV space' and had 'raised from top-tier VCs', but no amount or investor was published, so no row is recorded. A search snippet of a later Zippin job post labels it 'Passenger AI (YC S18 / Lightspeed)', which hints at Lightspeed; unconfirmed. PitchBook (search snippet) gives $125K in total. The Canadian company also received a C$50,000 contribution (about US$39K) from NRC IRAP for Jan-Apr 2020, tied to the BlackBerry QNX and L-SPARK accelerator; it is a government contribution and is not counted. STATUS: Inactive, not acquired as far as public sources show. YC lists it as Inactive and PitchBook as out of business. Shen joined Zippin (checkout-free retail) in June 2020 as director of sales and GM of Canada, and the Canadian company was dissolved voluntarily on Dec 8, 2020. Zippin's Toronto office shares a postal code with Passenger AI Canada's, so Zippin may have taken over the office or some staff, but no acquisition was announced. WEBSITE: left empty because passenger.ai is for sale (Dec 2026); archived copies run to Aug 2020. passengerai.com was only ever a parked page in the archive. The icon is YC's copy of the logo."
+    }
+  },
+  {
+    "id": "penta-medical",
+    "name": "Penta Medical",
+    "website": "",
+    "description": "Made PentaVO, a wearable cold laser therapy device for soft-tissue injuries and joint pain. A phone app set the treatment and recorded pain and range of motion, so that team doctors and physical therapists could follow a patient's recovery remotely. The company sold mainly to US sports teams and clinics and is no longer active.",
+    "hq_city": "",
+    "hq_region": "",
+    "hq_country": "US",
+    "industry": "Health",
+    "stage": "Pre-Seed",
+    "status": "Inactive",
+    "founding_year": 2015,
+    "yc_batch": "S'18",
+    "icon_url": "https://web.archive.org/web/20181213054647id_/https://www.pentavo.com/favicon.ico",
+    "founders": [
+      {
+        "id": "alexa-roeper",
+        "name": "Alexa Roeper",
+        "role": "Co-Founder & CEO",
+        "linkedin": "https://www.linkedin.com/in/alexaroeper",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Co-founder and CEO of Penta Medical. Studied biomedical sciences at the University of Waterloo and started the company there through the Velocity program after a broken foot led to research on faster healing. Also a co-founder of the Medical Innovation Exchange, a medical-technology hub in Waterloo Region. Later worked in product roles at Scanwell Health, Rightway and LeadSimple.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Waterloo",
+        "canadian_institutions": [
+          "University of Waterloo"
+        ],
+        "canadian_city": "Waterloo, ON"
+      },
+      {
+        "id": "daniel-choi",
+        "name": "Daniel Choi",
+        "role": "Co-Founder & Hardware Designer",
+        "linkedin": "",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Co-founder of Penta Medical, where Daniel Choi designed the hardware until 2018. Holds a bachelor's degree in mechatronics engineering from the University of Waterloo (2016). Later worked at North, Clearpath and Oso Robotics, and joined Zoox as a system engineer in 2024.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Waterloo",
+        "canadian_institutions": [
+          "University of Waterloo"
+        ],
+        "canadian_city": "Waterloo, ON"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2016-12-01",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 26000,
+        "amount_display": "$26K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Velocity Fund"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://betakit.com/penta-medical-takes-home-35000-from-velocity-fund-finals/",
+          "https://uwaterloo.ca/news/news/science-startups-dominate-velocity-fund-finals"
+        ],
+        "notes": "C$35,000 won at the 17th Velocity Fund Finals (University of Waterloo, December 1, 2016): a $25,000 grand prize and $10,000 for best hardware or life-sciences startup. The sources do not state the currency; it is taken as Canadian dollars and recorded at about US$26K (Bank of Canada rate that day, 1.3331)."
+      },
+      {
+        "date": "2018",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 120000,
+        "amount_display": "$120K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Y Combinator"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.ycombinator.com/companies/penta-medical"
+        ],
+        "notes": "Standard YC deal (Summer 2018 batch)."
+      }
+    ],
+    "capital_raised_usd": 146000,
+    "capital_raised_display": "$146K",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.ycombinator.com/companies/penta-medical",
+        "https://uwaterloo.ca/news/womens-entrepreneurship-day-celebrating-waterloo-founders",
+        "https://uwaterloo.ca/news/news/science-startups-dominate-velocity-fund-finals",
+        "https://uwaterloo.ca/news/global-impact/wearable-tech-speeds-healing-injuries",
+        "https://uwaterloo.ca/news/global-impact/scale-helps-pro-athletes-and-entrepreneurs-stay-game",
+        "https://uwaterloo.ca/news/impact-stories/reimagining-health-technology",
+        "https://foundertrace.com/founders/alexa-roeper/",
+        "https://foundertrace.com/founders/daniel-choi/",
+        "https://www.velocityincubator.com/company/penta-medical",
+        "https://www.velocityincubator.com/news/velocity-fund-helps-drive-future-of-wearables-and-medical-tech",
+        "https://betakit.com/penta-medical-takes-home-35000-from-velocity-fund-finals/",
+        "https://biotuesdays.com/2018/11/27/2018-11-22-penta-medical-commercializing-wearable-cold-laser-therapy-device-for-chronic-and-acute-injuries/",
+        "https://icis.corp.delaware.gov/ecorp/entitysearch/NameSearch.aspx",
+        "https://ised-isde.canada.ca/cbr/srch/api/v1/search?q=Penta%20Medical",
+        "https://web.archive.org/web/20161209153603/http://pentamedical.ca/news.html",
+        "https://web.archive.org/web/20180704232754/http://pentavo.com/index.html",
+        "https://web.archive.org/web/20200208034251/http://pentavo.com/features.html",
+        "https://www.cbinsights.com/company/penta-medical",
+        "https://pitchbook.com/profiles/company/181682-29"
+      ],
+      "last_verified": "",
+      "notes": "Found by the YC Summer 2018 (S'18) sweep. FOUNDER: both co-founders qualify on University of Waterloo study. Waterloo's news site calls CEO Alexa Roeper a 'biomedical sciences student' in Nov 2015 and wrote in Mar 2018 that Roeper 'has studied biomedical sciences at the University of Waterloo'. Completion is unclear: FounderTrace gives a BSc in biotechnology (2016), while an undated Waterloo profile lists 'BSc in progress'; several years of study are documented either way. Co-founder Daniel Choi, who is no longer on YC's founder list, is named as a founder by Waterloo and by Velocity's company page; Waterloo (Dec 2016) calls Choi 'a graduate from Mechatronics Engineering'. Choi left in Nov 2018 per FounderTrace. CAP TABLE: Delaware's registry lists PENTA MEDICAL, INC. (file 6876443), a domestic corporation incorporated May 8, 2018, just before the YC batch, with Legalinc Corporate Services as registered agent. Canada's Business Registries (federal, Ontario and other provinces) return no corporation named Penta Medical, so no Canadian company is known to sit at the top. The match rests on the name and date: the archived sites (pentamedical.ca, pentavo.com) say only 'Penta Medical', have no terms or privacy page, and no document names the Delaware company. Added under the Canadian-team-with-Delaware-entity precedent. HQ: left empty. YC lists Waterloo and the site gave a Kitchener, Ontario office in Velocity's building; no US office was found, although Waterloo (Dec 2019) described Roeper as 'already firmly established in the United States' before returning to Canada. FUNDING: C$35,000 from the Velocity Fund Finals in Dec 2016 and the standard YC deal. A C$15,000 prize from a women's entrepreneurship bootcamp (Oct 2015, per the company's site) is not counted. Aggregators disagree on the total (CB Insights $180K, PitchBook $413K, both from search snippets) and give no further itemised rounds. STATUS: YC and Velocity list it as Inactive, PitchBook (search snippet) has it out of business as of Mar 2022, and FounderTrace ends Roeper's role in Nov 2021. No acquisition was found. REGULATORY: BioTuesdays (Nov 2018) says the device 'received FDA approval in July'; no 510(k) under Penta Medical or PentaVO was found in openFDA, so the description leaves it out. WEBSITE: left empty because pentavo.com is a parked domain listed as possibly for sale and pentamedical.ca no longer resolves (Dec 2026). The icon is the company's own favicon from the Wayback Machine. Founding year 2015 per CB Insights; the company was already pitching at Velocity in Nov 2015."
+    }
+  },
+  {
+    "id": "rebellyous-foods",
+    "name": "Rebellyous Foods",
+    "website": "https://www.rebellyous.com",
+    "description": "Makes plant-based chicken nuggets, patties, tenders and popcorn bites, sold mainly to school districts, hospitals and other foodservice customers. It also designs its own production equipment, the Mock 3 system, which makes plant-based meat in a continuous process to bring its cost closer to that of chicken. Formerly Seattle Food Tech.",
+    "hq_city": "Seattle",
+    "hq_region": "WA",
+    "hq_country": "US",
+    "industry": "Consumer",
+    "stage": "Series B",
+    "status": "Private",
+    "founding_year": 2017,
+    "yc_batch": "S'18",
+    "icon_url": "https://irp.cdn-website.com/1fbfff65/site_favicon_16_1663287275128.ico",
+    "founders": [
+      {
+        "id": "christie-lagally",
+        "name": "Christie Lagally",
+        "role": "Founder & CEO",
+        "linkedin": "https://www.linkedin.com/in/christie-lagally-875b9a4/",
+        "x_url": "https://x.com/lagallyc",
+        "wikipedia_url": "",
+        "bio": "Founder and CEO of Rebellyous Foods (YC S18), started in 2017 as Seattle Food Tech. Earned a master's degree (M.A.Sc.) in mechanical engineering from the University of British Columbia in 2010, after a mechanical engineering degree at UC Santa Barbara and a degree in organizational psychology at Sonoma State University. Worked as a mechanical engineer at Boeing (2011-2016) and as a senior scientist at the Good Food Institute before founding the company.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of British Columbia",
+        "canadian_institutions": [
+          "University of British Columbia"
+        ],
+        "canadian_city": "Vancouver, BC"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2018-01",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 1000000,
+        "amount_display": "$1M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Fifty Years",
+          "Blue Horizon"
+        ],
+        "other_investors": [
+          "VegInvest"
+        ],
+        "source_urls": [
+          "https://vegnews.com/vegan-chicken-nugget-startup-raises-1-million",
+          "https://www.foodnavigator.com/Article/2018/12/02/Seattle-Food-Tech-raises-1m-starts-delivering-plant-based-chicken-nuggets-to-schools-restaurants/"
+        ],
+        "notes": "Led by Fifty Years and Blue Horizon (VegNews, April 19, 2018). FoodNavigator-USA dates the pre-seed round to January 2018 and adds VegInvest. Treated as one round because the company's $2.17M total in December 2018 leaves no room for two."
+      },
+      {
+        "date": "2018",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 120000,
+        "amount_display": "$120K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Y Combinator"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.ycombinator.com/companies/rebellyous-foods"
+        ],
+        "notes": "Standard YC deal (Summer 2018 batch)."
+      },
+      {
+        "date": "2018-12-02",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 1000000,
+        "amount_display": "$1M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [
+          "Liquid 2 Ventures",
+          "Sinai Ventures",
+          "UpHonest Capital",
+          "VegInvest"
+        ],
+        "source_urls": [
+          "https://www.foodnavigator.com/Article/2018/12/02/Seattle-Food-Tech-raises-1m-starts-delivering-plant-based-chicken-nuggets-to-schools-restaurants/",
+          "https://thespoon.tech/seattle-food-tech-raises-1m-will-ship-its-plant-based-chicken-nuggets-this-month/"
+        ],
+        "notes": "Raised after YC. The CEO called the $2.17M raised to that point 'pre-seed investment' and said the rest of the seed round would follow in early 2019."
+      },
+      {
+        "date": "2020-04-09",
+        "round": "Series A",
+        "kind": "funding",
+        "amount_usd": 6000000,
+        "amount_display": "$6M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Clear Current Capital",
+          "Fifty Years",
+          "Liquid 2 Ventures"
+        ],
+        "other_investors": [
+          "Agronomics",
+          "CPT Capital",
+          "Vulcan Capital",
+          "KBW Ventures"
+        ],
+        "source_urls": [
+          "https://thespoon.tech/high-tech-plant-based-meat-startup-rebellyous-foods-raises-6m-series-a/",
+          "https://vegconomist.com/company-news/rebellyous-foods-raises-6m-in-series-a-round-to-make-plant-based-meat-affordable/",
+          "https://www.geekwire.com/2020/amid-pandemic-rebellyous-foods-snares-6m-plant-based-nuggets-plans-next-pivot/",
+          "https://plantbasednews.org/news/economics/rebellyous-foods-investment/"
+        ],
+        "notes": "Co-led by Clear Current Capital, Fifty Years and Liquid 2 Ventures. KBW Ventures' part in this round is from Plant Based News. The CEO told GeekWire it brought the total to $9.9M; The Spoon said $8.1M."
+      },
+      {
+        "date": "2021",
+        "round": "Venture",
+        "kind": "funding",
+        "amount_usd": 5350000,
+        "amount_display": "$5.35M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.greenqueen.com.hk/rebellyous-foods-raises-9-5-million-to-scale-vegan-chicken/"
+        ],
+        "notes": "Not announced by the company. Green Queen, citing PitchBook, reports a $5.35M raise in 2021; its round name and investors are unknown."
+      },
+      {
+        "date": "2023-02-06",
+        "round": "Series B",
+        "kind": "funding",
+        "amount_usd": 9500000,
+        "amount_display": "$9.5M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [
+          "Clear Current Capital",
+          "Fifty Years",
+          "Liquid 2 Ventures",
+          "CPT Capital",
+          "Agronomics",
+          "KBW Ventures",
+          "Cercano Management",
+          "Aramana"
+        ],
+        "source_urls": [
+          "https://globalaginvesting.com/rebellyous-foods-closes-on-9-5m-to-back-novel-plant-based-chicken-tech/",
+          "https://www.fooddive.com/news/rebellyous-foods-9m-plant-based-chicken-manufacturing/642065/",
+          "https://www.greenqueen.com.hk/rebellyous-foods-raises-9-5-million-to-scale-vegan-chicken/",
+          "https://agfundernews.com/price-parity-for-plant-based-chicken-in-2024-says-rebellyous-foods",
+          "https://www.geekwire.com/2023/plant-based-chicken-startup-rebellyous-foods-raises-9-5m-to-launch-latest-production-tech/",
+          "https://techcrunch.com/2023/02/03/rebellyous-raising-millions-rethink-chicken-nugget/"
+        ],
+        "notes": "Announced as a $9.5M equity round; AgFunderNews (search excerpt) calls it the first tranche of a Series B of up to $30.7M and names Cercano Management and Aramana LLC. No lead named. The other investors are from Global AgInvesting, which may be repeating the company's general investor list. TechCrunch, citing a regulatory filing, had reported at least $20M raised toward the $30.7M, which may include converted earlier money."
+      },
+      {
+        "date": "2025-01-09",
+        "round": "Series B",
+        "kind": "funding",
+        "amount_usd": 2400000,
+        "amount_display": "$2.4M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.proteinproductiontechnology.com/post/rebellyous-foods-raises-us-2-4-million-to-scale-sustainable-plant-based-chicken-with-mock-2-technology",
+          "https://www.geekwire.com/2025/fresh-nugget-of-cash-plant-based-chicken-maker-rebellyous-foods-raises-2-4m/"
+        ],
+        "notes": "Extension of the Series B; investors not named. CB Insights (search snippet) shows $2.47M on January 6, 2025."
+      },
+      {
+        "date": "2025-11",
+        "round": "Venture",
+        "kind": "funding",
+        "amount_usd": 3500000,
+        "amount_display": "$3.5M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.greenqueen.com.hk/rebellyous-foods-plant-based-meat-mock-3-production-funding-sales/",
+          "https://www.geekwire.com/2026/this-plant-based-chicken-startup-is-bucking-alt-protein-trends-with-a-new-production-milestone/"
+        ],
+        "notes": "Raised in November 2025 for the 2026 expansion (Green Queen, GeekWire). Round name and investors not disclosed."
+      },
+      {
+        "date": "",
+        "round": "Venture",
+        "kind": "funding",
+        "amount_usd": 9630000,
+        "amount_display": "$9.63M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.geekwire.com/2026/this-plant-based-chicken-startup-is-bucking-alt-protein-trends-with-a-new-production-milestone/"
+        ],
+        "notes": "Not announced. GeekWire reported in January 2026 that the company had raised $38.5M in total; this entry is that total less the itemised rounds, so its dates, rounds and investors are unknown. Part of it is probably the rest of the 2019 seed round (the total was $9.9M after the April 2020 Series A)."
+      }
+    ],
+    "capital_raised_usd": 38500000,
+    "capital_raised_display": "$38.5M",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.ycombinator.com/companies/rebellyous-foods",
+        "https://www.rebellyous.com/",
+        "https://www.rebellyous.com/privacy-policy",
+        "https://www.rebellyous.com/newsroom",
+        "https://www.rebellyous.com/rebellyous-foods-commercially-launches-the-mock-3-production-system-in-washington-state",
+        "https://impactpodcast.com/episode/2021/08/meatless-for-all-with-christie-lagally/",
+        "https://foundertrace.com/founders/christie-lagally/",
+        "https://vegnews.com/vegan-chicken-nugget-startup-raises-1-million",
+        "https://www.foodnavigator.com/Article/2018/12/02/Seattle-Food-Tech-raises-1m-starts-delivering-plant-based-chicken-nuggets-to-schools-restaurants/",
+        "https://thespoon.tech/seattle-food-tech-raises-1m-will-ship-its-plant-based-chicken-nuggets-this-month/",
+        "https://thespoon.tech/high-tech-plant-based-meat-startup-rebellyous-foods-raises-6m-series-a/",
+        "https://vegconomist.com/company-news/rebellyous-foods-raises-6m-in-series-a-round-to-make-plant-based-meat-affordable/",
+        "https://www.geekwire.com/2020/amid-pandemic-rebellyous-foods-snares-6m-plant-based-nuggets-plans-next-pivot/",
+        "https://plantbasednews.org/news/economics/rebellyous-foods-investment/",
+        "https://www.greenqueen.com.hk/rebellyous-foods-raises-9-5-million-to-scale-vegan-chicken/",
+        "https://www.fooddive.com/news/rebellyous-foods-9m-plant-based-chicken-manufacturing/642065/",
+        "https://globalaginvesting.com/rebellyous-foods-closes-on-9-5m-to-back-novel-plant-based-chicken-tech/",
+        "https://agfundernews.com/price-parity-for-plant-based-chicken-in-2024-says-rebellyous-foods",
+        "https://techcrunch.com/2023/02/03/rebellyous-raising-millions-rethink-chicken-nugget/",
+        "https://www.geekwire.com/2023/plant-based-chicken-startup-rebellyous-foods-raises-9-5m-to-launch-latest-production-tech/",
+        "https://www.proteinproductiontechnology.com/post/rebellyous-foods-raises-us-2-4-million-to-scale-sustainable-plant-based-chicken-with-mock-2-technology",
+        "https://www.geekwire.com/2025/fresh-nugget-of-cash-plant-based-chicken-maker-rebellyous-foods-raises-2-4m/",
+        "https://www.greenqueen.com.hk/rebellyous-foods-plant-based-meat-mock-3-production-funding-sales/",
+        "https://www.geekwire.com/2026/this-plant-based-chicken-startup-is-bucking-alt-protein-trends-with-a-new-production-milestone/",
+        "https://icis.corp.delaware.gov/ecorp/entitysearch/NameSearch.aspx"
+      ],
+      "last_verified": "",
+      "notes": "Found by the YC Summer 2018 (S'18) sweep. FOUNDER: sole founder and CEO Christie Lagally (Christie Lagally Bradburn in GeekWire's 2026 coverage) qualifies through a completed University of British Columbia master's in mechanical engineering. Lagally said so in a 2021 Impact Podcast interview, FounderTrace gives an M.A.Sc., 2010, and YC lists UBC; no UBC page was found. CAP TABLE: the privacy policy names 'Seattle Food Tech, Inc. dba Rebellyous Foods'. SEATTLE FOOD TECH, INC. is a Delaware corporation, file 6533383, incorporated September 18, 2017. HQ: Seattle, per YC, the privacy policy's postal address and press. FUNDING: $38.5M total per GeekWire (January 2026). GeekWire and AgFunderNews pages returned 403, so their figures were read in search excerpts only. Itemised rounds come to $28.87M and the remaining $9.63M is an undated row. The $5.35M in 2021 is a PitchBook figure reported by Green Queen. CB Insights (search snippet) shows only $20.44M over 12 rounds. The company lists its investors as Clear Current Capital, Fifty Years, Liquid 2 Ventures, CPT Capital, Agronomics, Vulcan Capital and KBW Ventures. STATUS: active; it announced the commercial launch of the Mock 3 system on January 5, 2026."
+    }
+  },
+  {
+    "id": "spate",
+    "name": "Spate",
+    "website": "https://www.spate.nyc",
+    "description": "Consumer trend forecasting software for beauty, wellness, and food and beverage brands. It analyzes Google searches and TikTok, Instagram and Reddit posts to show which products, ingredients and topics are gaining demand, and is used by marketing, product development and sales teams.",
+    "hq_city": "New York",
+    "hq_region": "NY",
+    "hq_country": "US",
+    "industry": "Enterprise",
+    "stage": "Seed",
+    "status": "Private",
+    "founding_year": 2018,
+    "yc_batch": "S'18",
+    "icon_url": "https://cdn.prod.website-files.com/687007b9a91ba29ace417424/68b810d63eb9527f3442034f_webclip.png",
+    "founders": [
+      {
+        "id": "yarden-horwitz",
+        "name": "Yarden Horwitz",
+        "role": "Co-Founder",
+        "linkedin": "https://www.linkedin.com/in/yarden-horwitz/",
+        "x_url": "https://x.com/yarden",
+        "wikipedia_url": "",
+        "bio": "Co-founder of Spate. Earned a Bachelor of Commerce in Business Management, majoring in marketing, from Ryerson University (now Toronto Metropolitan University) in 2010. Was a marketing analyst at PushLife, then spent seven years at Google (2011-2018), where Horwitz launched the first Google Trends Report and co-founded the Trendspotting division with Spate co-founder Olivier Zimmer.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "Ryerson University",
+        "canadian_institutions": [
+          "Ryerson University"
+        ],
+        "canadian_city": "Toronto, ON"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2018",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 120000,
+        "amount_display": "$120K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Y Combinator"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.ycombinator.com/companies/spate"
+        ],
+        "notes": "Standard YC deal (Summer 2018 batch)."
+      },
+      {
+        "date": "2019-06",
+        "round": "Seed",
+        "kind": "funding",
+        "amount_usd": 1800000,
+        "amount_display": "$1.8M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Initialized Capital"
+        ],
+        "other_investors": [
+          "Lightspeed Venture Partners",
+          "Kima Ventures",
+          "Avrhm Capital"
+        ],
+        "source_urls": [
+          "https://wwd.com/beauty-industry-news/beauty-features/digital-download-beauty-search-data-provider-spate-raises-1-8m-1203147618/",
+          "https://cew.org/?p=30917",
+          "https://www.preqin.com/data/profile/asset/spate--inc-/333944"
+        ],
+        "notes": "Led by Initialized Capital (WWD, CEW). Preqin and Seedtable also name Y Combinator, but the announcement text that could be read does not, so YC's $120K is a separate row. Sources date it between June 13 and 17, 2019. CB Insights labels it a Series A; the other sources say seed. All were read through search results because the pages block automated fetches."
+      }
+    ],
+    "capital_raised_usd": 1920000,
+    "capital_raised_display": "$1.92M",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.ycombinator.com/companies/spate",
+        "https://www.spate.nyc/",
+        "https://www.spate.nyc/company",
+        "https://www.spate.nyc/llms.txt",
+        "https://web.archive.org/web/20200812054216/https://www.spate.nyc/terms-of-service",
+        "https://icis.corp.delaware.gov/ecorp/entitysearch/NameSearch.aspx",
+        "https://foundertrace.com/founders/yarden-horwitz/",
+        "https://socap.ai/yarden-horwitz/",
+        "https://www.crunchbase.com/person/yarden-horwitz",
+        "https://x.com/yarden",
+        "https://uglytalk.com/speakers/yarden-horwitz",
+        "https://wwd.com/beauty-industry-news/beauty-features/digital-download-beauty-search-data-provider-spate-raises-1-8m-1203147618/",
+        "https://cew.org/?p=30917",
+        "https://www.preqin.com/data/profile/asset/spate--inc-/333944",
+        "https://www.cbinsights.com/company/spate"
+      ],
+      "last_verified": "",
+      "notes": "Found by the YC Summer 2018 (S'18) sweep. FOUNDER: Yarden Horwitz qualifies through a completed Ryerson University BCom in Business Management (marketing major, finance minor), 2010, per FounderTrace; SoCap gives the same degree. Both are aggregators that probably draw on the same public profile. YC and Crunchbase list Ryerson as the only university, and time with the SIFE/Enactus Ryerson student group (2009-2010) fits degree study there. No university page was found. Co-founder Olivier Zimmer (listed as CEO by Standout; YC lists Solvay, UC Berkeley and TU Berlin) has no known Canadian link and is omitted. CAP TABLE: the terms of service (archived Aug 2020) name 'Spate, Inc., a corporation validly existing under the laws of Delaware'; Delaware's registry shows SPATE, INC., file 6855430, incorporated 4/23/2018. The current site footer reads Spate, Inc. HQ: New York City per YC and the company. FUNDING: the standard YC deal plus a $1.8M seed in June 2019, the only round found. CB Insights and Standout show about $1.9M in total, which matches. Standout also lists the L'Oréal Beauty Tech Atelier as an investor, which looks like an accelerator and has no amount."
+    }
+  },
+  {
+    "id": "tall-poppy",
+    "name": "Tall Poppy",
+    "website": "https://www.tallpoppy.com",
+    "description": "Digital safety service that employers bought as a benefit to protect staff from online harassment and account takeovers. It combined step-by-step security guidance in an app with incident response when someone was being targeted. The company's site is offline and it appears to be no longer active.",
+    "hq_city": "",
+    "hq_region": "",
+    "hq_country": "US",
+    "industry": "Enterprise",
+    "stage": "Seed",
+    "status": "Inactive",
+    "founding_year": 2018,
+    "yc_batch": "S'18",
+    "icon_url": "https://bookface-images.s3.amazonaws.com/small_logos/dea1b3e7cb043f7da1f6f8f5cf22b81184391a3d.png",
+    "founders": [
+      {
+        "id": "leigh-honeywell",
+        "name": "Leigh Honeywell",
+        "role": "Co-Founder & CEO",
+        "linkedin": "https://www.linkedin.com/in/hypatia/",
+        "x_url": "https://x.com/hypatiadotca",
+        "wikipedia_url": "",
+        "bio": "Co-founder of Tall Poppy (YC S18) and its CEO from 2018 to December 2024. A Canadian citizen with a BSc in computer science and equity studies from the University of Toronto. Worked in security at Symantec, Microsoft, Heroku (Salesforce) and Slack, then spent a year as a Technology Fellow at the ACLU before starting the company. Co-founded the hackerspaces HackLabTO in Toronto and Seattle Attic. Joined 1Password as a security strategist in December 2024 and is a venture partner at Pioneer Fund.",
+        "canadian_connection_type": "education_citizenship",
+        "canadian_institution": "University of Toronto",
+        "canadian_institutions": [
+          "University of Toronto"
+        ],
+        "canadian_city": "Toronto, ON"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2019-05-23",
+        "round": "Seed",
+        "kind": "funding",
+        "amount_usd": 1000000,
+        "amount_display": "$1M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [
+          "Inner Loop Capital",
+          "Y Combinator"
+        ],
+        "source_urls": [
+          "https://web.archive.org/web/20200815053617/https://tallpoppy.com/tall-poppy-raises-1m-seed-round-to-fight-online-harassment/"
+        ],
+        "notes": "The company's own announcement names InnerLoop Capital, Y Combinator and individual angels, with no lead. YC is named as an investor, so its standard $120K deal is treated as part of this round rather than a separate row. Seedtable (search snippet) instead lists Chasing Rainbows and Pipeline Angels alongside YC."
+      },
+      {
+        "date": "2023-09-12",
+        "round": "Seed",
+        "kind": "funding",
+        "amount_usd": 250000,
+        "amount_display": "$250K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Morgan Stanley"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.morganstanley.com/press-releases/morgan-stanley-expands-global-inclusive-ventures-lab"
+        ],
+        "notes": "Morgan Stanley Inclusive Ventures Lab, 2023 cohort: each North American company received $250,000. CB Insights (search snippet) dates it February 7, 2024, around the cohort's demo day."
+      }
+    ],
+    "capital_raised_usd": 1250000,
+    "capital_raised_display": "$1.25M",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.ycombinator.com/companies/tall-poppy",
+        "https://hypatia.ca/about/",
+        "https://web.archive.org/web/20200815052300/https://tallpoppy.com/about-us/",
+        "https://www.socallinuxexpo.org/scale9x/speakers/leigh-honeywell",
+        "https://techcrunch.com/2018/07/22/tall-poppy-aims-to-make-online-harassment-protection-an-employee-benefit/",
+        "https://foundertrace.com/founders/leigh-honeywell/",
+        "https://foundertrace.com/founders/logan-dean/",
+        "https://web.archive.org/web/20200815035849/https://tallpoppy.com/terms/",
+        "https://web.archive.org/web/20241212115000/https://www.tallpoppy.com/terms",
+        "https://web.archive.org/web/20241213011451/https://www.tallpoppy.com/privacy",
+        "https://web.archive.org/web/20241212133235/https://www.tallpoppy.com/about-us",
+        "https://web.archive.org/web/20251208172915/https://www.tallpoppy.com/?ref=blog.yaelwrites.com",
+        "https://web.archive.org/web/20200815053617/https://tallpoppy.com/tall-poppy-raises-1m-seed-round-to-fight-online-harassment/",
+        "https://www.morganstanley.com/press-releases/morgan-stanley-expands-global-inclusive-ventures-lab",
+        "https://ised-isde.canada.ca/cc/lgcy/fdrlCrpDtls.html?corpId=13166082",
+        "https://ised-isde.canada.ca/cbr/srch/api/v1/search?q=tall%20poppy",
+        "https://icis.corp.delaware.gov/ecorp/entitysearch/NameSearch.aspx"
+      ],
+      "last_verified": "",
+      "notes": "Found by the YC Summer 2018 (S'18) sweep. FOUNDER: Leigh Honeywell qualifies through a completed University of Toronto BSc (computer science and equity studies; own site and the company's archived About page; FounderTrace gives Innis College, 2011) and as a Canadian citizen (TechCrunch, July 2018: 'Honeywell is Canadian'). Co-founder and first CTO Logan Dean (MIT; 2018-2019 per FounderTrace) has no known Canadian link and is omitted. CAP TABLE: the site's terms (2018 and 2021 versions) name 'Tall Poppy Security Inc., doing business as Tall Poppy', with a US address and California law. TALL POPPY SECURITY INC. is a Delaware corporation, file 6836978, incorporated April 9, 2018. Tall Poppy Security Canada Inc. (federal, 1316608-2, Ottawa) was incorporated on July 7, 2021 with Honeywell as sole director and dissolved for non-compliance on June 9, 2025. Its name and later date fit a subsidiary, but no document states the ownership and it filed no significant-control information. HQ: left empty. YC says Ottawa. The addresses in the terms, Walnut, CA (2018 version) and San Francisco (2021 version), are numbered-mailbox style, and no real US office was found; Built in SF listed it as a San Francisco startup in 2020. FUNDING: $1M seed (May 2019, YC included) and $250K from Morgan Stanley (September 2023). Aggregators' totals run from $1.15M to $2.16M and were not used. STATUS: YC still lists it as Active, but tallpoppy.com fails to load (TLS error, December 2026), Honeywell moved to 1Password in December 2024, and Delaware shows the Secretary of State rather than a commercial registered agent, which suggests a lapsed agent. The site was still up on December 8, 2025 (archive). No closure or sale announcement was found."
+    }
+  },
+  {
+    "id": "tenderd",
+    "name": "Tenderd",
+    "website": "https://tenderd.com",
+    "description": "Fleet and equipment management software for construction, logistics, energy and mining companies. It connects GPS trackers, sensors and machine data to show where equipment is, how it is used, how much fuel it burns and what it emits, and covers maintenance, safety monitoring and cost reporting. It began in 2018 as a heavy-equipment rental marketplace in Dubai.",
+    "hq_city": "",
+    "hq_region": "",
+    "hq_country": "US",
+    "industry": "Industrial",
+    "stage": "Series A",
+    "status": "Private",
+    "founding_year": 2018,
+    "yc_batch": "S'18",
+    "icon_url": "https://tenderd.com/wp-content/uploads/2025/07/cropped-favicon-16x16-1-180x180.png",
+    "founders": [
+      {
+        "id": "arjun-mohan",
+        "name": "Arjun Mohan",
+        "role": "Founder & CEO",
+        "linkedin": "https://www.linkedin.com/in/mohanarjun",
+        "x_url": "https://x.com/ArjunMo",
+        "wikipedia_url": "",
+        "bio": "Founder and CEO of Tenderd. Completed an undergraduate degree at the University of Toronto and a master's at the Richard Ivey School of Business (Western University). Started out as a strategy analyst at a technology company in Toronto, then co-founded Eureka King, a platform for publishers, in San Francisco before starting Tenderd in Dubai in 2018.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Toronto",
+        "canadian_institutions": [
+          "University of Toronto",
+          "Western University"
+        ],
+        "canadian_city": "Toronto, ON"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2019-06-11",
+        "round": "Seed",
+        "kind": "funding",
+        "amount_usd": 5800000,
+        "amount_display": "$5.8M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Y Combinator",
+          "BECO Capital"
+        ],
+        "other_investors": [
+          "Paul Graham",
+          "Peter Thiel",
+          "Paul Buchheit",
+          "Justin Mateen",
+          "Matt Mickiewicz",
+          "VentureSouq",
+          "Soma Capital",
+          "Dynamo",
+          "Global Founders Capital"
+        ],
+        "source_urls": [
+          "https://www.menabytes.com/tenderd-seed/",
+          "https://www.thenationalnews.com/business/economy/generation-start-up-tenderd-wants-contractors-to-stop-digging-around-for-equipment-1.904635"
+        ],
+        "notes": "Date is the announcement; The National says the round was raised in December 2018. Y Combinator is a named co-lead, so the standard Summer 2018 YC deal ($120K) is not listed separately."
+      },
+      {
+        "date": "2023-07-18",
+        "round": "Venture",
+        "kind": "funding",
+        "amount_usd": null,
+        "amount_display": "Undisclosed",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Wa'ed Ventures"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.wamda.com/2023/07/tenderd-raises-investment-aramcos-waed"
+        ],
+        "notes": "Strategic investment by Aramco's venture arm; the amount was not disclosed and no round letter was given."
+      },
+      {
+        "date": "2024-06-11",
+        "round": "Series A",
+        "kind": "funding",
+        "amount_usd": 30000000,
+        "amount_display": "$30M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "A.P. Moller Holding"
+        ],
+        "other_investors": [
+          "Quadri Ventures",
+          "Saurya Prakash",
+          "Wa'ed Ventures",
+          "Nakhla Ventures",
+          "Soma Capital",
+          "Liquid 2 Ventures"
+        ],
+        "source_urls": [
+          "https://www.wamda.com/en/2024/06/tenderd-secures-30-million-series-a-led-ap-moller",
+          "https://www.menabytes.com/tenderd-series-a/",
+          "https://apmoller.com/news/a-p-moller-invests-in-tenderd/"
+        ],
+        "notes": ""
+      }
+    ],
+    "capital_raised_usd": 35800000,
+    "capital_raised_display": "$35.8M",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.ycombinator.com/companies/tenderd",
+        "https://tenderd.com",
+        "https://tenderd.com/product-terms/",
+        "https://tenderd.com/terms-conditions-uae/",
+        "https://icis.corp.delaware.gov/ecorp/entitysearch/NameSearch.aspx",
+        "https://play.google.com/store/apps/details?id=com.tenderdai.track&hl=en",
+        "https://apps.apple.com/us/app/tenderd-track/id1472326384",
+        "https://ised-isde.canada.ca/cbr/srch/api/v1/search?q=tenderd",
+        "https://www.teardown.ai/companies/tenderd",
+        "https://www.thenationalnews.com/business/economy/generation-start-up-tenderd-wants-contractors-to-stop-digging-around-for-equipment-1.904635",
+        "https://www.menabytes.com/tenderd-seed/",
+        "https://www.wamda.com/2023/07/tenderd-raises-investment-aramcos-waed",
+        "https://www.wamda.com/en/2024/06/tenderd-secures-30-million-series-a-led-ap-moller",
+        "https://www.menabytes.com/tenderd-series-a/",
+        "https://apmoller.com/news/a-p-moller-invests-in-tenderd/"
+      ],
+      "last_verified": "",
+      "notes": "Found by the YC Summer 2018 (S'18) sweep. FOUNDER: Arjun Mohan (sole founder) qualifies through completed Canadian degrees: the YC bio gives an undergraduate degree from the University of Toronto and a master's from the Richard Ivey School of Business. A third-party profile (Teardown, September 2026) gives University of Toronto Mississauga, bachelor's, 2005-2009, and Ivey, master's, 2010-2011; it calls the Ivey degree both a master's and an MBA, so the exact degree is unconfirmed. The National (2019) says Mohan grew up in the UAE; Canadian citizenship is unknown. CAP TABLE: Tenderd Inc. is a Delaware corporation (file 6889456, formed 22 May 2018), the month The National says the company was started and just before the YC batch. Google Play names Tenderd Inc. as developer of the current Tenderd app, with a tenderd.com email, which ties that corporation to this company; Teardown says the company was 'originally incorporated in the US'. NOT CONFIRMED: no document found says Tenderd Inc. owns the Dubai company or is still the top entity after the 2024 Series A. Apple lists a Dubai free-zone company, Tenderd Track DMCC, as the app's seller; the site's own terms name no entity and the UAE and Saudi terms use local law. Two BC companies named Tenderd Canada Inc. (one dissolved, one active since July 2023) also exist; their link to this company was not checked. Delaware's search does not show whether Tenderd Inc. is in good standing. HQ: left empty. YC and press put the company in Dubai, UAE, and no US office is published. FUNDING: $5.8M seed plus $30M Series A; the July 2023 Wa'ed amount is undisclosed and excluded from the total. Tracxn's total is $35.9M, a gap small enough to be the YC deal, so no extra row was added."
     }
   }
 ]
