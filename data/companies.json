@@ -29927,13 +29927,13 @@
     "id": "odessia",
     "name": "Odessia",
     "website": "https://odessia.com",
-    "description": "AI travel agent. AI-powered trip planning and booking tool built on GPT-5.5 that integrates with major travel platforms for a personalized, visually rich planning experience. Commission-based model.",
+    "description": "AI travel agent. AI-powered trip planning and booking tool built on GPT-5.5 that integrates with major travel platforms for a personalized, visually rich planning experience. Commission-based model. Acquired by OpenAI in November 2026; the product was shut down and founder Francis Davidson joined OpenAI.",
     "hq_city": "San Francisco",
     "hq_region": "CA",
     "hq_country": "US",
     "industry": "AI",
     "stage": "Seed",
-    "status": "Private",
+    "status": "Acquired",
     "founding_year": 2026,
     "yc_batch": "",
     "icon_url": "",
@@ -29975,6 +29975,22 @@
           "https://skift.com/2026/06/02/after-sonders-collapse-francis-davidson-returns-with-an-ai-travel-agent/"
         ],
         "notes": "Seed led by Sequoia. Team of 8 in SF."
+      },
+      {
+        "date": "2026-11-10",
+        "round": "Acquired",
+        "kind": "event",
+        "amount_usd": null,
+        "amount_display": "Undisclosed",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [],
+        "source_urls": [
+          "https://techcrunch.com/2026/11/10/openai-acquires-odessia-travel-startup-created-by-sonder-founder/"
+        ],
+        "notes": "Announced by Francis Davidson on Nov 10, 2026; an OpenAI spokesperson confirmed the hire to TechCrunch. Terms not disclosed. Odessia's AI travel agent had already been shut down.",
+        "acquirer": "OpenAI"
       }
     ],
     "capital_raised_usd": 6000000,
@@ -29983,7 +29999,11 @@
       "valuation_usd": null,
       "valuation_display": "",
       "last_verified": "2026-06-02T10:00:00-08:00",
-      "notes": "Francis Davidson's second company after Sonder. Seeded by Sequoia."
+      "notes": "Francis Davidson's second company after Sonder. Seeded by Sequoia. Acquired by OpenAI (announced Nov 10, 2026, terms undisclosed); the product was shut down and Davidson joined OpenAI. TechCrunch describes the Sequoia-led $6M round as a pre-seed.",
+      "sources": [
+        "https://skift.com/2026/06/02/after-sonders-collapse-francis-davidson-returns-with-an-ai-travel-agent/",
+        "https://techcrunch.com/2026/11/10/openai-acquires-odessia-travel-startup-created-by-sonder-founder/"
+      ]
     }
   },
   {
@@ -53400,8 +53420,8 @@
         "id": "andrei-serban",
         "name": "Andrei Serban",
         "role": "Co-Founder & CEO",
-        "linkedin": "",
-        "x_url": "",
+        "linkedin": "https://www.linkedin.com/in/andrei-serban/",
+        "x_url": "https://x.com/andreiserban",
         "wikipedia_url": "",
         "bio": "Co-Founder & CEO of Console. Attended the University of Waterloo and left as a Thiel Fellow to build Fuzzbuzz, a security-testing startup he took through Y Combinator in 2019 and sold to Rippling in 2023. Was a product lead on Rippling's apps and integrations team before founding Console in May 2024. Forbes 30 Under 30.",
         "canadian_connection_type": "education",
@@ -73769,6 +73789,773 @@
       ],
       "last_verified": "",
       "notes": "Found by the YC Summer 2019 (S'19) sweep. FOUNDER: Co-founder and CEO Robert D. Schultz is a University of Calgary-trained physician and cardiac surgery resident. The company's 2019 paper in Brain Circulation lists Schultz at Voyage Biomedical Inc., Berkeley and at the 'Section of Cardiac Surgery, Libin Cardiovascular Institute of Alberta, University of Calgary'. The University of Calgary Department of Surgery's 2024-25 resident roster lists 'Schultz Dr. Robert, University of Calgary, R6' under cardiac surgery; the school beside each resident on that roster appears to be the medical school (others list Queen's, McGill, Dalhousie), so the Calgary MD is inferred rather than stated. YC lists the University of Calgary twice, plus UC Berkeley and UCSF, with the bio 'MD, heart surgery resident'. Schultz was also a director of the earlier federal Voyage Biomedical Inc. Co-founders Justin Olshavsky (CTO; Clemson, UC Berkeley/UCSF) and Bridget Vaughan (UC Berkeley, UCSF, University of Queensland, The Bishop's School in La Jolla) have no known Canadian link. CAP TABLE: Delaware's registry lists VOYAGE BIOMEDICAL INC. (file 7400887), a domestic corporation incorporated 2019-05-03 with Incorporating Services, Ltd. as agent. A federal CBCA corporation of the same name (1092068-1) was incorporated 2018-07-27 with its registered office in Bragg Creek, Alberta; its 2020-2022 annual returns were never filed, no ISC information was filed, and it was dissolved for non-compliance on 2023-07-20. The site footer read 'Copyright, Voyage Biomedical Inc.' with a Berkeley office, and the paper gives Voyage Biomedical Inc., Berkeley. Which entity held the cap table is not documented; with a Berkeley HQ and a Delaware corporation formed before the batch, added under the US-HQ rule. HQ: Berkeley (2150 Shattuck Ave, the Berkeley SkyDeck building) per the 2019-2020 site and the paper; YC says San Francisco. Creative Destruction Lab Rockies (Calgary) lists it in its 2019/20 cohort, and NFX Signal gives Calgary as its location. STATUS: YC says it was acquired by Penumbra; no date or terms were published, the site had expired by July 2020 and voyage.bio is now a parked domain, so the acquisition date is left empty and the icon is YC's logo. FUNDING: only the standard YC deal ($150K for the 2019-2020 batches); PitchBook lists Berkeley SkyDeck and CDL as accelerators without amounts."
+    }
+  },
+  {
+    "id": "fuzzbuzz",
+    "name": "Fuzzbuzz",
+    "website": "",
+    "description": "Fuzzbuzz offered fuzz testing as a service for software developers. Its platform and command-line tool ran large volumes of generated inputs against a customer's code to find bugs and security vulnerabilities such as memory corruption, race conditions and denial of service, and returned reproducible reports through CI/CD, GitHub, Slack and Jira. Rippling acquired the company in January 2023 and the product has been shut down.",
+    "hq_city": "San Francisco",
+    "hq_region": "CA",
+    "hq_country": "US",
+    "industry": "Enterprise",
+    "stage": "Seed",
+    "status": "Acquired",
+    "founding_year": 2018,
+    "yc_batch": "W'19",
+    "icon_url": "https://bookface-images.s3.amazonaws.com/small_logos/8e18fbf6ea3daeba8a461bb43e6d3c1a33db734b.png",
+    "founders": [
+      {
+        "id": "andrei-serban",
+        "name": "Andrei Serban",
+        "role": "Co-Founder & CEO",
+        "linkedin": "https://www.linkedin.com/in/andrei-serban/",
+        "x_url": "https://x.com/andreiserban",
+        "wikipedia_url": "",
+        "bio": "Co-founder and CEO of Fuzzbuzz (YC W19), a security-testing startup sold to Rippling in 2023. Studied computer science at the University of Waterloo and left as a Thiel Fellow to build Fuzzbuzz. Earlier worked as a software developer at companies including Confluent and Cloudflare. Was a product lead on Rippling's apps and integrations team before founding Console in May 2024, which Palo Alto Networks acquired in September 2026. Forbes 30 Under 30.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Waterloo",
+        "canadian_institutions": [
+          "University of Waterloo"
+        ],
+        "canadian_city": "Waterloo, ON"
+      },
+      {
+        "id": "everest-munro-zeisberger",
+        "name": "Everest Munro-Zeisberger",
+        "role": "Co-Founder",
+        "linkedin": "https://www.linkedin.com/in/everestmz/",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Co-founder of Fuzzbuzz (YC W19), a fuzz-testing platform that Rippling acquired in January 2023. Was a computer science student at the University of Waterloo when work on Google's ClusterFuzz team led to the idea for the company. Joined Rippling with the acquisition. Forbes 30 Under 30.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Waterloo",
+        "canadian_institutions": [
+          "University of Waterloo"
+        ],
+        "canadian_city": "Waterloo, ON"
+      },
+      {
+        "id": "sabera-hussain",
+        "name": "Sabera Hussain",
+        "role": "Co-Founder",
+        "linkedin": "https://www.linkedin.com/in/sabera-hussain",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Co-founder of Fuzzbuzz (YC W19), a fuzz-testing platform that Rippling acquired in January 2023. Was a liberal arts student at the University of Waterloo (Faculty of Arts) when the three founders started the company and won a C$25,000 Velocity Fund prize in 2018. The university named Hussain among its Forbes 30 Under 30 honourees for 2021.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Waterloo",
+        "canadian_institutions": [
+          "University of Waterloo"
+        ],
+        "canadian_city": "Waterloo, ON"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2018-03-28",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 19000,
+        "amount_display": "$19K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Velocity Fund"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://betakit.com/velocity-and-yc-grad-fuzzbuzz-raises-3-6-million-cad-seed-round/",
+          "https://www.velocityincubator.com/news/new-startup-journeys-begin-at-the-21st-velocity-fund-finals-amidst-10-years-of-memories"
+        ],
+        "notes": "One of four C$25,000 prizes at the 21st Velocity Fund Finals (University of Waterloo, March 28, 2018); BetaKit calls it 'one $25,000 CAD seed round' from Velocity. Recorded at about US$19K (Bank of Canada rate that day, 1.2902)."
+      },
+      {
+        "date": "2019",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 150000,
+        "amount_display": "$150K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Y Combinator"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.ycombinator.com/companies/fuzzbuzz"
+        ],
+        "notes": "Standard YC deal (Winter 2019 batch)."
+      },
+      {
+        "date": "2019-04-18",
+        "round": "Seed",
+        "kind": "funding",
+        "amount_usd": 2700000,
+        "amount_display": "$2.7M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Fuel Capital"
+        ],
+        "other_investors": [
+          "Homebrew",
+          "Susa Ventures",
+          "Solomon Hykes",
+          "Florian Leibert",
+          "Ben Porterfield"
+        ],
+        "source_urls": [
+          "https://techcrunch.com/2019/04/18/y-combinator-grad-fuzzbuzz-lands-2-7-million-seed-round-to-deliver-fuzzing-as-a-service/",
+          "https://betakit.com/velocity-and-yc-grad-fuzzbuzz-raises-3-6-million-cad-seed-round/",
+          "https://www.homebrew.co/blog-posts/fuzzbuzz-automating-application-security-testing"
+        ],
+        "notes": "Led by Fuel Capital. BetaKit reports the same round as C$3.6M. YC is not named as an investor in the announcement, so the YC deal is a separate row."
+      },
+      {
+        "date": "2023-01-03",
+        "round": "Acquired",
+        "kind": "event",
+        "amount_usd": null,
+        "amount_display": "Undisclosed",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.rippling.com/blog/founders-keepers-rippling-acquires-fuzzbuzz",
+          "https://www.homebrew.co/blog-posts/fuzzbuzz-joins-rippling-because-no-one-can-afford-to-ship-buggy-code"
+        ],
+        "notes": "Rippling announced the acquisition on January 3, 2023; terms not disclosed. The Fuzzbuzz team of six engineers joined Rippling. CB Insights' April 25, 2023 date matches the 'last edited' date on Rippling's post, not the announcement.",
+        "acquirer": "Rippling"
+      }
+    ],
+    "capital_raised_usd": 2869000,
+    "capital_raised_display": "$2.87M",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.ycombinator.com/companies/fuzzbuzz",
+        "https://techcrunch.com/2019/04/18/y-combinator-grad-fuzzbuzz-lands-2-7-million-seed-round-to-deliver-fuzzing-as-a-service/",
+        "https://betakit.com/velocity-and-yc-grad-fuzzbuzz-raises-3-6-million-cad-seed-round/",
+        "https://www.homebrew.co/blog-posts/fuzzbuzz-automating-application-security-testing",
+        "https://www.rippling.com/blog/founders-keepers-rippling-acquires-fuzzbuzz",
+        "https://www.homebrew.co/blog-posts/fuzzbuzz-joins-rippling-because-no-one-can-afford-to-ship-buggy-code",
+        "https://uwaterloo.ca/news/university-waterloo-well-represented-forbes-30-under-30",
+        "https://uwaterloo.ca/math/news/faculty-mathematics-entrepreneurs-included-forbes-30-under",
+        "https://uwaterloo.ca/math/entrepreneurship-and-innovation/startups-and-founders",
+        "https://www.velocityincubator.com/news/new-startup-journeys-begin-at-the-21st-velocity-fund-finals-amidst-10-years-of-memories",
+        "https://www.upstartsmedia.com/p/console-ai-for-it-raises-series-a",
+        "https://web.archive.org/web/20221003215514/https://fuzzbuzz.io/terms/",
+        "https://web.archive.org/web/20221220230724/https://fuzzbuzz.io/",
+        "https://ised-isde.canada.ca/cc/lgcy/fdrlCrpDtls.html?corpId=10969397",
+        "https://icis.corp.delaware.gov/ecorp/entitysearch/NameSearch.aspx",
+        "https://github.com/fuzzbuzz"
+      ],
+      "last_verified": "",
+      "notes": "Found by the YC Winter 2019 (W'19) sweep. FOUNDER: All three founders attended the University of Waterloo. CEO Andrei Serban is already in the database as the founder of Console, and the same founder record (id andrei-serban) applies; Upstarts Media calls Serban 'a Thiel Fellow who dropped out of the University of Waterloo'. Waterloo's Forbes 30 Under 30 story (Dec 14, 2020) describes Everest Munro-Zeisberger and Serban as computer science students and Sabera Hussain as a liberal arts student, gives their education as the Faculty of Arts and Faculty of Mathematics, and introduces the group as 'alumni and former students'; the Faculty of Mathematics startup list marks Serban and Munro-Zeisberger as 'Student'. YC also lists Waterloo for all three, plus Conestoga College for Hussain and UWC South East Asia for Munro-Zeisberger. No source gives years or a degree for Munro-Zeisberger or Hussain. CAP TABLE: FUZZBUZZ, INC. is a Delaware corporation incorporated December 19, 2018 (ICIS file 7201283), and the site's terms and footer name Fuzzbuzz, Inc. The earlier federal Canadian company, Fuzzbuzz Tech Inc. (1096939-7, Kitchener, incorporated August 29, 2018, with the three founders as directors), was voluntarily dissolved on January 20, 2021. HQ: San Francisco per YC; other sources name Bay Area cities (GitHub: Redwood City; Pulse 2.0: Mountain View; CB Insights: Sunnyvale). The company was founded in Kitchener-Waterloo at the Velocity incubator. STATUS: YC lists Fuzzbuzz as Acquired, and Rippling announced the deal on January 3, 2023. fuzzbuzz.io was taken over by an unrelated gambling page in 2024 and no longer resolves, so the website is left blank and the icon is YC's logo. FUNDING: C$25K from Velocity (March 2018), the standard YC deal ($150K) and a $2.7M seed (April 2019) led by Fuel Capital."
+    }
+  },
+  {
+    "id": "kopa",
+    "name": "Kopa",
+    "website": "https://www.kopa.co",
+    "description": "Kopa, originally PadPiper, was an online marketplace for furnished monthly rentals and roommates in US cities. Renters, many of them interns and co-op students, could find stays of 1 to 12 months, match with housemates, sign leases and pay deposits and rent online, while hosts listed and managed their properties. The company shut down in late 2024.",
+    "hq_city": "San Francisco",
+    "hq_region": "CA",
+    "hq_country": "US",
+    "industry": "Consumer",
+    "stage": "Seed",
+    "status": "Inactive",
+    "founding_year": 2016,
+    "yc_batch": "W'19",
+    "icon_url": "https://cdn.prod.website-files.com/5db0fce271caa29576ca05e9/606dc9c54ac560588b3f40a1_kopa-symbol-square-dark.png",
+    "founders": [
+      {
+        "id": "jack-forbes",
+        "name": "Jack Forbes",
+        "role": "Co-Founder & CEO",
+        "linkedin": "https://www.linkedin.com/in/greaturl/",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Co-founder and CEO of Kopa (YC W19), a marketplace for monthly rentals and roommates. Earned a BASc in management engineering from the University of Waterloo in 2016, where Kopa began as PadPiper, a final-year Capstone Design project inspired by trouble finding housing on co-op terms. Worked at Salesforce in San Francisco before going full-time on the company in 2018. Forbes 30 Under 30 (2021, Consumer Technology).",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Waterloo",
+        "canadian_institutions": [
+          "University of Waterloo"
+        ],
+        "canadian_city": "Waterloo, ON"
+      },
+      {
+        "id": "zach-waterfield",
+        "name": "Zach Waterfield",
+        "role": "Co-Founder & CTO",
+        "linkedin": "https://www.linkedin.com/in/zlwaterfield/",
+        "x_url": "https://x.com/zlwaterfield",
+        "wikipedia_url": "",
+        "bio": "Co-founder and CTO of Kopa (YC W19), a marketplace for monthly rentals and roommates, until stepping back in August 2020. Grew up in Canada and graduated in computer engineering from the University of Waterloo in 2018. Later founded Zettlor and worked as an engineer at PostHog, and now leads engineering at Rove Travel and invests with Ripple Ventures and Pioneer Fund from Toronto.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Waterloo",
+        "canadian_institutions": [
+          "University of Waterloo"
+        ],
+        "canadian_city": "Waterloo, ON"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2019",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 150000,
+        "amount_display": "$150K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Y Combinator"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.ycombinator.com/companies/kopa"
+        ],
+        "notes": "Standard YC deal (Winter 2019 batch)."
+      },
+      {
+        "date": "",
+        "round": "Seed",
+        "kind": "funding",
+        "amount_usd": 850000,
+        "amount_display": "$850K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [],
+        "source_urls": [
+          "https://uwaterloo.ca/news/university-waterloo-well-represented-forbes-30-under-30"
+        ],
+        "notes": "Not announced. The University of Waterloo (Dec 14, 2020) says Kopa 'has earned over $1 million USD in venture capital seed funding'. This row is $1M less the $150K YC deal; the exact amount, date and investors are undisclosed. CB Insights shows only the $150K from YC."
+      }
+    ],
+    "capital_raised_usd": 1000000,
+    "capital_raised_display": "$1M",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.ycombinator.com/companies/kopa",
+        "https://www.kopa.co/",
+        "https://web.archive.org/web/20210125175748/https://www.kopa.co/terms",
+        "https://web.archive.org/web/20220116174106/https://www.kopa.co/about",
+        "https://uwaterloo.ca/news/engineering-alumni/startup-provides-pipeline-co-op-housing",
+        "https://uwaterloo.ca/news/university-waterloo-well-represented-forbes-30-under-30",
+        "https://www.ycombinator.com/blog/intern-1-to-yc-founder-an-interview-with-jack-forbes-of-kopa-yc-w19",
+        "https://www.ycombinator.com/blog/13-companies-from-the-yc-winter-2019-batch-part-2/",
+        "https://contra.com/p/AE3736cF-kopa-monthly-rentals-and-roommates",
+        "https://zlwaterfield.com/",
+        "https://wellfound.com/company/kopahq",
+        "https://www.cbinsights.com/company/padpiper/financials",
+        "https://icis.corp.delaware.gov/ecorp/entitysearch/NameSearch.aspx"
+      ],
+      "last_verified": "",
+      "notes": "Found by the YC Winter 2019 (W'19) sweep. FOUNDER: CEO Jack Forbes holds a Waterloo BASc (2016) in management engineering, per two University of Waterloo stories ('Jack Forbes (BASc ’16)'; 'After graduating from Waterloo in spring 2016'), and calls Waterloo 'my alma mater' in a YC interview. Zach Waterfield is 'a 2018 Waterloo computer engineering graduate' in Waterloo's November 2018 story and says on his own site that he grew up in Canada. YC's page now lists only Waterfield, as a former founder. Co-founder Courtney Sabo (CPO) is a Drexel University graduate with no known Canadian link and is omitted, as is later CTO Keith Williams. Forbes's LinkedIn URL comes from the link on Waterfield's Contra page. CAP TABLE: the terms (effective October 21, 2019) name Kopa Inc., with California law and San Francisco arbitration. KOPA INC. is a Delaware corporation incorporated April 6, 2017 (ICIS file 6371332); the match is by name, and Delaware has no PadPiper record, which fits a rename after the PadPiper rebrand. Canada's Business Registries have no PadPiper record and none of the closest Kopa name matches fits this company. HQ: San Francisco per YC; in 2018 Forbes and Sabo worked there and Waterfield in Waterloo, and by 2021 the team was fully remote. STATUS: the homepage carries a shutdown notice ('After eight years of connecting renters and hosts, Kopa will be shutting down'). The Wayback Machine shows the marketplace live on September 16, 2024 and the notice by November 24, 2024. FUNDING: the standard YC deal ($150K) plus an undated $850K row to reach the 'over $1 million USD' the University of Waterloo reported in December 2020."
+    }
+  },
+  {
+    "id": "middesk",
+    "name": "Middesk",
+    "website": "https://www.middesk.com",
+    "description": "Business identity platform that banks, fintechs, payroll companies, lenders and marketplaces use to verify and monitor the businesses they serve. Its APIs pull together formation records, tax filings, ownership, liens and risk signals so a customer can approve, underwrite or flag a business. It also registers employers for state payroll tax accounts.",
+    "hq_city": "San Francisco",
+    "hq_region": "CA",
+    "hq_country": "US",
+    "industry": "Fintech",
+    "stage": "Series B",
+    "status": "Private",
+    "founding_year": 2018,
+    "yc_batch": "W'19",
+    "icon_url": "https://www.middesk.com/favicon/apple-touch-icon.png",
+    "founders": [
+      {
+        "id": "kyle-mack",
+        "name": "Kyle Mack",
+        "role": "Co-Founder & CEO",
+        "linkedin": "https://www.linkedin.com/in/kyle-mack-587bbb4b/",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Co-founder and CEO of Middesk. Earned a Bachelor of Arts in economics at Concordia University in Montreal. From Vermont originally; worked in sales at AnyPerk (later Fond), then was an early employee at the background-check company Checkr (2015-2018), where Mack ran strategic sales and the solutions team and met co-founder Kurt Ruppel. Also a Sequoia scout.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "Concordia University",
+        "canadian_institutions": [
+          "Concordia University"
+        ],
+        "canadian_city": "Montreal, QC"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2019",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 150000,
+        "amount_display": "$150K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Y Combinator"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.ycombinator.com/companies/middesk"
+        ],
+        "notes": "Standard YC deal (Winter 2019 batch)."
+      },
+      {
+        "date": "2019-09-12",
+        "round": "Seed",
+        "kind": "funding",
+        "amount_usd": 4000000,
+        "amount_display": "$4M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Accel"
+        ],
+        "other_investors": [
+          "Sequoia Capital"
+        ],
+        "source_urls": [
+          "https://techcrunch.com/2019/09/12/middesk/"
+        ],
+        "notes": "Announced Sep 12, 2019 as the company's first round of capital, led by Accel's Rich Wong; raised around YC demo day in March 2019."
+      },
+      {
+        "date": "2021-03",
+        "round": "Series A",
+        "kind": "funding",
+        "amount_usd": 16000000,
+        "amount_display": "$16M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Sequoia Capital"
+        ],
+        "other_investors": [
+          "Accel",
+          "Y Combinator"
+        ],
+        "source_urls": [
+          "https://medium.com/sequoia-capital/middesk-helping-small-businesses-grow-fcf1c95258f4",
+          "https://startupintros.com/news/2021-03-01-middesk-series-a"
+        ],
+        "notes": "Announced in March 2021 with the launch of Middesk Agent, its payroll tax registration product. The company's own post is no longer online (404); the lead and participants come from search snippets of that post and of Sequoia's March 24, 2021 post."
+      },
+      {
+        "date": "2022-06-09",
+        "round": "Series B",
+        "kind": "funding",
+        "amount_usd": 57000000,
+        "amount_display": "$57M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Insight Partners",
+          "Canapi Ventures"
+        ],
+        "other_investors": [
+          "Sequoia Capital",
+          "Accel",
+          "Gaingels"
+        ],
+        "source_urls": [
+          "https://www.middesk.com/blog/announcing-our-57m-series-b",
+          "https://www.insightpartners.com/ideas/leading-business-identity-platform-middesk-raises-57m-series-b-co-led-by-insight-partners-and-canapi-ventures/",
+          "https://techcrunch.com/2022/06/09/middesk-raises-57m/"
+        ],
+        "notes": "Announced Jun 9, 2022. TechCrunch put total venture capital raised at $77M, which matches the seed, Series A and Series B."
+      }
+    ],
+    "capital_raised_usd": 77150000,
+    "capital_raised_display": "$77.15M",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.ycombinator.com/companies/middesk",
+        "https://www.ycombinator.com/founders/kyle-mack",
+        "https://foundertrace.com/founders/kyle-mack/",
+        "https://articles.sequoiacap.com/2021-03-31-kyle-mack",
+        "https://sequoiacap.com/companies/middesk",
+        "https://www.middesk.com/about",
+        "https://www.middesk.com/policies/terms-and-conditions",
+        "https://www.middesk.com/policies/privacy-policy",
+        "https://icis.corp.delaware.gov/ecorp/entitysearch/NameSearch.aspx",
+        "https://techcrunch.com/2019/09/12/middesk/",
+        "https://medium.com/sequoia-capital/middesk-helping-small-businesses-grow-fcf1c95258f4",
+        "https://startupintros.com/news/2021-03-01-middesk-series-a",
+        "https://www.middesk.com/blog/announcing-our-57m-series-b",
+        "https://www.insightpartners.com/ideas/leading-business-identity-platform-middesk-raises-57m-series-b-co-led-by-insight-partners-and-canapi-ventures/",
+        "https://techcrunch.com/2022/06/09/middesk-raises-57m/"
+      ],
+      "last_verified": "",
+      "notes": "Found by the YC Winter 2019 (W'19) sweep. FOUNDER: CEO Kyle Mack qualifies through a BA in economics from Concordia University in Montreal. YC's founder page lists both 'Concordia University' and 'Concordia University, Montreal', which separates it from the US Concordias. FounderTrace (from the public profile) and a LinkedIn search snippet both give 'Bachelor of Arts (B.A.), Economics', and a Money20/20 speaker bio (search snippet; the page is now a 404) says Mack 'holds a Bachelor's degree in Economics from Concordia University'. No source gives the years. Mack is from Vermont by his own account in a 2021 Sequoia post, so education is the only tie. Co-founder and CTO Kurt Ruppel (UC Berkeley) has no known Canadian link and is omitted. CAP TABLE: the terms and privacy policy name Middesk, Inc.; Delaware lists MIDDESK, INC., file 6782397, incorporated 3/5/2018 (agent The Corporation Trust Company). HQ: San Francisco per YC, TechCrunch and the terms (85 2nd St., Suite 710); YC says there is also a New York office. FUNDING: standard YC deal; $4M seed (Sep 2019, Accel); $16M Series A (Mar 2021, Sequoia); $57M Series B (Jun 2022, Insight Partners and Canapi Ventures). TechCrunch's $77M total equals those three rounds. yespress.io's claim of a further $16M from Sequoia in 2024 looks like a misdated Series A and is not recorded. No later round found as of Dec 2026. Founding year 2018 per the Delaware incorporation and Sequoia ('Founded 2018'); YC and TechCrunch say 2019."
+    }
+  },
+  {
+    "id": "parker",
+    "name": "Parker",
+    "website": "https://www.getparker.com",
+    "description": "Corporate card and banking company for e-commerce brands, mainly those with $3 million to $100 million in annual sales. It set credit limits from a merchant's cash flow, gave each purchase its own repayment period, and added business banking, bill pay and financial analytics. Parker shut down and filed for Chapter 7 bankruptcy in May 2026.",
+    "hq_city": "New York",
+    "hq_region": "NY",
+    "hq_country": "US",
+    "industry": "Fintech",
+    "stage": "Series B",
+    "status": "Inactive",
+    "founding_year": 2019,
+    "yc_batch": "W'19",
+    "icon_url": "https://bookface-images.s3.amazonaws.com/small_logos/d9461ed7e5093ac18bab6ae2cb43de29136be3a7.png",
+    "founders": [
+      {
+        "id": "yacine-sibous",
+        "name": "Yacine Sibous",
+        "role": "Co-Founder & CEO",
+        "linkedin": "https://www.linkedin.com/in/yacine-sibous",
+        "x_url": "https://x.com/YacineSibous",
+        "wikipedia_url": "",
+        "bio": "Co-founder and CEO of Parker (YC W19), a corporate card and banking company for e-commerce brands, until its Chapter 7 filing in May 2026. Studied physics and computer science at McGill University in Montreal and left before finishing to attend 42, the tuition-free software engineering school, where Sibous met co-founder Milan Ray. The two were named to the 2024 Forbes 30 Under 30 list in enterprise technology.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "McGill University",
+        "canadian_institutions": [
+          "McGill University"
+        ],
+        "canadian_city": "Montreal, QC"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2019",
+        "round": "Seed",
+        "kind": "funding",
+        "amount_usd": 5900000,
+        "amount_display": "$5.9M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Valar Ventures",
+          "Y Combinator"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://builtin.com/articles/parker-raises-31m-ecommerce-credit-card-hiring",
+          "https://techcrunch.com/2023/03/16/parker-ecommerce-corporate-card-fintech/"
+        ],
+        "notes": "Seed and pre-seed rounds combined, undisclosed until March 2023. Built In, citing Parker's blog post, says they were co-led by Valar Ventures and Y Combinator, so the standard YC deal (Winter 2019 batch) is inside this figure and has no row of its own. Dated to the YC batch; the later closing dates are not published."
+      },
+      {
+        "date": "2023-03-16",
+        "round": "Series A",
+        "kind": "funding",
+        "amount_usd": 31100000,
+        "amount_display": "$31.1M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Valar Ventures"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://techcrunch.com/2023/03/16/parker-ecommerce-corporate-card-fintech/",
+          "https://builtin.com/articles/parker-raises-31m-ecommerce-credit-card-hiring"
+        ],
+        "notes": "Announced Mar 16, 2023 when Parker left stealth; TechCrunch says much of the funding closed in 2022. The '$157M' headline adds the seed money and up to $120M of debt, which is not counted."
+      },
+      {
+        "date": "2024-11-08",
+        "round": "Series B",
+        "kind": "funding",
+        "amount_usd": 20000000,
+        "amount_display": "$20M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Valar Ventures"
+        ],
+        "other_investors": [
+          "Y Combinator"
+        ],
+        "source_urls": [
+          "https://www.gunder.com/en/news-insights/client-news/e-commerce-platform-parker-announces-dollar20m-series-b-financing",
+          "https://americanbazaaronline.com/2024/11/11/fintech-startup-parker-raises-20-million-in-series-b/",
+          "https://siliconafrica.org/fintech-startup-parker-raises-20m-in-series-b-funding/"
+        ],
+        "notes": "Closed Nov 8, 2024 and announced Nov 11."
+      },
+      {
+        "date": "",
+        "round": "Venture",
+        "kind": "funding",
+        "amount_usd": 1000000,
+        "amount_display": "$1M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [],
+        "source_urls": [
+          "https://americanbazaaronline.com/2024/11/11/fintech-startup-parker-raises-20-million-in-series-b/",
+          "https://siliconafrica.org/fintech-startup-parker-raises-20m-in-series-b-funding/"
+        ],
+        "notes": "Not announced. Coverage of the Series B puts equity raised at $58M; this row is the gap between that total and the itemised $57M, so its date, round and investors are unknown, and part of it may be rounding."
+      },
+      {
+        "date": "2026-05-07",
+        "round": "Bankruptcy",
+        "kind": "event",
+        "amount_usd": null,
+        "amount_display": "—",
+        "valuation_usd": null,
+        "valuation_display": "Bankrupt",
+        "lead_investors": [],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.bankingdive.com/news/fintech-parker-files-bankruptcy/820136/",
+          "https://www.americanbanker.com/payments/news/corporate-card-fintech-parker-shuts-down-without-warning",
+          "https://www.inforuptcy.com/browse-filings/delaware-bankruptcy-court/1%3A26-bk-10694/bankruptcy-case-parker-group-inc"
+        ],
+        "notes": "Parker stopped operating in early May 2026 and Parker Group, Inc. filed for Chapter 7 in the US Bankruptcy Court for the District of Delaware (case 26-10694), listing $50M-$100M in both assets and liabilities and 100-199 creditors. Sibous said a sale worth nearly $90M had fallen through. The case number and filing date come from search snippets of the docket page."
+      }
+    ],
+    "capital_raised_usd": 58000000,
+    "capital_raised_display": "$58M",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.ycombinator.com/companies/parker",
+        "https://www.ycombinator.com/founders/yacine-sibous",
+        "https://foundertrace.com/founders/yacine-sibous/",
+        "https://podcasts.apple.com/us/podcast/353-yacine-sibous-co-founder-of-parker-the/id1397036566?i=1000671872839",
+        "https://americanbazaaronline.com/2024/11/11/fintech-startup-parker-raises-20-million-in-series-b/",
+        "https://techcrunch.com/2023/03/16/parker-ecommerce-corporate-card-fintech/",
+        "https://builtin.com/articles/parker-raises-31m-ecommerce-credit-card-hiring",
+        "https://www.gunder.com/en/news-insights/client-news/e-commerce-platform-parker-announces-dollar20m-series-b-financing",
+        "https://siliconafrica.org/fintech-startup-parker-raises-20m-in-series-b-funding/",
+        "https://www.bankingdive.com/news/fintech-parker-files-bankruptcy/820136/",
+        "https://www.americanbanker.com/payments/news/corporate-card-fintech-parker-shuts-down-without-warning",
+        "https://www.inforuptcy.com/browse-filings/delaware-bankruptcy-court/1%3A26-bk-10694/bankruptcy-case-parker-group-inc",
+        "https://icis.corp.delaware.gov/ecorp/entitysearch/NameSearch.aspx"
+      ],
+      "last_verified": "",
+      "notes": "Found by the YC Winter 2019 (W'19) sweep. FOUNDER: CEO Yacine Sibous qualifies through unfinished undergraduate study at McGill University. The American Bazaar (Nov 2024) says Sibous 'was at Canada's McGill University pursuing physics and computer science' and 'dropped out' to join 42; the Just Go Grind podcast bio says Sibous studied physics and computer science at McGill and 'left to attend 42'; FounderTrace (from the public profile) lists a McGill BSc in physics and computer science. That is a degree program, not an exchange, but no source gives the years, so study beyond one term is inferred. Forbes listed Sibous as 28 for its 2024 list and Parker dates from 2018, which leaves room for several years at McGill. Co-founder Milan Ray (University of Michigan, 42) has no known Canadian link and is omitted. CAP TABLE: the bankruptcy names Parker Group, Inc., filed in Delaware; Delaware lists PARKER GROUP INC., file 7134413, incorporated 11/5/2018 (agent The Company Corporation), matched on name and date. Two much older PARKER GROUP, INC. records also exist. Parker's own legal pages could not be read (getparker.com returns 403). HQ: New York per YC, Built In and other press. FUNDING: equity only: $5.9M seed and pre-seed (including YC), $31.1M Series A, $20M Series B, and a $1M undisclosed gap to the reported $58M. Debt is not tracked: $70M in venture debt (Triple Point Capital) and a Jefferies warehouse line announced in March 2023, with an option to reach $120M; 2026 reports of 'more than $200M raised' include a $125M lending facility. The Embedded Finance Index's '$140M Series B' adds that debt. STATUS: Inactive; Chapter 7 filed May 7, 2026, and YC lists Parker as Inactive. The website field keeps the old domain and the icon is YC's logo. Founding year 2019 per YC and TechCrunch; the Delaware entity dates from Nov 2018."
+    }
+  },
+  {
+    "id": "pershop",
+    "name": "PerShop",
+    "website": "",
+    "description": "Shopping app that built each user a personal clothing store from the brands they chose to follow, showing new arrivals, popular items and sales in one feed. It linked out to retailers and later offered points and cashback on purchases made through the app. The company is no longer active.",
+    "hq_city": "San Francisco",
+    "hq_region": "CA",
+    "hq_country": "US",
+    "industry": "Consumer",
+    "stage": "Pre-Seed",
+    "status": "Inactive",
+    "founding_year": 2018,
+    "yc_batch": "W'19",
+    "icon_url": "https://bookface-images.s3.amazonaws.com/small_logos/f97990c4465f100fb77f9aad50e480fa3241d8cc.png",
+    "founders": [
+      {
+        "id": "tony-dong",
+        "name": "Tony Dong",
+        "role": "Co-Founder & CTO",
+        "linkedin": "https://www.linkedin.com/in/tonydong3/",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Co-founder and CTO of PerShop (YC W19). Holds a BASc in Honours Computer Engineering from the University of Waterloo. Was a software engineer at TellApart, Twitter and Periscope (2014-2018) before PerShop, then joined Rippling in 2019 and became VP of Engineering. Left in 2023 and founded Propel, an AI code review company, in 2024.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Waterloo",
+        "canadian_institutions": [
+          "University of Waterloo"
+        ],
+        "canadian_city": "Waterloo, ON"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2019",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 150000,
+        "amount_display": "$150K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Y Combinator"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.ycombinator.com/companies/pershop"
+        ],
+        "notes": "Standard YC deal (Winter 2019 batch)."
+      }
+    ],
+    "capital_raised_usd": 150000,
+    "capital_raised_display": "$150K",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.ycombinator.com/companies/pershop",
+        "https://www.ycombinator.com/founders/tony-dong",
+        "https://foundertrace.com/founders/tony-dong/",
+        "https://foundertrace.com/companies/pershop/",
+        "https://village.ai/person/tony-dong-MTc3MDYwMTc",
+        "https://abnormal.ai/blog/engineering-stories-managing-managers",
+        "https://sfelc.com/speaker/tony-dong-1",
+        "https://web.archive.org/web/20181120225622/https://www.pershop.app/",
+        "https://www.trendhunter.com/trends/pershop-app",
+        "https://betalist.com/startups/pershop",
+        "https://icis.corp.delaware.gov/ecorp/entitysearch/NameSearch.aspx",
+        "https://ised-isde.canada.ca/cbr/srch/api/v1/search?q=PerShop"
+      ],
+      "last_verified": "",
+      "notes": "Found by the YC Winter 2019 (W'19) sweep. FOUNDER: CTO Tony Dong qualifies through a University of Waterloo BASc in Honours Computer Engineering (FounderTrace, from the public profile; a Village search snippet gives the same degree; YC lists Waterloo). No source gives the years; a first full-time job at TellApart in July 2014 fits a 2014 graduation. Co-founder Amol Jain (Carnegie Mellon, DA-IICT; later co-founder of WorkWhile) has no known Canadian link and is omitted. CAP TABLE: the entity is unconfirmed. The site's footer (archived May 2019 build) said only 'Copyright PerShopCo 2019', and no terms page could be found in the archive. Delaware has no record under 'PerShop', 'Per Shop' or 'PerShopCo', so the legal name was probably different; Canada's federal registry has no match either. Added on the US HQ. HQ: San Francisco per YC. FUNDING: standard YC deal only; no other round found. STATUS: YC lists it as Inactive. FounderTrace ends Dong's co-founder role in Sep 2019, when Dong joined Rippling, and the App Store listing is gone. The website field is empty on purpose: pershop.app later changed hands, and its archived 2021 pages are an unrelated pirated-software site. The icon is YC's logo. Founding year 2018 per FounderTrace (Dong's role starts Jun 2018) and the site, which was live by Nov 2018."
+    }
+  },
+  {
+    "id": "trexo-robotics",
+    "name": "Trexo Robotics",
+    "website": "https://www.trexorobotics.com",
+    "description": "Makes powered exoskeletons that help children with disabilities such as cerebral palsy walk over ground. The wearable robotic legs move the user through a gait cycle at home or in a clinic and record steps, speed and assistance. Its Trexo Theo device is FDA 510(k) cleared for patients 12 and older with cerebral palsy, with US shipping planned for 2027.",
+    "hq_city": "",
+    "hq_region": "",
+    "hq_country": "US",
+    "industry": "Health",
+    "stage": "Seed",
+    "status": "Private",
+    "founding_year": 2016,
+    "yc_batch": "W'19",
+    "icon_url": "https://us.trexorobotics.com/apple-touch-icon.png",
+    "founders": [
+      {
+        "id": "manmeet-maggu",
+        "name": "Manmeet Maggu",
+        "role": "Co-Founder & CEO",
+        "linkedin": "https://www.linkedin.com/in/manmeetmaggu",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Co-founder and CEO of Trexo Robotics. Earned a BASc in mechatronics engineering from the University of Waterloo (2013) and an MBA from the University of Toronto's Rotman School of Management (2017). Began work on a walking device after a nephew was diagnosed with cerebral palsy, and started Trexo with Rahul Udasi during the MBA. Previously worked at BlackBerry (RIM) and Qualcomm.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Waterloo",
+        "canadian_institutions": [
+          "University of Waterloo",
+          "University of Toronto"
+        ],
+        "canadian_city": "Waterloo, ON"
+      },
+      {
+        "id": "rahul-udasi",
+        "name": "Rahul Udasi",
+        "role": "Co-Founder & CTO",
+        "linkedin": "https://www.linkedin.com/in/rahul-udasi-7a7b6222",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Co-founder and CTO of Trexo Robotics. Earned a BASc in mechatronics engineering from the University of Waterloo (2014) and then pursued a master's in engineering at the University of Toronto, where Trexo took shape. Previously worked at the robotics lab Willow Garage.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Waterloo",
+        "canadian_institutions": [
+          "University of Waterloo",
+          "University of Toronto"
+        ],
+        "canadian_city": "Waterloo, ON"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2019",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 150000,
+        "amount_display": "$150K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Y Combinator"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.ycombinator.com/companies/trexo-robotics"
+        ],
+        "notes": "Standard YC deal (Winter 2019 batch)."
+      },
+      {
+        "date": "2019-02",
+        "round": "Seed",
+        "kind": "funding",
+        "amount_usd": 720000,
+        "amount_display": "$720K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [
+          "Techstars"
+        ],
+        "source_urls": [
+          "https://techcrunch.com/2019/02/25/helping-children-overcome-their-mobility-challenges-trexo-robotics-gets-a-y-combinator-boost/",
+          "https://betakit.com/trexo-robotics-wants-to-redefine-mobility-for-children-with-disabilities/"
+        ],
+        "notes": "TechCrunch (Feb 25, 2019) and BetaKit (Mar 22, 2019) say Trexo had raised $720,000 USD in seed funding after the Techstars New York program. The date is when it was reported; the money came in earlier, in more than one tranche according to aggregators. Neither article names YC as an investor, so the YC deal is a separate row. Aggregators (CB Insights, Wellfound) also list Right Side Capital Management and Social Starts or Geekdom Fund."
+      },
+      {
+        "date": "2020",
+        "round": "Seed",
+        "kind": "funding",
+        "amount_usd": 228000,
+        "amount_display": "$228K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "UCeed"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.childrenshospital.ab.ca/your-impact/where-your-money-goes/highest-priority-needs/introducing-uceed/",
+          "https://ucalgary.ca/live-uc-ucalgary-site/sites/default/files/teams/402/2021%20UCeed%20Momentum%20Update.pdf"
+        ],
+        "notes": "$300,000 from the UCeed Child Health and Wellness Fund (University of Calgary, funded by the Alberta Children's Hospital Foundation), made in 2020. The source does not state the currency; it is taken as CAD and converted at about 0.76, the rate in the second half of 2020."
+      }
+    ],
+    "capital_raised_usd": 1098000,
+    "capital_raised_display": "$1.1M",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.ycombinator.com/companies/trexo-robotics",
+        "https://www.trexorobotics.com/",
+        "https://eu.trexorobotics.com/privacy",
+        "https://us.trexorobotics.com/terms",
+        "https://us.trexorobotics.com/eula",
+        "https://us.trexorobotics.com/privacy",
+        "https://eu.trexorobotics.com/imprint",
+        "https://www.trexorobotics.com/terms-conditions/",
+        "https://us.trexorobotics.com/about",
+        "https://icis.corp.delaware.gov/ecorp/entitysearch/NameSearch.aspx",
+        "https://ised-isde.canada.ca/cc/lgcy/fdrlCrpDtls.html?corpId=9839097",
+        "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/trexo-robotics-holdings-inc-673150-02072024",
+        "https://trademarks.justia.com/owners/trexo-robotics-holdings-inc-5093916",
+        "https://uwaterloo.ca/engineering/news/alumni-develop-exoskeleton-help-children-walk",
+        "https://entrepreneurs.utoronto.ca/people/manmeet-maggu/",
+        "https://betakit.com/trexo-robotics-wants-to-redefine-mobility-for-children-with-disabilities/",
+        "https://techcrunch.com/2019/02/25/helping-children-overcome-their-mobility-challenges-trexo-robotics-gets-a-y-combinator-boost/",
+        "https://www.childrenshospital.ab.ca/your-impact/where-your-money-goes/highest-priority-needs/introducing-uceed/",
+        "https://ucalgary.ca/live-uc-ucalgary-site/sites/default/files/teams/402/2021%20UCeed%20Momentum%20Update.pdf",
+        "https://www.mie.utoronto.ca/hatchery-startup-builds-exoskeletons-to-help-children-with-disabilities-walk/",
+        "https://us.trexorobotics.com/safety"
+      ],
+      "last_verified": "",
+      "notes": "Found by the YC Winter 2019 (W'19) sweep. FOUNDER: both co-founders qualify on education. Waterloo Engineering lists Manmeet Maggu as 'BASc '13 – mechatronics engineering' and Rahul Udasi as 'BASc '14 – mechatronics engineering'. Maggu also has a Rotman MBA (U of T's MIE department said in June 2017 that Maggu 'graduates this week'). Udasi studied for a master's in engineering at the University of Toronto (the company's About page, BetaKit, TechCrunch); completion was not confirmed. CAP TABLE: the US site's terms (Sep 8, 2026) name 'Trexo Robotics Holdings, Inc. (\"Trexo\", \"we\", \"us\"), a Delaware corporation'. The EU site's privacy policy (Aug 14, 2026) says the Canadian and Polish companies 'are sibling entities under Trexo Robotics Holdings Inc. (US), which is the parent holding company'. Delaware's registry shows TREXO ROBOTICS HOLDINGS, INC., file 7228877, incorporated 1/8/2019, at the start of the YC batch. Holdings also owns the US TREXO trademark application (filed Feb 2022) and is the firm named in an FDA warning letter of Feb 7, 2024. CONFLICT: the operating company, Trexo Robotics Inc., is a federal CBCA corporation (983909-7, incorporated 2016-07-21, Mississauga), and its register of individuals with significant control, confirmed 2026-09-19, lists Maggu as holding 50-75% and Udasi 25-50% of the shares directly since 2016. That does not fit a wholly owned subsidiary; the filing may never have been updated, or the founders may hold a separate share class, but neither is documented. The US terms call the Canadian company an 'affiliate', not a subsidiary. The entry relies on the company's own statement that Holdings is the parent. HQ: left empty. The team and manufacturing are in Mississauga, Ontario (YC lists Toronto), and the only US address, in Covina, CA, is a VirtualPostMail virtual-mailbox location. FUNDING: $150K YC deal, $720K seed reported Feb 2019 and $300K (taken as CAD) from UCeed in 2020. CB Insights gives $720K in total over six rounds, including a June 2024 Mobility Unlimited Hub accelerator round with no amount. A BC limited partnership named AIoT Health SPV 7 Trexo (July 2021) suggests another investment, but no amount or announcement was found. REGULATORY: the Feb 2024 FDA warning letter concerned the earlier Trexo Home and Trexo Plus devices; Trexo Theo was later cleared under 510(k) K254198 (Sep 2, 2026, per a search summary of FDA's database)."
     }
   }
 ]
