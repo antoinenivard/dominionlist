@@ -16642,16 +16642,50 @@
         "canadian_institutions": [
           "McGill University"
         ],
-        "role": ""
+        "role": "Co-Founder & CEO"
+      },
+      {
+        "id": "nick-gervasi",
+        "name": "Nick Gervasi",
+        "role": "Co-Founder & CTO",
+        "linkedin": "https://www.linkedin.com/in/nick-gervasi",
+        "x_url": "https://x.com/nickgervasi",
+        "wikipedia_url": "",
+        "bio": "Co-founder and CTO of Flowdash (YC W'20) from 2019 until Notion acquired the team in July 2022, then an engineering manager at Notion and later a software engineer at AngelList, based in Montreal. Educated in Montreal: Loyola High School (2002), Marianopolis College (2004) and McGill University (2008), where Gervasi was also a teaching assistant. Earlier an engineer at Microsoft, iStreamPlanet and Gusto.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "McGill University",
+        "canadian_institutions": [
+          "McGill University",
+          "Marianopolis College",
+          "Loyola High School"
+        ],
+        "canadian_city": "Montreal, QC"
       }
     ],
     "funding_rounds": [
       {
+        "date": "2020",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 150000,
+        "amount_display": "$150K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Y Combinator"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.ycombinator.com/companies/flowdash"
+        ],
+        "notes": "Standard YC deal (Winter 2020 batch)."
+      },
+      {
         "date": "2020-03",
         "round": "Seed",
         "kind": "funding",
-        "amount_usd": 3150000,
-        "amount_display": "$3M",
+        "amount_usd": null,
+        "amount_display": "Undisclosed",
         "valuation_usd": null,
         "valuation_display": "",
         "lead_investors": [],
@@ -16659,16 +16693,15 @@
           "Gradient Ventures",
           "Script Capital",
           "Soma Capital",
-          "Y Combinator",
           "Liquid 2 Ventures"
         ],
         "source_urls": [
-          "https://www.crunchbase.com/organization/flowdash"
+          "http://web.archive.org/web/20220814153946/https://flowdash.com/about"
         ],
-        "notes": ""
+        "notes": "Investors as listed on Flowdash's About page (archived Aug 2022); amount not disclosed. An earlier version of this entry recorded a $3M seed from Crunchbase that no reachable source supports: Aviato records one March 2020 round of $150K with these investors, and CB Insights shows about $300K over three rounds."
       },
       {
-        "date": "2021",
+        "date": "2022-07",
         "round": "Acquired",
         "kind": "event",
         "amount_usd": null,
@@ -16678,7 +16711,10 @@
         "lead_investors": [],
         "other_investors": [],
         "source_urls": [
-          "https://www.crunchbase.com/organization/flowdash"
+          "https://www.crunchbase.com/organization/flowdash",
+          "https://flowdash.com/",
+          "http://web.archive.org/web/20220814153946/https://flowdash.com/about",
+          "https://techcrunch.com/2024/02/09/notion-acquires-privacy-focused-productivity-platform-skiff/"
         ],
         "notes": "",
         "acquirer": "Notion"
@@ -16687,17 +16723,23 @@
     "metadata": {
       "sources": [
         "https://www.ycombinator.com/companies/flowdash",
-        "https://www.crunchbase.com/acquisition/notion-so-acquires-flowdash--2d6111c9"
+        "https://www.crunchbase.com/acquisition/notion-so-acquires-flowdash--2d6111c9",
+        "https://www.ycombinator.com/founders/274613-nick-gervasi",
+        "http://web.archive.org/web/20220814153946/https://flowdash.com/about",
+        "http://web.archive.org/web/20220814145159/https://flowdash.com/terms",
+        "https://techcrunch.com/2024/02/09/notion-acquires-privacy-focused-productivity-platform-skiff/",
+        "https://village.ai/person/nick-gervasi-Njk2MTUzMQ",
+        "https://icis.corp.delaware.gov/ecorp/entitysearch/NameSearch.aspx"
       ],
       "valuation_usd": null,
       "valuation_display": "",
       "valuation_type": "acquisition",
-      "valuation_as_of": "2021",
+      "valuation_as_of": "2022-07",
       "last_verified": "2026-03-24T20:03:37Z",
-      "notes": ""
+      "notes": "W'20 sweep (Dec 2026): added co-founder and CTO Nick Gervasi (Loyola High School, Marianopolis and McGill, all Montreal; About page lists 'Nick Gervasi, Founder & CTO'); set Omar Skalli's role; dated the Notion acquisition July 2022; replaced the unsupported $3M seed with the standard YC row plus an undisclosed seed. Flowdash, Inc. is a Delaware corporation (Nov 15, 2019)."
     },
-    "capital_raised_usd": 3150000,
-    "capital_raised_display": "$3.15M"
+    "capital_raised_usd": 150000,
+    "capital_raised_display": "$150K"
   },
   {
     "name": "Fluid Inference",
@@ -30909,17 +30951,17 @@
     "id": "orbiter",
     "legacy_id": "249",
     "name": "Orbiter",
-    "website": "https://www.getorbiter.com",
+    "website": "",
     "description": "ML-powered business metrics monitoring platform that automatically detects abnormal drops and spikes in real-time. Companies onboard in under 5 minutes with database credentials.",
     "hq_city": "San Francisco",
     "hq_region": "CA",
     "hq_country": "US",
     "founding_year": 2020,
     "industry": "Enterprise",
-    "stage": "Seed",
+    "stage": "Pre-Seed",
     "status": "Inactive",
     "yc_batch": "W'20",
-    "icon_url": "https://getorbiter.com/favicon.svg",
+    "icon_url": "https://bookface-images.s3.amazonaws.com/small_logos/81f62b42761b3850734765fe84470eb84ad0de1b.png",
     "founders": [
       {
         "id": "mark-wai",
@@ -30934,39 +30976,76 @@
         "canadian_institutions": [
           "University of Waterloo"
         ],
-        "role": ""
+        "role": "Co-Founder"
+      },
+      {
+        "id": "victor-zhang",
+        "name": "Victor Zhang",
+        "role": "Co-Founder",
+        "linkedin": "https://www.linkedin.com/in/zhangvictorz",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Co-founder of Orbiter (YC W'20), and later a co-founder of Cega, a DeFi protocol for exotic options. Studied electrical engineering at the University of Toronto (class of 2014), where Victor was selected for The Next 36 (2014 cohort) and received a Gordon Cressy Student Leadership Award. Earlier worked at Tesla, Moat, Tumblr, Yahoo! and Google.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Toronto",
+        "canadian_institutions": [
+          "University of Toronto"
+        ],
+        "canadian_city": "Toronto, ON"
+      },
+      {
+        "id": "winston-zhang",
+        "name": "Winston Zhang",
+        "role": "Co-Founder",
+        "linkedin": "https://www.linkedin.com/in/winstonzhang",
+        "x_url": "https://x.com/zhangwins",
+        "wikipedia_url": "",
+        "bio": "Co-founder of Orbiter (YC W'20) and later of Cega, a DeFi exotic-options protocol that was acquired. Holds a Bachelor of Commerce from Queen's University. Earlier a consultant at Oliver Wyman and a product manager at DoorDash; later VP of Revenue Operations at EvenUp.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "Queen's University",
+        "canadian_institutions": [
+          "Queen's University"
+        ],
+        "canadian_city": "Kingston, ON"
       }
     ],
     "funding_rounds": [
       {
-        "date": "2020-03",
+        "date": "2020",
         "round": "Pre-Seed",
         "kind": "funding",
-        "amount_usd": null,
-        "amount_display": "",
+        "amount_usd": 150000,
+        "amount_display": "$150K",
         "valuation_usd": null,
         "valuation_display": "",
-        "lead_investors": [],
-        "other_investors": [
+        "lead_investors": [
           "Y Combinator"
         ],
+        "other_investors": [],
         "source_urls": [
-          "https://www.crunchbase.com/organization/orbiter"
+          "https://www.ycombinator.com/companies/orbiter"
         ],
-        "notes": ""
+        "notes": "Standard YC deal (Winter 2020 batch)."
       }
     ],
     "metadata": {
       "sources": [
-        "https://www.ycombinator.com/companies/orbiter"
+        "https://www.ycombinator.com/companies/orbiter",
+        "https://news.ycombinator.com/item?id=22512972",
+        "https://www.ycombinator.com/founders/336794-victor-zhang",
+        "https://www.ycombinator.com/founders/382880-winston-zhang",
+        "https://ece.utoronto.ca/?p=6927",
+        "https://www.ece.utoronto.ca/?p=5670",
+        "https://theorg.com/org/evenup/org-chart/winston-zhang",
+        "https://www.cbinsights.com/company/orbiter-1/financials"
       ],
       "valuation_usd": null,
       "valuation_display": "",
       "last_verified": "2026-03-24T20:03:37Z",
-      "notes": ""
+      "notes": "W'20 sweep (Dec 2026): added co-founders Victor Zhang (University of Toronto ElecE 1T4; The Next 36 and a Cressy award per U of T ECE news, matched on name, class and his Tesla/Google roles) and Winston Zhang (Queen's BCom), per the Launch HN post ('We are Victor, Mark, and Winston, founders of Orbiter'). Website cleared and icon switched to YC's logo because getorbiter.com now hosts an unrelated gambling-affiliate page. Funding set to the standard YC deal (CB Insights shows about $150K). US entity still unconfirmed."
     },
-    "capital_raised_usd": null,
-    "capital_raised_display": ""
+    "capital_raised_usd": 150000,
+    "capital_raised_display": "$150K"
   },
   {
     "id": "orthogonal",
@@ -71628,6 +71707,1008 @@
       ],
       "last_verified": "",
       "notes": "Found by the YC Summer 2020 (S'20) sweep. FOUNDER: CTO Jules Testard qualifies through a McGill University B.Sc. Honours in computer science, 2009-2013 (profile data on FounderTrace/Crustdata: 'McGill University (B.Sc Honours, 2013)'; YC also lists McGill; a Peerlist resume snippet gives the same 2009-2013 dates). CEO Benjamin Devienne (French, born in Gironde per Sud Ouest) is listed as qualifying through several years in a Université de Montréal graduate program: YC lists University of Montreal, and the same profile data shows Applied Mathematics at UdeM, 'M.sc. (Started as a PhD)', an MIT 'Visiting Scientist (UdeM PhD exchange)' and UdeM research, data-analyst and guest-lecturer roles from 2011 to 2017; in 2012 Devienne ran the In-Virtuo Lab (HEC Montréal) and gave a TEDxUdeM talk. No thesis by Devienne is in UdeM's Papyrus repository, so completion of the M.Sc. is unconfirmed; Testard is the stronger tie. CAP TABLE: Piepacker Inc. is a Delaware corporation incorporated March 4, 2020 (Delaware registry, file 7883812, agent Registered Agent Solutions, Dover). Le Figaro (June 2021) says Piepacker was founded in the US in early 2020 by French expatriates and that Y Combinator holds 7%. The operating company, Piepacker SAS in Paris (SIREN 882 922 289, created April 16, 2020, six weeks after the Delaware Inc.), is registered as an SASU (single-shareholder SAS): its filings are 'Décision(s) de l'associé unique', and its capital rose from EUR 2,000 to EUR 7,002,000 in May 2022, after the Series A. A one-shareholder French subsidiary that received the round money points to Piepacker Inc. as sole shareholder and top of the cap table, but no filing naming the shareholder was found (French beneficial-owner data is restricted). Treated like the UK-subsidiary precedents (Rastro). HQ LEFT EMPTY: YC lists San Francisco, but the founders moved to France in 2020 and stayed (Le Figaro: 20 of 30 staff in France, fully remote); the operating company was registered in Paris, and the only US address found is the Delaware registered agent. STATUS: Inactive. YC lists it as Inactive; jam.gg and www.jam.gg no longer complete a TLS handshake (Dec 2026). The French SASU was placed in receivership (redressement judiciaire, BODACC Dec 20, 2024; cessation of payments Nov 14, 2024) and the case was converted to judicial liquidation (BODACC Mar 30, 2025). YC says the project split in 2023 into Jam and Onibi, with YC on both cap tables; Devienne left Jam.gg in May 2023 to run Onibi and Testard stayed until March 2025. FUNDING: standard YC deal (2020); $3M seed (June 2021; Makers Fund $2.1M plus about EUR 1M from Kima Ventures, Serena/FDJ, the Rothschild family and Bpifrance); $12M Series A led by LEGO Ventures (Oct 2021). The company stated $15M raised in 2021, matching seed plus Series A. The SASU also received a EUR 206,973 R&D repayable advance (2023), not counted. Icon left empty: the company site is down. ICON: YC's logo, since the company site is down."
+    }
+  },
+  {
+    "id": "deep-meditate",
+    "name": "Deep Meditate",
+    "website": "https://deepmeditate.com",
+    "description": "Meditation and sleep app for iOS and Android with 250+ guided meditations, sleep stories, music and soundscapes, and guided breathing exercises, offered by subscription after a 7-day free trial. The app is available in several languages and has more than 500,000 downloads on Google Play.",
+    "hq_city": "",
+    "hq_region": "",
+    "hq_country": "US",
+    "industry": "Health",
+    "stage": "Pre-Seed",
+    "status": "Private",
+    "founding_year": 2018,
+    "yc_batch": "W'20",
+    "icon_url": "https://deepmeditate.com/assets/images/app_icon.png",
+    "founders": [
+      {
+        "id": "advait-saravade",
+        "name": "Advait Saravade",
+        "role": "Founder & CEO",
+        "linkedin": "https://www.linkedin.com/in/advait-saravade",
+        "x_url": "https://x.com/AdvaitSaravade",
+        "wikipedia_url": "",
+        "bio": "Founder and CEO of Deep Meditate. Advait started the company in 2018 as a student at Carleton University in Ottawa, according to BetaKit's coverage of Y Combinator's Winter 2020 Demo Day, and built it into a meditation and sleep app with more than 500,000 downloads on Google Play. Before Carleton, Advait attended school in Mumbai.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "Carleton University",
+        "canadian_institutions": [
+          "Carleton University"
+        ],
+        "canadian_city": "Ottawa, ON"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2020",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 150000,
+        "amount_display": "$150K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Y Combinator"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.ycombinator.com/companies/deep-meditate"
+        ],
+        "notes": "Standard YC deal (Winter 2020 batch)."
+      }
+    ],
+    "capital_raised_usd": 150000,
+    "capital_raised_display": "$150K",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.ycombinator.com/companies/deep-meditate",
+        "https://deepmeditate.com/",
+        "https://deepmeditate.com/legal/terms/",
+        "https://deepmeditate.com/legal/privacy/",
+        "https://icis.corp.delaware.gov/ecorp/entitysearch/NameSearch.aspx",
+        "https://play.google.com/store/apps/details?id=org.deeprelax.deepmeditation",
+        "https://apps.apple.com/us/app/meditation-app-by-deepmeditate/id1527051792",
+        "https://betakit.com/11-canadian-companies-in-y-combinators-winter-2020-demo-day/",
+        "https://www.cbinsights.com/company/deepmeditatecom",
+        "https://healthcarediscovery.ai/companies/deep-meditate/",
+        "https://github.com/DeepMeditate",
+        "https://github.com/advaitsaravade",
+        "https://ised-isde.canada.ca/cbr/srch/api/v1/search?q=Deep%20Meditate"
+      ],
+      "last_verified": "",
+      "notes": "Found by the YC Winter 2020 (W'20) sweep. FOUNDER: Advait Saravade (sole founder) qualifies through study at Carleton University, Ottawa: YC lists Carleton University among his schools, and BetaKit's March 2020 Demo Day roundup says 'The startup was founded in 2018 by Advait Saravade, a student at Carleton University' (CB Insights repeats this). His program, years and whether he graduated are not published; earlier schooling was in Mumbai (Greenlawns School, Lilavatibai Podar Senior Secondary School, per YC). YC now lists him under 'Former Founders', and his GitHub profile gives Dublin, Ireland and @iverify-team, so his current role at the company is unconfirmed; no sale or acquisition has been reported and the app is still updated (Google Play, Dec 12, 2026). CAP TABLE: the Terms of Service (last updated 27 April 2022) cover services 'provided by Deep Meditate, Inc.' and are 'governed by and construed in accordance with the laws of Delaware, USA'; the Privacy Policy and the 2026 site footer name Deep Meditate, Inc. Delaware's registry shows DEEP MEDITATE, INC. (file 7745103), incorporated 12/10/2019, registered agent Incorporating Services, Ltd. The App Store seller and Google Play developer are Deep Meditate, Inc. No Deep Meditate entity appears in the Canadian business registries. HQ: left empty. YC lists Waterloo, Canada; BetaKit and CB Insights place the start in Ottawa. The only US address is the Google Play developer address in Claymont, DE (2093A Philadelphia Pike, a mailbox/registered-agent address; the GitHub org also says 'Claymont, Delaware'). A Walnut, CA suite attributed to PitchBook by a directory page was not verified. Treated like other Canadian teams with a documented Delaware entity and no real US office. Founding year 2018 per BetaKit and CB Insights; YC says 2019. FUNDING: only the standard W'20 YC deal ($150K; CB Insights records $150K on 3/17/2020 with YC as the only investor). No later round announced."
+    }
+  },
+  {
+    "id": "menten-ai",
+    "name": "Menten AI",
+    "website": "https://www.menten.ai",
+    "description": "Designs peptide drug candidates, mainly cyclic peptides (macrocycles), for drug targets that small molecules and antibodies cannot reach. Its MAUD 1.0 platform combines generative AI with physics-based modeling and quantum-chemistry simulation to design molecules from scratch. It works with pharma partners such as Bristol Myers Squibb.",
+    "hq_city": "San Francisco",
+    "hq_region": "CA",
+    "hq_country": "US",
+    "industry": "Health",
+    "stage": "Seed",
+    "status": "Private",
+    "founding_year": 2018,
+    "yc_batch": "W'20",
+    "icon_url": "https://cdn.prod.website-files.com/686bf089fd3f50248f105b0a/6876850c9d9254182fa8ecce_social-256.png",
+    "founders": [
+      {
+        "id": "hans-melo",
+        "name": "Hans Melo",
+        "role": "Co-Founder & CEO",
+        "linkedin": "https://www.linkedin.com/in/hansmelo/",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Co-founder and CEO of Menten AI. Completed a PhD at the University of Toronto in 2017. The dissertation was on how evidence accumulation drives changes of course in decision-making, and the company describes the degree as a PhD in machine learning and computational neuroscience. Earlier research with Dharshan Kumaran at University College London appeared in Neuron in 2012. Co-authored the 2019 preprint 'Designing peptides on a quantum computer' with Vikram Mulligan. Co-founded Menten AI in 2018 as a Toronto company, which went through YC in Winter 2020.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Toronto",
+        "canadian_institutions": [
+          "University of Toronto"
+        ],
+        "canadian_city": "Toronto, ON"
+      },
+      {
+        "id": "vikram-mulligan",
+        "name": "Vikram Mulligan",
+        "role": "Academic Co-Founder",
+        "linkedin": "https://www.linkedin.com/in/vikram-k-mulligan-21a6284a/",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Academic co-founder of Menten AI and a research scientist at the Flatiron Institute's Center for Computational Biology, co-heading its Biomolecular Design Group. Completed a PhD in the Department of Biochemistry at the University of Toronto in Avi Chakrabartty's lab, studying protein misfolding in late-onset neurodegenerative diseases. As a University of Washington postdoc, extended the Rosetta software suite to design mixed-chirality peptide macrocycles, and is a core Rosetta developer.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Toronto",
+        "canadian_institutions": [
+          "University of Toronto"
+        ],
+        "canadian_city": "Toronto, ON"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2020-06-30",
+        "round": "Seed",
+        "kind": "funding",
+        "amount_usd": 4000000,
+        "amount_display": "$4M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [
+          "Uncork Capital",
+          "Khosla Ventures",
+          "Social Impact Capital",
+          "Y Combinator"
+        ],
+        "source_urls": [
+          "https://techcrunch.com/2020/06/30/menten-ais-combination-of-buzzword-bingo-brings-ai-and-quantum-computing-to-drug-discovery/",
+          "https://www.ycombinator.com/companies/menten-ai",
+          "https://www.menten.ai/about"
+        ],
+        "notes": "Seed of $4M announced June 30, 2020 (TechCrunch). Khosla, Social Impact Capital and Uncork each put in $1M. YC participated, so this row includes the standard YC deal (Winter 2020 batch) rather than listing it separately. No lead named."
+      }
+    ],
+    "capital_raised_usd": 4000000,
+    "capital_raised_display": "$4M",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.ycombinator.com/companies/menten-ai",
+        "https://www.menten.ai/",
+        "https://www.menten.ai/about",
+        "https://www.menten.ai/news",
+        "https://www.menten.ai/careers",
+        "https://www.menten.ai/privacy-policy",
+        "https://www.biopharmatrend.com/post/322-interview-this-company-brings-quantum-tech-into-protein-design",
+        "https://startups.aws.com/learn/menten-ai-leverages-aws-ai-quantum-computing-to-create-drugs",
+        "https://techcrunch.com/2020/06/30/menten-ais-combination-of-buzzword-bingo-brings-ai-and-quantum-computing-to-drug-discovery/",
+        "https://scholar.google.com/citations?user=jQKwkdkAAAAJ&hl=en",
+        "http://hdl.handle.net/1807/79331",
+        "https://api.openalex.org/works?search=Evidence%20Accumulation%20Drives%20Policy%20Change%20in%20Decision-Making",
+        "https://informaconnect.com/BIOEUROPE-SPRING/speakers/hans-melo/",
+        "https://www.simonsfoundation.org/people/vikram-k-mulligan",
+        "https://ised-isde.canada.ca/cc/lgcy/fdrlCrpDtls.html?p=0&corpId=10961655",
+        "https://ised-isde.canada.ca/cbr/srch/api/v1/search?q=Menten",
+        "https://icis.corp.delaware.gov/ecorp/entitysearch/NameSearch.aspx",
+        "https://www.cbinsights.com/company/menten-ai/financials"
+      ],
+      "last_verified": "",
+      "notes": "Found by the YC Winter 2020 (W'20) sweep. FOUNDER: CEO Hans Melo completed a PhD at the University of Toronto in 2017, a degree, not a postdoc or a visit. OpenAlex lists Melo's dissertation, 'Evidence Accumulation Drives Policy Change in Decision-Making', as a 2017 University of Toronto (TSpace) dissertation. Melo's Google Scholar profile is verified at mail.utoronto.ca and lists the thesis as 'University of Toronto (Canada), 2017'. A BIO-Europe speaker bio (search snippet; the page now returns 404) reads 'He holds a PhD in Computational neuroscience and machine learning from the University of Toronto', and Menten's team page lists a 'PhD in Machine Learning & Computational Neuroscience'. YC also lists University College London (Melo's 2012 Neuron paper was with UCL's Dharshan Kumaran) and Louisiana State University. Academic co-founder Vikram Mulligan (research scientist at the Flatiron Institute; 'Academic Co-Founder' on Menten's team page and a co-founder per BiopharmaTrend, though not on YC's founder list) completed a PhD in the Department of Biochemistry at the University of Toronto (Simons Foundation profile); no year found. Co-founder and COO Tamas Gorbe (Stockholm University, University of Szeged) has no known Canadian link and is omitted. CAP TABLE: Delaware's registry lists MENTEN AI, INC. (file 7815077) and MENTEN AI HOLDINGS, INC. (file 7857543), both incorporated 2020-02-18, during the batch. Google Scholar and Menten's BIO-Europe 2025 news item use 'Menten AI, Inc.' The founders' earlier Canadian federal corporation, Menten Biotechnology Labs Inc. (CBCA, Toronto, incorporated 2018-08-24, with Hans Melo as a director), was dissolved on 2020-04-20. Menten AI Canada, Inc. (a BC company incorporated 2020-05-01, registered extra-provincially in Ontario) appears to be the Canadian subsidiary. The privacy policy is an unfilled template that names no entity, and there are no terms. HQ: San Francisco per YC and BiopharmaTrend ('a San Francisco-based Seed-stage biotech company'). The careers page describes the company as remote-first. Founding year 2018 per BiopharmaTrend and the 2018 Canadian incorporation (YC gives none). FUNDING: a $4M seed announced June 30, 2020 (TechCrunch) from Uncork Capital, Khosla Ventures and Social Impact Capital ($1M each), with YC participating. It is recorded as one row that includes the YC deal. CB Insights (search snippet) shows $4.15M over five rounds, including a 'Seed VC - II' dated 2023-06-13 with Khosla. Seedtable shows $8.1M and an aggregator (entangledfuture) shows $26M. None of these were announced, so they are not recorded."
+    }
+  },
+  {
+    "id": "nimbus",
+    "name": "Nimbus",
+    "website": "https://www.nimbus.green",
+    "description": "Developed the Nimbus One, a narrow, enclosed three-wheel electric vehicle that tilts into corners, meant as an alternative to cars and motorbikes for city commuters. It was classed as an autocycle in the US and used removable batteries that could be charged at home. Pre-orders opened in 2022, and the company is no longer active.",
+    "hq_city": "Ann Arbor",
+    "hq_region": "MI",
+    "hq_country": "US",
+    "industry": "Industrial",
+    "stage": "Seed",
+    "status": "Inactive",
+    "founding_year": 2018,
+    "yc_batch": "W'20",
+    "icon_url": "https://bookface-images.s3.amazonaws.com/small_logos/0f0f6120a4f5d5eec591fab3383980fccd539e54.png",
+    "founders": [
+      {
+        "id": "lihang-nong",
+        "name": "Lihang Nong",
+        "role": "Founder & CEO",
+        "linkedin": "https://www.linkedin.com/in/lihang-nong-a148b75b/",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Founder and CEO of Nimbus (YC W20), an Ann Arbor startup that developed the Nimbus One, a tilting, enclosed three-wheel electric vehicle for city commuters. Earned a B.A.Sc. in mechanical engineering at the University of Ottawa and co-authored a 2011 University of Ottawa study of aluminum roll-bond laminates. Then earned an M.Sc. in mechanical engineering at the University of Michigan (2012) and co-authored later Michigan research on ultrasonic welding of lithium-ion batteries. Earlier founded PicoSpray (2012–2020).",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Ottawa",
+        "canadian_institutions": [
+          "University of Ottawa"
+        ],
+        "canadian_city": "Ottawa, ON"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2020",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 150000,
+        "amount_display": "$150K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Y Combinator"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.ycombinator.com/companies/nimbus"
+        ],
+        "notes": "Standard YC deal (Winter 2020 batch)."
+      },
+      {
+        "date": "2021-08",
+        "round": "Seed",
+        "kind": "funding",
+        "amount_usd": 4700000,
+        "amount_display": "$4.7M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [
+          "Thiel Capital",
+          "JAM Fund",
+          "Conscience",
+          "Ponooc",
+          "Gaingels"
+        ],
+        "source_urls": [
+          "https://techcrunch.com/2022/06/07/nimbus-launches-tiny-ev-prototype-thats-like-a-motorbike-with-a-roof/",
+          "https://michigansbdc.org/advanced-tech-companies/nimbus/"
+        ],
+        "notes": "Seed round closed in August 2021, as reported by TechCrunch (June 2022) and Michigan SBDC ('building on earlier seed funding'). No lead named."
+      },
+      {
+        "date": "",
+        "round": "Seed",
+        "kind": "funding",
+        "amount_usd": 250000,
+        "amount_display": "$250K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [],
+        "source_urls": [
+          "https://fortune.com/2022/08/09/nimbus-one-electric-car-climate-change-test-drive/"
+        ],
+        "notes": "Not announced. Fortune (Aug 2022) says Nimbus had raised $5.1M from venture firms including Thiel Capital and Ponooc. This row is that total less the $4.7M seed and the $150K YC deal; date and investors undisclosed."
+      }
+    ],
+    "capital_raised_usd": 5100000,
+    "capital_raised_display": "$5.1M",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.ycombinator.com/companies/nimbus",
+        "https://www.ycombinator.com/founders/lihang-nong",
+        "https://foundertrace.com/founders/lihang-nong/",
+        "https://foundertrace.com/companies/nimbus/",
+        "https://doi.org/10.1016/j.msea.2011.04.037",
+        "https://doi.org/10.1016/j.jmsy.2018.04.014",
+        "https://api.openalex.org/works?filter=author.id:A5016401768",
+        "https://web.archive.org/web/20201105091339/https://www.nimbus.green/vehicle-purchase-reservation-agreement",
+        "https://web.archive.org/web/20210225141537/https://www.nimbus.green/team/lihang-nong-2",
+        "https://web.archive.org/cdx/search/cdx?url=nimbus.green&matchType=domain",
+        "https://icis.corp.delaware.gov/ecorp/entitysearch/NameSearch.aspx",
+        "https://techcrunch.com/2022/06/07/nimbus-launches-tiny-ev-prototype-thats-like-a-motorbike-with-a-roof/",
+        "https://fortune.com/2022/08/09/nimbus-one-electric-car-climate-change-test-drive/",
+        "https://michigansbdc.org/advanced-tech-companies/nimbus/"
+      ],
+      "last_verified": "",
+      "notes": "Found by the YC Winter 2020 (W'20) sweep. FOUNDER: Lihang Nong (sole founder per YC) holds a B.A.Sc. in mechanical engineering from the University of Ottawa. FounderTrace, from the public profile, lists 'Bachelor of Applied Science (B.A.Sc.), 2008' and says Nong 'studied Mechanical Engineering at University of Ottawa'. A 2011 Materials Science and Engineering A paper (Weck, Bisaillon, Nong et al., on AA5005-AA5083 roll-bond laminates) lists Nong at the University of Ottawa's Mechanical Engineering Department. YC lists the University of Ottawa and the University of Michigan. Nong also holds an M.Sc. in mechanical engineering from Michigan (2012, FounderTrace) and was a University of Michigan author on a 2018 battery-welding paper. CAP TABLE: the 2020 Halo purchase reservation agreement on nimbus.green (archived) is with 'Nimbus AV Inc', governed by Michigan law with Ann Arbor courts. NIMBUS AV INC. is a Delaware corporation incorporated 2019-11-12 (file 7699984). HQ: Ann Arbor, MI per YC, TechCrunch ('a Michigan-based electric vehicle startup') and the agreement. STATUS: YC lists Nimbus as Inactive and gives no website. nimbus.green no longer resolves, and the Wayback Machine's 2026 captures show a suspended-host page and spam URLs. FounderTrace ends Nong's Nimbus role in October 2024. Founding year 2018 per YC and Michigan SBDC ('Formed in 2018'); Fortune says 2019. FUNDING: the standard YC deal ($150K for the 2019-2020 batches), then a $4.7M seed closed in August 2021 with Thiel Capital, the JAM fund, Conscience, Ponooc and Gaingels (TechCrunch, June 2022; Michigan SBDC). Fortune (August 2022) put venture funding at $5.1M, so the $250K gap is recorded as an undated, unannounced seed row. The planned $20M equity plus $10M debt round was never announced. ICON: YC's logo, since the company site is down."
+    }
+  },
+  {
+    "id": "perceptive-technologies",
+    "name": "Perceptive",
+    "website": "https://www.perceptive.io",
+    "description": "Develops an automated system for restorative dentistry with three parts: a handheld intraoral scanner based on optical coherence tomography that images inside teeth and below the gum line, AI software that finds decay and plans treatment, and a robot that prepares teeth for crowns and fillings. In 2024 it reported the first fully automated dental procedure on a human, and the devices do not yet have FDA clearance. Formerly Cyberdontics.",
+    "hq_city": "Boston",
+    "hq_region": "MA",
+    "hq_country": "US",
+    "industry": "Health",
+    "stage": "Series B",
+    "status": "Private",
+    "founding_year": 2020,
+    "yc_batch": "W'20",
+    "icon_url": "https://www.perceptive.io/favicons/apple-touch-icon.png",
+    "founders": [
+      {
+        "id": "chris-ciriello",
+        "name": "Chris Ciriello",
+        "role": "Founder & CEO",
+        "linkedin": "https://www.linkedin.com/in/christopher-ciriello/",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Founder and CEO of Perceptive (formerly Cyberdontics). Born and raised in Canada. Earned a Bachelor of Medical Science and a Doctor of Dental Surgery at Western University (the University of Western Ontario) in London, Ontario. Practised as a dentist in Castlegar, British Columbia, building a multi-office dental group, and started Cyberdontics in 2013 to automate crown preparation. The company went through YC in Winter 2020, and in 2024 reported the first fully automated dental procedure on a human.",
+        "canadian_connection_type": "birthplace_education",
+        "canadian_institution": "Western University",
+        "canadian_institutions": [
+          "Western University"
+        ],
+        "canadian_city": "London, ON"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2020",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 150000,
+        "amount_display": "$150K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Y Combinator"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.ycombinator.com/companies/perceptive-technologies"
+        ],
+        "notes": "Standard YC deal (Winter 2020 batch)."
+      },
+      {
+        "date": "2022-10-17",
+        "round": "Series A",
+        "kind": "funding",
+        "amount_usd": 15000000,
+        "amount_display": "$15M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Pacific Dental Services"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://techcrunch.com/?p=2425328"
+        ],
+        "notes": "Announced as Cyberdontics (TechCrunch, Oct 17, 2022), led by dentist chain Pacific Dental Services, for R&D and bringing the system to market. Other investors not named."
+      },
+      {
+        "date": "",
+        "round": "Series B",
+        "kind": "funding",
+        "amount_usd": 14850000,
+        "amount_display": "$14.85M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [
+          "PDS Health",
+          "Ed Zuckerberg"
+        ],
+        "source_urls": [
+          "https://www.statnews.com/2024/07/30/dental-ai-robotics-startup-perceptive-ed-zuckerberg/",
+          "https://spectrum.ieee.org/robot-dentist",
+          "https://seedtable.com/companies/perceptive-technologies/funding-rounds/series-b-2024-07"
+        ],
+        "notes": "Not announced. In July 2024 the company said it had raised $30M in total (STAT, IEEE Spectrum), naming PDS Health, Ed Zuckerberg and YC as backers. This row is that total less the $15M Series A and the $150K YC deal, so it may also include pre-YC money raised by the Canadian predecessor. Labelled Series B as SeedTable does (July 2024); date and investors otherwise undisclosed."
+      },
+      {
+        "date": "2025-01-15",
+        "round": "Venture",
+        "kind": "funding",
+        "amount_usd": null,
+        "amount_display": "Undisclosed",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Dental Innovation Alliance"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://prnewswire.com/news-releases/dia-backs-perceptive-to-launch-a-new-era-of-robotic-dentistry-302351207.html"
+        ],
+        "notes": "Dental Innovation Alliance announced an investment of undisclosed size (PR Newswire, Jan 15, 2025). Caplight labels it Series B; no round letter is stated, so it is labelled Venture."
+      }
+    ],
+    "capital_raised_usd": 30000000,
+    "capital_raised_display": "$30M",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.ycombinator.com/companies/perceptive-technologies",
+        "https://www.ycombinator.com/companies/cyberdontics",
+        "https://www.perceptive.io/",
+        "https://www.perceptive.io/who-we-are",
+        "https://www.perceptive.io/legal/terms",
+        "https://theorg.com/org/cyberdontics/org-chart/dr-christopher-j-ciriello",
+        "https://www.healthdoc.ca/listing/dr-christopher-john-ciriello-0eb3ba",
+        "https://spectrum.ieee.org/robot-dentist",
+        "https://www.newventuresbc.com/?p=23310",
+        "https://techcrunch.com/?p=2425328",
+        "https://www.statnews.com/2024/07/30/dental-ai-robotics-startup-perceptive-ed-zuckerberg/",
+        "https://www.businesswire.com/news/home/20240730980575/en",
+        "https://prnewswire.com/news-releases/dia-backs-perceptive-to-launch-a-new-era-of-robotic-dentistry-302351207.html",
+        "https://trea.com/person/christopher-john-ciriello/information/3a162424-f22c-4b5d-b1ff-fa78bd0c2ffa",
+        "https://gleanmark.com/trademark/uspto-97640242",
+        "https://icis.corp.delaware.gov/ecorp/entitysearch/NameSearch.aspx",
+        "https://ised-isde.canada.ca/cc/lgcy/fdrlCrpDtls.html?p=0&corpId=8579814",
+        "https://www.builtinboston.com/company/perceptive-technologies",
+        "https://www.cbinsights.com/company/cyberdontics",
+        "https://www.caplight.com/company/cyberdontics",
+        "https://seedtable.com/companies/perceptive-technologies/funding-rounds/series-b-2024-07",
+        "https://engineering.ubc.ca/spotlight/giving/projecting-new-generation-tech-success"
+      ],
+      "last_verified": "",
+      "notes": "Found by the YC Winter 2020 (W'20) sweep. FOUNDER: CEO Chris Ciriello (Christopher John Ciriello, DDS) was 'born and raised in Canada' per the company's Who We Are page, which also says Ciriello worked in rural Canada after completing dental school. TheOrg (search snippet) lists a Doctor of Dental Surgery and a Bachelor of Medical Science from Western University, matching YC's school list (University of Western Ontario / Western University). Ciriello is registered with the BC College of Oral Health Professionals and practised in Castlegar, BC (healthdoc.ca). IEEE Spectrum describes a practice in a small mountain town in British Columbia, and New Ventures BC listed Castlegar-based Cyberdontics. YC also lists Scott Phillips (UBC) as a founder. A UBC Engineering page lists a Scott Phillips (BASc Engineering Physics 1989) who founded StarFish Medical in Victoria, and a TechCrunch image file name calls StarFish founder Scott Phillips an 'early investor'. Phillips is not on the company's leadership page and no other source calls Phillips a co-founder, so Phillips is not listed. CAP TABLE: PERCEPTIVE TECHNOLOGIES, INC. is a Delaware corporation incorporated 2020-01-27 (file 7820615). The patent family moved from Cyberdontics (USA), Inc. to Perceptive Technologies, Inc.: application 20230200934 was published under Cyberdontics (USA), Inc. and granted as US 12,029,619 (July 2024) to Perceptive Technologies, Inc. Cyberdontics (USA), Inc. also filed the PERCEPTIVE DENTAL trademark (Oct 2022) from San Francisco. Delaware has no entity named Cyberdontics, which fits a rename of the same Delaware company. Caveat: the original Canadian company, Cyberdontics Inc. (CBCA, incorporated 2013-07-14, registered office in BC), is still active. Its ISC filing (confirmed 2026-07-21) lists Ciriello as holding more than 50% and up to 75% of the shares 'both directly and indirectly', and its last annual meeting was 2018-06-30. Its link to the Delaware company is not documented. It looks like the pre-YC predecessor (it raised over CAD 1M for a proof-of-concept prototype, per New Ventures BC), but it could also sit above the US company. Added on the Delaware entity, which holds the patents, and the real Boston office, with this flagged for recheck. The site's legal page is an unfilled TermsFeed template. HQ: Boston per YC, STAT ('The Boston startup'), Built In Boston and CB Insights (a Lincoln Street office). Founding year 2020 per YC and Built In; the Canadian predecessor dates from 2013. FUNDING: the standard YC deal ($150K for the 2019-2020 batches), then a $15M Series A led by Pacific Dental Services (TechCrunch, Oct 17, 2022, as Cyberdontics). In July 2024 the company said it had raised $30M in total (STAT, IEEE Spectrum), naming PDS Health, Ed Zuckerberg and YC. The $14.85M gap is recorded as an undated, unannounced row labelled Series B, as aggregators label it (SeedTable dates a Series B to July 2024). Dental Innovation Alliance announced an undisclosed investment on January 15, 2025 (PR Newswire). Caplight labels it Series B and shows $77.12M in total; CB Insights shows $16.15M over seven rounds with a Series B-III dated 2025-07-07. Neither aggregator total is recorded."
+    }
+  },
+  {
+    "id": "stratumai",
+    "name": "StratumAI",
+    "website": "https://www.stratum.ai",
+    "description": "Builds AI models of ore bodies for producing mines and brownfield expansions. Its SAIGE deep-learning system learns from existing drillhole and operational data to predict grade between drillholes, in place of statistical interpolation, and supports resource, grade-control, geometallurgical and geotechnical models. St Barbara integrated a Stratum model into the mineral resource estimate for its Simberi gold mine in Papua New Guinea.",
+    "hq_city": "",
+    "hq_region": "",
+    "hq_country": "US",
+    "industry": "AI",
+    "stage": "Pre-Seed",
+    "status": "Private",
+    "founding_year": 2018,
+    "yc_batch": "W'20",
+    "icon_url": "https://cdn.prod.website-files.com/697a63da40fe16bcee118d03/697a63da40fe16bcee118d81_Stratum%20Icon%20256x256.jpg",
+    "founders": [
+      {
+        "id": "farzi-yusufali",
+        "name": "Farzi Yusufali",
+        "role": "Co-Founder & CEO",
+        "linkedin": "https://www.linkedin.com/in/farziyusufali",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Co-founder and CEO of Stratum AI, which Farzi co-founded in 2018 and took through YC's Winter 2020 batch. Earned a BASc in nanotechnology engineering (honours, with distinction) at the University of Waterloo in 2014, with studies in life sciences (biophysics). Before Stratum, worked as a user data engineer at Statflo (2017–2018), co-founded the startup LookIt through the Next 36 entrepreneurship program (2014–2015) and did research at The Hospital for Sick Children (2011).",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Waterloo",
+        "canadian_institutions": [
+          "University of Waterloo"
+        ],
+        "canadian_city": "Waterloo, ON"
+      },
+      {
+        "id": "daniel-mogilny",
+        "name": "Daniel Mogilny",
+        "role": "Co-Founder (former)",
+        "linkedin": "https://www.linkedin.com/in/danielmogilny",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Co-founder of Stratum AI, where Daniel worked from its founding until October 2025; founded GeoMet AI in 2026. Earned a BASc in engineering science, majoring in machine intelligence, at the University of Toronto. YC's profile describes Daniel as an AI founder 'of various stripes' with years of enterprise sales before Stratum.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Toronto",
+        "canadian_institutions": [
+          "University of Toronto"
+        ],
+        "canadian_city": "Toronto, ON"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2020",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 150000,
+        "amount_display": "$150K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Y Combinator"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.ycombinator.com/companies/stratumai"
+        ],
+        "notes": "Standard YC deal (Winter 2020 batch)."
+      }
+    ],
+    "capital_raised_usd": 150000,
+    "capital_raised_display": "$150K",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.ycombinator.com/companies/stratumai",
+        "https://stratum.gs/",
+        "https://stratum.gs/about",
+        "https://stratum.gs/our-team",
+        "https://web.archive.org/web/20251008224257/https://www.stratum.ai/our-team",
+        "https://stratum.gs/terms",
+        "https://stratum.gs/privacy",
+        "https://stratum.gs/press-releases",
+        "https://stbarbara.com.au/wp-content/uploads/2024/05/2024.05.07-asx-release-simberi-ai-collaboration-success.pdf",
+        "https://foundertrace.com/founders/farzi-yusufali/",
+        "https://foundertrace.com/founders/daniel-mogilny/",
+        "https://www.forbes.com/sites/frederickdaso/2022/08/11/stratum-ai-revolutionizes-miners-deep-learning-of-whats-below-ground/",
+        "https://www.caplight.com/company/stratum",
+        "https://icis.corp.delaware.gov/ecorp/entitysearch/NameSearch.aspx",
+        "https://ised-isde.canada.ca/cbr/srch/api/v1/search?q=Stratum%20Technology%20Incorporated",
+        "https://ised-isde.canada.ca/cbr/srch/api/v1/search?q=StratumAI",
+        "https://ised-isde.canada.ca/cc/lgcy/fdrlCrpDtls.html?corpId=10969303"
+      ],
+      "last_verified": "",
+      "notes": "Found by the YC Winter 2020 (W'20) sweep. FOUNDER: both YC-listed founders qualify on education. CEO Farzi Yusufali: BASc in nanotechnology engineering, University of Waterloo, 2014 (Crustdata via FounderTrace: 'Nanotechnology Engineering Honours with Distinction', which also lists Ajax High School, 2009); the company's team page says 'Farzi Yusufali has a BASc in Nanotechnology Engineering'. Daniel Mogilny: YC bio 'Background in machine intelligence @ UofT'; Crustdata gives a University of Toronto Bachelor of Engineering Science; the archived team page (Oct 2025) says 'Daniel has a BASc in Machine Intelligence'. Crustdata shows Mogilny at StratumAI until Oct 2025 and founding GeoMet AI in 2026; the current team page no longer lists him and now calls CTO Danial Hasan (VP Engineering since at least 2021, not a YC-listed founder) a co-founder. CAP TABLE: the first company, STRATUMAI INC. (CBCA corporation 1096930-3, incorporated 2018-08-29, Toronto registered office, directors Mogilny and Yusufali), was dissolved by the corporation under s. 210 on 2020-02-19. Delaware's registry shows STRATUM TECHNOLOGIES INCORPORATED, file 7742983, incorporated 12/9/2019 (agent: Corporation Service Company), and Canada's business registry lists the same name as an Ontario extra-provincial 'EP FOREIGN WITH SHARE' registration (Ontario no. 5030064, registered 2020-05-04) with its home office in Wilmington, DE. The Terms and Privacy Statement (Mar 21, 2025) name 'Stratum Technology Incorporated' (singular; no jurisdiction stated), governed by Ontario law, with an Ontario mailing address. Added as a Delaware entity; the one-letter name difference is assumed to be a drafting variance. HQ: the About page says 'headquartered in Toronto, Canada, with teams across North America, Latin America, and Australia'; YC lists Toronto; no US office found, so hq_city/region are empty under the Canadian-team-with-Delaware-entity precedent. FOUNDING YEAR: 2018 from the CBCA incorporation (2018-08-29) and Yusufali's start date (Jul 2018); YC says 2019. FUNDING: only the standard YC deal is on record (Tracxn and Caplight snippets: $150K total, 'Accelerator round in March 2020'); a Dealroom market-map snippet says 'Raised: $255K', unsourced and not recorded. STATUS: active (St Barbara ASX releases on the Simberi model in 2024-2025, a Nov 2026 press release, WMC 2026 talk)."
+    }
+  },
+  {
+    "id": "turing-labs-inc",
+    "name": "Turing Labs",
+    "website": "https://www.turingsaas.com",
+    "description": "AI platform for consumer packaged goods R&D. Food, beverage, personal care and homecare companies use it to choose which products to develop, generate and optimize formulas with fewer physical lab batches, and reformulate for cost, sodium or regulatory changes. Customers include Kraft Heinz, Unilever, Tesco, The J.M. Smucker Co. and Mondelez.",
+    "hq_city": "Palo Alto",
+    "hq_region": "CA",
+    "hq_country": "US",
+    "industry": "AI",
+    "stage": "Series A",
+    "status": "Private",
+    "founding_year": 2019,
+    "yc_batch": "W'20",
+    "icon_url": "https://www.turingsaas.com/_ploy_static/favicon-ceb12d4f1d3b4658fb44a332164c99b4655ef43ab621a860f85fb857d6f614ef.png",
+    "founders": [
+      {
+        "id": "manmit-shrimali",
+        "name": "Manmit Shrimali",
+        "role": "Co-Founder & CEO",
+        "linkedin": "https://www.linkedin.com/in/manmitshrimali",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Co-founder and CEO of Turing Labs, which Manmit started in April 2019 with Ajith Govind after the two ran the AI and analytics startup Dextro Analytics (2015–2019). Completed a postgraduate diploma in market research at George Brown College in Toronto in 2003, after a Bachelor of Commerce from the University of Mumbai, then spent more than a decade in market research and analytics at CGA Ontario, Cognizant, Dynata, InMoment and Leger. Holds the CMRP designation from Canada's Marketing Research and Intelligence Association and several AI/ML patents.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "George Brown College",
+        "canadian_institutions": [
+          "George Brown College"
+        ],
+        "canadian_city": "Toronto, ON"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "",
+        "round": "Seed",
+        "kind": "funding",
+        "amount_usd": 1750000,
+        "amount_display": "$1.75M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [
+          "Y Combinator",
+          "Moment Ventures"
+        ],
+        "source_urls": [
+          "https://venturebeat.com/2022/01/19/turing-labs-lands-16-5m-to-bring-ai-to-product-formulation",
+          "https://www.ycombinator.com/companies/turing-labs-inc",
+          "https://www.insightpartners.com/ideas/turing-labs-raises-16-5-million-to-expand-ai-powered-platform-for-product-formulation/"
+        ],
+        "notes": "Not announced. VentureBeat (Jan 19, 2022) says the Series A brought the total raised to 'over $18.25 million'; this row is that total less the $16.5M Series A. It includes the standard $150K YC deal (Winter 2020 batch) and the earlier backing from Moment Ventures, which the Series A release names as an existing investor, so there is no separate YC row. Dates, amounts per investor and any lead undisclosed."
+      },
+      {
+        "date": "2022-01-19",
+        "round": "Series A",
+        "kind": "funding",
+        "amount_usd": 16500000,
+        "amount_display": "$16.5M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Insight Partners"
+        ],
+        "other_investors": [
+          "Moment Ventures",
+          "Y Combinator",
+          "Borge Hald"
+        ],
+        "source_urls": [
+          "https://www.insightpartners.com/ideas/turing-labs-raises-16-5-million-to-expand-ai-powered-platform-for-product-formulation/",
+          "https://techcrunch.com/2022/01/19/turing-labs-which-uses-ai-to-help-formulate-cpg-products-raises-16-5m/",
+          "https://venturebeat.com/2022/01/19/turing-labs-lands-16-5m-to-bring-ai-to-product-formulation"
+        ],
+        "notes": "Led by Insight Partners with existing investors Moment Ventures and Y Combinator and new investor Borge Hald (Medallia co-founder and CEO). Valuation undisclosed."
+      },
+      {
+        "date": "",
+        "round": "Venture",
+        "kind": "funding",
+        "amount_usd": 1000000,
+        "amount_display": "$1M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.turingsaas.com/careers",
+          "https://www.ycombinator.com/companies/turing-labs-inc"
+        ],
+        "notes": "Not announced. The company's careers page says '$19.25M RAISED'; this row is the gap between that total and the itemised $18.25M, so its date, round and investors are unknown. The About page also names Eric Ries and Maia Hansen as backers; the CEO's YC bio says the company 'Independently raised $19M'."
+      }
+    ],
+    "capital_raised_usd": 19250000,
+    "capital_raised_display": "$19.25M",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.ycombinator.com/companies/turing-labs-inc",
+        "https://www.turingsaas.com/",
+        "https://www.turingsaas.com/about-us",
+        "https://www.turingsaas.com/contact",
+        "https://www.turingsaas.com/careers",
+        "https://www.turingsaas.com/terms-of-service",
+        "https://www.turingsaas.com/privacy-policy",
+        "https://icis.corp.delaware.gov/ecorp/entitysearch/NameSearch.aspx",
+        "https://ised-isde.canada.ca/cbr/srch/api/v1/search?q=Turing%20Labs",
+        "https://foundertrace.com/founders/manmit-shrimali/",
+        "https://foundertrace.com/founders/ajith-govind-satheesh/",
+        "https://www.insightpartners.com/ideas/turing-labs-raises-16-5-million-to-expand-ai-powered-platform-for-product-formulation/",
+        "https://techcrunch.com/2022/01/19/turing-labs-which-uses-ai-to-help-formulate-cpg-products-raises-16-5m/",
+        "https://venturebeat.com/2022/01/19/turing-labs-lands-16-5m-to-bring-ai-to-product-formulation",
+        "https://techcrunch.com/?p=1954815"
+      ],
+      "last_verified": "",
+      "notes": "Found by the YC Winter 2020 (W'20) sweep. FOUNDER: CEO Manmit Shrimali qualifies on education: YC lists George Brown College, and Crustdata (via FounderTrace) gives 'Market Research at George Brown Polytechnic (PG Diploma, 2003)' after a University of Mumbai B.Com (2001), followed by a CGA Ontario role from 2003, roles at Leger and others, and the CMRP designation from Canada's Marketing Research and Intelligence Association (2011). The evidence for the diploma is LinkedIn-derived; no George Brown or press confirmation found. Co-founder and former CPO Ajith Govind Satheesh (Amrita Vishwa Vidyapeetham B.Tech, 2010; at Turing until 2024, now co-founder of Cactus, YC P25) has no Canadian link found and is omitted. CAP TABLE: the Terms of Service name 'Turing Labs Inc.' and are governed by Delaware law; Delaware's registry shows TURING LABS INC., file 7386210, incorporated 4/22/2019 (agent: Corporation Service Company), matching the April 2019 founding. Canada's business registry also lists TURING LABS INC., an Ontario business corporation (no. 2715217) incorporated 2019-09-06 in Mississauga, which fits a Canadian subsidiary; its ownership was not confirmed. HQ: the contact page gives 'Palo Alto, CA' and the careers page header reads 'PALO ALTO, CA'; YC lists San Francisco; the About page says 'Based in Silicon Valley'. FUNDING: $16.5M Series A announced Jan 19, 2022, led by Insight Partners with Moment Ventures, Y Combinator and Borge Hald; VentureBeat put the total after it at over $18.25M, so the pre-A money ($1.75M, including the standard YC deal) is one undated row; the company now says $19.25M raised, and the $1M gap is a separate undated row."
+    }
+  },
+  {
+    "id": "visual-one",
+    "name": "Visual One",
+    "website": "https://www.visualone.tech",
+    "description": "Built AI software for security cameras that recognized objects and actions, such as a package being taken or a garage door left open, and sent custom alerts. It sold a home setup using Wyze cameras at $7 a month and an API for video management platforms. By 2021 it had moved to VEDX, a few-shot computer vision API that trains image classifiers from a handful of labeled samples.",
+    "hq_city": "San Francisco",
+    "hq_region": "CA",
+    "hq_country": "US",
+    "industry": "AI",
+    "stage": "Pre-Seed",
+    "status": "Inactive",
+    "founding_year": 2019,
+    "yc_batch": "W'20",
+    "icon_url": "https://bookface-images.s3.amazonaws.com/small_logos/6a78220f8f6def3c3319ea972ceaee2aae0b7150.png",
+    "founders": [
+      {
+        "id": "ehsan-kamalinejad",
+        "name": "Ehsan Kamalinejad",
+        "role": "Co-Founder & CTO",
+        "linkedin": "https://www.linkedin.com/in/ehsan-kamalinejad/",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Co-founder and CTO of Visual One (2020 to 2021). Ehsan Kamalinejad earned a PhD in mathematics at the University of Toronto in 2012 with a thesis on optimal transport and nonlinear evolution equations, supervised by Almut Burchard. Later research publications list UC Riverside and California State University, East Bay. Ehsan was a senior machine learning scientist at Apple (2017 to 2020) and a deep learning tech lead at Amazon (2022 to 2024), and since 2024 has been co-founder and CTO of Cognichip.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Toronto",
+        "canadian_institutions": [
+          "University of Toronto"
+        ],
+        "canadian_city": "Toronto, ON"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2020",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 150000,
+        "amount_display": "$150K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Y Combinator"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.ycombinator.com/companies/visual-one"
+        ],
+        "notes": "Standard YC deal (Winter 2020 batch). No other round found; CB Insights shows a single ~$150K seed from Y Combinator dated March 2020, which matches this deal."
+      }
+    ],
+    "capital_raised_usd": 150000,
+    "capital_raised_display": "$150K",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.ycombinator.com/companies/visual-one",
+        "https://www.visualone.tech",
+        "https://web.archive.org/web/20200805081624/https://www.visualone.tech/index.html",
+        "https://web.archive.org/web/20211128182937/https://www.visualone.tech/?utm_source=appengine.ai",
+        "https://web.archive.org/web/20201021015527/https://www.visualone.tech/terms.html",
+        "https://web.archive.org/web/20201021015555/https://www.visualone.tech/privacy.html",
+        "https://techcrunch.com/2020/03/11/visualone-smartens-up-home-security-cameras-with-object-and-action-recognition/",
+        "http://hdl.handle.net/1807/34071",
+        "https://utoronto.scholaris.ca/items/30f37f62-7761-41d3-8e3c-aa0d2128f522",
+        "https://foundertrace.com/founders/ehsan-kamalinejad/",
+        "https://foundertrace.com/founders/mo-rafiee/",
+        "https://api.openalex.org/authors/A5000187047",
+        "https://www.cbinsights.com/company/visual-one/financials",
+        "https://icis.corp.delaware.gov/ecorp/entitysearch/NameSearch.aspx",
+        "https://ised-isde.canada.ca/cbr/srch/api/v1/search?q=Visual%20One%20Technologies"
+      ],
+      "last_verified": "",
+      "notes": "Found by the YC Winter 2020 (W'20) sweep. FOUNDER: CTO Ehsan Kamalinejad qualifies through a completed University of Toronto PhD. The UofT repository (hdl 1807/34071) lists the thesis 'An Optimal Transport Approach to Nonlinear Evolution Equations', Department of Mathematics, degree 'PhD', advisor Almut Burchard, issued 2012-12-13. Profile data (FounderTrace/Crustdata) gives a PhD in applied mathematics, 2012. This is a doctorate, not a postdoc; OpenAlex shows Toronto-affiliated papers in 2011 and 2012, then UC Riverside (2014) and Cal State East Bay (2014 to 2021). CEO Mo Rafiee (Sharif BS; UC Berkeley MA 2010 and PhD 2012) has no known Canadian link and is omitted; TechCrunch's launch story names him as founder. CAP TABLE: the archived Terms of Service and Privacy Policy (both dated 10/01/2020) name 'Visual One Technologies Inc.', with California governing law. Delaware's registry lists VISUAL ONE TECHNOLOGIES INC., file 7567782, incorporated 8/19/2019 (agent: Corporation Service Company). Canada's Business Registries return no Visual One entity. HQ: San Francisco per YC; the site gave only an email address. STATUS: YC lists it as Inactive. Ehsan's profile ends the Visual One role in 2021, the last archived product page is from late 2021, and visualone.tech now serves an unrelated Replit placeholder ('Hello Friend'), so the icon is YC's logo. Founding year 2019 from the Delaware incorporation and Rafiee's profile. FUNDING: only the standard YC deal is documented."
+    }
+  },
+  {
+    "id": "eternal",
+    "name": "Eternal",
+    "website": "https://eternal.gg",
+    "description": "Marketplace where fans bought packs of serialized, NFT-backed clips of memorable moments from partnered game streamers and traded them, built on Dapper Labs' Flow blockchain; it later sold highlight packs for Fan Controlled Football. The company began as Zelos, a cross-game battle pass that rewarded players for completing challenges in games they already played.",
+    "hq_city": "Los Angeles",
+    "hq_region": "CA",
+    "hq_country": "US",
+    "industry": "Crypto",
+    "stage": "Seed",
+    "status": "Acquired",
+    "founding_year": 2019,
+    "yc_batch": "W'20",
+    "icon_url": "https://bookface-images.s3.amazonaws.com/small_logos/60c3c3b42c38c13f3980a72fe13dfdc9fe91c5fc.png",
+    "founders": [
+      {
+        "id": "jeffrey-tong",
+        "name": "Jeffrey Tong",
+        "role": "Co-Founder & CEO",
+        "linkedin": "https://www.linkedin.com/in/jefft0ng/",
+        "x_url": "https://x.com/itsjefftong",
+        "wikipedia_url": "",
+        "bio": "Co-founder and CEO of Zelos Gaming, the company behind the cross-game battle pass Zelos and the streamer-clip marketplace Eternal (2019 to 2023). Jeffrey Tong attended Sir John A. Macdonald Collegiate Institute in Toronto and earned a BASc in chemical engineering at the University of Waterloo in 2014, with co-op terms at Procter & Gamble and Imperial Oil. Jeffrey earlier founded OverStats, an esports stats analytics tool that TechCrunch says was built and sold, and worked as a senior software architect at Streamlabs. Since September 2024, Jeffrey has been CTO of CoinFlip.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Waterloo",
+        "canadian_institutions": [
+          "University of Waterloo",
+          "Sir John A. Macdonald Collegiate Institute"
+        ],
+        "canadian_city": "Waterloo, ON"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2020",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 150000,
+        "amount_display": "$150K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Y Combinator"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.ycombinator.com/companies/zelos"
+        ],
+        "notes": "Standard YC deal (Winter 2020 batch)."
+      },
+      {
+        "date": "2020-04",
+        "round": "Seed",
+        "kind": "funding",
+        "amount_usd": 2800000,
+        "amount_display": "$2.8M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [],
+        "source_urls": [
+          "https://techcrunch.com/2020/04/03/zelos-is-like-a-cross-game-battle-pass-rewarding-you-for-completing-challenges-in-games-you-already-play"
+        ],
+        "notes": "TechCrunch (Apr 3, 2020): Jeffrey Tong said Zelos raised $2.8M in the days after YC Demo Day; investors not named (CB Insights lists Y Combinator and NFX)."
+      },
+      {
+        "date": "2021-09-28",
+        "round": "Seed",
+        "kind": "funding",
+        "amount_usd": 4500000,
+        "amount_display": "$4.5M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [
+          "NFX",
+          "Mark Cuban",
+          "Coinbase Ventures",
+          "Gary Vaynerchuk",
+          "Dapper Labs",
+          "Arrington Capital"
+        ],
+        "source_urls": [
+          "https://techcrunch.com/2021/09/28/mark-cuban-and-coinbase-back-eternal-an-nft-marketplace-for-trading-twitch-streamer-clips"
+        ],
+        "notes": "Round for the Eternal marketplace; TechCrunch gives the amount and investors but no round name or lead. An aggregator labels it a seed round with 22 investors."
+      }
+    ],
+    "capital_raised_usd": 7450000,
+    "capital_raised_display": "$7.45M",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.ycombinator.com/companies/zelos",
+        "https://eternal.gg/",
+        "https://techcrunch.com/2020/04/03/zelos-is-like-a-cross-game-battle-pass-rewarding-you-for-completing-challenges-in-games-you-already-play",
+        "https://techcrunch.com/2021/09/28/mark-cuban-and-coinbase-back-eternal-an-nft-marketplace-for-trading-twitch-streamer-clips",
+        "https://boardroom.tv/fan-controlled-football-eternal-gg-nft",
+        "https://foundertrace.com/founders/jeffrey-tong/",
+        "https://me.sh/profile/jeffrey-tong-2d6a0141",
+        "https://uspto.report/TM/97291772",
+        "https://app.dealroom.co/companies/eternal_1_2",
+        "https://pitchbook.com/profiles/company/433414-36",
+        "https://icis.corp.delaware.gov/ecorp/entitysearch/NameSearch.aspx",
+        "https://ised-isde.canada.ca/cbr/srch/api/v1/search?q=Zelos%20Gaming"
+      ],
+      "last_verified": "",
+      "notes": "Found by the YC Winter 2020 (W'20) sweep. FOUNDER: CEO Jeffrey Tong qualifies on education. YC lists the University of Waterloo and Sir John A. Macdonald CI. Profile data (FounderTrace/Crustdata, and me.sh) gives a BASc in chemical engineering from Waterloo (2014) and Sir John A. Macdonald CI (high school, 2009), with co-op-style internships at Procter & Gamble and Imperial Oil (2013) and a 2012 research assistant job at Woodbridge. Co-founder Derek Chiang (CTO; Cornell; ex-DFINITY, later founded ZeroDev) has no known Canadian link. CAP TABLE: Delaware lists ZELOS GAMING INC., file 7230921, incorporated 1/10/2019 (agent Cogency Global). Zelos Gaming Inc. also owns the ETERNAL trademark filing (USPTO serial 97291772, filed 2022-03-02). A Toronto CBCA company, Zelos Games Inc. (1191035-3, 2020, dissolved 2021), has unrelated directors and is not linked. The site is a JavaScript app with no legal pages archived. HQ: Los Angeles per YC and TechCrunch ('LA-based'); PitchBook says Gardena, CA. STATUS: YC lists the company as Acquired (team size 15) but names no acquirer; Dealroom says acquired or closed around October 2022; PitchBook says out of business; eternal.gg no longer loads. The icon is YC's logo. Founding year 2019 from the Delaware incorporation and Dealroom; CB Insights says 2018. FUNDING: YC deal; $2.8M raised after Demo Day (TechCrunch, Apr 2020); $4.5M for Eternal from NFX, Mark Cuban, Coinbase Ventures, Gary Vaynerchuk, Dapper Labs and Arrington Capital (TechCrunch, Sep 28, 2021). CB Insights shows $3.15M total for Zelos Gaming, which likely omits the 2021 round. STATUS: Acquired per YC, but no acquirer, date or terms have been published, so no acquisition row is recorded. YC lists the company as Acquired but no acquirer, date or terms have been published. Dealroom says it was acquired or ceased operations around October 2022, and PitchBook lists it as out of business. Tong was still Eternal's CEO in a May 2022 partnership announcement, and his profile ends the role in 2023."
+    }
+  },
+  {
+    "id": "zumo-labs",
+    "name": "Zumo Labs",
+    "website": "https://zumolabs.ai",
+    "description": "Generated synthetic training data for computer vision models, using game engines and domain randomization to render labeled images in the cloud rather than collecting and hand-labeling real photos. It aimed at teams in retail, infrastructure, manufacturing and logistics, and released zpy, an open-source toolkit for building synthetic datasets with Blender and Python.",
+    "hq_city": "San Francisco",
+    "hq_region": "CA",
+    "hq_country": "US",
+    "industry": "AI",
+    "stage": "Pre-Seed",
+    "status": "Inactive",
+    "founding_year": 2019,
+    "yc_batch": "W'20",
+    "icon_url": "https://bookface-images.s3.amazonaws.com/small_logos/a53f5d4e5c3734ef65ff0417ad276ccdd20cafdd.png",
+    "founders": [
+      {
+        "id": "elena-ponte",
+        "name": "Elena Ponte",
+        "role": "Co-Founder & CEO",
+        "linkedin": "https://www.linkedin.com/in/elenaponte",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Co-founder and CEO of Zumo Labs (2019 to 2022). Elena Ponte completed undergraduate degrees in chemistry, political science and mathematics at McGill University in Montreal in 2012, a JD at the University of Ottawa in 2015, and an LL.M. in intellectual property law at the University of Washington in 2019. An IP lawyer, Elena worked at the World Intellectual Property Organization, in the Government of Canada's patent policy directorate and as an associate at Herbert Smith Freehills (2016 to 2018), and since 2022 has been an attorney at the US Federal Trade Commission.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "McGill University",
+        "canadian_institutions": [
+          "McGill University",
+          "University of Ottawa"
+        ],
+        "canadian_city": "Montreal, QC"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2020",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 150000,
+        "amount_display": "$150K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Y Combinator"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.ycombinator.com/companies/zumo-labs"
+        ],
+        "notes": "Standard YC deal (Winter 2020 batch). No other round found; CB Insights shows ~$150K, with a seed from Y Combinator dated March 17, 2020, which matches this deal."
+      }
+    ],
+    "capital_raised_usd": 150000,
+    "capital_raised_display": "$150K",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.ycombinator.com/companies/zumo-labs",
+        "https://zumolabs.ai/",
+        "https://web.archive.org/web/20201029020752/https://zumolabs.ai/about/",
+        "https://web.archive.org/web/20210421121330/https://www.zumolabs.ai/company",
+        "https://github.com/ZumoLabs/zpy",
+        "https://web.archive.org/web/20210928205218/https://cris.unu.edu/node/9841",
+        "https://foundertrace.com/founders/elena-ponte/",
+        "https://foundertrace.com/founders/hugo-ponte/",
+        "https://foundertrace.com/founders/norman-ponte/",
+        "https://foundertrace.com/founders/kory-stiger/",
+        "https://www.cbinsights.com/company/zumo-labs/financials",
+        "https://icis.corp.delaware.gov/ecorp/entitysearch/NameSearch.aspx",
+        "https://ised-isde.canada.ca/cbr/srch/api/v1/search?q=Zumo%20Labs"
+      ],
+      "last_verified": "",
+      "notes": "Found by the YC Winter 2020 (W'20) sweep. FOUNDER: CEO Elena Ponte qualifies on education. Her UNU-CRIS research-intern bio (May to July 2012, nationality Spain) says she 'completed her undergraduate degrees in Chemistry, Political Science, and Mathematics at McGill University in Montreal' and was starting law at the University of Ottawa (and an MA at Carleton) in fall 2012. Profile data (FounderTrace/Crustdata) gives McGill Bachelor of Arts and Science 2012, University of Ottawa JD 2015 and University of Washington LL.M. 2019. Her work history also fits: Norton Rose Fulbright placement (2013), WIPO, Government of Canada Patent Policy Directorate, Herbert Smith Freehills. The company site lists her as 'CEO & Co-Founder'. Co-founders Hugo Ponte (CTO), Norman Ponte (chief architect) and Kory Stiger (chief engineer) studied at Carnegie Mellon and have no known Canadian link. CAP TABLE: Delaware lists ZUMO LABS CO., file 7557406, incorporated 8/22/2019 (agent Northwest Registered Agent). No legal pages were archived, and Canada's Business Registries return no Zumo Labs entity. HQ: San Francisco per YC; the site gave only an email address. STATUS: YC lists it as Inactive, CB Insights says it ceased operations, and zumolabs.ai returns 404; the zpy repository was last pushed in December 2021 and Elena's profile ends the role in 2022. The icon is YC's logo. Founding year 2019 from the Delaware incorporation (YC says 2020). FUNDING: only the standard YC deal is documented."
+    }
+  },
+  {
+    "id": "zynq",
+    "name": "Zynq",
+    "website": "https://zynq.io",
+    "description": "Workplace management software for hybrid offices: desk and room booking, visitor management, office access and attendance tracking, and utilization analytics, with web, iOS and Android apps and Google Workspace and Microsoft integrations. It is sold to employers per user per month. Seedtable reports that Infigos acquired the company in 2026.",
+    "hq_city": "San Francisco",
+    "hq_region": "CA",
+    "hq_country": "US",
+    "industry": "Enterprise",
+    "stage": "Pre-Seed",
+    "status": "Acquired",
+    "founding_year": 2019,
+    "yc_batch": "W'20",
+    "icon_url": "https://zynq.io/static/website/images/webclip.png",
+    "founders": [
+      {
+        "id": "zerzar-bukhari",
+        "name": "Zerzar Bukhari",
+        "role": "Co-Founder & CEO",
+        "linkedin": "https://www.linkedin.com/in/zerzar",
+        "x_url": "https://x.com/ZerzarBukhari",
+        "wikipedia_url": "",
+        "bio": "Co-founder and CEO of Zynq (YC W'20), a hybrid-office management platform that YC now lists as acquired. Studied electrical and computer engineering at the University of Toronto (class of 2014), where Bukhari was named to The Next 36 (2012 cohort), led the Muslim Students' Association and received a Gordon Cressy Student Leadership Award in 2014. Later studied at Harvard (2018) and was a product manager at Google and Microsoft. After Zynq, co-founded Marble and moved to product, platform and partnerships at Cartesia.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Toronto",
+        "canadian_institutions": [
+          "University of Toronto"
+        ],
+        "canadian_city": "Toronto, ON"
+      },
+      {
+        "id": "david-cottrell",
+        "name": "David Cottrell",
+        "role": "Co-Founder & CTO",
+        "linkedin": "https://www.linkedin.com/in/david-cottrell-01765a67",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Co-founder and CTO of Zynq (YC W'20). Studied computer science and math at McGill University (2011-2015), graduating with a B.Sc. in Honours Computer Science, and worked there as a research assistant on disease-outbreak detection algorithms. Before Zynq, Cottrell was the first engineer at Spacebar and a software engineer at Microsoft and at Google on G Suite; later a software engineering manager at Mashgin.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "McGill University",
+        "canadian_institutions": [
+          "McGill University"
+        ],
+        "canadian_city": "Montreal, QC"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2020",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 150000,
+        "amount_display": "$150K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Y Combinator"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.ycombinator.com/companies/zynq"
+        ],
+        "notes": "Standard YC deal (Winter 2020 batch)."
+      },
+      {
+        "date": "2026-05",
+        "round": "Acquired",
+        "kind": "event",
+        "amount_usd": null,
+        "amount_display": "Undisclosed",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [],
+        "source_urls": [
+          "https://seedtable.com/exits/zynq",
+          "https://www.ycombinator.com/founders/238868-zerzar-bukhari"
+        ],
+        "notes": "Seedtable (aggregator; page returns 403, read via search snippets) lists an acquisition by Infigos announced 1 May 2026, value undisclosed, and cites a source about a new CEO, Hemanth Manda. YC marks Zynq as Acquired and Bukhari's YC bio reads 'Founder - CEO @ Zynq (exit)'. No primary announcement found; the date is Seedtable's announcement date.",
+        "acquirer": "Infigos"
+      }
+    ],
+    "capital_raised_usd": 150000,
+    "capital_raised_display": "$150K",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.ycombinator.com/companies/zynq",
+        "https://www.ycombinator.com/founders/238868-zerzar-bukhari",
+        "https://www.ycombinator.com/founders/374296-david-cottrell",
+        "https://zynq.io/",
+        "https://zynq.io/terms",
+        "https://zynq.io/privacypolicy",
+        "https://zynq.io/blog/how-zynq-saves-1m-worth-of-working-hours-q-a-with-ceo-zerzar-bukhari/",
+        "https://ece.utoronto.ca/?p=6927",
+        "https://news.engineering.utoronto.ca/eight-engineering-students-make-next-36/",
+        "https://theorg.com/org/zynq/org-chart/david-cottrell",
+        "https://theorg.com/org/mashgin/org-chart/david-cottrell",
+        "https://seedtable.com/exits/zynq",
+        "https://www.cbinsights.com/company/zynq/financials",
+        "https://icis.corp.delaware.gov/ecorp/entitysearch/NameSearch.aspx"
+      ],
+      "last_verified": "",
+      "notes": "Found by the YC Winter 2020 (W'20) sweep. FOUNDER: CEO Zerzar Bukhari qualifies through University of Toronto engineering: YC lists U of T with a 2014 graduation year and his YC bio says 'Engineering @ UToronto'; U of T ECE news (Apr 17, 2014) names 'Zerzar Bukhari (Computer Engineering, class of 1T4)' among Gordon Cressy award winners, and U of T Engineering news (Dec 2, 2011) lists 'Zerzar Bukhari (ElecE 1T3)' in The Next 36. He also attended Harvard (YC: 2018). CTO David Cottrell qualifies through McGill University: YC lists McGill (2015) and his bio says 'Computer Science and Math at McGill'; TheOrg profiles (search snippets; pages return 403) give a B.Sc. in Honours Computer Science from McGill, 2011-2015, and a McGill research-assistant role. Cottrell later left for Mashgin. CAP TABLE: Zynq Inc. is a Delaware corporation (file 7433778, incorporated May 23, 2019, agent Corporation Service Company). The Terms of Service name 'Zynq Inc.', choose Delaware law and AAA arbitration in Delaware. HQ: YC lists San Francisco; CB Insights says San Jose. The current site footer and Terms give 8333 Royal Ridge Pkwy, Suite 100, Irving, TX, which postdates the reported Infigos acquisition, so YC's San Francisco is kept. FUNDING: only the standard $150K YC deal is known (CB Insights: $150K over 1 round). The company says it 'got initial seed funding' after YC but gives no amount; Bouncewatch names Ian McHenry as an investor. STATUS: YC marks the company Acquired; Seedtable and Altss name Infigos as acquirer (announced May 1, 2026). The product is still live (2026 blog posts)."
     }
   }
 ]
