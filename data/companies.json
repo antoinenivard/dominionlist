@@ -30301,7 +30301,7 @@
         "canadian_institutions": [
           "University of Waterloo"
         ],
-        "role": "",
+        "role": "Co-Founder",
         "photo_url": "https://2024.allthingsopen.org/wp-content/uploads/2024/10/michaelchiang.jpg",
         "image_source_type": "conference",
         "image_source_page": "https://2024.allthingsopen.org/speakers/michael-chiang",
@@ -30371,7 +30371,8 @@
     ],
     "metadata": {
       "sources": [
-        "https://ollama.com"
+        "https://ollama.com",
+        "https://www.ycombinator.com/companies/ollama"
       ],
       "valuation_usd": null,
       "valuation_display": "",
@@ -40471,7 +40472,7 @@
         "canadian_institutions": [
           "McMaster University"
         ],
-        "role": ""
+        "role": "Co-Founder & CTO"
       }
     ],
     "funding_rounds": [
@@ -40539,7 +40540,8 @@
     "metadata": {
       "sources": [
         "https://www.shepherdinsurance.com",
-        "https://www.prnewswire.com/news-releases/shepherd-raises-42m-series-b-to-power-the-insurance-behind-ai-infrastructure-boom-302723122.html"
+        "https://www.prnewswire.com/news-releases/shepherd-raises-42m-series-b-to-power-the-insurance-behind-ai-infrastructure-boom-302723122.html",
+        "https://www.ycombinator.com/companies/shepherd"
       ],
       "valuation_usd": null,
       "valuation_display": "",
@@ -51113,6 +51115,21 @@
         "image_source_type": "conference",
         "image_source_page": "https://www.vapicon.ai/",
         "image_last_checked_at": "2026-09-01T18:00:00Z"
+      },
+      {
+        "id": "nikhil-gupta",
+        "name": "Nikhil Gupta",
+        "role": "Co-Founder & CTO",
+        "linkedin": "https://www.linkedin.com/in/nikhilro/",
+        "x_url": "https://x.com/1729_gupta",
+        "wikipedia_url": "",
+        "bio": "Co-Founder and CTO of Vapi, the voice AI platform for developers. Studied software engineering at the University of Waterloo (BSE program; Waterloo lists Gupta as a former student, with no graduation year), where Jordan Dearsley was a roommate. The two took Superpowered, an AI meeting-notes app, through YC W'21 before pivoting it into Vapi.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Waterloo",
+        "canadian_institutions": [
+          "University of Waterloo"
+        ],
+        "canadian_city": "Waterloo, ON"
       }
     ],
     "funding_rounds": [
@@ -51184,7 +51201,14 @@
     "metadata": {
       "sources": [
         "https://techcrunch.com/2024/06/20/vapi-the-platform-for-building-voice-ai-agents/",
-        "https://www.globenewswire.com/news-release/2024/12/12/2996317/0/en/Vapi-Dials-in-20M-in-Series-A"
+        "https://www.globenewswire.com/news-release/2024/12/12/2996317/0/en/Vapi-Dials-in-20M-in-Series-A",
+        "https://www.ycombinator.com/companies/vapi",
+        "https://www.ycombinator.com/founders/174323-nikhil-gupta",
+        "https://uwaterloo.ca/math-alumni-newsletter/class-notes-spring-2026",
+        "https://github.com/nikhilro",
+        "https://github.com/nikhilro/ICS4U",
+        "https://frankt002.substack.com/p/15-jordan-dearsley-co-founder-superpowered-536",
+        "https://techcrunch.com/2026/05/12/vapi-hits-500m-valuation-as-amazon-ring-chose-its-ai-platform-over-40-rivals/"
       ],
       "last_verified": "2026-12-01T10:30:00-08:00",
       "valuation_usd": 500000000,
@@ -51192,7 +51216,7 @@
       "valuation_type": "post_money",
       "valuation_confidence": "high",
       "valuation_source_url": "https://www.globenewswire.com/news-release/2024/12/12/2996317/0/en/Vapi-Dials-in-20M-in-Series-A",
-      "notes": "Valuation source: Series B 2026. Corrected valuation from $500M to $130M, added seed round and co-founder Nikhil Gupta. Checked 2026-12-01 in monthly sweep: no new round/exit found."
+      "notes": "Valuation source: Series B 2026. Corrected valuation from $500M to $130M, added seed round and co-founder Nikhil Gupta. Checked 2026-12-01 in monthly sweep: no new round/exit found. W'21 sweep (Dec 2026): added co-founder and CTO Nikhil Gupta, whom the notes already mentioned but the founder list lacked: YC lists the University of Waterloo, Waterloo's Math alumni newsletter (Spring/Summer 2026) lists 'Nikhil Kumar Gupta (BSE N/A)' among former students as Vapi's CTO and co-founder, and Gupta's GitHub bio names @uWaterloo."
     },
     "capital_raised_usd": 72100000,
     "capital_raised_display": "$72.1M",
@@ -62229,7 +62253,8 @@
         "canadian_institution": "Université de Montréal",
         "canadian_institutions": [
           "Université de Montréal"
-        ]
+        ],
+        "canadian_city": "Montreal, QC"
       }
     ],
     "funding_rounds": [
@@ -70566,6 +70591,447 @@
       ],
       "last_verified": "",
       "notes": "Found by the YC Summer 2021 (S'21) sweep. FOUNDER: COO Florian Buguet earned a BBA in finance and management at HEC Montréal, finishing in 2010 (Crustdata via FounderTrace; the LinkedIn search snippet lists 'HEC Montreal. BBA Finance and Management.'). He interned at SECOR in Montreal in summer 2009 during the program, so this is a full degree, not an exchange term. He then took an MSc in business analytics at Warwick (2012). CEO Emilien Sanchez (Arts et Métiers, Grenoble EM) and CTO Pierre de Poulpiquet (ENSTA Paris) have no Canadian link and are omitted. Pappers lists Buguet's directeur général mandate at Whaly SAS as a past link; his LinkedIn headline still reads Co-Founder & COO. CAP TABLE: the customer terms and privacy policy name Whaly SAS (SIREN 891 899 718, Montreuil), though the terms are governed by California law with San Francisco venue. Whaly SAS's 2021 annual accounts on Pappers (quoted in a search snippet; the PDF itself returns 403) state that its sole shareholder is 'la société de droit américain « WHALY Inc »'. Delaware ICIS shows WHALY, INC. (file 6031985), a domestic corporation incorporated June 25, 2021, during the YC batch. US parent documented. HQ: YC lists Paris and the SAS is in Montreuil; no US office (CB Insights says New York and ZoomInfo gives a Claymont, DE agent-style address, neither confirmed), so HQ is empty (operations abroad). Founding year 2021 per YC and Redalpine ('founded in January 2021'); the SAS was registered on December 10, 2020. FUNDING: the $1.9M Redalpine-led seed (July 2022) names YC, so it is one inclusive row. CB Insights ($2.4M over 3 rounds) and Seedtable/Caplight (about $2.03M) show slightly more, not stated by the company."
+    }
+  },
+  {
+    "id": "coverified",
+    "name": "CoVerified",
+    "website": "https://www.coverified.us",
+    "description": "Built HIPAA-compliant software that combined COVID-19 test results, vaccine records and daily symptom checks to show whether each employee or student met an organization's health rules, with compliance badges, reporting and, from December 2021, an OSHA vaccine-mandate module. Customers included universities, K-12 schools, employers and nursing homes, and the company also sold COVID-19 test kits in bulk.",
+    "hq_city": "Boston",
+    "hq_region": "MA",
+    "hq_country": "US",
+    "industry": "Health",
+    "stage": "Pre-Seed",
+    "status": "Inactive",
+    "founding_year": 2020,
+    "yc_batch": "W'21",
+    "icon_url": "https://images.squarespace-cdn.com/content/v1/5ea86127f8b4bd18db0b1ece/1615352473217-4MWJELS34DCO2XMUNPRL/favicon.ico",
+    "founders": [
+      {
+        "id": "zoya-ajani",
+        "name": "Zoya Ajani",
+        "role": "Co-Founder",
+        "linkedin": "https://www.linkedin.com/in/zoyaajani/",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Co-founder of CoVerified (YC W21). Zoya moved to Canada at 14 and earned an undergraduate degree in economics and psychology at Trinity College, University of Toronto. After about five years in international development, most recently as special projects manager for Asia at the Aga Khan Fund for Economic Development, Zoya entered the joint MIT Sloan MBA and Harvard Kennedy School MPP program (class of 2021) and co-founded CoVerified during it. Has since worked at McKinsey & Company.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Toronto",
+        "canadian_institutions": [
+          "University of Toronto"
+        ],
+        "canadian_city": "Toronto, ON"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2021",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 125000,
+        "amount_display": "$125K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Y Combinator"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.ycombinator.com/companies/coverified"
+        ],
+        "notes": "Standard YC deal (Winter 2021 batch). No other round disclosed; CB Insights shows a single ~$130K seed from Y Combinator in February 2021, which matches this deal."
+      }
+    ],
+    "capital_raised_usd": 125000,
+    "capital_raised_display": "$125K",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.ycombinator.com/companies/coverified",
+        "https://www.ycombinator.com/founders/zoya-ajani",
+        "https://poetsandquants.com/2019/10/02/meet-mit-sloans-mba-class-of-2021/5/",
+        "https://www.coverified.us",
+        "https://web.archive.org/web/20220427151733/https://www.coverified.us/",
+        "https://web.archive.org/web/20220427151831/https://www.coverified.us/about",
+        "https://web.archive.org/web/20220425115710/https://www.coverified.us/terms",
+        "https://trainingindustry.com/press-release/compliance/coverified-expands-covid-19-software-platform-to-encompass-osha-mandate-compliance/",
+        "https://opencorporates.com/companies/us_ma/001460696",
+        "https://www.cbinsights.com/company/coverified/financials",
+        "https://www.crunchbase.com/person/zoya-ajani",
+        "https://icis.corp.delaware.gov/ecorp/entitysearch/NameSearch.aspx"
+      ],
+      "last_verified": "",
+      "notes": "Found by the YC Winter 2021 (W'21) sweep. FOUNDER: Zoya Ajani qualifies through an undergraduate degree in economics and psychology from Trinity College, University of Toronto, per her Poets&Quants profile in MIT Sloan's MBA class of 2021 (joint Harvard Kennedy School MPP), which also says she moved to Canada at 14 and gives Toronto as hometown; YC lists the University of Toronto, and YC's 'previously at Aga Khan Development Network' matches the profile's Aga Khan Fund for Economic Development role, so it is the same person. Graduation year not found. Crunchbase (via a search snippet) calls her Chief Product Officer, but YC shows only 'Founder', so the role is recorded as Co-Founder, and the company's About page (2020-2026 archives) never listed her. The other three founders YC lists have no Canadian link found: CEO Brandon C. Busuito, MD (emergency physician; Wayne State, Michigan, MIT/Harvard), CTO Trey Villafane (mathematics, Rice University) and Frank Albanese (Oakland University, UM-Dearborn). CAP TABLE: the site footer reads 'A property of Current Care Analytics Inc.'; the terms (Feb 6, 2022) are governed by Massachusetts law with AAA arbitration in Boston. Delaware's registry lists CURRENT CARE ANALYTICS INCORPORATED as a domestic corporation (file 6384312, incorporated April 18, 2017), and OpenCorporates' Massachusetts record (001460696, seen as a search summary) shows it registered there as a Delaware corporation, now inactive. HQ: Boston per YC and the December 2021 press release; the site footer says Cambridge, MA. STATUS: YC marks the company Inactive; coverified.us still serves its 2021-22 pages (Cloudflare blocks plain requests; read via Wayback) and shows no activity after 2022, when it had pivoted toward selling test kits. FUNDING: only the standard $125K YC deal; CB Insights lists one ~$130K seed from Y Combinator (Feb 2021) and no other round. Founding year 2020 per YC; CB Insights says 2017."
+    }
+  },
+  {
+    "id": "lamar-health",
+    "name": "Lamar Health",
+    "website": "https://lamarhealth.com",
+    "description": "Workflow software for specialty pharmacies, infusion centers and hospitals that automates prior authorizations, benefits verification, intake and appeals for high-cost specialty medications. It pulls patient records through EHR integrations, assembles the clinical documentation, then submits and tracks each authorization, with the pharmacy's staff reviewing the work.",
+    "hq_city": "San Francisco",
+    "hq_region": "CA",
+    "hq_country": "US",
+    "industry": "Health",
+    "stage": "Pre-Seed",
+    "status": "Private",
+    "founding_year": 2020,
+    "yc_batch": "W'21",
+    "icon_url": "https://lamarhealth.com/apple-touch-icon.png",
+    "founders": [
+      {
+        "id": "eesha-sharma",
+        "name": "Eesha Sharma",
+        "role": "Co-Founder & CEO",
+        "linkedin": "https://www.linkedin.com/in/eesha-sharma-50a99119a",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Co-founder and CEO of Lamar Health. Earned a B.Sc. in molecular genetics at the University of Toronto, then a Ph.D. in molecular and medical genetics there (2019) in Benjamin Blencowe's lab, with a thesis titled \"Global Analysis of the Human RNA-RNA Interactome\"; Sharma was co-first author of the 2016 Molecular Cell paper describing the LIGR-seq method. Followed with a postdoctoral fellowship at Stanford University and consulting for government and biotech companies on precision medicine and AI, including work on the AI model used to optimize the Pfizer COVID-19 vaccine.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Toronto",
+        "canadian_institutions": [
+          "University of Toronto"
+        ],
+        "canadian_city": "Toronto, ON"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2021",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 125000,
+        "amount_display": "$125K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Y Combinator"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.ycombinator.com/companies/lamar-health"
+        ],
+        "notes": "Standard YC deal (Winter 2021 batch)."
+      }
+    ],
+    "capital_raised_usd": 125000,
+    "capital_raised_display": "$125K",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.ycombinator.com/companies/lamar-health",
+        "https://web.archive.org/web/20221207040935/https://www.ycombinator.com/companies/lamar-health",
+        "https://www.ycombinator.com/companies/lamar-health/jobs",
+        "https://lamarhealth.com/",
+        "https://lamarhealth.com/company/team",
+        "https://lamarhealth.com/company/about",
+        "https://lamarhealth.com/company/careers",
+        "https://lamarhealth.com/company/privacy",
+        "https://lamarhealth.com/company/terms-of-service",
+        "https://icis.corp.delaware.gov/ecorp/entitysearch/NameSearch.aspx",
+        "https://ised-isde.canada.ca/cbr/srch/api/v1/search?q=Quantification%20by%20Design",
+        "http://hdl.handle.net/1807/97023",
+        "https://rhse.temertymedicine.utoronto.ca/eesha-sharma-molecular-genetics",
+        "https://standout.work/companies/lamar-health",
+        "https://www.extruct.ai/hub/lamarhealth-com-funding",
+        "https://app.dealroom.co/companies/lamar_health"
+      ],
+      "last_verified": "",
+      "notes": "Found by the YC Winter 2021 (W'21) sweep. FOUNDER: CEO Eesha Sharma holds a completed University of Toronto Ph.D. The TSpace record (hdl 1807/97023) shows author Sharma, Eesha; degree Ph.D.; department Molecular and Medical Genetics; advisor Benjamin Blencowe; convocation June 2019. A UofT Temerty Medicine profile also records a B.Sc. from UofT's Department of Molecular Genetics. A postdoc at Stanford followed. A co-founder, Serhiy Shekhovtsov (a full-stack developer in Ukraine, per standout.work), has no known Canadian link and is omitted. In Dec 2022 YC described a founding team of Stanford genetics PhDs, but no other founders are named anywhere. CAP TABLE: the Privacy Policy and the Terms of Service page (dated 24 April 2024) name \"Quantification by Design Inc. DBA Lamar Health\", and the site footer reads \"© 2026 Lamar Health, Inc.\". Delaware's registry has LAMAR HEALTH, INC. (file 7838772, incorporated Feb 6, 2020, a domestic corporation), which is very likely this company. Quantification by Design Inc. appears in neither the Delaware nor the Canadian registries under that name and may be a former or affiliated name; its jurisdiction is unconfirmed. HQ: San Francisco per YC. The Privacy Policy's mailing address is in San Francisco, and open roles are in San Francisco and San Mateo. YC listed Toronto, Canada as the location in Dec 2022, when the product was a rare-disease data platform (\"Flatiron for Rare Disease\"); the company later moved to prior-authorization software. FOUNDING YEAR: 2020 from the Delaware incorporation date, consistent with the W21 batch. YC and the team page both say 2022, which is likely when the current product or name began. FUNDING: only the standard $125K YC deal is itemised. Aggregators disagree on the rest: Extruct shows $125K on Mar 22, 2021 and names Healthy Ventures, Penny Jar Capital and Plug and Play as investors; Dealroom shows a separate $750K seed; another profile says about $0.9M to $1.25M. None is confirmed by the company or press, so no further rows were added."
+    }
+  },
+  {
+    "id": "opencode",
+    "name": "OpenCode",
+    "website": "https://opencode.ai",
+    "description": "Open-source AI coding agent that runs as a terminal UI, desktop app, mobile app and SDK and works with models from any provider, including Claude, GPT and Gemini. The company also sells model access through OpenCode Console, with pay-as-you-go inference and team budgets and single sign-on, and OpenCode Go subscriptions. Built by Anomaly, the team behind the SST (Serverless Stack) framework, which it took through YC in 2021 before launching OpenCode in 2025.",
+    "hq_city": "",
+    "hq_region": "",
+    "hq_country": "US",
+    "industry": "AI",
+    "stage": "Seed",
+    "status": "Private",
+    "founding_year": 2010,
+    "yc_batch": "W'21",
+    "icon_url": "https://opencode.ai/apple-touch-icon-v3.png",
+    "founders": [
+      {
+        "id": "jay-v",
+        "name": "Jay V",
+        "role": "Co-Founder & CEO",
+        "linkedin": "https://www.linkedin.com/in/jayair",
+        "x_url": "https://x.com/jayair",
+        "wikipedia_url": "",
+        "bio": "Co-founder and CEO of Anomaly, the company behind OpenCode and the SST framework. Studied computer engineering at the University of Waterloo, where Jay met co-founder Frank Wang in the first week of first year in 2003; BetaKit describes Jay as a Waterloo alumnus. The two built consumer apps under Anomaly, then the Serverless Stack guide and Seed, a CI/CD service for serverless apps, before taking SST through YC's Winter 2021 batch and launching OpenCode in 2025.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Waterloo",
+        "canadian_institutions": [
+          "University of Waterloo"
+        ],
+        "canadian_city": "Waterloo, ON"
+      },
+      {
+        "id": "frank-wang",
+        "name": "Frank Wang",
+        "role": "Co-Founder & CTO",
+        "linkedin": "https://www.linkedin.com/in/fanjiewang",
+        "x_url": "https://x.com/fanjiewang",
+        "wikipedia_url": "",
+        "bio": "Co-founder and CTO of Anomaly, the company behind OpenCode and the SST framework, and technical lead on its open-source projects. Studied computer engineering at the University of Waterloo, where Frank met co-founder Jay V in their first week and the two began building products together as students. They later built the Serverless Stack guide, Seed and SST, which went through YC's Winter 2021 batch, and launched OpenCode in 2025.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Waterloo",
+        "canadian_institutions": [
+          "University of Waterloo"
+        ],
+        "canadian_city": "Waterloo, ON"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2021-07-23",
+        "round": "Seed",
+        "kind": "funding",
+        "amount_usd": 1000000,
+        "amount_display": "$1M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [
+          "Greylock",
+          "SV Angel",
+          "Y Combinator"
+        ],
+        "source_urls": [
+          "https://techcrunch.com/2021/07/23/serverless-stack-raises-1m-for-open-source-application-framework/",
+          "https://www.ycombinator.com/companies/opencode"
+        ],
+        "notes": "Announced as Serverless Stack. TechCrunch names Greylock Partners, SV Angel and Y Combinator and no lead, so this row includes the standard $125K YC deal (Winter 2021 batch). A later undisclosed round mentioned by TechFundingNews (no amount or investors) is not recorded."
+      }
+    ],
+    "capital_raised_usd": 1000000,
+    "capital_raised_display": "$1M",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://opencode.ai",
+        "https://opencode.ai/press",
+        "https://opencode.ai/legal/privacy-policy",
+        "https://opencode.ai/legal/terms-of-service",
+        "https://tsdr.uspto.gov/statusview/sn99379413",
+        "https://www.ycombinator.com/companies/opencode",
+        "https://techcrunch.com/2021/07/23/serverless-stack-raises-1m-for-open-source-application-framework/",
+        "https://techfundingnews.com/opencode-the-background-story-on-the-most-popular-open-source-coding-agent-in-the-world/",
+        "https://betakit.com/?p=406298",
+        "https://console.dev/qa/seed-jay-v/",
+        "https://thevarsity.ca/2021/09/24/",
+        "https://ai.engineer/orgs/opencode",
+        "https://ised-isde.canada.ca/cbr/srch/api/v1/search?q=Anomaly%20Innovations",
+        "https://locations.theupsstore.com/ca/san-francisco/2443-fillmore-st/mailbox-services",
+        "https://recentfunding.com/companies/opencode/",
+        "https://icis.corp.delaware.gov/ecorp/entitysearch/NameSearch.aspx"
+      ],
+      "last_verified": "",
+      "notes": "Found by the YC Winter 2021 (W'21) sweep. FOUNDER: CEO Jay V and CTO Frank Wang (Fanjie Wang) studied computer engineering at the University of Waterloo, where they met in their first week. Jay V told Console.dev the two 'met in first year university, back in 2003' and mentions a second-year internship; BetaKit (June 2026) calls Jay 'a University of Waterloo alumnus'; TechFundingNews (Jan 13, 2026) says both studied at Waterloo and met there in their first week; a Sept 2021 ICUBE item in The Varsity (search snippet) says they began building products as computer engineering students at Waterloo. YC lists Waterloo for both. Frank Wang's degree completion is not confirmed, but the sources show several years of study in the program. Dax Raad joined as the third co-founder after YC (ai.engineer, TechFundingNews); no Canadian connection found and not included. Adam Elmore helped launch OpenCode (TechFundingNews) and is not listed as a founder. CAP TABLE: the privacy policy (effective Dec 1, 2026) says 'OpenCode is provided by Anomaly Innovations, Inc.'; the Terms of Use (effective Nov 25, 2026) are governed by Delaware law with arbitration and courts in New Castle County, Delaware. The USPTO record for the OPENCODE mark (serial 99379413, filed Sep 8, 2025) gives the owner as Anomaly Innovations Inc., 'Legal Entity Type: CORPORATION State or Country Where Organized: DELAWARE', and Delaware's registry lists ANOMALY INNOVATIONS, INC. as a domestic corporation (file 4836723, incorporated June 15, 2010). Canada's Business Registries also list an active Ontario corporation, ANOMALY INNOVATIONS INC. (no. 1806968, incorporated 2009-09-22, registered office North York), probably the founders' original company; its relationship to the Delaware corporation, incorporated nine months later, is not public. Added on the Delaware entity, which holds the OpenCode trademark and contracts with users (same treatment as other Canadian teams with a documented Delaware Inc.). HQ: YC lists Toronto, Jay V is Toronto-based, and OpenCode debuted at a DevTools Toronto meetup (BetaKit). The only US address on the legal pages, 2443 Fillmore St #380-6343, San Francisco, is a mailbox at a UPS Store location, so hq_city and hq_region are left empty. TechCrunch (2021) called Serverless Stack 'San Francisco-based', likely from that mailing address. HISTORY: the team went through YC W'21 as Serverless Stack (SST), an open-source framework for building apps on AWS, after earlier products such as Seed (CI/CD for serverless apps); OpenCode launched in 2025 and the YC profile now lists the company as OpenCode, 'Built by Anomaly'. FUNDING: Serverless Stack raised a $1M seed announced July 23, 2021 from Greylock Partners, SV Angel and Y Combinator (TechCrunch); Aviato also lists the $125K YC pre-seed (Mar 2021) and the $1M seed, so the YC deal is folded into the one inclusive seed row. TechFundingNews says OpenCode 'raised an undisclosed funding round within months of launching' with no amount or investors; Crunchbase and standout.work show a pre-seed with Spearhead and the a16z Scout Fund; an aggregator (recentfunding.com, citing fundraisingfox.com) lists a $420M 'Series B+' on May 22, 2026 that no press release or major outlet confirms. None of these are recorded. ai.engineer reports about $18M annualized revenue run rate as of July 2026. Founding year 2010 per YC (ai.engineer: 'incorporated in 2010'); TechCrunch gave 2017 for Serverless Stack."
+    }
+  },
+  {
+    "id": "rupin",
+    "name": "Rupin",
+    "website": "https://rupin.pk",
+    "description": "Business account and bookkeeping app for small businesses in Pakistan, formerly Udhaar Book. Merchants get an IBAN-based account, collect payments by QR code, payment link or Raast transfer, and track customer credit, sales, expenses, invoices, inventory and staff pay in the same app. It operates under the State Bank of Pakistan's pilot framework for electronic money institutions.",
+    "hq_city": "",
+    "hq_region": "",
+    "hq_country": "US",
+    "industry": "Fintech",
+    "stage": "Seed",
+    "status": "Private",
+    "founding_year": 2020,
+    "yc_batch": "W'21",
+    "icon_url": "https://rupin.pk/favicon-dark.png",
+    "founders": [
+      {
+        "id": "fahad-kamr",
+        "name": "Fahad Kamr",
+        "role": "Co-Founder & CEO",
+        "linkedin": "https://www.linkedin.com/in/fahadk/",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Co-founder and CEO of Rupin (formerly Udhaar Book), which began in 2020 as a digital ledger app for Pakistani shopkeepers and now runs business accounts and payments under a State Bank of Pakistan e-money pilot. Earned a BSc in computer science and economics from Western University in 2002 and is a CFA charterholder. In 2012 co-founded Market IQ, a Toronto-founded predictive-analytics startup for financial institutions, with Shahjahan Warraich.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "Western University",
+        "canadian_institutions": [
+          "Western University"
+        ],
+        "canadian_city": "London, ON"
+      },
+      {
+        "id": "shahjahan-warraich",
+        "name": "Shahjahan Warraich",
+        "role": "Co-Founder",
+        "linkedin": "https://www.linkedin.com/in/shahw/",
+        "x_url": "https://x.com/shahjahanw",
+        "wikipedia_url": "",
+        "bio": "Co-founder of Rupin (formerly Udhaar Book). Earned a bachelor of engineering in electrical engineering from McGill University in 2011; as an undergraduate worked in McGill's cosmology group (2008–2009), testing telescope readout electronics and building fridge-controller electronics, and in McGill's Shared Reality Lab. In 2012 co-founded Market IQ, a Toronto-founded predictive-analytics startup, with Fahad Kamr and served as its CTO.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "McGill University",
+        "canadian_institutions": [
+          "McGill University"
+        ],
+        "canadian_city": "Montreal, QC"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2021",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 125000,
+        "amount_display": "$125K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Y Combinator"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.ycombinator.com/companies/rupin"
+        ],
+        "notes": "Standard YC deal (Winter 2021 batch)."
+      },
+      {
+        "date": "2021-11",
+        "round": "Seed",
+        "kind": "funding",
+        "amount_usd": 6000000,
+        "amount_display": "$6M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [
+          "Fatima Gobi Ventures",
+          "Muir Capital",
+          "JAM Fund",
+          "Commerce Ventures",
+          "Liberty City Ventures",
+          "Atlas Ventures",
+          "Integra Partners",
+          "Omri Dahan",
+          "Immad Akhund"
+        ],
+        "source_urls": [
+          "https://www.dawn.com/news/1656795/pakistani-digital-bookkeeping-app-raises-6m-in-seed-funding",
+          "https://profit.pakistantoday.com.pk/2021/11/08/pakistans-yc-backed-udhaar-book-raises-6mn-to-scale-as-super-app-for-merchants",
+          "https://www.brecorder.com/news/40131952",
+          "https://www.bloomberg.com/news/articles/2021-11-07/pakistan-s-fintech-looking-to-digitize-small-stores-raises-funds"
+        ],
+        "notes": "Announced Nov 8, 2021 as Udhaar Book. No single lead named (Business Recorder says it was led by investors including Fatima Gobi Ventures, Muir Capital, JAM Fund, Integra Partners and Commerce Ventures). Profit says the $6M was not raised in one go; YC is not listed in the round."
+      }
+    ],
+    "capital_raised_usd": 6125000,
+    "capital_raised_display": "$6.12M",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://rupin.pk/",
+        "https://rupin.pk/privacy-policy",
+        "https://udhaar.pk/terms-of-use/",
+        "https://www.ycombinator.com/companies/rupin",
+        "https://apps.apple.com/pk/app/rupin-formerly-udhaar-book/id1542333203",
+        "https://play.google.com/store/apps/details?id=com.oscarudhaarapp&hl=en",
+        "https://www.sbp.org.pk/assets/document/List-of-EMIs.pdf",
+        "https://www.bloomberg.com/news/articles/2021-11-07/pakistan-s-fintech-looking-to-digitize-small-stores-raises-funds",
+        "https://www.dawn.com/news/1656795/pakistani-digital-bookkeeping-app-raises-6m-in-seed-funding",
+        "https://profit.pakistantoday.com.pk/2021/11/08/pakistans-yc-backed-udhaar-book-raises-6mn-to-scale-as-super-app-for-merchants",
+        "https://www.brecorder.com/news/40131952",
+        "https://www.ivey.uwo.ca/scotiabank-digital-banking-lab/canada-fintech/capital-markets-trading/market-iq/",
+        "https://sites.google.com/a/mcgillcosmology.ca/mcgillcosmology/group-members",
+        "https://srl.mcgill.ca/personnel/",
+        "https://icis.corp.delaware.gov/ecorp/entitysearch/NameSearch.aspx"
+      ],
+      "last_verified": "",
+      "notes": "Found by the YC Winter 2021 (W'21) sweep. FOUNDER: CEO Fahad Kamr and co-founder Shahjahan (Shah) Warraich both qualify through completed Canadian degrees. Ivey's Scotiabank Digital Banking Lab profile of their earlier startup Market IQ (founded December 2012, originally headquartered in Toronto) lists Kamr with a 'Bachelor of science, Computer Science and Economics – Western University (2002); CFA' and Warraich with a 'Bachelor of Engineering - Electrical Engineering – McGill University (2011)'. McGill's cosmology group lists 'Shahjahan Warraich Undergraduate researcher, 2008-2009' (DfMux electronics testing, fridge controller electronics), and McGill's Shared Reality Lab lists him among its personnel. YC lists Western University (plus KGS and CFA) for Kamr and McGill for Warraich. Third co-founder Myra Ali (named by Dawn, Profit and Bloomberg; Crunchbase calls her Myra Merchant) has no Canadian link found and is omitted. CAP TABLE: Rupin is the rebranded Udhaar Book, date of the rename not found (App Store title 'Rupin (formerly Udhaar Book)', same Play package com.oscarudhaarapp; YC's old udhaar-app slug redirects to /companies/rupin). The App Store and Google Play developer is 'Toko Lab Inc.', and the Play listing gives a US mailing address in Duluth, Georgia. Bloomberg's Nov 7, 2021 report on the seed round (search snippet; the page returns 403) says 'The Karachi-based startup, whose parent is Toko Lab Inc., raised the money'. The Pakistani operating company is Toko Lab (Pvt.) Ltd., which appears in the State Bank of Pakistan's List of EMIs (last updated Sep 2, 2026) with the app name Rupin in the pilot-operations section (date read as Oct 14, 2025 from the PDF text layer); the site says 'Rupin operates under the State Bank of Pakistan's EMI Pilot framework'. Delaware's registry lists TOKO LAB INC. as a domestic corporation (file 4739110, incorporated January 14, 2021, during the W'21 batch, with Corporation Service Company as agent), so the parent is a Delaware corporation. Added as a Pakistani operating company under a Delaware parent (Freterium and Seabound precedent). The old udhaar.pk terms name only 'UdhaarBook' / 'Company' with a Karachi notice address. HQ LEFT EMPTY: the team and operations are in Karachi (YC, Karachi support line); the only US address is the Duluth, GA developer-listing address, which is not an office. FUNDING: standard $125K YC deal (W'21). $6M seed announced Nov 8, 2021 (Dawn, Profit, Business Recorder, Bloomberg) from Fatima Gobi Ventures, Muir Capital (William Hockey), JAM Fund (Justin Mateen), Commerce Ventures, Liberty City Ventures, Atlas Ventures, Integra Partners and angels Omri Dahan and Immad Akhund; no single lead is named, and Profit says the $6M 'was not raised in one go'. Dawn says the company had graduated from YC and does not list YC in the round, so the YC deal is kept as a separate row; if the $6M includes YC's $125K the total is overstated by $125K. PitchBook (search snippet) mentions a March 2022 Series A with no amount; not counted. STATUS: active; app updates and developer replies in December 2026, and YC lists it as Active with 86 people. Founding year 2020 per YC."
+    }
+  },
+  {
+    "id": "serna-bio",
+    "name": "Serna Bio",
+    "website": "https://www.serna.bio",
+    "description": "Discovers small-molecule drugs that bind RNA to raise or lower protein production or change RNA splicing, using an AI discovery platform built on proprietary data on RNA structures and RNA–small molecule interactions. Its lead preclinical program targets ALS, and it runs a respiratory-disease discovery program with Chiesi under a 2025 partnership. Formerly Ladder Therapeutics.",
+    "hq_city": "San Francisco",
+    "hq_region": "CA",
+    "hq_country": "US",
+    "industry": "Health",
+    "stage": "Seed",
+    "status": "Private",
+    "founding_year": 2021,
+    "yc_batch": "W'21",
+    "icon_url": "https://cdn.prod.website-files.com/6911988f164399fade632d5b/698c9d587d55708f6559d193_serna-webclip%20(2).png",
+    "founders": [
+      {
+        "id": "rabia-khan",
+        "name": "Rabia Khan",
+        "role": "Founder & CEO",
+        "linkedin": "https://www.linkedin.com/in/rabiatkhan/",
+        "x_url": "https://x.com/rabiatkhan",
+        "wikipedia_url": "",
+        "bio": "Founder and CEO of Serna Bio. Earned a PhD in human genetics from McGill University in 2014, with a thesis on the host immune response to Salmonella infection in mice, and also holds an MBA. Before Serna, built the machine-learning team at Sensyne Health, a UK health-data company, and led strategic and scientific programs at BenevolentAI. A Canadian citizen.",
+        "canadian_connection_type": "education_citizenship",
+        "canadian_institution": "McGill University",
+        "canadian_institutions": [
+          "McGill University"
+        ],
+        "canadian_city": "Montreal, QC"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2021",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 125000,
+        "amount_display": "$125K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Y Combinator"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.ycombinator.com/companies/serna-bio"
+        ],
+        "notes": "Standard YC deal (Winter 2021 batch)."
+      }
+    ],
+    "capital_raised_usd": 125000,
+    "capital_raised_display": "$125K",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.serna.bio/",
+        "https://www.serna.bio/news",
+        "https://www.serna.bio/news/chiesi-group-and-serna-bio-announce-strategic-collaboration-to-discover-and-develop-rna-targeted-small-molecules-for-respiratory-diseases",
+        "https://www.ycombinator.com/companies/serna-bio",
+        "https://mcgill.scholaris.ca/handle/20.500.14905/85078",
+        "https://find-and-update.company-information.service.gov.uk/company/13947144",
+        "https://find-and-update.company-information.service.gov.uk/company/13947144/officers",
+        "https://find-and-update.company-information.service.gov.uk/company/13947144/persons-with-significant-control",
+        "https://find-and-update.company-information.service.gov.uk/company/13947144/filing-history",
+        "https://find-and-update.company-information.service.gov.uk/company/13947144/filing-history/MzMzMTM0MTE2NGFkaXF6a2N4/document?format=pdf&download=0",
+        "https://builtin.com/company/serna-bio",
+        "https://www.extruct.ai/hub/serna-bio-funding/",
+        "https://www.caplight.com/company/serna",
+        "https://icis.corp.delaware.gov/ecorp/entitysearch/NameSearch.aspx",
+        "https://ised-isde.canada.ca/cbr/srch/api/v1/search?q=Ladder%20Therapeutics",
+        "https://orgbook.gov.bc.ca/api/v4/search/topic?q=Ladder%20Therapeutics"
+      ],
+      "last_verified": "",
+      "notes": "Found by the YC Winter 2021 (W'21) sweep. FOUNDER: sole founder and CEO Rabia Khan earned a PhD at McGill: the McGill repository record (hdl 20.500.14905/85078) lists 'Khan, Rabia Tahir', Doctor of Philosophy, Department of Human Genetics, 2014, supervised by Danielle Malo (her LinkedIn handle and X handle are rabiatkhan). She is also a Canadian citizen: Companies House records her nationality as 'Canadian' and country of residence as Canada on the officer and PSC registers of Ladder Therapeutics Limited. The Serna site lists her as 'Rabia Khan, PhD, MBA'; YC also lists Concordia University, presumably for the MBA, but no second source was found, so only McGill is recorded. CAP TABLE: Serna Bio was previously Ladder Therapeutics (Built In). The UK operating company Ladder Therapeutics Limited (Companies House 13947144, incorporated 1 March 2022, first registered at Salisbury House, Cambridge, now an accountant's address in Widnes) shows in its incorporation filing (IN01) a single subscriber, 'Ladder Therapeutics Inc', holding all 100 £1 ordinary shares, at 251 Little Falls Drive, Wilmington, New Castle County, Delaware 19808 (the Corporation Service Company registered-agent address). The address block reads '251 LITTLE FALLS DRIVE WILMINGTON NEW CASTLE COUNTY CANADA DELAWARE 19808', with 'Canada' apparently entered in the country field by mistake. The PSC register shows Rabia Khan with 75%+ of shares, consistent with indirect control through the private US parent. The UK company was formed a year after the YC batch, and its 2025 micro accounts show £3.76M owed within one year (likely to the parent) and 2 employees (2024: 4). Serna's own Terms and Privacy pages are placeholder text. Delaware's registry lists LADDER THERAPEUTICS INC as a domestic corporation (file 4609296, incorporated January 4, 2021, at the start of the W'21 batch). Canada's registries also list a BC company, LADDER THERAPEUTICS INC. (BC1286793, incorporated February 1, 2021, Vancouver, extra-provincially registered in Ontario), formed four weeks after the Delaware one and most likely a Canadian subsidiary; its ownership is not public. Treated as a Delaware parent with UK and probably Canadian subsidiaries; recheck if the BC company turns out to be the parent. HQ: San Francisco per YC and the Chiesi press release dateline ('Parma, Italy and San Francisco, California, USA'); no street address published. The CEO lives in Canada and the team is spread across the UK, Europe and the US, so the SF location may be nominal. FUNDING: only the standard $125K YC deal is itemised. Aggregators list later investors without amounts: Extruct names Amino Collective, Backed VC, Lifeforce Capital, AME Cloud Ventures and Hummingbird Ventures; Caplight (search snippet) dates a seed round to Jan 10, 2022 and shows $625K total; CB Insights (snippet) shows $500K over 5 rounds, including the Astellas Future Innovator Prize. None is a company or press announcement, so none is counted; stage set to Seed on the aggregator data. The July 2025 Chiesi deal pays success-based near-term and milestone payments and is not equity. STATUS: active; news posts through Sept 2026 and the Chiesi collaboration (July 24, 2025). Founding year 2021 per YC."
     }
   }
 ]
