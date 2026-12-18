@@ -27608,14 +27608,14 @@
     "industry": "Consumer",
     "stage": "Series A",
     "status": "Inactive",
-    "yc_batch": "S'20",
+    "yc_batch": "W'20",
     "founders": [
       {
         "id": "thariq-shihipar",
         "name": "Thariq Shihipar",
         "linkedin": "https://www.linkedin.com/in/thariqshihipar",
         "role": "Co-Founder & CEO",
-        "bio": "Co-Founder & CEO of Multiverse (YC S20). BASc Electrical & Computer Engineering from the University of Toronto. Previously co-founded Chime (acquired by HubSpot) as a UofT undergrad. Now Member of Technical Staff at Anthropic.",
+        "bio": "Co-Founder & CEO of Multiverse (YC W20). BASc Electrical & Computer Engineering from the University of Toronto. Previously co-founded Chime (acquired by HubSpot) as a UofT undergrad. Now Member of Technical Staff at Anthropic.",
         "canadian_connection_type": "education",
         "canadian_institution": "University of Toronto",
         "canadian_institutions": [
@@ -27649,7 +27649,7 @@
       "last_verified": "2026-05-07T10:00:00-08:00",
       "valuation_usd": null,
       "valuation_display": "",
-      "notes": ""
+      "notes": "S'20 sweep (Dec 2026): yc_batch corrected from S'20 to W'20; YC's company page lists Multiverse in Winter 2020 and it is not in YC's Summer 2020 list."
     },
     "capital_raised_usd": 17600000,
     "capital_raised_display": "$17.6M",
@@ -70879,6 +70879,755 @@
       ],
       "last_verified": "",
       "notes": "Found by the YC Winter 2021 (W'21) sweep. FOUNDER: sole founder and CEO Rabia Khan earned a PhD at McGill: the McGill repository record (hdl 20.500.14905/85078) lists 'Khan, Rabia Tahir', Doctor of Philosophy, Department of Human Genetics, 2014, supervised by Danielle Malo (her LinkedIn handle and X handle are rabiatkhan). She is also a Canadian citizen: Companies House records her nationality as 'Canadian' and country of residence as Canada on the officer and PSC registers of Ladder Therapeutics Limited. The Serna site lists her as 'Rabia Khan, PhD, MBA'; YC also lists Concordia University, presumably for the MBA, but no second source was found, so only McGill is recorded. CAP TABLE: Serna Bio was previously Ladder Therapeutics (Built In). The UK operating company Ladder Therapeutics Limited (Companies House 13947144, incorporated 1 March 2022, first registered at Salisbury House, Cambridge, now an accountant's address in Widnes) shows in its incorporation filing (IN01) a single subscriber, 'Ladder Therapeutics Inc', holding all 100 £1 ordinary shares, at 251 Little Falls Drive, Wilmington, New Castle County, Delaware 19808 (the Corporation Service Company registered-agent address). The address block reads '251 LITTLE FALLS DRIVE WILMINGTON NEW CASTLE COUNTY CANADA DELAWARE 19808', with 'Canada' apparently entered in the country field by mistake. The PSC register shows Rabia Khan with 75%+ of shares, consistent with indirect control through the private US parent. The UK company was formed a year after the YC batch, and its 2025 micro accounts show £3.76M owed within one year (likely to the parent) and 2 employees (2024: 4). Serna's own Terms and Privacy pages are placeholder text. Delaware's registry lists LADDER THERAPEUTICS INC as a domestic corporation (file 4609296, incorporated January 4, 2021, at the start of the W'21 batch). Canada's registries also list a BC company, LADDER THERAPEUTICS INC. (BC1286793, incorporated February 1, 2021, Vancouver, extra-provincially registered in Ontario), formed four weeks after the Delaware one and most likely a Canadian subsidiary; its ownership is not public. Treated as a Delaware parent with UK and probably Canadian subsidiaries; recheck if the BC company turns out to be the parent. HQ: San Francisco per YC and the Chiesi press release dateline ('Parma, Italy and San Francisco, California, USA'); no street address published. The CEO lives in Canada and the team is spread across the UK, Europe and the US, so the SF location may be nominal. FUNDING: only the standard $125K YC deal is itemised. Aggregators list later investors without amounts: Extruct names Amino Collective, Backed VC, Lifeforce Capital, AME Cloud Ventures and Hummingbird Ventures; Caplight (search snippet) dates a seed round to Jan 10, 2022 and shows $625K total; CB Insights (snippet) shows $500K over 5 rounds, including the Astellas Future Innovator Prize. None is a company or press announcement, so none is counted; stage set to Seed on the aggregator data. The July 2025 Chiesi deal pays success-based near-term and milestone payments and is not equity. STATUS: active; news posts through Sept 2026 and the Chiesi collaboration (July 24, 2025). Founding year 2021 per YC."
+    }
+  },
+  {
+    "id": "basedash",
+    "name": "Basedash",
+    "website": "https://www.basedash.com",
+    "description": "AI business intelligence platform: people ask questions about company data in plain English and get answers, charts and dashboards computed from shared metric definitions, with the SQL shown for each result. It connects to databases and warehouses such as Postgres, Snowflake and BigQuery or syncs 750+ SaaS sources into a managed warehouse, and runs in the cloud or self-hosted. It began in 2020 as a spreadsheet-like editor for production databases.",
+    "hq_city": "",
+    "hq_region": "",
+    "hq_country": "US",
+    "industry": "Enterprise",
+    "stage": "Seed",
+    "status": "Private",
+    "founding_year": 2020,
+    "yc_batch": "S'20",
+    "icon_url": "https://www.basedash.com/apple-touch-icon.png",
+    "founders": [
+      {
+        "id": "max-musing",
+        "name": "Max Musing",
+        "role": "Founder & CEO",
+        "linkedin": "https://www.linkedin.com/in/maxmusing",
+        "x_url": "https://x.com/MaxMusing",
+        "wikipedia_url": "",
+        "bio": "Founder and CEO of Basedash, which Max started as a solo founder. Earned a software engineering degree at McGill University, graduating in 2020; the first version of Basedash, a collaborative database editor, was Max's final-year project, and the company went through YC's Summer 2020 batch from Montreal. Earlier co-founded Scholarly (2016-2017), a common application for scholarships, with a fellow engineering student.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "McGill University",
+        "canadian_institutions": [
+          "McGill University"
+        ],
+        "canadian_city": "Montreal, QC"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2023-05-16",
+        "round": "Seed",
+        "kind": "funding",
+        "amount_usd": 4400000,
+        "amount_display": "$4.4M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Matrix"
+        ],
+        "other_investors": [
+          "Y Combinator",
+          "Form Capital",
+          "Worklife"
+        ],
+        "source_urls": [
+          "https://www.basedash.com/blog/basedash-raises-4-4m-led-by-matrix",
+          "https://www.basedash.com/about"
+        ],
+        "notes": "One inclusive row: the announcement names Y Combinator as a participant, so the standard YC deal (Summer 2020 batch) is treated as part of the $4.4M. Angels include founders of Figma, Notion and BloomTech. Another version of the post (basedash.com/blog/announcing-our-seed-round, now 404, seen only in a search snippet) said '$4.5M in funding from Matrix, Y Combinator, Form Capital, Worklife'; the current About page says $4.4M. Valuation undisclosed."
+      }
+    ],
+    "capital_raised_usd": 4400000,
+    "capital_raised_display": "$4.4M",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.ycombinator.com/companies/basedash",
+        "https://www.basedash.com/about",
+        "https://www.basedash.com/terms-of-service",
+        "https://www.basedash.com/privacy-policy",
+        "https://www.basedash.com/blog/basedash-raises-4-4m-led-by-matrix",
+        "https://basedash.com/blog/announcing-our-seed-round",
+        "https://www.basedash.com/careers",
+        "https://maxmusing.com/",
+        "https://maxmusing.com/speaking/mma-industry-talks/",
+        "https://maxmusing.com/speaking/mcgill-engine-fireside-chat/",
+        "https://maxmusing.com/projects/basedash-legacy/",
+        "https://maxmusing.com/projects/scholarly/",
+        "https://icis.corp.delaware.gov/ecorp/entitysearch/NameSearch.aspx",
+        "https://ised-isde.canada.ca/cbr/srch/api/v1/search?q=basedash",
+        "https://ised-isde.canada.ca/cc/lgcy/fdrlCrpDtls.html?p=0&corpId=11544276"
+      ],
+      "last_verified": "",
+      "notes": "Found by the YC Summer 2020 (S'20) sweep. FOUNDER: Max Musing, the sole founder (YC and the About page name only him), qualifies on education. His own site says he graduated from McGill in software engineering ('I had graduated from McGill four years earlier, in software engineering', March 2024 panel page) and that he built Basedash as a full-time McGill software engineering student, made it his final-year project, and did YC S20 'in Montreal as a solo founder'. Kris Lachance (Kristofer Lachance), President, joined around 2022 and is not described as a co-founder. CAP TABLE: the About page says 'The company's legal entity is BaseDash Inc., a Delaware corporation'; the Terms name Basedash Inc. and are governed by Delaware law; the privacy policy names Basedash Inc. as data controller. Delaware's registry shows BASEDASH INC., file 7700333, incorporated 11/12/2019 (agent: Corporation Service Company). A CBCA company, BaseDash Inc. (corporation 1154427-6, incorporated 2019-07-30, registered office in Westmount, QC), also exists; its ISC register lists only Max Musing, with 'control in fact over the corporation without owning any shares', which fits a Canadian subsidiary owned by the Delaware parent. HQ: YC lists Toronto; the About page lists 'San Francisco, Toronto, and Montreal' as headquarters, but no US office address was found, the Canadian company sits in Montreal and job posts are 'Remote, Canada or US', so HQ is left empty under the Canadian-team-with-Delaware-parent precedent. FUNDING: $4.4M seed announced May 16, 2023, led by Matrix with Y Combinator, Form Capital and Worklife (one inclusive row because YC is named). No later round found."
+    }
+  },
+  {
+    "id": "flint",
+    "name": "Flint",
+    "website": "https://withflint.com",
+    "description": "Recruits internationally trained nurses, nursing assistants and other healthcare workers and places them with US hospitals and care facilities that sponsor their green cards from the start. Flint handles licensing, interview preparation, immigration and relocation at no cost to the candidate and is paid by the hiring facility.",
+    "hq_city": "",
+    "hq_region": "",
+    "hq_country": "US",
+    "industry": "Health",
+    "stage": "Seed",
+    "status": "Private",
+    "founding_year": 2020,
+    "yc_batch": "S'20",
+    "icon_url": "https://cdn.prod.website-files.com/6ab9ba4aeffb3329202448ee/6abbc405742052e3a5f99cad_Flint-logo-brand-circle.png",
+    "founders": [
+      {
+        "id": "anson-kung",
+        "name": "Anson Kung",
+        "role": "Co-Founder & COO",
+        "linkedin": "https://www.linkedin.com/in/ansonkung",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Co-founder and COO of Flint, leading work with the hospitals and healthcare employers that hire its candidates. Earned a BASc in mechanical engineering from the University of British Columbia in 2016. Previously co-founded Vancouver's A&K Robotics with fellow UBC alumni in 2015 and served as its CTO; the company turns commercial floor scrubbers into self-driving robots, which UBC began using on campus in 2018.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of British Columbia",
+        "canadian_institutions": [
+          "University of British Columbia"
+        ],
+        "canadian_city": "Vancouver, BC"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2020",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 150000,
+        "amount_display": "$150K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Y Combinator"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.ycombinator.com/companies/flint"
+        ],
+        "notes": "Standard YC deal (Summer 2020 batch)."
+      },
+      {
+        "date": "",
+        "round": "Seed",
+        "kind": "funding",
+        "amount_usd": 4000000,
+        "amount_display": "$4M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [
+          "Haystack",
+          "Audacious Ventures"
+        ],
+        "source_urls": [
+          "https://www.ycombinator.com/companies/flint/jobs/xtvrpBu-immigration-lawyer",
+          "https://www.ycombinator.com/companies/flint/jobs/ePpISCP-nurse-relationship-manager-nurse-recruiter",
+          "https://healthcarediscovery.ai/companies/flint/"
+        ],
+        "notes": "Not announced. Flint's YC job postings (live by September 2025) say 'we just raised a $4M round' and that the company is 'Backed by Y Combinator, Haystack VC, Audacious Ventures and others'; a directory citing PitchBook lists an undated $4M early-stage VC round and also names Rhino VC, Foreword, MPG Fund and Side Door Ventures. Date, lead and round name undisclosed. PitchBook (via the same directory) also lists an undisclosed seed in September 2021, not itemised here."
+      }
+    ],
+    "capital_raised_usd": 4150000,
+    "capital_raised_display": "$4.15M",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.ycombinator.com/companies/flint",
+        "https://web.archive.org/web/20221209184152/https://www.ycombinator.com/companies/flint",
+        "https://withflint.com",
+        "https://withflint.com/about",
+        "https://withflint.com/terms-of-service",
+        "https://withflint.com/privacy-policy",
+        "https://www.ycombinator.com/companies/flint/jobs/ePpISCP-nurse-relationship-manager-nurse-recruiter",
+        "https://www.ycombinator.com/companies/flint/jobs/xtvrpBu-immigration-lawyer",
+        "https://healthcarediscovery.ai/companies/flint/",
+        "https://apsc.ubc.ca/news/2018/innovative-floor-cleaning-robots-now-scrubbing-halls-ubc",
+        "https://icis.corp.delaware.gov/ecorp/entitysearch/NameSearch.aspx"
+      ],
+      "last_verified": "",
+      "notes": "Found by the YC Summer 2020 (S'20) sweep. FOUNDER: Anson Kung (COO, co-founder) qualifies on education: UBC Applied Science lists him as 'chief technology officer, BASc 2016' and 'a mechanical engineering grad' in its 2018 story on A&K Robotics, which he co-founded with Matthew Anderson and Jessica Yip. CEO Kenton Jarvie is listed by YC with Trinity Western University, and Flint's About page says he 'graduated with honors from business school', but no source names the school, so he is unconfirmed and omitted for now. Third co-founder Neil Prigge (VP Operations; left South Africa at eight, engineering degree) has no Canadian link found. CAP TABLE: the Terms of Service and Privacy Policy (effective Sept 15, 2025) name 'Flint Healthcare, Inc.' at 140 Scott Drive, Menlo Park, CA, governed by California law. Delaware's registry shows FLINT HEALTHCARE, INC., file 6708863, incorporated 3/31/2022 (agent: Legalinc Corporate Services). No Canadian Flint company was found in the federal/provincial registry search. HQ: YC lists Vancouver (in Dec 2022 it listed San Francisco); job posts hire in Vancouver or remote in Canada, and the only US address is the Menlo Park one on the legal pages, which could not be confirmed as a staffed office, so HQ is left empty under the Canadian-team-with-Delaware-entity precedent. FOUNDING YEAR: 2020 for the YC S20 batch; YC's 2022 page said 2021 and the company and YC now say 2024, and withflint.com was already a healthcare staffing site by March 2022. FUNDING: standard YC deal plus a $4M round stated in the company's YC job postings; one aggregator snippet claims '$8M+ raised' (Series A), which could not be traced to the company and is not recorded."
+    }
+  },
+  {
+    "id": "nototo",
+    "name": "Nototo",
+    "website": "https://nototo.app",
+    "description": "Nototo is a visual workspace that puts notes, wiki pages and tasks on one zoomable map instead of in folders. It draws on the memory-palace idea of recalling information by location. The founders first built it for their own class notes, then aimed it at personal and team note-taking.",
+    "hq_city": "",
+    "hq_region": "",
+    "hq_country": "US",
+    "industry": "Consumer",
+    "stage": "Pre-Seed",
+    "status": "Inactive",
+    "founding_year": 2019,
+    "yc_batch": "S'20",
+    "icon_url": "https://nototo.app/favicon.ico",
+    "founders": [
+      {
+        "id": "chen-wang",
+        "name": "Chen Wang",
+        "role": "Co-Founder & CEO",
+        "linkedin": "https://www.linkedin.com/in/userchenwang/",
+        "x_url": "https://x.com/___________chen",
+        "wikipedia_url": "",
+        "bio": "Co-founder and CEO of Nototo. Born in China, Chen Wang moved to Canada with family at age 10. Chen studied electrical engineering at the University of British Columbia, meeting co-founder Austa Jiang in first year, then left UBC in 2020 to work on startups full time in San Francisco. After Nototo, Chen built Homeroom (an audio-room home-screen widget), Tapioca (an audio social app), Steno (local real-time dictation) and Dubbie (an open-source dubbing editor). Chen's site also lists meeting-notes and real-time dictation work for Notion.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of British Columbia",
+        "canadian_institutions": [
+          "University of British Columbia"
+        ],
+        "canadian_city": "Vancouver, BC"
+      },
+      {
+        "id": "austa-jiang",
+        "name": "Austa Jiang",
+        "role": "Co-Founder & CTO",
+        "linkedin": "https://www.linkedin.com/in/austajiang/",
+        "x_url": "https://x.com/JiangAusta",
+        "wikipedia_url": "",
+        "bio": "Co-founder and CTO of Nototo. Austa Jiang studied electrical engineering at the University of British Columbia, met co-founder Chen Wang there in first year, and built Nototo with Wang while both were UBC students. Crunchbase lists the UBC electrical engineering program as ending in 2021.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of British Columbia",
+        "canadian_institutions": [
+          "University of British Columbia"
+        ],
+        "canadian_city": "Vancouver, BC"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2020",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 150000,
+        "amount_display": "$150K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Y Combinator"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.ycombinator.com/companies/nototo"
+        ],
+        "notes": "Standard YC deal (Summer 2020 batch). No other round disclosed and no valuation."
+      }
+    ],
+    "capital_raised_usd": 150000,
+    "capital_raised_display": "$150K",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.ycombinator.com/companies/nototo",
+        "https://nototo.app",
+        "https://nototo.app/js/app.6cbe05aa.js",
+        "https://web.archive.org/web/20201018002848/https://www.nototo.app/js/app.0ad60ab6.js",
+        "https://web.archive.org/web/20240629124050/https://nototo.app/js/app.c1fed15b.js",
+        "https://icis.corp.delaware.gov/ecorp/entitysearch/NameSearch.aspx",
+        "https://ised-isde.canada.ca/cbr/srch/api/v1/search?q=Nototo",
+        "https://www.chenwang.ca/",
+        "https://betakit.com/11-canadian-startups-at-y-combinators-summer-2020-demo-day/",
+        "https://eyeondesign.aiga.org/the-ancient-art-of-the-memory-palace-now-exists-in-app-form/",
+        "https://boingboing.net/2020/01/22/nototo-memory-palace-style-n.html",
+        "https://www.crunchbase.com/person/austa-jiang",
+        "https://www.crunchbase.com/organization/nototo"
+      ],
+      "last_verified": "",
+      "notes": "Found by the YC Summer 2020 (S'20) sweep. FOUNDER: CEO Chen Wang and CTO Austa Jiang met in their first year at the University of British Columbia and were completing electrical engineering degrees there when they launched Nototo (BetaKit, Sep 2020). AIGA Eye on Design (June 2020) calls them 'both electrical engineering students at the University of British Columbia'. Chen Wang's own site says Chen moved to Canada at age 10 and majored in electrical engineering at UBC before dropping out and moving to SF in 2020. That is several years of UBC study plus Canadian schooling from age 10. Austa Jiang was a current UBC student in 2020. Crunchbase, seen only in a search snippet (the page returns 403), lists the program ending in 2021, so degree completion is unconfirmed but not needed. CAP TABLE: Delaware's registry lists NOTOTO, INC. (file 7692639), a domestic corporation incorporated 2019-11-07 with Legalinc Corporate Services as registered agent. The app's footer read 'Nototo, Inc.' in October 2020 (Wayback copy of the app bundle). The June 2024 terms named 'Nototo, Inc.' under California law. Since a redeploy in August 2024 (favicon last-modified 2024-08-06), the terms and privacy policy name 'Steiner Waller, LLC'. Delaware lists that as a domestic LLC (file 4545938, formation date 2024-08-02, same agent); its link to Nototo, Inc. is not documented. Canada's Business Registries return no Nototo entity. Added under the Canadian-team-with-Delaware-entity precedent. HQ: YC lists Vancouver and no US office is published. Chen Wang moved to SF in 2020, but no Nototo address there is known, so hq_city and hq_region are empty. STATUS: YC lists Nototo as Inactive and Chen Wang's site lists it under past work; nototo.app still loads. FUNDING: only the standard YC deal ($150K for the 2019-2020 batches); no other round found (a loot-drop.io aggregator's '$500K burned' figure is unverified and ignored)."
+    }
+  },
+  {
+    "id": "foreword",
+    "name": "Foreword",
+    "website": "https://www.foreword.live",
+    "description": "Marketplace for live, online workshops for startup and company teams. HR and people leaders booked vetted facilitators for manager training, communication, DEI, wellness and other soft-skills sessions, bought one at a time or through an unlimited subscription. The company is no longer operating.",
+    "hq_city": "San Francisco",
+    "hq_region": "CA",
+    "hq_country": "US",
+    "industry": "Enterprise",
+    "stage": "Pre-Seed",
+    "status": "Inactive",
+    "founding_year": 2020,
+    "yc_batch": "S'20",
+    "icon_url": "https://bookface-images.s3.amazonaws.com/small_logos/ee2a1412c586cb96ef9e0abb7d5ffbc2fba2b919.png",
+    "founders": [
+      {
+        "id": "malea-gadoury",
+        "name": "Malea Gadoury",
+        "role": "Co-Founder",
+        "linkedin": "https://www.linkedin.com/in/maleagadoury",
+        "x_url": "https://x.com/maleagadoury",
+        "wikipedia_url": "",
+        "bio": "Co-founder of Foreword (YC S20) from 2020 to 2022. Earned a bachelor's degree in graphic design from the Université du Québec à Montréal (UQAM) in 2007, after a certificate in digital media from Collège Édouard-Montpetit (2004). Worked as a graphic designer and art director at Inpix, then as a UI designer and assistant creative director at 17FEET, led UX for Google+ and then Firebase at Google (2012–2018), and was design director at Wonderschool. Since 2023 a principal designer for growth and product at ClassDojo.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "Université du Québec à Montréal",
+        "canadian_institutions": [
+          "Université du Québec à Montréal",
+          "Collège Édouard-Montpetit"
+        ],
+        "canadian_city": "Montreal, QC"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2020",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 150000,
+        "amount_display": "$150K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Y Combinator"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.ycombinator.com/companies/foreword"
+        ],
+        "notes": "Standard YC deal (Summer 2020 batch)."
+      }
+    ],
+    "capital_raised_usd": 150000,
+    "capital_raised_display": "$150K",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.ycombinator.com/companies/foreword",
+        "https://foundertrace.com/founders/malea-gadoury/",
+        "https://foundertrace.com/companies/foreword/",
+        "https://foundertrace.com/founders/brian-park/",
+        "https://foundertrace.com/founders/jake-harding/",
+        "https://web.archive.org/web/20210617223103/https://www.foreword.live/privacy-policy",
+        "https://web.archive.org/web/20210922210222/https://www.foreword.live/blog-authors/malea-gadoury",
+        "https://x.com/maleagadoury",
+        "https://www.cbinsights.com/company/foreword/financials",
+        "https://icis.corp.delaware.gov/ecorp/entitysearch/NameSearch.aspx"
+      ],
+      "last_verified": "",
+      "notes": "Found by the YC Summer 2020 (S'20) sweep. FOUNDER: Malea Gadoury completed a bachelor's degree in graphic design at the Université du Québec à Montréal in 2007 and a digital media certificate at Collège Édouard-Montpetit in 2004 (FounderTrace, from her public profile; YC lists UQAM). She was a Foreword co-founder from April 2020 to October 2022 and her YC bio reads 'former startup founder (YC S20)'. The degree has no third source beyond these two. Co-founders Brian Park (CEO; Occidental and Hamilton College, San Francisco University High School) and Jake Harding (CTO; University of Michigan) have no known Canadian link. CAP TABLE: the archived privacy policy (June 2021) and site footer name Foreword, Inc.; Delaware's registry shows a FOREWORD, INC. incorporated 2020-03-05 (file 7885692, agent Corporation Service Company), which fits the company's name and timing but is not explicitly tied to it (another FOREWORD, INC. dates from 2004). US HQ, so added. HQ: San Francisco per YC. STATUS: YC lists it as Inactive; foreword.live no longer resolves; the last archived pages are from August 2022 and both founders left in October 2022. Founding year 2020 per YC (CEO Brian Park's profile starts in November 2019). FUNDING: only the standard YC deal is documented. CB Insights shows $500K over two rounds including a $0.5M convertible note dated 2020-01-01; that aggregator figure is unconfirmed and not recorded."
+    }
+  },
+  {
+    "id": "inspectify",
+    "name": "Inspectify",
+    "website": "https://www.inspectify.com",
+    "description": "Inspection and valuation platform for property owners and lenders. Inspectify schedules and manages home, property and rental inspections and valuations through a network of independent inspectors, and its reporting software captures standardized property data in the field instead of static PDF reports. Customers include real estate investors, property managers, lenders, insurers and brokerages.",
+    "hq_city": "Seattle",
+    "hq_region": "WA",
+    "hq_country": "US",
+    "industry": "Enterprise",
+    "stage": "Series A",
+    "status": "Private",
+    "founding_year": 2019,
+    "yc_batch": "S'20",
+    "icon_url": "https://cdn.prod.website-files.com/6242bf39bce3e6a7a5c97390/6242bf39bce3e6fb2fc973eb_favicon%203.png",
+    "founders": [
+      {
+        "id": "denis-bellavance",
+        "name": "Denis Bellavance",
+        "role": "Co-Founder & CTO",
+        "linkedin": "https://www.linkedin.com/in/denis-bellavance",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Co-founder and CTO of Inspectify. Earned a bachelor's degree in computer engineering (robotics and AI) from the Université de Sherbrooke in 2009, with co-op terms at the Communications Security Establishment of Canada, Autodesk and Adacel. Spent four years as a software development engineer at Amazon, then co-founded Seattle lunch-delivery startup Peach and was its CTO (2014–2018), before engineering leadership roles as a senior software engineering manager at Zillow and head of engineering at Loftium.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "Université de Sherbrooke",
+        "canadian_institutions": [
+          "Université de Sherbrooke"
+        ],
+        "canadian_city": "Sherbrooke, QC"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2020",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 150000,
+        "amount_display": "$150K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Y Combinator"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.ycombinator.com/companies/inspectify"
+        ],
+        "notes": "Standard YC deal (Summer 2020 batch)."
+      },
+      {
+        "date": "2020-11",
+        "round": "Seed",
+        "kind": "funding",
+        "amount_usd": 1850000,
+        "amount_display": "$1.85M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.inspectify.com/blog/closing-our-8m-series-a-to-accelerate-the-api-for-the-home",
+          "https://www.geekwire.com/2021/rethinking-home-inspections-zillow-and-flyhomes-vets-land-8m-for-seattle-startup-inspectify/"
+        ],
+        "notes": "Not announced. The CEO's Series A post says the company 'closed our pursuant seed round in November 2020' without an amount. GeekWire put total funding at $10M after the $8M Series A, so this row is the $1.85M remainder after the $150K YC deal; investors undisclosed."
+      },
+      {
+        "date": "2021-11-29",
+        "round": "Series A",
+        "kind": "funding",
+        "amount_usd": 8000000,
+        "amount_display": "$8M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Nine Four Ventures"
+        ],
+        "other_investors": [
+          "Foundation Capital",
+          "Munich Re Ventures",
+          "Redfin",
+          "Socially Financed",
+          "Chase Gilbert",
+          "Nichole Wischoff",
+          "Guy Gal",
+          "Josh Stech",
+          "Tushar Garg",
+          "Darren Nix"
+        ],
+        "source_urls": [
+          "https://www.inspectify.com/blog/closing-our-8m-series-a-to-accelerate-the-api-for-the-home",
+          "https://www.geekwire.com/2021/rethinking-home-inspections-zillow-and-flyhomes-vets-land-8m-for-seattle-startup-inspectify/",
+          "https://www.globenewswire.com/news-release/2021/11/29/2342432/0/en/Inspectify-Secures-8-Million-in-Series-A-Funding.html"
+        ],
+        "notes": "Led by Nine Four Ventures (Kurt Ramirez joined the board). Munich Re Ventures invested through its HSB Fund. Angels were proptech founders and executives from Built Technologies, Side, Sundae, Flyhomes and Steadily."
+      },
+      {
+        "date": "2023-07-24",
+        "round": "Venture",
+        "kind": "funding",
+        "amount_usd": 5760000,
+        "amount_display": "$5.76M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Fundrise"
+        ],
+        "other_investors": [
+          "Nine Four Ventures",
+          "Munich Re Ventures",
+          "Foundation Capital",
+          "DivcoWest Ventures"
+        ],
+        "source_urls": [
+          "https://www.geekwire.com/2023/inspectify-which-sells-software-for-property-inspection-services-lands-5-7m/",
+          "https://ninefourventures.substack.com/p/why-we-re-invested-in-inspectify",
+          "https://fundrise.com/education/investment-in-inspectify"
+        ],
+        "notes": "Led by Fundrise, which said it put in $4M alongside follow-on investments from existing investors (Fundrise page via search snippet; the page is behind a bot check). No round letter stated, so labelled Venture."
+      },
+      {
+        "date": "2024-10",
+        "round": "Venture",
+        "kind": "funding",
+        "amount_usd": 5260000,
+        "amount_display": "$5.26M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Munich Re Ventures"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://fintech.global/?p=179293",
+          "https://www.geekwire.com/2024/seattle-home-inspection-services-startup-inspectify-raises-5-3m/"
+        ],
+        "notes": "Reported as $5.26M (FinTech Global, Coverager) and $5.3M (GeekWire, Oct 30, 2024). Mostly from Munich Re Ventures, which became the largest external shareholder; managing director Matt McElhattan joined the board. No round letter stated, so labelled Venture (CB Insights and Seedtable label it differently)."
+      },
+      {
+        "date": "",
+        "round": "Venture",
+        "kind": "funding",
+        "amount_usd": 1980000,
+        "amount_display": "$1.98M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.geekwire.com/2024/seattle-home-inspection-services-startup-inspectify-raises-5-3m/",
+          "https://fintech.global/?p=179293"
+        ],
+        "notes": "Not announced. GeekWire (Oct 2024) and FinTech Global say Inspectify has raised about $23M to date; this row is the gap between that total and the itemised rounds ($21.02M). Date, round and investors unknown."
+      }
+    ],
+    "capital_raised_usd": 23000000,
+    "capital_raised_display": "$23M",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.ycombinator.com/companies/inspectify",
+        "https://www.inspectify.com",
+        "https://www.inspectify.com/company/privacy-policy",
+        "https://www.inspectify.com/blog/closing-our-8m-series-a-to-accelerate-the-api-for-the-home",
+        "https://www.geekwire.com/2021/rethinking-home-inspections-zillow-and-flyhomes-vets-land-8m-for-seattle-startup-inspectify/",
+        "https://www.geekwire.com/2023/inspectify-which-sells-software-for-property-inspection-services-lands-5-7m/",
+        "https://www.geekwire.com/2024/seattle-home-inspection-services-startup-inspectify-raises-5-3m/",
+        "https://ninefourventures.substack.com/p/why-we-re-invested-in-inspectify",
+        "https://fundrise.com/education/investment-in-inspectify",
+        "https://fintech.global/?p=179293",
+        "https://www.globenewswire.com/news-release/2021/11/29/2342432/0/en/Inspectify-Secures-8-Million-in-Series-A-Funding.html",
+        "https://foundertrace.com/founders/denis-bellavance/",
+        "https://foundertrace.com/companies/inspectify/",
+        "https://theorg.com/org/inspectify/org-chart/denis-bellavance",
+        "https://techcrunch.com/2020/08/03/founded-by-a-lifelong-house-flipper-inspectify-is-a-marketplace-for-home-inspections-and-repairs",
+        "https://icis.corp.delaware.gov/ecorp/entitysearch/NameSearch.aspx"
+      ],
+      "last_verified": "",
+      "notes": "Found by the YC Summer 2020 (S'20) sweep. FOUNDER: CTO Denis Bellavance completed a bachelor's degree in computer engineering (robotics and AI) at the Université de Sherbrooke in 2009 (FounderTrace from his public profile; TheOrg in a search snippet; YC lists Sherbrooke), with co-op internships at the Communications Security Establishment of Canada (2007), Autodesk and Adacel. GeekWire calls him co-founder and CTO. CEO Josh Jensen (MIT M.S. and MBA 2016, Iowa State, Michigan) and co-founder Taylor Zwisler (head of customer success, USC; left in December 2021) have no known Canadian link. CAP TABLE: the privacy policy names Inspectify, Inc. (DMCA agent at a Suite 600 office on Yesler Way, Seattle) and the site footer reads 'Copyright © Inspectify Inc.'; Delaware's registry shows INSPECTIFY, INC. incorporated 2020-06-10 (file 3042138, agent Telos Legal Corp.). The terms choose California law with Seattle (King County) courts. HQ: Seattle per YC, GeekWire and the privacy policy. Founded 2019 (YC, GeekWire). FUNDING: YC deal; a seed round closed November 2020 (amount derived from GeekWire's $10M total after the Series A); $8M Series A led by Nine Four Ventures (Nov 29, 2021); $5.76M led by Fundrise (July 2023); $5.26M led by Munich Re Ventures (October 2024, reported as $5.3M by GeekWire). GeekWire and FinTech Global put total funding at about $23M, so the $1.98M gap to the itemised rounds is recorded as one undated undisclosed row. Other trackers differ (CB Insights $19.46M over six rounds; Dealroom about $32.8M). Stage is Series A, the last lettered round; the 2023 and 2024 rounds carry no stated letter."
+    }
+  },
+  {
+    "id": "sonar",
+    "name": "Sonar",
+    "website": "https://sonar.app",
+    "description": "Mobile social app where friends build and visit shared 3D worlds together, play games, listen to music and hang out, with playable 3D emoji NFTs called Mojis as avatars. Aave Companies acquired it in December 2022 to build social mobile apps on the Lens Protocol.",
+    "hq_city": "San Francisco",
+    "hq_region": "CA",
+    "hq_country": "US",
+    "industry": "Consumer",
+    "stage": "Pre-Seed",
+    "status": "Acquired",
+    "founding_year": 2020,
+    "yc_batch": "S'20",
+    "icon_url": "https://bookface-images.s3.amazonaws.com/small_logos/fdd8edad75c96a21a6266ba7aa2e889bdc981e4e.png",
+    "founders": [
+      {
+        "id": "leo-cho",
+        "name": "Leo Cho",
+        "role": "Co-Founder",
+        "linkedin": "https://www.linkedin.com/in/biocho",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Co-founder of Sonar (YC S20) from 2020 to 2022; Aave Companies acquired Sonar in December 2022. Earned a B.Sc. in computer science from the University of British Columbia. Previously a software engineer at Secret and at Kamcord (YC S12), then a software engineer and senior software engineer at Vancouver procurement-software company Procurify (2017–2020). After Sonar, a senior and then staff software engineer at Rippling (2022–2026).",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of British Columbia",
+        "canadian_institutions": [
+          "University of British Columbia"
+        ],
+        "canadian_city": "Vancouver, BC"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2020",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 150000,
+        "amount_display": "$150K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Y Combinator"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.ycombinator.com/companies/sonar"
+        ],
+        "notes": "Standard YC deal (Summer 2020 batch)."
+      },
+      {
+        "date": "2022-12-05",
+        "round": "Acquired",
+        "kind": "event",
+        "amount_usd": null,
+        "amount_display": "Undisclosed",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [],
+        "source_urls": [
+          "https://decrypt.co/116443/aave-companies-acquires-social-metaverse-developer-sonar",
+          "https://www.theblock.co/post/192247/aave-acquires-web3-social-gaming-app-sonar-to-expand-lens-protocol",
+          "https://www.mofo.com/resources/news/221208-mofo-advises-sonar-in-sale-to-aave-companies",
+          "https://www.ycombinator.com/companies/sonar"
+        ],
+        "notes": "Terms undisclosed. Co-founders Ben South Lee (SVP of product and design) and Randolph Lee (principal engineer) and other team members joined Aave Companies to build social mobile apps on the Lens Protocol. Aave Companies was later renamed Avara; YC lists the acquirer as Avara Labs. Morrison Foerster advised Sonar.",
+        "acquirer": "Aave Companies"
+      }
+    ],
+    "capital_raised_usd": 150000,
+    "capital_raised_display": "$150K",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.ycombinator.com/companies/sonar",
+        "https://foundertrace.com/founders/leo-cho/",
+        "https://foundertrace.com/companies/sonar/",
+        "https://foundertrace.com/founders/benjamin-south-lee/",
+        "https://foundertrace.com/founders/randolph-lee/",
+        "https://foundertrace.com/founders/armand-s/",
+        "https://www.crunchbase.com/organization/sonar-9804",
+        "https://web.archive.org/web/20210306175039/https://sonar.app/tos",
+        "https://web.archive.org/web/20230403163730/https://sonar.app/privacy",
+        "https://decrypt.co/116443/aave-companies-acquires-social-metaverse-developer-sonar",
+        "https://www.theblock.co/post/192247/aave-acquires-web3-social-gaming-app-sonar-to-expand-lens-protocol",
+        "https://www.mofo.com/resources/news/221208-mofo-advises-sonar-in-sale-to-aave-companies",
+        "https://threadreaderapp.com/thread/1458108054101135370",
+        "https://www.cbinsights.com/company/get-sonar/financials",
+        "https://icis.corp.delaware.gov/ecorp/entitysearch/NameSearch.aspx"
+      ],
+      "last_verified": "",
+      "notes": "Found by the YC Summer 2020 (S'20) sweep. FOUNDER: Leo Cho completed a B.Sc. in computer science at the University of British Columbia (FounderTrace from his public profile; YC lists UBC; no graduation year found) and was a software engineer, then senior software engineer, at Vancouver-based Procurify from 2017 to 2020. FounderTrace and Crunchbase (search snippet, as 'Bio (Leo) Cho') list him as a Sonar co-founder from 2020 to November 2022; he did not join Aave and went to Rippling. Co-founders Benjamin South Lee (CEO, UC San Diego), Randolph Lee (CTO, UC San Diego) and Armand S. (growth, Georgia State) have no known Canadian link. CAP TABLE: the terms of service and privacy policy (both last updated 01/15/2021) name Sonar, Inc., with California governing law and a San Francisco notice address; the jurisdiction is not stated. Delaware's name search for 'Sonar, Inc.' returns more than 50 entities and no confirmed match (a SONAR LABS, INC. incorporated 2020-05-26 is not linked to the company). US HQ, entity unconfirmed, so added. Acquired by Aave Companies (later renamed Avara) on December 5, 2022. HQ: San Francisco per YC and Morrison Foerster. sonar.app returns 403 to plain requests, so the icon is YC's logo. FUNDING: only the standard YC deal is recorded. Sonar was in Alliance's Accelerator Cohort 6 (the first web3 games cohort, announced Nov 9, 2021), with no amount disclosed; CB Insights shows $750K over three rounds, including a seed dated 2021-11-09 with Alliance as investor, which is unconfirmed and not recorded."
+    }
+  },
+  {
+    "id": "jam-gg",
+    "name": "Jam.gg",
+    "website": "https://jam.gg",
+    "description": "Browser-based social gaming platform for playing multiplayer games online with friends, combining cloud game streaming with video chat and face filters. It launched in 2021 as Piepacker, a free retro cloud-gaming service, added PC indie and board games, and was renamed Jam.gg in 2022.",
+    "hq_city": "",
+    "hq_region": "",
+    "hq_country": "US",
+    "industry": "Consumer",
+    "stage": "Series A",
+    "status": "Inactive",
+    "founding_year": 2020,
+    "yc_batch": "S'20",
+    "icon_url": "https://bookface-images.s3.amazonaws.com/small_logos/dc264b0b6f839f5faf89e3ec342647c95c5e075c.png",
+    "founders": [
+      {
+        "id": "benjamin-devienne",
+        "name": "Benjamin Devienne",
+        "role": "Co-Founder & CEO",
+        "linkedin": "https://www.linkedin.com/in/benjamindevienne/",
+        "x_url": "https://x.com/benjaryu",
+        "wikipedia_url": "",
+        "bio": "Co-founder and CEO of Jam.gg (formerly Piepacker). Studied applied mathematics in a graduate program at the Université de Montréal (an M.Sc. that began as a PhD), with a visiting-scientist stint at MIT as a UdeM PhD exchange student, and held research and lecturing roles at UdeM from 2011 to 2017; in 2012 Devienne led the In-Virtuo Lab, a virtual-world research observatory hosted by HEC Montréal, and spoke at TEDxUdeM. Worked in game analytics at EA and Ubisoft, built the data science team at Gameloft, then was Head of Analytics at Facebook and Head of Research at Twitch before co-founding Piepacker in 2020. Co-founded Onibi, spun out of Jam.gg, in 2023.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "Université de Montréal",
+        "canadian_institutions": [
+          "Université de Montréal"
+        ],
+        "canadian_city": "Montreal, QC"
+      },
+      {
+        "id": "jules-testard",
+        "name": "Jules Testard",
+        "role": "Co-Founder & CTO",
+        "linkedin": "https://www.linkedin.com/in/julestestard/",
+        "x_url": "https://x.com/julestestard",
+        "wikipedia_url": "",
+        "bio": "Co-founder and CTO of Jam.gg (formerly Piepacker). Earned a B.Sc. Honours in computer science at McGill University (2009–2013), then did PhD research in computer science at UC San Diego, working on the SQL++ query processor of the FORWARD project. Software engineer at AWS, Docker and Madhive before co-founding Piepacker in 2020; founded GCast in 2025.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "McGill University",
+        "canadian_institutions": [
+          "McGill University"
+        ],
+        "canadian_city": "Montreal, QC"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2020",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 150000,
+        "amount_display": "$150K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Y Combinator"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.ycombinator.com/companies/jam-gg"
+        ],
+        "notes": "Standard YC deal (Summer 2020 batch). Le Figaro (June 2021) reported that Y Combinator held 7% of Piepacker."
+      },
+      {
+        "date": "2021-06",
+        "round": "Seed",
+        "kind": "funding",
+        "amount_usd": 3000000,
+        "amount_display": "$3M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [
+          "Makers Fund",
+          "Kima Ventures",
+          "V13 Invest (FDJ x Serena)",
+          "Bpifrance"
+        ],
+        "source_urls": [
+          "https://www.pocketgamer.biz/social-gaming-platform-piepacker-12-million-series-a/",
+          "https://www.gamesindustry.biz/piepacker-raises-usd12m-in-funding-round",
+          "https://www.lefigaro.fr/secteur/high-tech/jeux-video-ne-aux-etats-unis-piepacker-veut-devenir-une-pepite-de-la-french-tech-20210615"
+        ],
+        "notes": "Seed round of $3M announced in June 2021 (PocketGamer.biz, GamesIndustry.biz). Le Figaro (June 15, 2021) itemised close to EUR 1M from Kima Ventures, Serena Capital with La Francaise des Jeux, the Rothschild family and Bpifrance, plus $2.1M from Makers Fund. No lead named."
+      },
+      {
+        "date": "2021-10",
+        "round": "Series A",
+        "kind": "funding",
+        "amount_usd": 12000000,
+        "amount_display": "$12M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "LEGO Ventures"
+        ],
+        "other_investors": [
+          "Makers Fund",
+          "V13 Invest (FDJ x Serena)"
+        ],
+        "source_urls": [
+          "https://www.mynewsdesk.com/uk/bastion-uk/pressreleases/piepacker-raises-$12m-in-series-a-funding-led-by-lego-ventures-3138260",
+          "https://www.gamesindustry.biz/piepacker-raises-usd12m-in-funding-round",
+          "https://gamesbeat.com/piepacker-raises-12m-in-funding-round-led-by-lego-ventures/"
+        ],
+        "notes": "Series A led by LEGO Ventures with Makers Fund, V13 Invest and unnamed others (press release, Oct 2021). The release says it brought total funds raised to $15 million in one year, i.e. the $3M seed plus this round. No valuation disclosed."
+      }
+    ],
+    "capital_raised_usd": 15150000,
+    "capital_raised_display": "$15.15M",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.ycombinator.com/companies/jam-gg",
+        "https://www.ycombinator.com/founders/benjamin-devienne",
+        "https://foundertrace.com/founders/jules-testard/",
+        "https://foundertrace.com/founders/benjamin-devienne/",
+        "https://www.youtube.com/watch?v=EJJy4yQc7XA",
+        "https://www.sciencepresse.qc.ca/actualite/2012/03/05/benjamin-devienne-chercheur-mondes-virtuels",
+        "https://www.lefigaro.fr/secteur/high-tech/jeux-video-ne-aux-etats-unis-piepacker-veut-devenir-une-pepite-de-la-french-tech-20210615",
+        "https://www.sudouest.fr/economie/gironde-une-star-de-la-tech-de-la-silicon-valley-de-retour-au-pays-3992636.php",
+        "https://icis.corp.delaware.gov/ecorp/entitysearch/NameSearch.aspx",
+        "https://www.pappers.fr/entreprise/piepacker-882922289",
+        "https://recherche-entreprises.api.gouv.fr/search?q=882922289",
+        "https://www.bodacc.fr/annonce/detail-annonce/A/20240246/3336",
+        "https://www.bodacc.fr/annonce/detail-annonce/A/20250063/2670",
+        "https://www.bodacc.fr/annonce/detail-annonce/B/20220095/1703",
+        "https://www.mynewsdesk.com/uk/bastion-uk/pressreleases/piepacker-raises-$12m-in-series-a-funding-led-by-lego-ventures-3138260",
+        "https://www.pocketgamer.biz/social-gaming-platform-piepacker-12-million-series-a/",
+        "https://www.gamesindustry.biz/piepacker-raises-usd12m-in-funding-round",
+        "https://gamesbeat.com/piepacker-raises-12m-in-funding-round-led-by-lego-ventures/",
+        "https://www.gamesindustry.biz/social-gaming-platform-piepacker-rebrands-to-jam-gg"
+      ],
+      "last_verified": "",
+      "notes": "Found by the YC Summer 2020 (S'20) sweep. FOUNDER: CTO Jules Testard qualifies through a McGill University B.Sc. Honours in computer science, 2009-2013 (profile data on FounderTrace/Crustdata: 'McGill University (B.Sc Honours, 2013)'; YC also lists McGill; a Peerlist resume snippet gives the same 2009-2013 dates). CEO Benjamin Devienne (French, born in Gironde per Sud Ouest) is listed as qualifying through several years in a Université de Montréal graduate program: YC lists University of Montreal, and the same profile data shows Applied Mathematics at UdeM, 'M.sc. (Started as a PhD)', an MIT 'Visiting Scientist (UdeM PhD exchange)' and UdeM research, data-analyst and guest-lecturer roles from 2011 to 2017; in 2012 Devienne ran the In-Virtuo Lab (HEC Montréal) and gave a TEDxUdeM talk. No thesis by Devienne is in UdeM's Papyrus repository, so completion of the M.Sc. is unconfirmed; Testard is the stronger tie. CAP TABLE: Piepacker Inc. is a Delaware corporation incorporated March 4, 2020 (Delaware registry, file 7883812, agent Registered Agent Solutions, Dover). Le Figaro (June 2021) says Piepacker was founded in the US in early 2020 by French expatriates and that Y Combinator holds 7%. The operating company, Piepacker SAS in Paris (SIREN 882 922 289, created April 16, 2020, six weeks after the Delaware Inc.), is registered as an SASU (single-shareholder SAS): its filings are 'Décision(s) de l'associé unique', and its capital rose from EUR 2,000 to EUR 7,002,000 in May 2022, after the Series A. A one-shareholder French subsidiary that received the round money points to Piepacker Inc. as sole shareholder and top of the cap table, but no filing naming the shareholder was found (French beneficial-owner data is restricted). Treated like the UK-subsidiary precedents (Rastro). HQ LEFT EMPTY: YC lists San Francisco, but the founders moved to France in 2020 and stayed (Le Figaro: 20 of 30 staff in France, fully remote); the operating company was registered in Paris, and the only US address found is the Delaware registered agent. STATUS: Inactive. YC lists it as Inactive; jam.gg and www.jam.gg no longer complete a TLS handshake (Dec 2026). The French SASU was placed in receivership (redressement judiciaire, BODACC Dec 20, 2024; cessation of payments Nov 14, 2024) and the case was converted to judicial liquidation (BODACC Mar 30, 2025). YC says the project split in 2023 into Jam and Onibi, with YC on both cap tables; Devienne left Jam.gg in May 2023 to run Onibi and Testard stayed until March 2025. FUNDING: standard YC deal (2020); $3M seed (June 2021; Makers Fund $2.1M plus about EUR 1M from Kima Ventures, Serena/FDJ, the Rothschild family and Bpifrance); $12M Series A led by LEGO Ventures (Oct 2021). The company stated $15M raised in 2021, matching seed plus Series A. The SASU also received a EUR 206,973 R&D repayable advance (2023), not counted. Icon left empty: the company site is down. ICON: YC's logo, since the company site is down."
     }
   }
 ]
