@@ -5109,10 +5109,25 @@
     "yc_batch": "",
     "founders": [
       {
+        "id": "thorben-scheidegger",
+        "name": "Thorben Scheidegger",
+        "role": "Co-Founder & COO",
+        "linkedin": "https://www.linkedin.com/in/thorbenscheidegger",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Co-founder and COO of Baselane. Bachelor of Commerce in finance and strategy, McGill University (2006-2010), and an MBA from Wharton (2015). Previously a principal at Boston Consulting Group, where Scheidegger worked with co-founder Mathias Korder, with a period in product and marketing strategy at Optimizely.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "McGill University",
+        "canadian_institutions": [
+          "McGill University"
+        ],
+        "canadian_city": "Montreal, QC"
+      },
+      {
         "id": "jad-yaghi",
         "name": "Jad Yaghi",
         "linkedin": "https://www.linkedin.com/in/jadyaghi",
-        "role": "Founder",
+        "role": "Co-Founder & CTO",
         "bio": "Co-founder and CTO of Baselane, software engineer with MBA from University of Toronto and experience leading engineering teams.",
         "canadian_connection_type": "education",
         "canadian_institution": "University of Toronto",
@@ -5120,7 +5135,8 @@
           "University of Toronto"
         ],
         "wikipedia_url": "",
-        "x_url": ""
+        "x_url": "",
+        "canadian_city": "Toronto, ON"
       }
     ],
     "funding_rounds": [
@@ -5189,7 +5205,10 @@
     ],
     "metadata": {
       "sources": [
-        "https://www.crunchbase.com/organization/baselane"
+        "https://www.crunchbase.com/organization/baselane",
+        "https://www.baselane.com/about",
+        "https://www.technest.io/tech-nest-podcast-episodes/rethinking-rental-property-finance-management-with-mathias-korder-ceo-of-baselane",
+        "https://www.crunchbase.com/person/thorben-scheidegger"
       ],
       "last_verified": "2026-08-14T12:00:00-08:00",
       "valuation_usd": null,
@@ -5197,7 +5216,7 @@
       "valuation_type": "post_money",
       "valuation_confidence": "medium",
       "valuation_source_url": "https://www.crunchbase.com/organization/baselane",
-      "notes": "Checked 2026-08-14 in full financing sweep — no new round/exit found."
+      "notes": "FOUNDERS: COO Thorben Scheidegger (McGill BCom, 2006-2010) and CTO Jad Yaghi (University of Toronto MBA) qualify. Scheidegger's school is from public profile data only; Crunchbase and TheOrg repeat it. The profile lists a 2008 exchange semester in Mexico, so McGill was the home university. Co-founder and CEO Mathias Korder (Trinity College in Hartford, INSEAD) has no known Canadian link. Checked 2026-08-14 in full financing sweep: no new round/exit found."
     },
     "capital_raised_usd": 42300000,
     "capital_raised_display": "$42.3M",
@@ -10992,7 +11011,7 @@
     "id": "cover",
     "legacy_id": "171",
     "name": "Cover",
-    "website": "https://cover.com",
+    "website": "",
     "description": "Mobile-first insurance platform for instant quotes and coverage through photo-based item insuring.",
     "hq_city": "San Francisco",
     "hq_region": "CA",
@@ -11002,7 +11021,7 @@
     "stage": "Series B",
     "status": "Inactive",
     "yc_batch": "W'16",
-    "icon_url": "https://cover.com/assets/images/favicon.svg",
+    "icon_url": "https://bookface-images.s3.amazonaws.com/small_logos/8d5863fab7cb599616673d64029382203c934c08.png",
     "founders": [
       {
         "id": "karn-saroya",
@@ -11041,62 +11060,127 @@
         "image_source_type": "university",
         "image_source_page": "https://hatchery.engineering.utoronto.ca/speakers/anand-dhilon/",
         "image_last_checked_at": "2026-09-01T20:30:00Z"
+      },
+      {
+        "id": "natalie-gray",
+        "name": "Natalie Gray",
+        "role": "Co-Founder & Head of Product and Design",
+        "linkedin": "https://ca.linkedin.com/in/natalieevagray/",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Natalie Gray co-founded Cover and led its product and design. Gray has a Bachelor of Commerce and a BA in mathematics from Queen's University, and earlier co-founded Stylekick, whose team joined Shopify in 2015.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "Queen's University",
+        "canadian_institutions": [
+          "Queen's University"
+        ],
+        "canadian_city": "Kingston, ON"
       }
     ],
     "funding_rounds": [
       {
-        "date": "2017-05-09",
-        "round": "Seed",
+        "date": "2016",
+        "round": "Pre-Seed",
         "kind": "funding",
-        "amount_usd": 1600000,
-        "amount_display": "$1.6M",
+        "amount_usd": 120000,
+        "amount_display": "$120K",
         "valuation_usd": null,
         "valuation_display": "",
         "lead_investors": [
-          "General Catalyst"
+          "Y Combinator"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.ycombinator.com/companies/cover"
+        ],
+        "notes": "Standard YC deal (Winter 2016 batch)."
+      },
+      {
+        "date": "2017-07-13",
+        "round": "Seed",
+        "kind": "funding",
+        "amount_usd": 3000000,
+        "amount_display": "$3M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [],
+        "source_urls": [
+          "https://techcrunch.com/2017/07/13/cover-raises-8-million-to-insure-your-belongings/"
+        ],
+        "notes": "Announced together with the Series A; TechCrunch called it previously undisclosed, so the round itself was earlier. Investors not named."
+      },
+      {
+        "date": "2017-07-13",
+        "round": "Series A",
+        "kind": "funding",
+        "amount_usd": 8000000,
+        "amount_display": "$8M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Social Capital"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://techcrunch.com/2017/07/13/cover-raises-8-million-to-insure-your-belongings/"
+        ],
+        "notes": "Arjun Sethi joined the board."
+      },
+      {
+        "date": "2018-10-02",
+        "round": "Series B",
+        "kind": "funding",
+        "amount_usd": 16000000,
+        "amount_display": "$16M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Tribe Capital"
         ],
         "other_investors": [
           "Y Combinator",
-          "Khosla Ventures"
+          "Social Capital",
+          "Exor",
+          "Samsung"
         ],
         "source_urls": [
-          "https://techcrunch.com/2017/05/09/cover-raises-1-6-million-to-make-in-law-units-easy-to-add-to-any-back-yard/"
+          "https://techcrunch.com/2018/10/02/cover-insurance/"
         ],
-        "notes": ""
+        "notes": "Brought the total to $27.1M."
       },
       {
-        "date": "2021-09-01",
-        "round": "Series B",
-        "kind": "funding",
-        "amount_usd": 60000000,
-        "amount_display": "$60M",
+        "date": "2022-06",
+        "round": "Wind Down",
+        "kind": "event",
+        "amount_usd": null,
+        "amount_display": "",
         "valuation_usd": null,
         "valuation_display": "",
-        "lead_investors": [
-          "Gigafund"
-        ],
-        "other_investors": [
-          "Valor Equity Partners",
-          "Founders Fund"
-        ],
+        "lead_investors": [],
+        "other_investors": [],
         "source_urls": [
-          "https://research.contrary.com/company/cover"
+          "https://www.theblock.co/post/173386/karn-saroya-raises-14-million-for-insurance-protocol-re-as-insurtech-platform-cover-is-wound-down"
         ],
-        "notes": ""
+        "notes": "Most staff were let go in June 2022 after funding and sale efforts failed, and policyholders were being moved to another insurer by September 2022."
       }
     ],
     "metadata": {
       "sources": [
-        "https://techcrunch.com/2021/10/28/cover-a-modular-home-builder-has-raised-a-60-million-series-b/",
-        "https://cover.com"
+        "https://www.ycombinator.com/companies/cover",
+        "https://techcrunch.com/2017/07/13/cover-raises-8-million-to-insure-your-belongings/",
+        "https://techcrunch.com/2018/10/02/cover-insurance/",
+        "https://www.theblock.co/post/173386/karn-saroya-raises-14-million-for-insurance-protocol-re-as-insurtech-platform-cover-is-wound-down",
+        "https://foundertrace.com/founders/natalie-gray/",
+        "https://icis.corp.delaware.gov/ecorp/entitysearch/NameSearch.aspx"
       ],
       "valuation_usd": null,
       "valuation_display": "",
       "last_verified": "2026-08-14T12:00:00-08:00",
-      "notes": "YC lists Cover (W16) as Inactive; cover.com now operated by an unrelated entity. Founder Karn Saroya now CEO of Re."
+      "notes": "This entry is the insurance company Cover Financial, Inc. (YC W'16), not the Los Angeles home builder also called Cover, whose $1.6M seed and $60M Series B were recorded here by mistake until the YC Winter 2016 sweep. CAP TABLE: Delaware's registry lists COVER FINANCIAL, INC. (file 5892629), incorporated November 30, 2015. FUNDING: $27.1M in total (TechCrunch, 2018), which matches the rounds listed. Wound down in 2022. cover.com is now operated by an unrelated company, so website is empty and the icon is YC's copy of the logo. Karn Saroya went on to found Re (also on this list), where Natalie Gray works on product and marketing."
     },
-    "capital_raised_usd": 61600000,
-    "capital_raised_display": "$61.6M"
+    "capital_raised_usd": 27120000,
+    "capital_raised_display": "$27.12M"
   },
   {
     "name": "CrateOS",
@@ -14059,14 +14143,14 @@
     "id": "embark",
     "legacy_id": "232",
     "name": "Embark",
-    "website": "https://embarktrucks.com",
+    "website": "",
     "description": "Autonomous vehicle software for long-haul trucking, went public on NASDAQ (EMBK) in 2021, acquired by Applied Intuition in 2023.",
     "hq_city": "San Francisco",
     "hq_region": "CA",
     "hq_country": "US",
     "founding_year": 2016,
     "industry": "Industrial",
-    "stage": "Series B",
+    "stage": "Series C",
     "status": "Acquired",
     "yc_batch": "W'16",
     "icon_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSfmWJv68Hs70Hl9k2FAjpCVz_imTe9nKOLUw&s",
@@ -14104,6 +14188,21 @@
           "University of Waterloo"
         ],
         "role": ""
+      },
+      {
+        "id": "michael-skupien",
+        "name": "Michael Skupien",
+        "role": "Co-Founder",
+        "linkedin": "https://linkedin.com/in/michael-sk",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Michael Skupien started Varden Labs, the self-driving shuttle company that became Embark, with Alex Rodrigues while both studied mechatronics engineering at the University of Waterloo. Skupien left Embark in 2017, completed the Waterloo degree in 2019 and later founded Bloomry.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Waterloo",
+        "canadian_institutions": [
+          "University of Waterloo"
+        ],
+        "canadian_city": "Waterloo, ON"
       }
     ],
     "funding_rounds": [
@@ -14161,6 +14260,32 @@
         "notes": ""
       },
       {
+        "date": "2019-09-25",
+        "round": "Series C",
+        "kind": "funding",
+        "amount_usd": 70000000,
+        "amount_display": "$70M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Tiger Global"
+        ],
+        "other_investors": [
+          "Sequoia Capital",
+          "DCVC",
+          "Y Combinator",
+          "SV Angel",
+          "Maven Ventures",
+          "OMERS Ventures",
+          "Mubadala Ventures"
+        ],
+        "source_urls": [
+          "https://www.gunder.com/en/news-insights/client-news/embark-trucks-raises-series-c-funding",
+          "https://www.freightwaves.com/news/embark-raises-70-million-opens-two-transfer-hubs-with-video"
+        ],
+        "notes": "Brought the total to $117M."
+      },
+      {
         "date": "2023-05-25",
         "round": "Acquired",
         "kind": "event",
@@ -14179,7 +14304,10 @@
     ],
     "metadata": {
       "sources": [
-        "https://techcrunch.com/2023/05/25/applied-intuition-to-buy-autonomous-trucking-spac-embark-for-71m/"
+        "https://techcrunch.com/2023/05/25/applied-intuition-to-buy-autonomous-trucking-spac-embark-for-71m/",
+        "https://www.freightwaves.com/news/embark-raises-70-million-opens-two-transfer-hubs-with-video",
+        "https://www.ycombinator.com/blog/embark-trucks-road-to-ipo",
+        "https://uwaterloo.ca/engineering/news/student-shuttle-startup-veers-self-driving-trucks"
       ],
       "valuation_usd": 71000000,
       "valuation_display": "$71M",
@@ -14188,10 +14316,10 @@
       "valuation_confidence": "",
       "valuation_as_of": "2023-06",
       "last_verified": "2026-03-24T20:03:37Z",
-      "notes": ""
+      "notes": "Started as Varden Labs (YC W'16). FOUNDER: Michael Skupien and Alex Rodrigues started the company before Brandon Moak joined, per the University of Waterloo; Skupien left in 2017. FUNDING: $117M in venture rounds. Cash from the November 2021 SPAC merger with Northern Genesis Acquisition Corp. II is not itemised, because the amount left after redemptions was not found. The old website no longer loads, so website is empty."
     },
-    "capital_raised_usd": 47125000,
-    "capital_raised_display": "$47.12M"
+    "capital_raised_usd": 117000000,
+    "capital_raised_display": "$117M"
   },
   {
     "id": "endaga",
@@ -14761,11 +14889,41 @@
     "yc_batch": "",
     "founders": [
       {
+        "id": "rami-karabibar",
+        "name": "Rami Karabibar",
+        "role": "Co-Founder & CEO",
+        "linkedin": "https://www.linkedin.com/in/rami-karabibar-2bb3ab45",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Co-founder and CEO of EvenUp. Started in electrical and computer engineering at McGill University and completed a Bachelor of Commerce there (Honours in Investment Management). Previously worked in investing and corporate development at Waymo, as a technology investor at Warburg Pincus and as a consultant at Bain & Company.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "McGill University",
+        "canadian_institutions": [
+          "McGill University"
+        ],
+        "canadian_city": "Montreal, QC"
+      },
+      {
+        "id": "raymond-mieszaniec",
+        "name": "Raymond Mieszaniec",
+        "role": "Co-Founder & COO",
+        "linkedin": "https://www.linkedin.com/in/mieszaniec",
+        "x_url": "https://x.com/mieszray",
+        "wikipedia_url": "",
+        "bio": "Co-founder and COO of EvenUp. Graduate of Simon Fraser University, where the program was mathematics and economics (2010-2015). Previously co-founded EquitySim, a simulation-based recruiting platform for finance students, and worked as a risk consultant at PwC in Hong Kong.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "Simon Fraser University",
+        "canadian_institutions": [
+          "Simon Fraser University"
+        ],
+        "canadian_city": "Burnaby, BC"
+      },
+      {
         "id": "saam-mashhad",
         "name": "Saam Mashhad",
-        "linkedin": "https://www.linkedin.com/in/saam-pousht-mashhad-47598639",
-        "role": "Founder",
-        "bio": "Co-founder and CPO of EvenUp, a practicing attorney who saw firsthand how case value is lost without proper tools.",
+        "linkedin": "https://www.linkedin.com/in/saam-mashhad-47598639",
+        "role": "Co-Founder & Chief of Product & Legal Operations",
+        "bio": "Co-founder of EvenUp and its Chief of Product & Legal Operations. Studied at McGill University and practised law before EvenUp, after seeing how case value is lost without proper tools.",
         "canadian_connection_type": "education",
         "canadian_institution": "McGill University",
         "canadian_institutions": [
@@ -14776,7 +14934,8 @@
         "photo_url": "https://www.evenuplaw.com/wp-content/uploads/saam.webp",
         "image_source_type": "company_website",
         "image_source_page": "https://www.evenuplaw.com/about/",
-        "image_last_checked_at": "2026-09-01T15:10:00Z"
+        "image_last_checked_at": "2026-09-01T15:10:00Z",
+        "canadian_city": "Montreal, QC"
       }
     ],
     "funding_rounds": [
@@ -14900,16 +15059,21 @@
         "https://www.evenuplaw.com/blog/evenup-2b-valuation/",
         "https://techcrunch.com/2024/10/15/litigation-tech-startup-evenup-raises-series-d/",
         "https://theorg.com/org/evenup/org-chart/saam-mashhad",
-        "https://www.evenuplaw.com/blog/evenup-series-b"
+        "https://www.evenuplaw.com/blog/evenup-series-b",
+        "https://www.evenuplaw.com/about/",
+        "https://www.goodmans.ca/insights/post/goodmans-tech-blog/personal-injury-ai-company-evenup-closes-50.5-million-series-b",
+        "https://www.techtimes.com/articles/263938/20210809/rami-karabibar-explains-why-now-is-the-right-time-to-be-investing-in-and-running-a-startup-in-the-technology-sector.htm",
+        "https://www.unite.ai/raymond-mieszaniec-co-founder-coo-of-evenup-interview-series/",
+        "https://www.evenuplaw.com/newsroom/evenup-2b-valuation/"
       ],
       "last_verified": "2026-12-01T10:30:00-08:00",
       "valuation_usd": 2000000000,
       "valuation_display": "$2B",
       "valuation_type": "post_money",
       "valuation_confidence": "medium",
-      "valuation_source_url": "https://techcrunch.com/2024/10/15/litigation-tech-startup-evenup-raises-series-d/",
+      "valuation_source_url": "https://fortune.com/2025/10/07/exclusive-evenup-raises-150-million-series-e-at-2-billion-valuation-as-ai-reshapes-personal-injury-law/",
       "valuation_as_of": "2025-10",
-      "notes": "Valuation source: Series D 2024. Checked 2026-12-01 in monthly sweep: no new round/exit found."
+      "notes": "FOUNDERS: all three co-founders named on EvenUp's About page have a Canadian university link. CEO Rami Karabibar: McGill BCom (Honours in Investment Management), confirmed by a Goodmans LLP post and a 2021 TechTimes profile; public profile data also lists a McGill BEng, but TechTimes says engineering came first and was left for commerce, so only the BCom is stated. COO Raymond Mieszaniec: Simon Fraser University (mathematics and economics, 2010-2015 per public profile data), school confirmed by the Goodmans post. Saam Mashhad: McGill. VALUATION: $2B+, from the Series E announcement of October 7, 2025. Checked 2026-12-01 in monthly sweep: no new round/exit found."
     },
     "capital_raised_usd": 370500000,
     "capital_raised_display": "$370M",
@@ -15895,6 +16059,51 @@
           "Cégep Limoilou"
         ],
         "canadian_city": "Quebec City, QC"
+      },
+      {
+        "id": "patrick-chandler",
+        "name": "Patrick Chandler",
+        "role": "Co-Founder & CMO",
+        "linkedin": "https://www.linkedin.com/in/patrick-chandler-b53a58b7",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Patrick Chandler is a co-founder of FightCamp (founded as Hykso). Chandler studied mechanical engineering at McGill University from 2012 to 2016, leaving one semester short of the degree to join Y Combinator, then built the company's punch-recognition algorithms before running its marketing and, later, its finances.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "McGill University",
+        "canadian_institutions": [
+          "McGill University"
+        ],
+        "canadian_city": "Montreal, QC"
+      },
+      {
+        "id": "alexandre-lapointe",
+        "name": "Alexandre Lapointe",
+        "role": "Co-Founder & VP Engineering",
+        "linkedin": "https://www.linkedin.com/in/alexandre-lapointe-030199a4",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Alexandre Lapointe is a co-founder and VP of Engineering at FightCamp (founded as Hykso). Lapointe holds a bachelor's degree in electrical engineering from the Université de Sherbrooke (2013) and previously wrote embedded software at Micrium.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "Université de Sherbrooke",
+        "canadian_institutions": [
+          "Université de Sherbrooke"
+        ],
+        "canadian_city": "Sherbrooke, QC"
+      },
+      {
+        "id": "jerome-soucy-rousseau",
+        "name": "Jerome Soucy Rousseau",
+        "role": "Co-Founder & COO",
+        "linkedin": "https://www.linkedin.com/in/jerome-soucy-rousseau-68249687",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Jerome Soucy Rousseau is a co-founder of FightCamp (founded as Hykso) and has led its operations. Soucy Rousseau holds a bachelor's degree in public communication from Université Laval (2011).",
+        "canadian_connection_type": "education",
+        "canadian_institution": "Université Laval",
+        "canadian_institutions": [
+          "Université Laval"
+        ],
+        "canadian_city": "Quebec City, QC"
       }
     ],
     "funding_rounds": [
@@ -15916,17 +16125,46 @@
         "notes": "Y Combinator Winter 2016 batch, as Hykso."
       },
       {
-        "date": "2021",
+        "date": "",
+        "round": "Seed",
+        "kind": "funding",
+        "amount_usd": 7880000,
+        "amount_display": "$7.88M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [],
+        "source_urls": [
+          "https://techcrunch.com/2021/06/30/fightcamp-punches-its-way-to-a-90m-round/"
+        ],
+        "notes": "Not announced. The company told TechCrunch it had raised $8M before the 2021 round; this is that figure less the $120K YC deal."
+      },
+      {
+        "date": "2021-06-30",
         "round": "Series B",
         "kind": "funding",
         "amount_usd": 90000000,
         "amount_display": "$90M",
         "valuation_usd": null,
         "valuation_display": "",
-        "lead_investors": [],
-        "other_investors": [],
-        "source_urls": [],
-        "notes": "Amount and lead not primary-sourced."
+        "lead_investors": [
+          "NEA",
+          "Connect Ventures"
+        ],
+        "other_investors": [
+          "Ilkka Paananen",
+          "Fritz Lanman",
+          "Usher",
+          "Katheryn Winnick",
+          "Mike Tyson",
+          "Floyd Mayweather",
+          "Georges St-Pierre",
+          "Francis Ngannou"
+        ],
+        "source_urls": [
+          "https://techcrunch.com/2021/06/30/fightcamp-punches-its-way-to-a-90m-round/"
+        ],
+        "notes": "Announced June 30, 2021. TechCrunch does not name the series."
       }
     ],
     "capital_raised_usd": 98000000,
@@ -15935,7 +16173,15 @@
       "valuation_usd": null,
       "valuation_display": "",
       "last_verified": "2026-08-20T17:00:00-08:00",
-      "notes": "Founded 2014 as Hykso; YC W16; rebranded to FightCamp in 2018. Two verified Canadian co-founders: Khalil Zahar (Quebec City; Laval + UofT) and Alexandre Marcotte St-Michel (Cégep Limoilou + Université de Sherbrooke), who goes by \"Alexandre Marcotte\" on the YC founder list. Marcotte is confirmed via the Université de Sherbrooke E-Volve Shell Eco-marathon team roster. A likely THIRD Canadian founder, Alexandre Lapointe (VP Engineering, also on that Sherbrooke roster), is not yet listed pending confirmation of co-founder status — YC names only Chandler, Marcotte and Zahar. BetaKit describes the company as \"Montréal-founded\" and \"Canadian-founded\". Fourth co-founder Tommy Duquette is American. YC lists HQ as Los Angeles; company site says Newport Beach. Series B amount is not primary-sourced."
+      "notes": "Founded 2014 as Hykso; YC W16; rebranded to FightCamp in 2018. FOUNDER: five Canadian co-founders are listed. The company's About page says Khalil Zahar teamed up with five co-founders: Alexandre Marcotte St-Michel, Alexandre Lapointe, Jerome Soucy Rousseau, Patrick Chandler and Tommy Duquette. YC names only Zahar, Chandler and Marcotte. Marcotte, who goes by 'Alexandre Marcotte' on YC, and Lapointe are both on the Université de Sherbrooke E-Volve Shell Eco-marathon team roster. Chandler's McGill study is on YC, and public profile data says it ended one semester short of the degree. Soucy Rousseau's Laval degree rests on public profile data alone. Chandler and Soucy Rousseau carry the titles on the About page; their profiles show later roles (CFO since 2024, and VP People and Operations since 2023). Duquette is American and is omitted. BetaKit describes the company as 'Montréal-founded'. CAP TABLE: HYKSO INC. is a Delaware corporation (file 5920993, December 28, 2015); Quebec's registry lists Hykso Inc. at a Costa Mesa, California address. HQ: YC says Los Angeles; the company site said Newport Beach. FUNDING: TechCrunch reported $90M in June 2021, led by NEA and Connect Ventures, on top of $8M raised before, for $98M in total.",
+      "sources": [
+        "https://www.ycombinator.com/companies/fightcamp",
+        "https://joinfightcamp.com/about-us",
+        "https://techcrunch.com/2021/06/30/fightcamp-punches-its-way-to-a-90m-round/",
+        "https://muraena.ai/profile/alexandre_lapointe_868d4aa7",
+        "https://icis.corp.delaware.gov/ecorp/entitysearch/NameSearch.aspx",
+        "https://ised-isde.canada.ca/cbr/srch/api/v1/search?q=hykso"
+      ]
     }
   },
   {
@@ -34331,7 +34577,7 @@
     "hq_city": "San Francisco",
     "hq_region": "CA",
     "hq_country": "US",
-    "founding_year": 2022,
+    "founding_year": 2021,
     "industry": "Health",
     "stage": "Series A",
     "status": "Private",
@@ -34351,7 +34597,22 @@
         "canadian_institutions": [
           "University of Toronto"
         ],
-        "role": ""
+        "role": "Co-Founder"
+      },
+      {
+        "id": "michael-bask-gill",
+        "name": "Michael \"Bask\" Gill",
+        "role": "Co-Founder",
+        "linkedin": "https://www.linkedin.com/in/hey-bask",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Co-founder of Power. BSc in Integrated Science and Mathematics, McMaster University. Previously head of growth at Setter, the Ontario home-services company where Gill met co-founder Brandon Li, and co-founder and CEO of the employment marketplace Peersight.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "McMaster University",
+        "canadian_institutions": [
+          "McMaster University"
+        ],
+        "canadian_city": "Hamilton, ON"
       }
     ],
     "funding_rounds": [
@@ -34407,12 +34668,17 @@
       "sources": [
         "https://withpower.com",
         "https://www.prnewswire.com/news-releases/power-exits-stealth-with-7-million-in-funding-led-by-footwork-and-crv-to-ensure-all-patients-have-access-to-clinical-trials-301614609.html",
-        "https://betakit.com/canadian-founded-power-closes-16-3-million-cad-series-a-to-connect-patients-with-clinical-trials/"
+        "https://betakit.com/canadian-founded-power-closes-16-3-million-cad-series-a-to-connect-patients-with-clinical-trials/",
+        "https://www.withpower.com/about/michael-gill",
+        "https://www.withpower.com/about-us",
+        "https://betakit.com/canadian-founded-healthtech-startup-power-emerges-from-stealth-with-7-million/",
+        "https://betakit.com/author/mike-gill/",
+        "https://icis.corp.delaware.gov/ecorp/entitysearch/NameSearch.aspx"
       ],
       "valuation_usd": null,
       "valuation_display": "",
       "last_verified": "2026-09-30T16:00:00-08:00",
-      "notes": ""
+      "notes": "FOUNDERS: both co-founders qualify. Michael \"Bask\" Gill: BSc in Integrated Science and Mathematics, McMaster University, per Power's own bio and a 2018 BetaKit author page. Brandon Li: University of Toronto. BetaKit calls both 'Canadian entrepreneurs'; citizenship is not relied on. They met at Setter, an Ontario company acquired by Thumbtack. FOUNDED: 2021 per BetaKit (both the 2022 and the 2024 articles) and the incorporation date. CAP TABLE: the site names Power Life Sciences Inc., San Francisco; Delaware lists POWER LIFE SCIENCES, INC., file 5933939, incorporated May 20, 2021."
     },
     "capital_raised_usd": 19000000,
     "capital_raised_display": "$19M"
@@ -36045,12 +36311,12 @@
     "legacy_id": "207",
     "name": "Re",
     "website": "https://re.xyz",
-    "description": "AI-powered platform from the Cover team, focused on intelligent automation and AI-driven business operations.",
+    "description": "Blockchain-based reinsurance platform from the team behind Cover. Investors deposit stablecoins that serve as collateral for reinsurance contracts written by licensed reinsurers.",
     "hq_city": "San Francisco",
     "hq_region": "CA",
     "hq_country": "US",
     "founding_year": 2022,
-    "industry": "AI",
+    "industry": "Crypto",
     "stage": "Series A",
     "status": "Private",
     "yc_batch": "",
@@ -36159,7 +36425,8 @@
     ],
     "metadata": {
       "sources": [
-        "https://re.ai"
+        "https://re.xyz",
+        "https://www.theblock.co/post/173386/karn-saroya-raises-14-million-for-insurance-protocol-re-as-insurtech-platform-cover-is-wound-down"
       ],
       "valuation_usd": null,
       "valuation_display": "",
@@ -47306,7 +47573,7 @@
         "name": "Ljubisa Bajic",
         "linkedin": "https://www.linkedin.com/in/ljubisa-bajic-1b3608",
         "role": "Founder",
-        "bio": "Co-founder of Tenstorrent, ex-director of IC design at AMD building revolutionary AI chip infrastructure.",
+        "bio": "Founder of Tenstorrent and its first CEO. Studied at the University of Toronto. Previously a director of IC design at AMD. Handed the CEO role to Jim Keller around the end of 2022, left in March 2023 and went on to found the Toronto AI chip company Taalas.",
         "canadian_connection_type": "education",
         "canadian_institution": "University of Toronto",
         "canadian_institutions": [
@@ -47317,7 +47584,23 @@
         "photo_url": "https://assets.swoogo.com/uploads/full/1534438-61dde53b3272a.png",
         "image_source_type": "conference",
         "image_source_page": "https://event.technologyreview.com/future-compute-2022/speaker/398816/ljubisa-bajic",
-        "image_last_checked_at": "2026-09-01T15:10:00Z"
+        "image_last_checked_at": "2026-09-01T15:10:00Z",
+        "canadian_city": "Toronto, ON"
+      },
+      {
+        "id": "ivan-hamer",
+        "name": "Ivan Hamer",
+        "role": "Co-Founder",
+        "linkedin": "https://www.linkedin.com/in/ivanhamer",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Co-founder of Tenstorrent, working on system software. BASc in Computer Engineering, University of Toronto (2000), where a student research project with Paul Chow built an FPGA-based DES code-breaking system, published in 1999. Previously spent nine years at Altera developing chip-design software, then worked as a consulting embedded engineer for AMD and others.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Toronto",
+        "canadian_institutions": [
+          "University of Toronto"
+        ],
+        "canadian_city": "Toronto, ON"
       }
     ],
     "funding_rounds": [
@@ -47455,15 +47738,19 @@
         "https://techcrunch.com/2025/01/13/ai-chip-startup-tenstorrent-raises-693m/",
         "https://tenstorrent.com/en/vision/tenstorrent-closes-693m-of-series-d-funding-led-by-samsung-securities-and-afw-partners",
         "https://www.crunchbase.com/person/ljubisa-bajic",
-        "https://betakit.com/hardware-startup-tenstorrent-raises-over-200-million-in-funding-claims-1-billion-valuation/"
+        "https://betakit.com/hardware-startup-tenstorrent-raises-over-200-million-in-funding-claims-1-billion-valuation/",
+        "https://www.eecg.utoronto.ca/~pc/research/fpga/des/",
+        "https://doi.org/10.1007/3-540-48059-5_3",
+        "https://eclipse.capital/company/tenstorrent",
+        "https://betakit.com/tenstorrent-founder-reveals-new-ai-chip-startup-taalas-with-50-million-in-funding/"
       ],
       "last_verified": "2026-10-19T12:00:00-07:00",
       "valuation_usd": 6200000000,
       "valuation_display": "$6.2B",
       "valuation_type": "post_money",
       "valuation_confidence": "medium",
-      "valuation_source_url": "https://techcrunch.com/2025/01/13/ai-chip-startup-tenstorrent-raises-693m/",
-      "notes": "Valuation is the $6.2B post-money of the Series E closed 19 October 2026, stated as post-money in the company’s own announcement. That is up from $2.6B in December 2024 — roughly 2.4x in under two years. The $2.7B previously carried here and the $2.6B on the round were never two facts — both are roundings of the same December 2024 Series D. The company disclosed only a $2B pre-money.",
+      "valuation_source_url": "https://tenstorrent.com/newsroom/tenstorrent-announces-series-e",
+      "notes": "FOUNDERS: Ljubisa Bajic and Ivan Hamer qualify, both through the University of Toronto. Hamer: BASc in Computer Engineering, 1996-2000 (public profile data), backed by a 1999 paper and project page by Hamer and Paul Chow of U of T's Department of Electrical and Computer Engineering. Co-founder Milos Trajkovic is not listed: the only schooling found is the University of Belgrade, and no Canadian study, birth or citizenship turned up; working in Toronto does not count. Bajic left the company in March 2023 and founded Taalas. VALUATION: the $6.2B post-money of the Series E closed 19 October 2026, stated as post-money in the company's own announcement. That is up from $2.6B in December 2024, roughly 2.4x in under two years. The $2.7B previously carried here and the $2.6B on the round were never two facts; both are roundings of the same December 2024 Series D. The company disclosed only a $2B pre-money.",
       "valuation_as_of": "2026-10"
     },
     "capital_raised_usd": 2426200000,
@@ -52446,7 +52733,22 @@
         "canadian_institutions": [
           "McGill University"
         ],
-        "role": ""
+        "role": "Co-Founder (former CPO)"
+      },
+      {
+        "id": "hesham-el-nahhas",
+        "name": "Hesham El-Nahhas",
+        "role": "Co-Founder (former CTO)",
+        "linkedin": "https://www.linkedin.com/in/heshamelnahhas",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Co-founder of Wrapbook and its first CTO, later interim Chief People Officer. Studied information systems at the University of Toronto's Faculty of Information (iSchool) from 2006 to 2010. Previously lead engineer and interim CTO at Arcus, where Wrapbook co-founder Naysawn Naji also worked, and a developer at Toronto's TWG and FlipGive. Left in 2022 and returned to Wrapbook as a staff engineer in 2025.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Toronto",
+        "canadian_institutions": [
+          "University of Toronto"
+        ],
+        "canadian_city": "Toronto, ON"
       }
     ],
     "funding_rounds": [
@@ -52532,7 +52834,9 @@
         "https://www.wrapbook.com/",
         "https://www.wrapbook.com/blog/announcing-our-series-b",
         "https://techcrunch.com/2021/03/09/wrapbook-series-a/",
-        "https://www.prnewswire.com/news-releases/wrapbook-raises-equity-financing-at-a-750m-valuation-plus-launch-of-secondary-tender-offer-for-employees-from-bessemer-venture-partners-302256240.html"
+        "https://www.prnewswire.com/news-releases/wrapbook-raises-equity-financing-at-a-750m-valuation-plus-launch-of-secondary-tender-offer-for-employees-from-bessemer-venture-partners-302256240.html",
+        "https://research.contrary.com/company/wrapbook",
+        "https://matcha.fm/company/wrapbook"
       ],
       "valuation_usd": 750000000,
       "valuation_display": "$750M",
@@ -52541,7 +52845,7 @@
       "valuation_confidence": "high",
       "valuation_as_of": "2024-09",
       "last_verified": "2026-08-14T12:00:00-08:00",
-      "notes": "Checked 2026-08-14 in full financing sweep — no new round/exit found."
+      "notes": "FOUNDERS: Naysawn Naji (McGill) and Hesham El-Nahhas (University of Toronto) qualify. El-Nahhas was at U of T's Faculty of Information (iSchool) from September 2006 to July 2010, school from public profile data only; the degree title is not published, and a careers page that repeats the school looks like the same data. The four years of study are enough under the attendance rule. Both left Wrapbook in 2022 and went on to start other companies (Buildpal and Zerodayer); El-Nahhas returned as a staff engineer in 2025. Co-founders Ali Javid (University of Washington, NYU Stern) and Cameron Woodward have no known Canadian link. Checked 2026-08-14 in full financing sweep: no new round/exit found."
     },
     "capital_raised_usd": 150600000,
     "capital_raised_display": "$151M"
@@ -59792,6 +60096,21 @@
           "Turner Fenton Secondary School"
         ],
         "canadian_city": "Brampton, ON"
+      },
+      {
+        "id": "william-wen",
+        "name": "William Wen",
+        "role": "Co-Founder & CTO",
+        "linkedin": "https://www.linkedin.com/in/wwenwx",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Co-founder and CTO of Keplar, also known as Will Xin Wen. Studied computer science (Honors Specialization) at Western University in London, Ontario, from 2010 to 2012, after starting in electronic engineering at City University of Hong Kong. Met co-founder Dhruv Guliani in the South Park Commons fellowship.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "Western University",
+        "canadian_institutions": [
+          "Western University"
+        ],
+        "canadian_city": "London, ON"
       }
     ],
     "funding_rounds": [
@@ -59831,10 +60150,13 @@
         "https://www.keplar.io/terms",
         "https://techcrunch.com/2025/09/17/kleiner-perkins-backed-voice-ai-startup-keplar-aims-to-replace-traditional-market-research",
         "https://informaconnect.com/TMRE/speakers/dhruv-guliani/",
-        "https://www.linkedin.com/in/dhruv-guliani-3407a759"
+        "https://www.keplar.io/about",
+        "https://morningsun.net/uncategorized/with-34-million-seed-funding-from-kleiner-perkins-keplar-launches-voice-ai-platform-that-conducts-customer-research-at-scale/",
+        "https://westerncalendar.uwo.ca/Archive/2010/pg1408.html",
+        "https://westerncalendar.uwo.ca/Archive/2010/pg125.html"
       ],
       "last_verified": "2026-12-08T12:55:00-08:00",
-      "notes": "Found in the Dec 2026 sweep of the South Park Commons portfolio. Qualifies on CEO Dhruv Guliani, whose LinkedIn lists a B.A.Sc. from the University of Waterloo and an IB Diploma from Turner Fenton Secondary School in Brampton, ON; canadian_city follows the high school. CAP TABLE: keplar.io/privacy-policy gives the operator as Arctic Inc., 2261 Market Street #4936, San Francisco, CA; the terms are governed by California law with exclusive venue in San Francisco County. The state of incorporation is not published and there is no Form D, but a California-governed Inc. at a San Francisco address with a Kleiner Perkins-led seed is treated as a US corporation. FOUNDED: 2022 per SPC and the company's release (TechCrunch called it two years old in Sept 2025). The product moved from customer 'digital twins' to AI-moderated voice interviews. Co-founder and CTO Will Xin Wen is not listed (no Canadian link found; his LinkedIn no longer resolves). ICON: the site's own favicon.png (96x96); it has no apple-touch-icon."
+      "notes": "Found in the Dec 2026 sweep of the South Park Commons portfolio. FOUNDERS: CEO Dhruv Guliani, whose LinkedIn lists a B.A.Sc. from the University of Waterloo and an IB Diploma from Turner Fenton Secondary School in Brampton, ON (canadian_city follows the high school), and CTO William (Will Xin) Wen, whose profile lists Western University, Honors Specialization in Computer Science, 2010-2012, after City University of Hong Kong, 2007-2009. Wen's school is from public profile data only. It is read as a transfer, not an exchange: Western's 2010 calendar offers that module only inside its four-year honours degree and asks transfer students for at least two years of courses at Western. CAP TABLE: keplar.io/privacy-policy gives the operator as Arctic Inc., 2261 Market Street #4936, San Francisco, CA; the terms are governed by California law with exclusive venue in San Francisco County. The state of incorporation is not published and there is no Form D, but a California-governed Inc. at a San Francisco address with a Kleiner Perkins-led seed is treated as a US corporation. FOUNDED: 2022 per SPC and the company's release (TechCrunch called it two years old in Sept 2025). The product moved from customer 'digital twins' to AI-moderated voice interviews. ICON: the site's own favicon.png (96x96); it has no apple-touch-icon."
     }
   },
   {
@@ -80504,6 +80826,2237 @@
       ],
       "last_verified": "",
       "notes": "Found by the YC Summer 2016 (S'16) sweep. FOUNDER: Vanessa Lee qualifies through the University of Waterloo. A February 2011 article in the engineering students' newspaper names Lee on the fourth-year mechatronics design team that built BufferBox, YC lists Waterloo, and public profile data gives a BASc in mechatronics. YC lists no other founder; Product School's speaker page describes Lee as co-founder, and the other co-founder was not identified. CAP TABLE: the US parent is inferred, not documented. Delaware's registry lists SAGE CARE LABS INC. (file 6053640, incorporated May 27, 2016, during the batch), the name on the 2016 site footer next to a Cambridge, MA address; no Canadian corporation of that name was found. From early 2017 the footer instead read 'Sage Labs Inc.' with a Toronto address, and Ontario's registry lists a SAGE LABS INCORPORATED (#2385519, August 2013, inactive). No document says which was the parent. HQ: left empty. YC lists Toronto, and the Cambridge office appears only in 2016. FUNDING: only the standard YC deal was found. Website left empty: getsagecare.com now points to an unrelated site. Not the same company as Sage Care in YC's Summer 2024 batch."
+    }
+  },
+  {
+    "id": "fuse-energy",
+    "name": "Fuse Energy Technologies",
+    "website": "https://f.energy",
+    "description": "Nuclear technology company that builds pulsed-power machines. Its TITAN and FAETON systems produce radiation for testing the effects of nuclear events on electronics and materials, and the company plans to use the same technology for fusion energy.",
+    "hq_city": "San Leandro",
+    "hq_region": "CA",
+    "hq_country": "US",
+    "industry": "Industrial",
+    "stage": "Series A",
+    "status": "Private",
+    "founding_year": 2019,
+    "yc_batch": "",
+    "icon_url": "https://cdn.prod.website-files.com/66f19df813beb76e57334f46/6913749ca1b83a52dbe931d1_Webclip.png",
+    "founders": [
+      {
+        "id": "jc-btaiche",
+        "name": "JC Btaiche",
+        "role": "Founder & CEO",
+        "linkedin": "https://www.linkedin.com/in/jcbtaiche",
+        "x_url": "https://x.com/JCBtaiche10",
+        "wikipedia_url": "",
+        "bio": "JC Btaiche is the founder and CEO of Fuse Energy Technologies. Btaiche, a Canadian citizen, finished high school in Montreal and earned a college diploma (DEC) in pure and applied sciences at Marianopolis College before founding Fuse.",
+        "canadian_connection_type": "education_citizenship",
+        "canadian_institution": "Marianopolis College",
+        "canadian_institutions": [
+          "Marianopolis College"
+        ],
+        "canadian_city": "Montreal, QC"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "",
+        "round": "Not announced",
+        "kind": "funding",
+        "amount_usd": 20000000,
+        "amount_display": "$20M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [
+          "Tamarack Global",
+          "Abstract Ventures",
+          "Buckley Ventures",
+          "Kevin Hartz",
+          "Adrian Aoun",
+          "Sky Dayton",
+          "JD Montgomery"
+        ],
+        "source_urls": [
+          "https://www.businesstimes.com.sg/startups-tech/nuclear-startup-fuse-valued-more-us200-million-new-funding/",
+          "https://www.notboring.co/p/fuse-energy"
+        ],
+        "notes": "Raised before the Series A, from 2019 to mid-2024; Bloomberg gives the total and Not Boring names the investors. Includes a first cheque of $2.5M (Forbes)."
+      },
+      {
+        "date": "2024-09-12",
+        "round": "Series A",
+        "kind": "funding",
+        "amount_usd": 32000000,
+        "amount_display": "$32M",
+        "valuation_usd": 200000000,
+        "valuation_display": ">$200M",
+        "lead_investors": [],
+        "other_investors": [
+          "Buckley Ventures",
+          "Tamarack Global",
+          "Bracket Capital",
+          "Mantis",
+          "Lisa Gordon-Hagerty",
+          "Doug Greenlaw"
+        ],
+        "source_urls": [
+          "https://www.businesstimes.com.sg/startups-tech/nuclear-startup-fuse-valued-more-us200-million-new-funding/",
+          "https://news.bloomberglaw.com/mergers-and-acquisitions/nuclear-startup-fuse-valued-at-over-200-million-in-new-funding"
+        ],
+        "notes": "Valued at more than $200M according to the CEO (Bloomberg). No lead was named."
+      },
+      {
+        "date": "2026-08-19",
+        "round": "Not announced",
+        "kind": "funding",
+        "amount_usd": 100000000,
+        "amount_display": "$100M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [
+          "Tamarack Global",
+          "Mantis",
+          "Abstract Ventures",
+          "Buckley Ventures"
+        ],
+        "source_urls": [
+          "https://www.bloomberg.com/news/videos/2026-08-19/investors-bet-on-making-commercial-fusion-a-reality-video",
+          "https://www.youtube.com/watch?v=SaHvYrfZ08U",
+          "https://stockanalysis.com/private/fuse-energy-technologies/",
+          "https://fsnx.com/news/fuse-energy-raises-100m-to-scale-pulsed-power-generators-radiation-testing/"
+        ],
+        "notes": "Announced on Bloomberg Television. The round name and lead were not stated. The investors are from a post seen only as a search result, so recheck them. StockAnalysis labels it a Series A extension; Forge data lists two May 2026 closings totalling $44.42M from Lightscape Partners, which are probably part of this amount and are not counted separately."
+      }
+    ],
+    "capital_raised_usd": 152000000,
+    "capital_raised_display": "$152M",
+    "metadata": {
+      "valuation_usd": 200000000,
+      "valuation_display": ">$200M",
+      "valuation_type": "post_money",
+      "valuation_as_of": "2024-09",
+      "valuation_source_url": "https://www.businesstimes.com.sg/startups-tech/nuclear-startup-fuse-valued-more-us200-million-new-funding/",
+      "sources": [
+        "https://f.energy",
+        "https://www.treasurer.ca.gov/sites/default/files/2025-12/4a21.pdf",
+        "https://icis.corp.delaware.gov/ecorp/entitysearch/NameSearch.aspx",
+        "https://www.f.energy/library/fuse-sandia-crada-announcement",
+        "https://ised-isde.canada.ca/cc/lgcy/fdrlCrpDtls.html?corpId=10898686",
+        "https://www.plymouthstreet.com/stories/jc-btaiche",
+        "https://www.forbesargentina.com/innovacion/tiene-24-anos-su-empresa-recaudo-us20-millones-deslumbro-pentagono-cia-n55410",
+        "https://www.notboring.co/p/fuse-energy",
+        "https://www.deep-tech-week.com/speakers/jc-btaiche",
+        "https://www.businesstimes.com.sg/startups-tech/nuclear-startup-fuse-valued-more-us200-million-new-funding/",
+        "https://news.bloomberglaw.com/mergers-and-acquisitions/nuclear-startup-fuse-valued-at-over-200-million-in-new-funding",
+        "https://www.youtube.com/watch?v=SaHvYrfZ08U",
+        "https://stockanalysis.com/private/fuse-energy-technologies/",
+        "https://www.bloomberg.com/news/videos/2026-08-19/investors-bet-on-making-commercial-fusion-a-reality-video"
+      ],
+      "last_verified": "",
+      "notes": "Found by a cross-check with Northbound (December 2026). FOUNDER: JC (Jean-Christoph) Btaiche, DEC in Pure and Applied Sciences, Marianopolis College (public profile data; the Deep Tech Week speaker bio also names Marianopolis, though it may have been taken from the profile). Canadian citizenship is stated by Forbes (read in the Forbes Argentina translation) and by Plymouth Street. Plymouth Street and Forbes also say Btaiche went to high school in Montreal. Not Boring says Btaiche did not go to college; a CEGEP is pre-university in Quebec, so this does not conflict. A short research stay at McGill in 2018 is not counted. No co-founder was found. CAP TABLE: a California CAEATFA staff report (June 17, 2025) says the applicant, Fuse Energy Technologies Corp, was formed in Delaware as a corporation in 2018 and has its headquarters in San Leandro, and lists Btaiche as the only holder above 10%. Delaware's registry lists FUSE ENERGY TECHNOLOGIES CORP (file 6963158), incorporated July 5, 2018. The company's Sandia announcement calls Fuse Federal a subsidiary of 'US-based Fuse Energy Technologies Corporation'. The Canadian FUSE ENERGY TECHNOLOGIES INC. (CBCA 1089868-6, Napierville, QC) was incorporated 18 days later, on July 23, 2018. Its federal control filing (last confirmed February 2025) lists an individual rather than the US company as a direct 25-50% holder, and the federal registry shows it as active with a pending dissolution for overdue annual filings. So the Canadian company may not be wholly owned by the US one; this does not change the US parent. FUSE ENERGY US HOLDINGS INC. (Delaware, file 6587286, January 18, 2022) was not tied to this company by any document. Not related to the UK energy supplier Fuse Energy or to the `fuse` entry (Fuse Insight). HQ: San Leandro, CA; other sites in Albuquerque, NM and Napierville, QC. The company gives 2019 as its founding year; the Delaware corporation dates from 2018. FUNDING: $20M before the Series A, $32M Series A (September 2024) and $100M announced in August 2026. StockAnalysis shows a total of $148.75M. The valuation predates the $100M round, whose valuation was not found. Government contracts, research agreements, Canadian subsidies and the California sales-tax exclusion are not counted."
+    }
+  },
+  {
+    "id": "transcrypts",
+    "name": "TransCrypts",
+    "website": "https://www.transcrypts.com",
+    "description": "Record verification platform for employers, lenders, landlords and background-check companies. It lets people hold and share verified employment, income and health records, which are encrypted and recorded on a blockchain.",
+    "hq_city": "San Francisco",
+    "hq_region": "CA",
+    "hq_country": "US",
+    "industry": "Enterprise",
+    "stage": "Seed",
+    "status": "Private",
+    "founding_year": 2020,
+    "yc_batch": "",
+    "icon_url": "https://www.transcrypts.com/apple-touch-icon.png?v=2",
+    "founders": [
+      {
+        "id": "ali-zaheer",
+        "name": "Ali Zaheer",
+        "role": "Co-Founder & CTO",
+        "linkedin": "https://www.linkedin.com/in/zaheeral",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Ali Zaheer is the co-founder and CTO of TransCrypts. Zaheer graduated from the computer science program at the University of Toronto Scarborough, whose incubator, The Hub, supported the company in its early days.",
+        "canadian_connection_type": "education_citizenship",
+        "canadian_institution": "University of Toronto",
+        "canadian_institutions": [
+          "University of Toronto"
+        ],
+        "canadian_city": "Toronto, ON"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "",
+        "round": "Not announced",
+        "kind": "funding",
+        "amount_usd": 600000,
+        "amount_display": "$0.6M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.techstars.com/blog/startup-profile/transcrypts-techstars-2022-announces-new-15m-funding-round",
+          "https://blogs.sjsu.edu/newsroom/2025/from-sjsu-student-to-startup-visionary-zain-zaidis-journey-to-co-founding-transcrypts"
+        ],
+        "notes": "Gap between the itemised rounds and the 'more than $18 million' in the CEO's public profile. Likely covers the $330K from angels (San José State University) and part of the $1.4M pre-seed of June 2022 (Techstars)."
+      },
+      {
+        "date": "2023-01",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 2400000,
+        "amount_display": "$2.4M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Mark Cuban",
+          "Protocol Labs"
+        ],
+        "other_investors": [
+          "Techstars",
+          "Alumni Ventures",
+          "One Piece Ventures",
+          "The Fund",
+          "Global Millennial Capital",
+          "Underdog Labs",
+          "Atland Ventures",
+          "Asymmetry Ventures",
+          "Decentralized VC"
+        ],
+        "source_urls": [
+          "https://betakit.com/backed-by-mark-cuban-led-2-4-million-round-transcrypts-uses-blockchain-to-help-ukrainian-refugees-access-health-records-securely/"
+        ],
+        "notes": "Raised on a SAFE. Techstars describes a $1.4M pre-seed closed in June 2022; it is not clear whether the $2.4M includes it, so it is not counted separately."
+      },
+      {
+        "date": "2025-10-08",
+        "round": "Seed",
+        "kind": "funding",
+        "amount_usd": 15000000,
+        "amount_display": "$15M",
+        "valuation_usd": 57400000,
+        "valuation_display": ">$57.4M",
+        "lead_investors": [
+          "Pantera Capital"
+        ],
+        "other_investors": [
+          "Lightspeed Faction",
+          "Alpha Edison",
+          "Motley Fool Ventures",
+          "California Innovation Fund",
+          "Tomer London",
+          "Mark Cuban",
+          "Techstars",
+          "Alumni Ventures",
+          "Protocol Labs",
+          "Apertu Capital",
+          "Informed Ventures",
+          "Asymmetry Ventures",
+          "The Atland Fund"
+        ],
+        "source_urls": [
+          "https://betakit.com/mark-cuban-backed-transcrypts-closes-20-million-cad-seed-round/",
+          "https://natlawreview.com/press-releases/transcrypts-raises-15m-seed-round-combat-ai-fraud-and-redefine-digital"
+        ],
+        "notes": "All-equity round. Zain Zaidi told BetaKit it valued the company at over C$80M (about US$57.4M)."
+      }
+    ],
+    "capital_raised_usd": 18000000,
+    "capital_raised_display": "$18M",
+    "metadata": {
+      "valuation_usd": 57400000,
+      "valuation_display": ">$57.4M",
+      "valuation_type": "post_money",
+      "valuation_as_of": "2025-10",
+      "valuation_source_url": "https://betakit.com/mark-cuban-backed-transcrypts-closes-20-million-cad-seed-round/",
+      "sources": [
+        "https://www.transcrypts.com/terms-of-service",
+        "https://icis.corp.delaware.gov/ecorp/entitysearch/NameSearch.aspx",
+        "https://alumni.utoronto.ca/news/alumni-powered-startup-brings-blockchain-ukrainian-refugees",
+        "https://www.newswire.ca/news-releases/canadian-startup-transcrypts-raises-20m-cdn-seed-round-to-combat-ai-fraud-and-redefine-digital-identity-verification-877259108.html",
+        "https://betakit.com/mark-cuban-backed-transcrypts-closes-20-million-cad-seed-round/",
+        "https://betakit.com/backed-by-mark-cuban-led-2-4-million-round-transcrypts-uses-blockchain-to-help-ukrainian-refugees-access-health-records-securely/",
+        "https://natlawreview.com/press-releases/transcrypts-raises-15m-seed-round-combat-ai-fraud-and-redefine-digital",
+        "https://www.techstars.com/blog/startup-profile/transcrypts-techstars-2022-announces-new-15m-funding-round",
+        "https://blogs.sjsu.edu/newsroom/2025/from-sjsu-student-to-startup-visionary-zain-zaidis-journey-to-co-founding-transcrypts"
+      ],
+      "last_verified": "",
+      "notes": "Found by a cross-check with Northbound (December 2026). FOUNDER: Ali Zaheer graduated from the University of Toronto; the university's alumni site gives 'BA 2021 UTSC' and the computer science program at U of T Scarborough. Public profile data gives a BSc for 2013-2017 instead, so the university's version is used. The company's October 2025 release calls Zaheer 'a Canadian' (read as a search result, because the page refuses automated access). Co-founder and CEO Zain Zaidi (BS in electrical engineering, San José State University, 2021) is not listed because the sources conflict: the same release calls Zaidi 'an American', while BetaKit called both founders 'Scarborough natives' in 2023. Recheck; Zaidi would qualify with Canadian birth, citizenship or schooling. CAP TABLE: the terms of service are with Transcrypt Solutions, Inc. under New York law. Delaware's registry lists TRANSCRYPT SOLUTIONS INC. (file 3714434), incorporated September 22, 2020, the month the company was founded. The only Canadian company found is TRANSCRYPTS CANADA INC. (Ontario 1001319595, Whitby), incorporated August 8, 2025, which looks like a subsidiary. HQ: the company says it has co-headquarters in San Francisco and Toronto; 11 of 18 staff were in Canada in October 2025 (BetaKit). FUNDING: $15M seed (October 2025), $2.4M pre-seed (January 2023) and a $0.6M gap to the 'more than $18 million' in the CEO's public profile. PitchBook shows $18.3M and Tracxn $21.3M (search results). Took part in the Filecoin Techstars accelerator in 2022; not a YC company. Grants and prizes are not counted."
+    }
+  },
+  {
+    "id": "sweet-technologies",
+    "name": "Sweet Technologies",
+    "website": "https://sweetag.ai",
+    "description": "Lending software for agricultural and commercial lenders. Its SweetAg platform handles loan applications, document review, servicing and capital markets work, and is used by lenders, cooperatives and agribusinesses. Formerly called Landjourney.",
+    "hq_city": "Boulder",
+    "hq_region": "CO",
+    "hq_country": "US",
+    "industry": "Fintech",
+    "stage": "Seed",
+    "status": "Private",
+    "founding_year": 2024,
+    "yc_batch": "",
+    "icon_url": "https://sweetag.ai/brand/sweet-mark-fintech.svg",
+    "founders": [
+      {
+        "id": "jeremie-bedard",
+        "name": "Jeremie Bedard",
+        "role": "Co-Founder & CPO",
+        "linkedin": "https://www.linkedin.com/in/bedardjeremie",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Jeremie Bedard is the co-founder and chief product officer of Sweet Technologies, formerly Landjourney. Bedard earned commerce and computer science degrees at Queen's University.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "Queen's University",
+        "canadian_institutions": [
+          "Queen's University",
+          "Champlain College Saint-Lawrence"
+        ],
+        "canadian_city": "Kingston, ON"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2026-08-31",
+        "round": "Seed",
+        "kind": "funding",
+        "amount_usd": 7400000,
+        "amount_display": "$7.4M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Diagram Ventures",
+          "Builders VC",
+          "Cooperative Ventures"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://betakit.com/landjourney-rebrands-to-sweet-secures-7-4-million-usd-to-simplify-commercial-lending-beyond-agriculture/",
+          "https://theaiinsider.tech/2026/09/03/sweetag-announces-7-4m-in-funding-accelerating-its-delivery-of-native-ai-origination-servicing-and-capital-markets-solutions-for-ag-lenders/"
+        ],
+        "notes": "Closed in the second quarter of 2026. All-primary mix of equity and SAFEs, so it may include SAFEs signed earlier."
+      }
+    ],
+    "capital_raised_usd": 7400000,
+    "capital_raised_display": "$7.4M",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://sweetag.ai",
+        "https://sweetag.ai/legal/terms/",
+        "https://sweetag.ai/company/team/",
+        "https://www.sos.state.co.us/biz/BusinessEntityDetail.do?quitButtonDestination=BusinessEntityResults&nameTyp=ENT&masterFileId=20241725167&entityId2=20241725167&fileId=20241725167&srchTyp=ENTITY",
+        "https://icis.corp.delaware.gov/ecorp/entitysearch/NameSearch.aspx",
+        "https://ised-isde.canada.ca/cc/lgcy/fdrlCrpDtls.html?corpId=16213120",
+        "https://betakit.com/landjourney-rebrands-to-sweet-secures-7-4-million-usd-to-simplify-commercial-lending-beyond-agriculture/",
+        "https://theaiinsider.tech/2026/09/03/sweetag-announces-7-4m-in-funding-accelerating-its-delivery-of-native-ai-origination-servicing-and-capital-markets-solutions-for-ag-lenders/",
+        "https://medium.com/qtma-insights/introducing-hush-receive-notifications-only-when-they-matter-7de52a0aba1"
+      ],
+      "last_verified": "",
+      "notes": "Found by a cross-check with Northbound (December 2026). Formerly Landjourney Technologies; renamed in August 2026. FOUNDER: Jeremie Bedard (also written Jérémie Bédard), Bachelor of Commerce and Bachelor of Computer Science, Queen's University, 2017-2021, and Champlain College Saint-Lawrence, 2014-2017 (public profile data). An article by the Queen's Technology and Media Association, a student club, names Bédard as product manager of a club project (read as a search result), which supports attendance at Queen's but not the degrees. Jean-François Cloutier, co-founder and CTO until July 2026 by Cloutier's own account (search result), has a master's in information technology from the Université du Québec, 2011-2013; the school is from public profile data only and the campus is not given. The company and BetaKit name only Johnson and Bedard as founders, so Cloutier is not listed here. Co-founder and CEO Luke Johnson (Tulane, Berkeley Haas) has no known Canadian link and is omitted. CAP TABLE: Colorado's registry lists Sweet Technologies Inc., a foreign corporation with jurisdiction Delaware, registered on July 8, 2024 as Landjourney Technologies Inc. and renamed on August 20, 2026. Delaware's registry lists SWEET TECHNOLOGIES INC. (file 2768899), incorporated December 14, 2023, and no remaining Landjourney name; the match is by name and date. The company's release is signed by Sweet Technologies Inc. The Canadian LANDJOURNEY TECHNOLOGIES CANADA INC. (CBCA 1621312-0) was incorporated on July 16, 2024, after the US company, and took 'Canada' into its name on August 5, 2024. Its federal control filing (confirmed July 2026) still lists Luke Johnson as a direct 25-50% holder and François Lafortune of Diagram as an indirect one, rather than the US company; recheck. Colorado shows the US company as delinquent since December 1, 2026 for a late periodic report. HQ: Boulder, CO, the principal office in the Colorado registry and the address in the terms. BetaKit describes the company as based in Montreal and Boulder, founded in Montreal, with 9 of 12 staff in Canada. FUNDING: $7.4M seed, announced August 31, 2026. Northbound also lists Access Venture Partners, Ridgeline Ventures, Techstars and Blackhorn Ventures as investors; they were not confirmed."
+    }
+  },
+  {
+    "id": "maxima",
+    "name": "Maxima",
+    "website": "https://www.maxima.ai",
+    "description": "AI platform for enterprise accounting teams. Its agents prepare journal entries, reconciliations and transaction matching for the month-end close, and accountants review and approve the work.",
+    "hq_city": "San Mateo",
+    "hq_region": "CA",
+    "hq_country": "US",
+    "industry": "Fintech",
+    "stage": "Series A",
+    "status": "Private",
+    "founding_year": 2024,
+    "yc_batch": "",
+    "icon_url": "https://framerusercontent.com/images/tWMhUp3Ax3z83jbXtgZmRIkHI8.png",
+    "founders": [
+      {
+        "id": "jack-liao",
+        "name": "Jack Liao",
+        "role": "Co-Founder & CTO",
+        "linkedin": "https://www.linkedin.com/in/jackliao07",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Jack Liao is the co-founder and CTO of Maxima. Liao studied software engineering at the University of Waterloo and earned a master’s in computer science at Carnegie Mellon. Before Maxima, Liao built reconciliation and billing systems at Netflix and worked at Bolt and Airbnb.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Waterloo",
+        "canadian_institutions": [
+          "University of Waterloo"
+        ],
+        "canadian_city": "Waterloo, ON"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2025-11-18",
+        "round": "Series A",
+        "kind": "funding",
+        "amount_usd": 41000000,
+        "amount_display": "$41M",
+        "valuation_usd": 143000000,
+        "valuation_display": "$143M",
+        "lead_investors": [
+          "Redpoint Ventures",
+          "Kleiner Perkins",
+          "Audacious Ventures"
+        ],
+        "other_investors": [
+          "Liquid 2 Ventures",
+          "Joe Montana",
+          "Andres Botero",
+          "Eric Borrmann",
+          "Kiran Choudary",
+          "David Eckstein"
+        ],
+        "source_urls": [
+          "https://www.thestar.com.my/tech/tech-news/2025/11/18/ai-accounting-startup-maxima-raises-41-million-in-kleiner-perkins-backed-round",
+          "https://www.maxima.ai/articles/maxima-seed-series-a-agentic-ai-accounting",
+          "https://ffnews.com/news/maxima-raises-41-million-in-seed-and-series-a-to-transform-accounting-through-agentic-human-ai-collaboration"
+        ],
+        "notes": "One inclusive row for the Seed and the Series A, which were announced together at $41M. The company did not publish the split; one data provider lists an $11M seed (April 2025) and a $30M Series A. Reuters reported a $143M valuation after both rounds. Joe Montana is named as managing partner of Liquid 2."
+      }
+    ],
+    "capital_raised_usd": 41000000,
+    "capital_raised_display": "$41M",
+    "metadata": {
+      "valuation_usd": 143000000,
+      "valuation_display": "$143M",
+      "valuation_type": "post_money",
+      "valuation_as_of": "2025-11",
+      "valuation_source_url": "https://www.thestar.com.my/tech/tech-news/2025/11/18/ai-accounting-startup-maxima-raises-41-million-in-kleiner-perkins-backed-round",
+      "sources": [
+        "https://www.maxima.ai",
+        "https://www.maxima.ai/articles/maxima-seed-series-a-agentic-ai-accounting",
+        "https://www.maxima.ai/legal/terms-of-service",
+        "https://www.maxima.ai/legal/privacy-policy",
+        "https://www.thestar.com.my/tech/tech-news/2025/11/18/ai-accounting-startup-maxima-raises-41-million-in-kleiner-perkins-backed-round",
+        "https://ffnews.com/news/maxima-raises-41-million-in-seed-and-series-a-to-transform-accounting-through-agentic-human-ai-collaboration",
+        "https://uwaterloo.ca/engineering/sites/default/files/uploads/documents/weal_september_2015_issue61.pdf",
+        "https://icis.corp.delaware.gov/ecorp/entitysearch/NameSearch.aspx"
+      ],
+      "last_verified": "",
+      "notes": "Found by a cross-check with Northbound (December 2026). FOUNDER: Jack Liao, software engineering, University of Waterloo, class of 2014 (public profile data, confirmed by the Waterloo Engineering alumni letter of September 2015). Co-founders Yogi Goel (CEO; Delhi University, University of Virginia) and Akshaya Srivatsa (CPO; VTU, UT Austin, Rice) show no Canadian link in public profile data. CAP TABLE: the terms and privacy policy name Indus AI Technologies, Inc. dba Maxima. The privacy policy says it is a California corporation, but Delaware lists INDUS AI TECHNOLOGIES, INC. (file 4024162), incorporated June 24, 2024. US either way; no related Canadian corporation was found. HQ: San Mateo, CA, per Reuters and the press release; the terms give a San Francisco mailing address. The company hires engineers in Toronto. FUNDING: $41M for the Seed and Series A together. Split not published by the company. Valuation $143M after the rounds (Reuters)."
+    }
+  },
+  {
+    "id": "medeloop",
+    "name": "Medeloop",
+    "website": "https://medeloop.ai",
+    "description": "AI platform for clinical and health research. It helps research teams find grants, analyze patient data, run studies and generate real-world evidence, and it brings findings to clinicians at the point of care.",
+    "hq_city": "San Francisco",
+    "hq_region": "CA",
+    "hq_country": "US",
+    "industry": "Health",
+    "stage": "Series A",
+    "status": "Private",
+    "founding_year": 2021,
+    "yc_batch": "",
+    "icon_url": "https://medeloop.ai/apple-touch-icon.png",
+    "founders": [
+      {
+        "id": "rene-caissie",
+        "name": "Rene Caissie",
+        "role": "Co-Founder & CEO",
+        "linkedin": "https://www.linkedin.com/in/renecaissie",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Rene Caissie is the co-founder and CEO of Medeloop. Caissie comes from Saint-Louis de Kent, New Brunswick, trained in maxillofacial surgery at Université Laval and practised in Montreal. Caissie previously founded Medesync, a Montreal medical records company sold to Telus, and has taught at Stanford.",
+        "canadian_connection_type": "birthplace_education",
+        "canadian_institution": "Université Laval",
+        "canadian_institutions": [
+          "Université Laval"
+        ],
+        "canadian_city": "Quebec City, QC"
+      },
+      {
+        "id": "josh-walonoski",
+        "name": "Josh Walonoski",
+        "role": "Co-Founder & CRCO",
+        "linkedin": "https://www.linkedin.com/in/joshwalonoski",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Josh Walonoski is a co-founder of Medeloop and its CRCO, and was previously its chief scientific officer. Walonoski is Canadian, is based in Montreal and holds a PhD in genetics from Columbia University.",
+        "canadian_connection_type": "citizenship",
+        "canadian_institution": "",
+        "canadian_institutions": [],
+        "canadian_city": "Montreal, QC"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 2000000,
+        "amount_display": "$2M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [],
+        "source_urls": [
+          "https://pulse2.com/medeloop-8-million-funding/",
+          "https://betakit.com/canadian-led-medeloop-closes-15-5-million-usd-in-inovia-led-series-a-round/"
+        ],
+        "notes": "Not announced. Coverage of the September 2023 seed put the total raised at $10M within a year, $2M more than the $8M seed, and the $25.5M stated at the Series A matches. The date and investors were not published."
+      },
+      {
+        "date": "2023-09-20",
+        "round": "Seed",
+        "kind": "funding",
+        "amount_usd": 8000000,
+        "amount_display": "$8M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "General Catalyst"
+        ],
+        "other_investors": [
+          "Maven Ventures",
+          "OVO Fund",
+          "NV Investments",
+          "Ken Frazier",
+          "Linda Grais"
+        ],
+        "source_urls": [
+          "https://pulse2.com/medeloop-8-million-funding/",
+          "https://www.maginative.com/article/medeloop-secures-8m-to-pioneer-ai-powered-health-research/"
+        ],
+        "notes": "Described as oversubscribed."
+      },
+      {
+        "date": "2024-11-13",
+        "round": "Series A",
+        "kind": "funding",
+        "amount_usd": 15500000,
+        "amount_display": "$15.5M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Inovia Capital"
+        ],
+        "other_investors": [
+          "Icon Ventures",
+          "General Catalyst",
+          "Maven Ventures",
+          "Healthier Capital",
+          "Up2 Opportunity Fund",
+          "CFO Advisors"
+        ],
+        "source_urls": [
+          "https://betakit.com/canadian-led-medeloop-closes-15-5-million-usd-in-inovia-led-series-a-round/",
+          "https://thelogic.co/briefing/inovia-leads-us15-5m-series-a-for-medeloops-medical-research-ai/"
+        ],
+        "notes": "Announced November 13, 2024; closed in late October 2024. BetaKit puts the total raised at $25.5M."
+      }
+    ],
+    "capital_raised_usd": 25500000,
+    "capital_raised_display": "$25.5M",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://medeloop.ai",
+        "https://medeloop.ai/about",
+        "https://medeloop.ai/privacy-policy",
+        "https://medeloop.ai/terms-of-service",
+        "https://betakit.com/canadian-led-medeloop-closes-15-5-million-usd-in-inovia-led-series-a-round/",
+        "https://thelogic.co/briefing/inovia-leads-us15-5m-series-a-for-medeloops-medical-research-ai/",
+        "https://pulse2.com/medeloop-8-million-funding/",
+        "https://www.maginative.com/article/medeloop-secures-8m-to-pioneer-ai-powered-health-research/",
+        "https://med.stanford.edu/master-clinical-informatics-management/mcim-community/mentors/rene-caissie.html",
+        "https://pubmed.ncbi.nlm.nih.gov/15763037/",
+        "https://icis.corp.delaware.gov/ecorp/entitysearch/NameSearch.aspx",
+        "https://ised-isde.canada.ca/cbr/srch/api/v1/search?q=medeloop"
+      ],
+      "last_verified": "",
+      "notes": "Found by a cross-check with Northbound (December 2026). FOUNDER: Rene Caissie is from Saint-Louis de Kent, New Brunswick (BetaKit; The Logic also says New Brunswick). The sources give a hometown, not a place of birth. Maxillofacial surgery training at Université Laval, 2003-2008 (public profile data, supported by papers from 2005 to 2008 with a Laval affiliation). The school of the earlier dental degree was not found. Josh Walonoski is Canadian according to BetaKit only and has no Canadian school (RPI and Columbia, public profile data); recheck. Co-founder Raghav Samavedam, the former CTO (Stanford, Ohio State), shows no Canadian link and has left. CAP TABLE: the terms and privacy notice name Medeloop, Inc. Delaware lists MEDELOOP, INC. (file 6175045), incorporated August 17, 2021. Medeloop Canada Inc. is a federal corporation (1416750-3) registered June 28, 2022, after the US company. HQ: San Francisco, CA, from the 2026 legal pages. The Logic and a Mila release gave Menlo Park, CA, in 2024. FUNDING: $25.5M stated total; $2M of it was not itemised publicly."
+    }
+  },
+  {
+    "id": "nuvacore",
+    "name": "Nuvacore",
+    "website": "https://nuvacore.ai",
+    "description": "Designs general-purpose CPU cores for AI data centers. The chips are meant for long-running AI agent work, with high performance per core and low power use.",
+    "hq_city": "Santa Clara",
+    "hq_region": "CA",
+    "hq_country": "US",
+    "industry": "Enterprise",
+    "stage": "Seed",
+    "status": "Private",
+    "founding_year": 2026,
+    "yc_batch": "",
+    "icon_url": "https://nuvacore.ai/icon.svg",
+    "founders": [
+      {
+        "id": "john-bruno",
+        "name": "John Bruno",
+        "role": "Co-Founder & SVP, Systems & Strategy",
+        "linkedin": "https://www.linkedin.com/in/john-bruno-88616a1",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "John Bruno studied electrical engineering at the University of Toronto and started out at ATI Technologies in 1996. Bruno went on to be chief engineer of AMD’s Trinity processor, founded Apple’s silicon competitive analysis team and was a system architect at Google. Bruno co-founded Nuvia, which Qualcomm bought in 2021, and then Nuvacore.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Toronto",
+        "canadian_institutions": [
+          "University of Toronto"
+        ],
+        "canadian_city": "Toronto, ON"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2026-04",
+        "round": "Seed",
+        "kind": "funding",
+        "amount_usd": null,
+        "amount_display": "Undisclosed",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Sequoia Capital"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/",
+          "https://nuvacore.ai/news/nuvacore-to-raise-over-200-million-to-redefine-cpu-performance-for-the-ai-era",
+          "https://www.tomshardware.com/pc-components/cpus/legendary-qualcomm-apple-and-nuvia-alumni-form-new-cpu-startup-nuvacore-promises-to-rewrite-the-rules-of-silicon"
+        ],
+        "notes": "Sequoia Capital led the seed. The amount was not disclosed. Dated to April 2026, when the company launched publicly and press first named Sequoia as an investor."
+      }
+    ],
+    "capital_raised_usd": null,
+    "capital_raised_display": "",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://nuvacore.ai",
+        "https://nuvacore.ai/leadership",
+        "https://nuvacore.ai/contact",
+        "https://nuvacore.ai/privacy-and-legal",
+        "https://nuvacore.ai/news/nuvacore-to-raise-over-200-million-to-redefine-cpu-performance-for-the-ai-era",
+        "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/",
+        "https://sequoiacap.com/article/partnering-with-nuvacore-the-cpu-for-the-ai-era",
+        "https://www.tomshardware.com/pc-components/cpus/legendary-qualcomm-apple-and-nuvia-alumni-form-new-cpu-startup-nuvacore-promises-to-rewrite-the-rules-of-silicon",
+        "https://web.archive.org/web/20201002211335/https://nuviainc.com/leadership",
+        "https://www.dvhardware.net/news/55254/apple-hires-amd-trinity-architect-john-bruno",
+        "https://icis.corp.delaware.gov/ecorp/entitysearch/NameSearch.aspx",
+        "https://ised-isde.canada.ca/cbr/srch/api/v1/search?q=nuvacore"
+      ],
+      "last_verified": "",
+      "notes": "Found by a cross-check with Northbound (December 2026). FOUNDER: John Bruno, BASc in electrical engineering, University of Toronto, 1992-1996 (public profile data; the degree, without years, is on Nuvia's own leadership page, archived October 2020, and in a 2012 DVHardware item). Co-founders Gerard Williams III (CEO; Missouri and Arkansas State) and Ram Srinivasan (Bangalore University, New Mexico State) show no Canadian link in public profile data. CAP TABLE: the legal page names NUVACORE, Inc. Delaware lists NUVACORE INC. (file 10569140), incorporated March 31, 2026. NUVACORE CANADA INC. is an Ontario corporation (1001589766) registered April 28, 2026, after the US company. HQ: Santa Clara, CA, with teams in Austin, Markham and Bangalore. FUNDING: seed led by Sequoia Capital, amount undisclosed. On November 30, 2026 the company said it was finalizing a Series A of more than $200M led by Coatue, with planned participation from Arm, which would value it above $2.2B upon closing. TechCrunch reported the round as raised. No notice of closing was found as of December 18, 2026, so neither the round nor the valuation is counted; recheck."
+    }
+  },
+  {
+    "id": "nuvia",
+    "name": "Nuvia",
+    "website": "",
+    "description": "Designed high-performance, energy-efficient server processors for data centers, including a CPU core called Phoenix and a system-on-chip called Orion. Qualcomm bought the company in 2021.",
+    "hq_city": "Santa Clara",
+    "hq_region": "CA",
+    "hq_country": "US",
+    "industry": "Enterprise",
+    "stage": "Series B",
+    "status": "Acquired",
+    "founding_year": 2019,
+    "yc_batch": "",
+    "icon_url": "",
+    "founders": [
+      {
+        "id": "john-bruno",
+        "name": "John Bruno",
+        "role": "Co-Founder & SVP of System Engineering",
+        "linkedin": "https://www.linkedin.com/in/john-bruno-88616a1",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "John Bruno studied electrical engineering at the University of Toronto and started out at ATI Technologies in 1996. Bruno went on to be chief engineer of AMD’s Trinity processor, founded Apple’s silicon competitive analysis team and was a system architect at Google. Bruno co-founded Nuvia, which Qualcomm bought in 2021, and then Nuvacore.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Toronto",
+        "canadian_institutions": [
+          "University of Toronto"
+        ],
+        "canadian_city": "Toronto, ON"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2019-11-15",
+        "round": "Series A",
+        "kind": "funding",
+        "amount_usd": 53000000,
+        "amount_display": "$53M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Capricorn Investment Group",
+          "Dell Technologies Capital",
+          "Mayfield",
+          "WRVI Capital"
+        ],
+        "other_investors": [
+          "Nepenthe"
+        ],
+        "source_urls": [
+          "https://techcrunch.com/2019/11/15/three-of-apple-and-googles-former-star-chip-designers-launch-nuvia-with-53m-in-series-a-funding/"
+        ],
+        "notes": "Announced November 15, 2019; co-led by the four firms."
+      },
+      {
+        "date": "2020-09-24",
+        "round": "Series B",
+        "kind": "funding",
+        "amount_usd": 240000000,
+        "amount_display": "$240M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Mithril Capital"
+        ],
+        "other_investors": [
+          "Sehat Sutardja",
+          "Weili Dai",
+          "BlackRock",
+          "Fidelity",
+          "Temasek",
+          "Atlantic Bridge",
+          "Redline Capital",
+          "Capricorn Investment Group",
+          "Dell Technologies Capital",
+          "Mayfield",
+          "Nepenthe",
+          "WRVI Capital"
+        ],
+        "source_urls": [
+          "https://techcrunch.com/2020/09/24/nuvia-series-b/",
+          "https://www.servethehome.com/nuvia-gets-a-refreshed-funding-round/"
+        ],
+        "notes": "Led by Mithril Capital in partnership with the founders of Marvell, Sehat Sutardja and Weili Dai. No valuation was published."
+      },
+      {
+        "date": "2021-03-15",
+        "round": "Acquired",
+        "kind": "event",
+        "amount_usd": 1400000000,
+        "amount_display": "$1.4B",
+        "valuation_usd": 1400000000,
+        "valuation_display": "$1.4B",
+        "lead_investors": [],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.qualcomm.com/news/releases/2021/01/qualcomm-acquire-nuvia",
+          "https://www.qualcomm.com/news/releases/2021/03/qualcomm-completes-acquisition-nuvia"
+        ],
+        "notes": "Qualcomm announced the deal on January 12, 2021 and completed it in March 2021. The price was $1.4B before working capital and other adjustments. The team joined Qualcomm.",
+        "acquirer": "Qualcomm"
+      }
+    ],
+    "capital_raised_usd": 293000000,
+    "capital_raised_display": "$293M",
+    "metadata": {
+      "valuation_usd": 1400000000,
+      "valuation_display": "$1.4B",
+      "valuation_type": "acquisition",
+      "valuation_as_of": "2021-03",
+      "valuation_source_url": "https://www.qualcomm.com/news/releases/2021/03/qualcomm-completes-acquisition-nuvia",
+      "sources": [
+        "https://www.qualcomm.com/news/releases/2021/01/qualcomm-acquire-nuvia",
+        "https://www.qualcomm.com/news/releases/2021/03/qualcomm-completes-acquisition-nuvia",
+        "https://techcrunch.com/2019/11/15/three-of-apple-and-googles-former-star-chip-designers-launch-nuvia-with-53m-in-series-a-funding/",
+        "https://techcrunch.com/2020/09/24/nuvia-series-b/",
+        "https://www.servethehome.com/nuvia-gets-a-refreshed-funding-round/",
+        "https://www.mayfield.com/founder-stories/how-the-nuvia-dream-team-built-a-new-age-silicon-company/",
+        "https://web.archive.org/web/20201002211335/https://nuviainc.com/leadership",
+        "https://web.archive.org/web/20210205111054/https://nuviainc.com/company/",
+        "https://www.dvhardware.net/news/55254/apple-hires-amd-trinity-architect-john-bruno",
+        "https://icis.corp.delaware.gov/ecorp/entitysearch/NameSearch.aspx"
+      ],
+      "last_verified": "",
+      "notes": "Found by a cross-check with Northbound (December 2026). FOUNDER: John Bruno, BASc in electrical engineering, University of Toronto, 1992-1996 (public profile data; the degree, without years, is on Nuvia's own leadership page, archived October 2020, and in a 2012 DVHardware item). Co-founders Gerard Williams III (Missouri and Arkansas State) and Manu Gulati (IIT Delhi, UC Irvine) show no Canadian link. CAP TABLE: Delaware lists NUVIA, INC. (file 7268103), incorporated February 5, 2019. Canadian corporations with the name Nuvia are unrelated. HQ: Santa Clara, CA, with offices in Austin, Toronto and Bangalore (company page, archived February 2021). The old site now redirects to Qualcomm, so website and icon are empty. FUNDING: $293M in two rounds. Acquired by Qualcomm for $1.4B in March 2021. FOLLOW-ON: Bruno and Williams co-founded Nuvacore in 2026; it has its own entry."
+    }
+  },
+  {
+    "id": "synctera",
+    "name": "Synctera",
+    "website": "https://www.synctera.com",
+    "description": "Banking-as-a-service platform that connects companies with sponsor banks. Its APIs and compliance tools let fintechs and other businesses launch accounts, cards and payments.",
+    "hq_city": "San Francisco",
+    "hq_region": "CA",
+    "hq_country": "US",
+    "industry": "Fintech",
+    "stage": "Series A",
+    "status": "Private",
+    "founding_year": 2020,
+    "yc_batch": "",
+    "icon_url": "https://cdn.prod.website-files.com/6810e7be6310602d172dc008/6810e7be6310602d172dc038_FAVICON%20(1).png",
+    "founders": [
+      {
+        "id": "kris-hansen",
+        "name": "Kris Hansen",
+        "role": "Co-Founder & former CTO",
+        "linkedin": "https://www.linkedin.com/in/krishansen",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Kris Hansen co-founded Synctera and was its CTO until 2024. Hansen holds a Bachelor of General Studies and an MBA from Athabasca University. Earlier roles include CTO of the Canadian fintech KOHO and of Portag3 Ventures, and positions at SAP, RBC and ATB Financial.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "Athabasca University",
+        "canadian_institutions": [
+          "Athabasca University"
+        ],
+        "canadian_city": "Athabasca, AB"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2020-12-08",
+        "round": "Seed",
+        "kind": "funding",
+        "amount_usd": 12400000,
+        "amount_display": "$12.4M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Lightspeed Venture Partners",
+          "Diagram Ventures"
+        ],
+        "other_investors": [
+          "Max Levchin",
+          "Zachary Perret",
+          "Alexa von Tobel",
+          "Henry Ward"
+        ],
+        "source_urls": [
+          "https://betakit.com/former-koho-cto-head-of-uber-money-launch-new-fintech-startup-with-15-8-million-seed-round/",
+          "https://www.synctera.com/news/synctera-raises-33m-series-a-accelerates-growth-following-record-demand-from-community-banks-and-fintechs"
+        ],
+        "notes": "All equity. BetaKit reported it as C$15.8M."
+      },
+      {
+        "date": "2021-06-02",
+        "round": "Series A",
+        "kind": "funding",
+        "amount_usd": 33000000,
+        "amount_display": "$33M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Fin Capital"
+        ],
+        "other_investors": [
+          "Lightspeed Venture Partners",
+          "Diagram Ventures",
+          "Portage Ventures",
+          "SciFi Ventures",
+          "Scribble Ventures",
+          "Mastercard",
+          "Gaingels",
+          "Neythri Futures Fund",
+          "Plexo Capital"
+        ],
+        "source_urls": [
+          "https://www.synctera.com/news/synctera-raises-33m-series-a-accelerates-growth-following-record-demand-from-community-banks-and-fintechs"
+        ],
+        "notes": "Led by Fin VC, now Fin Capital. The release stated $46.5M raised to date, $1.1M more than the two rounds; the later $94M equity total matches the itemised rounds, so no gap row is added."
+      },
+      {
+        "date": "2023-03-09",
+        "round": "Strategic",
+        "kind": "funding",
+        "amount_usd": 15000000,
+        "amount_display": "$15M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "NAventures"
+        ],
+        "other_investors": [
+          "The Banc Funds",
+          "Veritex Community Bank",
+          "Midland States Bank",
+          "Emigrant Bank"
+        ],
+        "source_urls": [
+          "https://www.synctera.com/news/synctera-announces-expansion-into-canada-raises-15-million-from-strategic-investors",
+          "https://techcrunch.com/2023/03/09/synctera-raises-15m-to-help-companies-launch-embedded-banking-products-in-canada/",
+          "https://betakit.com/synctera-secures-national-bank-funding-partnership-to-bring-banking-as-a-service-platform-to-canada/"
+        ],
+        "notes": "Strategic round led by the venture arm of National Bank of Canada."
+      },
+      {
+        "date": "2024-03-04",
+        "round": "Series A Extension",
+        "kind": "funding",
+        "amount_usd": 18600000,
+        "amount_display": "$18.6M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Lightspeed Venture Partners",
+          "Fin Capital"
+        ],
+        "other_investors": [
+          "NAventures",
+          "Diagram Ventures",
+          "Banco Popular",
+          "Mana Ventures"
+        ],
+        "source_urls": [
+          "https://www.synctera.com/news/synctera-announces-18-6m-funding-boost-appoints-new-cro-to-support-largest-new-customers-us-expansions"
+        ],
+        "notes": "The company called it a Series A-1 and an extension of the 2021 Series A."
+      },
+      {
+        "date": "2025-03-11",
+        "round": "Series A Extension",
+        "kind": "funding",
+        "amount_usd": 15000000,
+        "amount_display": "$15M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Fin Capital",
+          "Diagram Ventures"
+        ],
+        "other_investors": [
+          "First & Main",
+          "Evolution",
+          "True Equity"
+        ],
+        "source_urls": [
+          "https://www.synctera.com/news/banking-as-a-service-leader-synctera-raises-15m-and-signs-bolt-its-largest-customer-to-date",
+          "https://techcrunch.com/2025/03/11/baas-startup-synctera-raises-15m-signs-bolt-as-a-customer/"
+        ],
+        "notes": "TechCrunch put the total equity raised at $94M, which equals the five rounds to this date."
+      },
+      {
+        "date": "2026-11-06",
+        "round": "Venture",
+        "kind": "funding",
+        "amount_usd": 9500000,
+        "amount_display": "~$9.5M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [
+          "Fin Capital",
+          "1st & Main Growth Partners",
+          "Diagram Ventures",
+          "NAventures"
+        ],
+        "source_urls": [
+          "https://www.synctera.com/news/synctera-raises-24-5m-as-demand-accelerates-and-banks-return-to-baas-and-embedded-finance",
+          "https://runtimewire.com/article/synctera-raises-24-5m-sponsor-banks-baas"
+        ],
+        "notes": "Equity part only, about $9.5M. The company announced $24.5M in new funding; RuntimeWire reports the remainder, about $15M, as venture debt, which is not counted. Multiplier Capital, a venture lender, is also named as a participant. No lead or round name was given."
+      }
+    ],
+    "capital_raised_usd": 103500000,
+    "capital_raised_display": "$103.5M",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.synctera.com",
+        "https://www.synctera.com/terms-conditions",
+        "https://betakit.com/former-koho-cto-head-of-uber-money-launch-new-fintech-startup-with-15-8-million-seed-round/",
+        "https://www.synctera.com/news/synctera-raises-33m-series-a-accelerates-growth-following-record-demand-from-community-banks-and-fintechs",
+        "https://www.synctera.com/news/synctera-announces-expansion-into-canada-raises-15-million-from-strategic-investors",
+        "https://www.synctera.com/news/synctera-announces-18-6m-funding-boost-appoints-new-cro-to-support-largest-new-customers-us-expansions",
+        "https://www.synctera.com/news/banking-as-a-service-leader-synctera-raises-15m-and-signs-bolt-its-largest-customer-to-date",
+        "https://www.synctera.com/news/synctera-raises-24-5m-as-demand-accelerates-and-banks-return-to-baas-and-embedded-finance",
+        "https://techcrunch.com/2023/03/09/synctera-raises-15m-to-help-companies-launch-embedded-banking-products-in-canada/",
+        "https://techcrunch.com/2025/03/11/baas-startup-synctera-raises-15m-signs-bolt-as-a-customer/",
+        "https://betakit.com/synctera-secures-national-bank-funding-partnership-to-bring-banking-as-a-service-platform-to-canada/",
+        "https://runtimewire.com/article/synctera-raises-24-5m-sponsor-banks-baas",
+        "https://www.ivey.uwo.ca/media/3784125/koho-profile.pdf",
+        "https://icis.corp.delaware.gov/ecorp/entitysearch/NameSearch.aspx",
+        "https://ised-isde.canada.ca/cbr/srch/api/v1/search?q=synctera"
+      ],
+      "last_verified": "",
+      "notes": "Found by a cross-check with Northbound (December 2026). FOUNDER: Kris Hansen, Bachelor of General Studies and MBA, Athabasca University (public profile data, confirmed by a 2018 Ivey Business School profile of KOHO). Co-founder and CTO until April 2024. Hansen then worked at Sagard and Erebor (public profile data); no newer company founded by Hansen was found. Co-founders Peter Hazlehurst (CEO; University of Maryland) and Dominik Weisserth (University of Hohenheim, left in 2024) show no Canadian link in public profile data. CAP TABLE: the terms name Synctera, Inc. Delaware lists SYNCTERA INC. (file 7826483), incorporated January 30, 2020. BetaKit says it is incorporated in the US with a Canadian subsidiary, SYNCTERA CANADA INC. (Ontario 2764783, July 2020). HQ: San Francisco, CA, from its press releases; the terms give a Palo Alto mailing address, and the company works remotely. FUNDING: equity to March 2025 is $94M, as stated by TechCrunch. In November 2026 the company announced $24.5M and a total of $126.7M. About $9.5M of the $24.5M is equity and about $15M venture debt (RuntimeWire), so $103.5M is counted. Another $8.2M of the $126.7M is not explained ($94M plus $24.5M is $118.5M) and is not counted."
+    }
+  },
+  {
+    "id": "thinklabs-ai",
+    "name": "ThinkLabs AI",
+    "website": "https://thinklabs.ai",
+    "description": "AI software for electric utilities. Its physics-informed models simulate the power grid so that planners and operators can study new loads, find spare capacity and manage the network faster.",
+    "hq_city": "New York",
+    "hq_region": "NY",
+    "hq_country": "US",
+    "industry": "AI",
+    "stage": "Series A",
+    "status": "Private",
+    "founding_year": 2024,
+    "yc_batch": "",
+    "icon_url": "https://cdn.prod.website-files.com/6a0c86bb0c83157b42feee81/6a0c86bb0c83157b42feeecd_Favicon%20White.png",
+    "founders": [
+      {
+        "id": "josh-wong",
+        "name": "Josh Wong",
+        "role": "Founder & CEO",
+        "linkedin": "https://www.linkedin.com/in/joshua-wong-tl",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Josh Wong is the founder and CEO of ThinkLabs AI. Wong studied electrical engineering at the University of Toronto and earned a master’s at the University of Waterloo. Wong worked on smart grids at Toronto Hydro and founded Opus One Solutions, a Toronto grid software company sold to GE.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Toronto",
+        "canadian_institutions": [
+          "University of Toronto",
+          "University of Waterloo"
+        ],
+        "canadian_city": "Toronto, ON"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2024-05-15",
+        "round": "Seed",
+        "kind": "funding",
+        "amount_usd": 5000000,
+        "amount_display": "$5M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Active Impact Investments",
+          "Powerhouse Ventures"
+        ],
+        "other_investors": [
+          "Amplify Capital",
+          "Blackhorn Ventures",
+          "Mercuria Energy"
+        ],
+        "source_urls": [
+          "https://betakit.com/thinklabs-ai-spins-out-of-ge-with-6-8-million-cad-to-simplify-electrical-grid-management/"
+        ],
+        "notes": "Closed in early April 2024 and announced in May 2024, reported as C$6.8M (US$5M). An undisclosed US energy company also took part. GE Vernova, where the company was started, is also a shareholder; its earlier funding was not disclosed."
+      },
+      {
+        "date": "2026-03-31",
+        "round": "Series A",
+        "kind": "funding",
+        "amount_usd": 28000000,
+        "amount_display": "$28M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Energy Impact Partners"
+        ],
+        "other_investors": [
+          "NVentures",
+          "Edison International",
+          "GE Vernova",
+          "Powerhouse Ventures",
+          "Active Impact Investments",
+          "Blackhorn Ventures",
+          "Amplify Capital"
+        ],
+        "source_urls": [
+          "https://betakit.com/thinklabs-secures-28-million-usd-series-a-to-help-power-grids-manage-data-centre-demand/",
+          "https://uwaterloo.ca/engineering/news/alum-startup-raises-39m-modernize-aging-power-grids"
+        ],
+        "notes": "All equity. An undisclosed North American utility also took part. Waterloo’s figure of $39M is the same round in Canadian dollars."
+      }
+    ],
+    "capital_raised_usd": 33000000,
+    "capital_raised_display": "$33M",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://thinklabs.ai",
+        "https://thinklabs.ai/about",
+        "https://thinklabs.ai/terms-and-conditions",
+        "https://betakit.com/thinklabs-ai-spins-out-of-ge-with-6-8-million-cad-to-simplify-electrical-grid-management/",
+        "https://betakit.com/thinklabs-secures-28-million-usd-series-a-to-help-power-grids-manage-data-centre-demand/",
+        "https://hatchery.engineering.utoronto.ca/speakers/joshua-wong/",
+        "https://uwaterloo.ca/engineering/news/alum-startup-raises-39m-modernize-aging-power-grids",
+        "https://icis.corp.delaware.gov/ecorp/entitysearch/NameSearch.aspx",
+        "https://ised-isde.canada.ca/cbr/srch/api/v1/search?q=thinklabs"
+      ],
+      "last_verified": "",
+      "notes": "Found by a cross-check with Northbound (December 2026). FOUNDER: Josh (Joshua) Wong, electrical engineering, University of Toronto, and a master's, University of Waterloo, 2010 (public profile data, confirmed by a University of Toronto page and a Waterloo Engineering article). Waterloo calls the master's a MASc; the Toronto page says Masters of Electric Power Engineering. Wong is the only founder named. CAP TABLE: the terms name THINKLABS AI INC. Delaware lists THINKLABS AI, INC. (file 7643552), incorporated December 20, 2023. ThinkLabs AI Canada, Inc. is a federal corporation (1569687-9) registered January 18, 2024, and BetaKit calls it a subsidiary. HQ: New York, NY, per BetaKit. Wong and about a quarter of the staff are in Toronto; the New York street address in the terms looks like a mailing address. FUNDING: $33M in two rounds. A Massachusetts clean energy grant of about $350K is not counted. Opus One Solutions, Wong's earlier company, was Toronto-based with no US parent found, so it is not added."
+    }
+  },
+  {
+    "id": "caper",
+    "name": "Caper",
+    "website": "https://www.caper.ai",
+    "description": "Maker of smart shopping carts that use cameras, computer vision and a weight sensor to identify items as shoppers add them, so that shoppers can pay without a checkout line. Acquired by Instacart in 2021.",
+    "hq_city": "New York",
+    "hq_region": "NY",
+    "hq_country": "US",
+    "industry": "AI",
+    "stage": "Series A",
+    "status": "Acquired",
+    "founding_year": 2015,
+    "yc_batch": "W'16",
+    "icon_url": "https://cdn.prod.website-files.com/656943659800a76f87fa3ebc/656943659800a76f87fa3f4f_6076da8c7bc4331c0945e744_icon256.png",
+    "founders": [
+      {
+        "id": "ahmed-beshry",
+        "name": "Ahmed Beshry",
+        "role": "Co-Founder & Chief Business Officer",
+        "linkedin": "https://ca.linkedin.com/in/ahmedbeshry",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Ahmed Beshry co-founded Caper and was its chief business officer, then a senior director at Instacart after the 2021 acquisition. Beshry has a BSc in computer science and chemistry from the University of Alberta and later founded NextSlide, which joined OpenAI in 2026.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Alberta",
+        "canadian_institutions": [
+          "University of Alberta"
+        ],
+        "canadian_city": "Edmonton, AB"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 850000,
+        "amount_display": "$850K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [
+          "Y Combinator"
+        ],
+        "source_urls": [
+          "https://techcrunch.com/2019/01/10/caper-shopping-cart/"
+        ],
+        "notes": "Not announced. TechCrunch reported a total of $3M in January 2019, including the $2.15M seed; this entry is the difference and includes YC's standard W'16 investment."
+      },
+      {
+        "date": "2019-01-10",
+        "round": "Seed",
+        "kind": "funding",
+        "amount_usd": 2150000,
+        "amount_display": "$2.15M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "First Round"
+        ],
+        "other_investors": [
+          "Y Combinator",
+          "Max Mullen",
+          "Nick Taranto",
+          "Jenny Fleiss",
+          "Hardware Club",
+          "FundersClub",
+          "Sidekick Ventures",
+          "Precursor Ventures",
+          "Cogito Ventures",
+          "Redo Ventures"
+        ],
+        "source_urls": [
+          "https://techcrunch.com/2019/01/10/caper-shopping-cart/"
+        ],
+        "notes": "Announced January 10, 2019. YC is named among the investors."
+      },
+      {
+        "date": "2019-09-10",
+        "round": "Series A",
+        "kind": "funding",
+        "amount_usd": 10000000,
+        "amount_display": "$10M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Lux Capital"
+        ],
+        "other_investors": [
+          "First Round",
+          "Y Combinator",
+          "Hardware Club",
+          "FundersClub",
+          "Sidekick Fund",
+          "Red Apple Group"
+        ],
+        "source_urls": [
+          "https://techcrunch.com/2019/09/10/smart-grocery-cart-startup-caper-bags-10-million/"
+        ],
+        "notes": "Brought the total to $13M."
+      },
+      {
+        "date": "2021-10-19",
+        "round": "Acquired",
+        "kind": "event",
+        "amount_usd": 350000000,
+        "amount_display": "$350M",
+        "valuation_usd": 350000000,
+        "valuation_display": "$350M",
+        "lead_investors": [],
+        "other_investors": [],
+        "source_urls": [
+          "https://techcrunch.com/2021/10/19/instacart-acquires-caper-ai-a-smart-cart-and-instant-checkout-startup-for-350m-as-it-moves-deeper-into-physical-retail-tech/"
+        ],
+        "notes": "About $350M in cash and shares.",
+        "acquirer": "Instacart"
+      }
+    ],
+    "capital_raised_usd": 13000000,
+    "capital_raised_display": "$13M",
+    "metadata": {
+      "valuation_usd": 350000000,
+      "valuation_display": "$350M",
+      "valuation_type": "acquisition",
+      "valuation_as_of": "2021-10",
+      "valuation_source_url": "https://techcrunch.com/2021/10/19/instacart-acquires-caper-ai-a-smart-cart-and-instant-checkout-startup-for-350m-as-it-moves-deeper-into-physical-retail-tech/",
+      "sources": [
+        "https://www.ycombinator.com/companies/caper",
+        "https://foundertrace.com/founders/ahmed-beshry/",
+        "https://www.caper.ai/terms",
+        "https://techcrunch.com/2019/01/10/caper-shopping-cart/",
+        "https://techcrunch.com/2019/09/10/smart-grocery-cart-startup-caper-bags-10-million/",
+        "https://techcrunch.com/2021/10/19/instacart-acquires-caper-ai-a-smart-cart-and-instant-checkout-startup-for-350m-as-it-moves-deeper-into-physical-retail-tech/",
+        "https://icis.corp.delaware.gov/ecorp/entitysearch/NameSearch.aspx"
+      ],
+      "last_verified": "",
+      "notes": "Found by the YC Winter 2016 (W'16) sweep. Formerly QueueHop. FOUNDER: Ahmed Beshry, BSc in computer science and chemistry, University of Alberta, 2015 (public profile data; YC lists the school). Co-founders Lindon Gao, Yilin Huang and York Yang have no Canadian link found. CAP TABLE: Caper's terms name SBOT Technologies, LLC, a subsidiary of Maplebear Inc. (Instacart). Delaware lists SBOT TECHNOLOGIES INC. (file 5909242), incorporated December 16, 2015, and SBOT TECHNOLOGIES LLC (file 6234132). HQ: New York (TechCrunch, 2019). FUNDING: $13M in total before the acquisition (TechCrunch, 2019 and 2021), which matches the rounds listed. As of December 2026 caper.ai carries a notice that Instacart is winding down the Caper Cart business through 2027."
+    }
+  },
+  {
+    "id": "nextslide",
+    "name": "NextSlide",
+    "website": "https://nextslide.ai",
+    "description": "AI presentation tool that turned prompts, notes, documents and research into polished, editable slide decks. The team joined OpenAI in 2026 to work on ChatGPT.",
+    "hq_city": "",
+    "hq_region": "",
+    "hq_country": "US",
+    "industry": "AI",
+    "stage": "",
+    "status": "Acquired",
+    "founding_year": 2025,
+    "yc_batch": "",
+    "icon_url": "https://nextslide.ai/favicon.ico",
+    "founders": [
+      {
+        "id": "ahmed-beshry",
+        "name": "Ahmed Beshry",
+        "role": "Founder & CEO",
+        "linkedin": "https://ca.linkedin.com/in/ahmedbeshry",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Ahmed Beshry founded NextSlide after co-founding Caper (YC W'16), the smart shopping cart company that Instacart acquired in 2021. Beshry has a BSc in computer science and chemistry from the University of Alberta.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Alberta",
+        "canadian_institutions": [
+          "University of Alberta"
+        ],
+        "canadian_city": "Edmonton, AB"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2026-08-08",
+        "round": "Acquired",
+        "kind": "event",
+        "amount_usd": null,
+        "amount_display": "Undisclosed",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [],
+        "source_urls": [
+          "https://techcrunch.com/2026/08/08/openai-acquires-presentation-startup-nextslide/",
+          "https://nextslide.ai/"
+        ],
+        "notes": "Date of the TechCrunch report; terms were not disclosed. Public profile data ends Beshry's role at NextSlide in March 2026, so the deal may have closed earlier.",
+        "acquirer": "OpenAI"
+      }
+    ],
+    "capital_raised_usd": null,
+    "capital_raised_display": "",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://techcrunch.com/2026/08/08/openai-acquires-presentation-startup-nextslide/",
+        "https://nextslide.ai/",
+        "https://foundertrace.com/founders/ahmed-beshry/",
+        "https://icis.corp.delaware.gov/ecorp/entitysearch/NameSearch.aspx"
+      ],
+      "last_verified": "",
+      "notes": "Found by the YC Winter 2016 (W'16) sweep. A follow-on to Caper (YC W'16, also on this list); NextSlide itself is not a YC company as far as found. FOUNDER: Ahmed Beshry, BSc in computer science and chemistry, University of Alberta, 2015 (public profile data). CAP TABLE: Delaware's registry lists NEXTSLIDE, INC. (file 10285471), incorporated August 5, 2025. No Canadian corporation of that name was found. The terms page refuses automated access, so the legal name on the site was not checked; the link rests on the exact name and date. HQ: left empty, no location is published. FUNDING: none announced."
+    }
+  },
+  {
+    "id": "compgun",
+    "name": "Compgun",
+    "website": "",
+    "description": "Sales commission software that let companies build, test and administer commission plans, and showed each salesperson their progress and earnings in real time.",
+    "hq_city": "San Francisco",
+    "hq_region": "CA",
+    "hq_country": "US",
+    "industry": "Enterprise",
+    "stage": "Pre-Seed",
+    "status": "Inactive",
+    "founding_year": 2014,
+    "yc_batch": "W'16",
+    "icon_url": "",
+    "founders": [
+      {
+        "id": "tim-sze",
+        "name": "Tim Sze",
+        "role": "Co-Founder & CTO",
+        "linkedin": "http://www.linkedin.com/in/szetim/",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Tim Sze co-founded Compgun and was its CTO. Sze has a BSc in quantitative economics and mathematics from the University of Toronto and attended Upper Canada College in Toronto.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Toronto",
+        "canadian_institutions": [
+          "University of Toronto",
+          "Upper Canada College"
+        ],
+        "canadian_city": "Toronto, ON"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2016",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 120000,
+        "amount_display": "$120K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Y Combinator"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.ycombinator.com/companies/compgun"
+        ],
+        "notes": "Standard YC deal (Winter 2016 batch)."
+      }
+    ],
+    "capital_raised_usd": 120000,
+    "capital_raised_display": "$120K",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.ycombinator.com/companies/compgun",
+        "https://www.ycombinator.com/blog/compgun-yc-w16-makes-sales-commissions-clear-simple-and-effective",
+        "https://foundertrace.com/founders/tim-sze/",
+        "https://icis.corp.delaware.gov/ecorp/entitysearch/NameSearch.aspx"
+      ],
+      "last_verified": "",
+      "notes": "Found by the YC Winter 2016 (W'16) sweep. FOUNDER: Tim Sze, BSc in quantitative economics and mathematics, University of Toronto, 2003-2007, and Upper Canada College, 2002 (public profile data; YC lists both schools). Co-founder Jake Seip has no Canadian link found. CAP TABLE: Delaware's registry lists COMPGUN, INC. (file 5603010), incorporated September 15, 2014; no Canadian corporation of that name was found. HQ: San Francisco (YC). FUNDING: YC only. The site no longer responds, so website is empty; YC has no logo, so icon_url is empty. The shutdown date was not found; the founders' roles end in 2016-2017."
+    }
+  },
+  {
+    "id": "constructvr",
+    "name": "ConstructVR",
+    "website": "",
+    "description": "Software for businesses to test, manage and distribute virtual and augmented reality apps to teams and clients.",
+    "hq_city": "San Francisco",
+    "hq_region": "CA",
+    "hq_country": "US",
+    "industry": "Enterprise",
+    "stage": "Pre-Seed",
+    "status": "Inactive",
+    "founding_year": 2015,
+    "yc_batch": "W'16",
+    "icon_url": "https://bookface-images.s3.amazonaws.com/small_logos/81778e15922c64d63f0d80ef4134c516cc53fb73.png",
+    "founders": [
+      {
+        "id": "jaime-bueza",
+        "name": "Jaime Bueza",
+        "role": "Co-Founder & CTO",
+        "linkedin": "https://ca.linkedin.com/in/jbueza",
+        "x_url": "https://x.com/jbueza",
+        "wikipedia_url": "",
+        "bio": "Jaime Bueza co-founded ConstructVR and was its CTO. Bueza studied systems integration at the British Columbia Institute of Technology.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "British Columbia Institute of Technology",
+        "canadian_institutions": [
+          "British Columbia Institute of Technology"
+        ],
+        "canadian_city": "Burnaby, BC"
+      },
+      {
+        "id": "chris-tan",
+        "name": "Chris Tan",
+        "role": "Co-Founder",
+        "linkedin": "https://www.linkedin.com/in/chrismtan",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Chris Tan co-founded ConstructVR after years building enterprise software. Tan has a diploma in computer systems technology from the British Columbia Institute of Technology.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "British Columbia Institute of Technology",
+        "canadian_institutions": [
+          "British Columbia Institute of Technology"
+        ],
+        "canadian_city": "Burnaby, BC"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2016",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 120000,
+        "amount_display": "$120K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Y Combinator"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.ycombinator.com/companies/constructvr"
+        ],
+        "notes": "Standard YC deal (Winter 2016 batch)."
+      }
+    ],
+    "capital_raised_usd": 120000,
+    "capital_raised_display": "$120K",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.ycombinator.com/companies/constructvr",
+        "https://foundertrace.com/founders/jaime-bueza/",
+        "https://foundertrace.com/founders/chris-tan/",
+        "https://icis.corp.delaware.gov/ecorp/entitysearch/NameSearch.aspx"
+      ],
+      "last_verified": "",
+      "notes": "Found by the YC Winter 2016 (W'16) sweep. Entered YC as MedicalBNB; became ConstructVR around April 2016. FOUNDER: Jaime Bueza (systems integration, BCIT, 2006) and Chris Tan (computer systems technology diploma, BCIT, 2004-2006), per public profile data; YC lists the school for both. CAP TABLE: Delaware's registry lists MEDICALBNB, INC. (file 5896344), incorporated December 2, 2015. No ConstructVR entity was found in Delaware, and the two Canadian companies with similar names are later and unrelated. HQ: San Francisco (YC). FUNDING: YC only. The old address, constructvr.io, answers with a bot check, so its present use was not confirmed and website is empty."
+    }
+  },
+  {
+    "id": "deako",
+    "name": "Deako",
+    "website": "https://www.deako.com",
+    "description": "Maker of plug-in smart and standard light switches for new homes. Builders install a common backplate, and homeowners can swap switch types without an electrician. Merged into SKYX Platforms in 2026.",
+    "hq_city": "Seattle",
+    "hq_region": "WA",
+    "hq_country": "US",
+    "industry": "Consumer",
+    "stage": "Series B",
+    "status": "Acquired",
+    "founding_year": 2015,
+    "yc_batch": "W'16",
+    "icon_url": "https://cdn.deako.com/wp-content/uploads/2025/03/Favicon-512x512-1.svg",
+    "founders": [
+      {
+        "id": "derek-richardson",
+        "name": "Derek Richardson",
+        "role": "Founder & CEO",
+        "linkedin": "https://www.linkedin.com/in/drichardson1976",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Derek Richardson is the founder and CEO of Deako. Richardson has a BSc in electrical engineering from Queen's University in Ontario and an MBA from UC Berkeley, and worked at BlackBerry before starting the company.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "Queen's University",
+        "canadian_institutions": [
+          "Queen's University"
+        ],
+        "canadian_city": "Kingston, ON"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "",
+        "round": "Seed",
+        "kind": "funding",
+        "amount_usd": 10700000,
+        "amount_display": "$10.7M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [
+          "Y Combinator"
+        ],
+        "source_urls": [
+          "https://www.geekwire.com/2022/seattle-startup-deako-lands-13-4m-to-sell-more-smart-light-switch-tech/"
+        ],
+        "notes": "Not announced. GeekWire gave a total of $49.7M after the 2022 round; this entry is that total less the rounds listed here. It includes YC's standard W'16 investment and the rest of the early money: the company had nearly $7M in all by July 2016."
+      },
+      {
+        "date": "2016-07-05",
+        "round": "Seed",
+        "kind": "funding",
+        "amount_usd": 3500000,
+        "amount_display": "$3.5M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.constructiondive.com/news/seattle-based-smart-home-lighting-startup-deako-raises-35m/422015/"
+        ],
+        "notes": "Date of the report. Brought the total to nearly $7M."
+      },
+      {
+        "date": "2017",
+        "round": "Venture",
+        "kind": "funding",
+        "amount_usd": 2100000,
+        "amount_display": "$2.1M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.geekwire.com/2017/smart-home-light-switch-builder-deako-raises-2-1m-expand-across-u-s/"
+        ],
+        "notes": "Investors not named."
+      },
+      {
+        "date": "2018-05-29",
+        "round": "Venture",
+        "kind": "funding",
+        "amount_usd": 4000000,
+        "amount_display": "$4M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.deako.com/deako-closes-4-million-in-financing-round/"
+        ],
+        "notes": "Brought the total to $15M."
+      },
+      {
+        "date": "2019-07",
+        "round": "Venture",
+        "kind": "funding",
+        "amount_usd": 3500000,
+        "amount_display": "$3.5M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Columbia Pacific Advisors"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.geekwire.com/2019/smart-light-switch-startup-deako-lands-3-5m-speed-production-homebuilders/"
+        ],
+        "notes": "GeekWire: funded entirely by Columbia Pacific Advisors. The month comes from a secondary listing."
+      },
+      {
+        "date": "2021-03-16",
+        "round": "Series B",
+        "kind": "funding",
+        "amount_usd": 12500000,
+        "amount_display": "$12.5M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.deako.com/series-b-financing-36mm/"
+        ],
+        "notes": "Brought the total to $36M."
+      },
+      {
+        "date": "2022",
+        "round": "Venture",
+        "kind": "funding",
+        "amount_usd": 13400000,
+        "amount_display": "$13.4M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.geekwire.com/2022/seattle-startup-deako-lands-13-4m-to-sell-more-smart-light-switch-tech/"
+        ],
+        "notes": "From a regulatory filing, confirmed by the CEO, who did not name investors. Brought the total to $49.7M."
+      },
+      {
+        "date": "2026-10-13",
+        "round": "Acquired",
+        "kind": "event",
+        "amount_usd": null,
+        "amount_display": "Undisclosed",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [],
+        "source_urls": [
+          "https://finviz.com/news/402511/skyx-announces-closing-of-merger-with-leading-ai-smart-home-technology-company-deako-positioning-the-combined-company-to-become-a-leader-in-the-ai-smart-home-market"
+        ],
+        "notes": "Merger agreement September 9, 2026; closing announced October 14. SKYX issued 25,000,000 shares (15.6% of the combined company) to Deako's shareholders and lender, and paid Deako's senior lender $4M in cash plus an $8.5M secured note. No total price was stated.",
+        "acquirer": "SKYX Platforms"
+      }
+    ],
+    "capital_raised_usd": 49700000,
+    "capital_raised_display": "$49.7M",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.ycombinator.com/companies/deako",
+        "https://www.deako.com/legal/",
+        "https://www.constructiondive.com/news/seattle-based-smart-home-lighting-startup-deako-raises-35m/422015/",
+        "https://www.geekwire.com/2017/smart-home-light-switch-builder-deako-raises-2-1m-expand-across-u-s/",
+        "https://www.deako.com/deako-closes-4-million-in-financing-round/",
+        "https://www.geekwire.com/2019/smart-light-switch-startup-deako-lands-3-5m-speed-production-homebuilders/",
+        "https://www.deako.com/series-b-financing-36mm/",
+        "https://www.geekwire.com/2022/seattle-startup-deako-lands-13-4m-to-sell-more-smart-light-switch-tech/",
+        "https://www.geekwire.com/2024/smart-light-switch-startup-deako-raises-3-4m-to-meet-growing-market-demand/",
+        "https://finviz.com/news/402511/skyx-announces-closing-of-merger-with-leading-ai-smart-home-technology-company-deako-positioning-the-combined-company-to-become-a-leader-in-the-ai-smart-home-market",
+        "https://seattlestartupweek2017.sched.com/speaker/dxr",
+        "https://icis.corp.delaware.gov/ecorp/entitysearch/NameSearch.aspx"
+      ],
+      "last_verified": "",
+      "notes": "Found by the YC Winter 2016 (W'16) sweep. FOUNDER: Derek Richardson, BSc in electrical engineering, Queen's University, 1995-1999, then BlackBerry and an MBA at UC Berkeley (public profile data; YC lists both schools). A Seattle conference bio places Queen's in Ontario. Co-founder Alexander Strunkin has no Canadian link found. CAP TABLE: the legal page names Deako, Inc., a Delaware corporation (file 5701169, incorporated February 27, 2015). HQ: Seattle (YC and company releases). FUNDING: $49.7M in total as of 2022 (GeekWire). A $3.4M convertible note in 2024 (GeekWire) is debt and is not counted. Tracxn shows $65.1M over 13 rounds, which could not be matched to announcements. The 2017, 2019, 2022 and 2024 GeekWire articles were read as search excerpts. SKYX names Paul Jacobs, the former Qualcomm CEO, among the lead investors."
+    }
+  },
+  {
+    "id": "uplabs",
+    "name": "UpLabs",
+    "website": "",
+    "description": "Community and marketplace where designers and developers found and shared design resources for building apps and websites. It grew out of MaterialUp, a gallery of Material Design work.",
+    "hq_city": "San Francisco",
+    "hq_region": "CA",
+    "hq_country": "US",
+    "industry": "Consumer",
+    "stage": "Pre-Seed",
+    "status": "Inactive",
+    "founding_year": 2015,
+    "yc_batch": "W'16",
+    "icon_url": "https://bookface-images.s3.amazonaws.com/small_logos/f1f8b11558dca2b1d7e6fded4f473315eb25268f.png",
+    "founders": [
+      {
+        "id": "guillemette-dejean",
+        "name": "Guillemette Dejean",
+        "role": "Co-Founder & COO",
+        "linkedin": "https://www.linkedin.com/in/guillemette-dejean-a3400474",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Guillemette Dejean co-founded UpLabs and was its COO, and later co-founded the language-learning company Chatterbox in London. Dejean has a BA in development studies and political science from McGill University.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "McGill University",
+        "canadian_institutions": [
+          "McGill University"
+        ],
+        "canadian_city": "Montreal, QC"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2016",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 120000,
+        "amount_display": "$120K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Y Combinator"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.ycombinator.com/companies/uplabs"
+        ],
+        "notes": "Standard YC deal (Winter 2016 batch)."
+      }
+    ],
+    "capital_raised_usd": 120000,
+    "capital_raised_display": "$120K",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.ycombinator.com/companies/uplabs",
+        "https://foundertrace.com/founders/guillemette-dejean/",
+        "https://icis.corp.delaware.gov/ecorp/entitysearch/NameSearch.aspx"
+      ],
+      "last_verified": "",
+      "notes": "Found by the YC Winter 2016 (W'16) sweep. FOUNDER: Guillemette Dejean, BA in development studies and political science, McGill University, 2005-2008, then honours at the University of Auckland, 2009 (public profile data; YC lists both schools). Co-founder Matt Delac (also Matthieu Aussaguel) is listed by YC with Université de Montréal, Université Laval and a French IUT. No degree or dates were found, so an exchange cannot be ruled out, and Delac is not listed as a founder here. CAP TABLE: Delaware's registry lists UPLABS INC. (file 5884470), incorporated November 20, 2015; the Canadian companies with similar names are unrelated. HQ: San Francisco (YC). Tracxn says Lisbon, where both founders later worked. FOUNDED: 2015, when Dejean's role and the corporation start; YC says 2016. FUNDING: YC only; CB Insights also names Sparkland Capital as an investor, with no amount. The domain uplabs.com now forwards to an unrelated company, so website is empty."
+    }
+  },
+  {
+    "id": "equitysim",
+    "name": "EquitySim",
+    "website": "https://www.equitysim.com",
+    "description": "Ran an online trading simulation used in university finance courses and by employers such as Credit Suisse, which judged how candidates made decisions and matched students with finance jobs. The simulation closed in February 2023; the website is now an archive kept by the founder.",
+    "hq_city": "San Francisco",
+    "hq_region": "CA",
+    "hq_country": "US",
+    "industry": "Enterprise",
+    "stage": "Seed",
+    "status": "Inactive",
+    "founding_year": 2016,
+    "yc_batch": "",
+    "icon_url": "",
+    "founders": [
+      {
+        "id": "justin-ling",
+        "name": "Justin Ling",
+        "role": "Co-Founder & CEO",
+        "linkedin": "https://www.linkedin.com/in/uploadj",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Founder and CEO of EquitySim. BBA in finance, Simon Fraser University (2007-2013). Had the idea in 2012 and left Procter & Gamble in 2015 to work on it full time; named to the Forbes 30 Under 30 list for education in 2018. Now runs the prototyping lab Interface Co.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "Simon Fraser University",
+        "canadian_institutions": [
+          "Simon Fraser University"
+        ],
+        "canadian_city": "Burnaby, BC"
+      },
+      {
+        "id": "ali-basij",
+        "name": "Ali Basij",
+        "role": "Co-Founder & CTO",
+        "linkedin": "https://www.linkedin.com/in/alibasij",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Co-founder and CTO of EquitySim, joining in 2013. Master of Software Systems, University of British Columbia (2010). Previously a software engineer at Amazon and a technical lead at Trader Corporation; later founded the travel company instaHop.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of British Columbia",
+        "canadian_institutions": [
+          "University of British Columbia"
+        ],
+        "canadian_city": "Vancouver, BC"
+      },
+      {
+        "id": "raymond-mieszaniec",
+        "name": "Raymond Mieszaniec",
+        "role": "Co-Founder & COO",
+        "linkedin": "https://www.linkedin.com/in/mieszaniec",
+        "x_url": "https://x.com/mieszray",
+        "wikipedia_url": "",
+        "bio": "Joined EquitySim in 2016 as COO and is credited as a co-founder. Graduate of Simon Fraser University, where the program was mathematics and economics (2010-2015). Previously a risk consultant at PwC in Hong Kong; went on to co-found EvenUp, also on this list.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "Simon Fraser University",
+        "canadian_institutions": [
+          "Simon Fraser University"
+        ],
+        "canadian_city": "Burnaby, BC"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "",
+        "round": "Seed",
+        "kind": "funding",
+        "amount_usd": 200000,
+        "amount_display": "$200K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [
+          "500 Startups"
+        ],
+        "source_urls": [
+          "https://j.intfc.co/",
+          "https://betakit.com/500-startups-announces-batch-20-including-five-canadian-companies/"
+        ],
+        "notes": "Not announced. The founder's site gives $3.3M raised in total; this row is the gap above the $3.1M seed. EquitySim was in 500 Startups Batch 20 (early 2017), which probably accounts for part of it."
+      },
+      {
+        "date": "2017-09-22",
+        "round": "Seed",
+        "kind": "funding",
+        "amount_usd": 3100000,
+        "amount_display": "$3.1M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "University Ventures"
+        ],
+        "other_investors": [
+          "Peak Ventures",
+          "500 FinTech"
+        ],
+        "source_urls": [
+          "https://www.prnewswire.com/news-releases/startup-helps-employers-discover-hidden-talent-with-online-simulations-raises-31-million-to-democratize-hiring-300523986.html",
+          "https://web.archive.org/web/20260420152028/https://www.edsurge.com/news/2017-09-22-simulation-job-recruitment-platform-nabs-31-m-in-series-a-round"
+        ],
+        "notes": "Some outlets called it a Series A; EdSurge corrected its story to seed."
+      },
+      {
+        "date": "2023-12",
+        "round": "Wind Down",
+        "kind": "event",
+        "amount_usd": null,
+        "amount_display": "",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [],
+        "source_urls": [
+          "https://j.intfc.co/"
+        ],
+        "notes": "The founder's site says the simulation was shut down in February 2023 and the corporation was dissolved at the end of the year."
+      }
+    ],
+    "capital_raised_usd": 3300000,
+    "capital_raised_display": "$3.3M",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.equitysim.com/about/",
+        "https://j.intfc.co/",
+        "https://www.prnewswire.com/news-releases/startup-helps-employers-discover-hidden-talent-with-online-simulations-raises-31-million-to-democratize-hiring-300523986.html",
+        "https://web.archive.org/web/20260420152028/https://www.edsurge.com/news/2017-09-22-simulation-job-recruitment-platform-nabs-31-m-in-series-a-round",
+        "https://www.forbes.com/profile/justin-ling/",
+        "https://www.unite.ai/raymond-mieszaniec-co-founder-coo-of-evenup-interview-series/",
+        "https://betakit.com/500-startups-announces-batch-20-including-five-canadian-companies/",
+        "https://icis.corp.delaware.gov/ecorp/entitysearch/NameSearch.aspx",
+        "https://ised-isde.canada.ca/cc/lgcy/fdrlCrpDtls.html?corpId=10292826",
+        "https://gust.com/companies/instahop"
+      ],
+      "last_verified": "",
+      "notes": "Found by a cross-check with Northbound (December 2026), as the earlier company of EvenUp co-founder Raymond Mieszaniec. FOUNDERS: Justin Ling (CEO), BBA, Simon Fraser University, per Forbes and Ling's own site. Ali Basij (CTO), Master of Software Systems, UBC, 2010, per Gust and public profile data. Raymond Mieszaniec, Simon Fraser University, per a Goodmans LLP post and public profile data; the company's archive lists Mieszaniec as COO from 2016, while the profile data, Crunchbase and Unite.AI say co-founder. CAP TABLE: Delaware lists EQUITYSIM, INC., file 6382814, incorporated April 17, 2017. EquitySim Canada Inc. (CBCA 1029282-6, British Columbia) followed on June 23, 2017 and has been dissolved. No document states which owned which; the order, the San Francisco base and a US-led seed round point to the Delaware company as the parent. HQ: San Francisco per the 2017 release; BetaKit called it a Vancouver company when it entered 500 Startups in February 2017. FOUNDED: 2016 per the company's release; the idea dates from 2012 and full-time work from 2015. STATUS: dissolved at the end of 2023. ICON: the site has only an inline icon and no icon file, so icon_url is empty."
+    }
+  },
+  {
+    "id": "chillabit",
+    "name": "Chillabit",
+    "website": "",
+    "description": "Social app for university students, first launched as Chitter at the University of Alberta in 2015. Students posted anonymously to a live feed of what was happening on their campus.",
+    "hq_city": "",
+    "hq_region": "",
+    "hq_country": "US",
+    "industry": "Consumer",
+    "stage": "Pre-Seed",
+    "status": "Inactive",
+    "founding_year": 2015,
+    "yc_batch": "W'16",
+    "icon_url": "",
+    "founders": [
+      {
+        "id": "kyle-kaiser",
+        "name": "Kyle Kaiser",
+        "role": "Co-Founder & CEO",
+        "linkedin": "https://linkedin.com/in/kkaiser0",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Kyle Kaiser co-founded Chillabit, first called Chitter, and was its CEO. Kaiser has a BSc in engineering from the University of Alberta and later founded the tree-planting service Our Forest and the marketing software company Intelliminds.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Alberta",
+        "canadian_institutions": [
+          "University of Alberta"
+        ],
+        "canadian_city": "Edmonton, AB"
+      },
+      {
+        "id": "sabby-choudhary",
+        "name": "Sabby Choudhary",
+        "role": "Co-Founder & CMO",
+        "linkedin": "https://www.linkedin.com/in/sabbychoudhary/",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Sabby (Anmol) Choudhary co-founded Chillabit, first called Chitter, and ran its marketing and operations. Choudhary studied engineering at the University of Alberta and business at Athabasca University.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Alberta",
+        "canadian_institutions": [
+          "University of Alberta",
+          "Athabasca University"
+        ],
+        "canadian_city": "Edmonton, AB"
+      },
+      {
+        "id": "tamara-bain",
+        "name": "Tamara Bain",
+        "role": "Co-Founder & CTO",
+        "linkedin": "https://ca.linkedin.com/pub/tamara-bain/41/19b/70",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Tamara Bain co-founded Chillabit, first called Chitter, and was its CTO. Bain has an honours degree in computing science from the University of Alberta.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Alberta",
+        "canadian_institutions": [
+          "University of Alberta"
+        ],
+        "canadian_city": "Edmonton, AB"
+      },
+      {
+        "id": "mark-galloway",
+        "name": "Mark Galloway",
+        "role": "Technical Co-Founder",
+        "linkedin": "http://ca.linkedin.com/in/mgallowa",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Mark Galloway was a technical co-founder of Chillabit, first called Chitter. Galloway has an honours BSc in computing science from the University of Alberta.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Alberta",
+        "canadian_institutions": [
+          "University of Alberta"
+        ],
+        "canadian_city": "Edmonton, AB"
+      },
+      {
+        "id": "benjamin-lavin",
+        "name": "Benjamin Lavin",
+        "role": "Co-Founder",
+        "linkedin": "https://ca.linkedin.com/in/benjaminlavin",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Benjamin Lavin co-founded Chillabit, first called Chitter, while a computing science student at the University of Alberta, and completed a BSc there in 2016. Lavin also studied at Grant MacEwan University.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Alberta",
+        "canadian_institutions": [
+          "University of Alberta",
+          "Grant MacEwan University"
+        ],
+        "canadian_city": "Edmonton, AB"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2016",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 120000,
+        "amount_display": "$120K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Y Combinator"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.ycombinator.com/companies/chillabit"
+        ],
+        "notes": "Standard YC deal (Winter 2016 batch)."
+      },
+      {
+        "date": "2019-03-18",
+        "round": "Wind Down",
+        "kind": "event",
+        "amount_usd": null,
+        "amount_display": "",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [],
+        "source_urls": [
+          "https://thegatewayonline.ca/2019/04/streeters-how-do-you-about-chillabit-being-shut-down/"
+        ],
+        "notes": "The team announced the shutdown on March 18, 2019, after four years."
+      }
+    ],
+    "capital_raised_usd": 120000,
+    "capital_raised_display": "$120K",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.ycombinator.com/companies/chillabit",
+        "https://gatewaygazette.ca/131090-2/",
+        "https://globalnews.ca/news/2557618/its-amazing-dream-comes-true-for-alberta-app-developers/",
+        "https://thegatewayonline.ca/2019/04/streeters-how-do-you-about-chillabit-being-shut-down/",
+        "https://ised-isde.canada.ca/cc/lgcy/fdrlCrpDtls.html?corpId=9315012",
+        "https://ised-isde.canada.ca/cbr/srch/api/v1/search?q=chitter",
+        "https://icis.corp.delaware.gov/ecorp/entitysearch/NameSearch.aspx",
+        "https://foundertrace.com/founders/kyle-kaiser/",
+        "https://foundertrace.com/founders/sabby-choudhary/",
+        "https://foundertrace.com/founders/tamara-bain/",
+        "https://foundertrace.com/founders/mark-galloway/",
+        "https://foundertrace.com/founders/benjamin-lavin/"
+      ],
+      "last_verified": "",
+      "notes": "Found by the YC Winter 2016 (W'16) sweep. Launched as Chitter on September 1, 2015, and renamed Chillabit later. FOUNDER: all five attended the University of Alberta: Kaiser (BSc engineering, 2014), Bain and Galloway (honours computing science, 2015), Lavin (BSc computer science, 2016) and Choudhary (engineering, 2009-2011, then management at Athabasca University), per public profile data, YC and 2016 press. Public profile data also lists Dan Greer as a co-founder for 2016-2017; YC does not, and no Canadian schooling was confirmed. CAP TABLE: two corporations share the name CHITTER INC. The federal one (931501-2) was incorporated June 1, 2015, with Kaiser and Choudhary as directors, and was dissolved March 13, 2021. The Delaware one (file 5926778) was incorporated January 4, 2016, at the start of the batch, and Ontario registered it as an extra-provincial foreign corporation on November 23, 2017. That makes the Delaware company the operating one; that it owned the federal company is an inference. HQ: left empty. YC lists San Francisco, but the team worked from the Velocity Garage in Kitchener, Ontario. FUNDING: YC's $120K only (Global News confirms the amount). The website still loads an empty app shell, so website is left empty; no square logo loads, so icon_url is empty."
+    }
+  },
+  {
+    "id": "paveai",
+    "name": "PaveAI",
+    "website": "https://www.paveai.com",
+    "description": "Marketing analytics software that reads a company's Google Analytics and advertising data and produces written reports with recommended actions. It is sold to small businesses, e-commerce companies, enterprises and marketing agencies.",
+    "hq_city": "San Francisco",
+    "hq_region": "CA",
+    "hq_country": "US",
+    "industry": "Enterprise",
+    "stage": "Seed",
+    "status": "Private",
+    "founding_year": 2016,
+    "yc_batch": "W'16",
+    "icon_url": "https://bookface-images.s3.amazonaws.com/small_logos/f3716a09550a1b2c2c7a45343cc359f6817528cf.png",
+    "founders": [
+      {
+        "id": "jp-patel",
+        "name": "JP Patel",
+        "role": "Co-Founder & CTO",
+        "linkedin": "https://www.linkedin.com/in/jp415",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "JP Patel is co-founder and CTO of PaveAI. Patel studied computer science in the co-op program at the University of Waterloo, and worked as a software engineer at Palantir and Google before starting the company.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Waterloo",
+        "canadian_institutions": [
+          "University of Waterloo"
+        ],
+        "canadian_city": "Waterloo, ON"
+      },
+      {
+        "id": "eric-ho",
+        "name": "Eric Ho",
+        "role": "Co-Founder",
+        "linkedin": "https://www.linkedin.com/in/ericho1",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Eric Ho co-founded PaveAI and was with the company until 2023. Ho attended the University of Waterloo from 2008 to 2013 and earlier co-founded SciGit, a collaboration tool for scientific papers, as CEO.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Waterloo",
+        "canadian_institutions": [
+          "University of Waterloo"
+        ],
+        "canadian_city": "Waterloo, ON"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2016",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 120000,
+        "amount_display": "$120K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Y Combinator"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.ycombinator.com/companies/pave"
+        ],
+        "notes": "Standard YC deal (Winter 2016 batch)."
+      },
+      {
+        "date": "2016-09",
+        "round": "Seed",
+        "kind": "funding",
+        "amount_usd": 500000,
+        "amount_display": "$500K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "FoundersX Ventures"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://angelspartners.com/firm/FoundersXVentures"
+        ],
+        "notes": "FoundersX Ventures' portfolio listing shows a $500,000 seed round for PaveIQ, the company's earlier name. The September 2016 date and the lead role come from BounceWatch, seen only as a search excerpt. No company announcement was found."
+      }
+    ],
+    "capital_raised_usd": 620000,
+    "capital_raised_display": "$620K",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.ycombinator.com/companies/pave",
+        "https://www.paveai.com/terms",
+        "https://www.paveai.com/privacy",
+        "https://www.paveai.com/careers",
+        "https://icis.corp.delaware.gov/ecorp/entitysearch/NameSearch.aspx",
+        "https://ised-isde.canada.ca/cbr/srch/api/v1/search?q=pave%20metrics",
+        "https://martech.org/paveai-unveils-ai-powered-platform-turn-google-analytics-actions/",
+        "https://www.marketingaiinstitute.com/blog/turn-google-analytics-data-into-actionable-recommendations-with-ai",
+        "https://angelspartners.com/firm/FoundersXVentures"
+      ],
+      "last_verified": "",
+      "notes": "Found by the YC Winter 2016 (W'16) sweep. YC lists the company as 'Pave'; it is not Pave the compensation software company, nor PAVE the vehicle inspection company in Toronto. FOUNDER: YC lists only JP Patel, with the University of Waterloo. Public profile data gives 'Computer Science with Co-op' without dates, so whether the degree was completed is not known. Co-founder Eric Ho is named by MarTech and the Marketing AI Institute but not by YC. Ho's Waterloo years (2008-2013) come from two profile aggregators, neither naming a degree; one of them also attaches a University of Hong Kong degree and Hong Kong companies that probably belong to another person of the same name. CAP TABLE: the terms name 'Pave Metrics Inc.' without a jurisdiction. PAVE METRICS, INC. is Delaware file 5911283, incorporated December 18, 2015, and no Canadian corporation of that name was found, so the Delaware company is inferred to be the parent. The terms are governed by Ontario law. A separate PAVE-AI, INC. (Delaware file 6513006, January 2022) could not be tied to this company. HQ: YC says Toronto. MarTech calls it San Francisco-based, the company's job post is San Francisco or US-remote only, and Patel's public profile is in San Francisco. The Walnut, CA address in the terms is a mail service. FUNDING: the standard YC deal plus a $500K seed from FoundersX Ventures, taken from investor databases."
+    }
+  },
+  {
+    "id": "poppy-childcare",
+    "name": "Poppy Care",
+    "website": "",
+    "description": "On-demand childcare service in Seattle. Poppy vetted local caregivers and matched families with a small team of sitters, whom parents booked by text message or app. It closed at the end of 2018.",
+    "hq_city": "Seattle",
+    "hq_region": "WA",
+    "hq_country": "US",
+    "industry": "Consumer",
+    "stage": "Seed",
+    "status": "Inactive",
+    "founding_year": 2015,
+    "yc_batch": "W'16",
+    "icon_url": "https://web.archive.org/web/20170519021704id_/https://www.meetpoppy.com/apple-touch-icon-180x180.png",
+    "founders": [
+      {
+        "id": "avni-patel-thompson",
+        "name": "Avni Patel Thompson",
+        "role": "Founder & CEO",
+        "linkedin": "https://www.linkedin.com/in/apatelthompson",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Avni Patel Thompson founded Poppy and was its CEO from 2015 until it closed. Patel Thompson is Canadian and holds a Bachelor of Science in chemistry from the University of British Columbia and an MBA from Harvard Business School. Patel Thompson later founded Milo, a family assistant (YC W'20).",
+        "canadian_connection_type": "education_citizenship",
+        "canadian_institution": "University of British Columbia",
+        "canadian_institutions": [
+          "University of British Columbia"
+        ],
+        "canadian_city": "Vancouver, BC"
+      },
+      {
+        "id": "richerd-chan",
+        "name": "Richerd Chan",
+        "role": "Co-Founder & CTO",
+        "linkedin": "https://www.linkedin.com/in/richerd",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Richerd Chan was co-founder and CTO of Poppy from 2015 to 2018. Chan holds a Bachelor of Science in computer engineering from the University of Calgary, was lead iOS developer at Hootsuite, and later co-founded Manifold, which makes tools for digital artists.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Calgary",
+        "canadian_institutions": [
+          "University of Calgary"
+        ],
+        "canadian_city": "Calgary, AB"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "",
+        "round": "Seed",
+        "kind": "funding",
+        "amount_usd": 1410695,
+        "amount_display": "$1.4M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.ycombinator.com/blog/what-shutting-down-your-startup-feels-like-avni-patel-thompson-of-poppy-with-kat-manalac/",
+          "https://scaledandfailed.substack.com/p/issue-6-babysitting"
+        ],
+        "notes": "Not announced. The gap between the January 2016 round and the total the CEO gave on YC's podcast after the shutdown, 'a little bit over $2 million', taken here as $2.0M."
+      },
+      {
+        "date": "2016-01",
+        "round": "Seed",
+        "kind": "funding",
+        "amount_usd": 589305,
+        "amount_display": "$589K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [
+          "Madrona",
+          "Y Combinator"
+        ],
+        "source_urls": [
+          "https://indusbusinessjournal.com/2016/01/avni-patels-online-demand-childcare-poppy-raises-589305-from-angel-investors-for-expansion/",
+          "https://americanbazaaronline.com/2016/01/29/indian-american-entrepreneur-gets-funding-to-expand-childcare-platform-app-in-seattle/"
+        ],
+        "notes": "US$589,305 from Seattle angel investors, Madrona Venture Group and Y Combinator. Includes the standard YC deal, so there is no separate YC row."
+      }
+    ],
+    "capital_raised_usd": 2000000,
+    "capital_raised_display": "$2M",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.ycombinator.com/companies/poppy",
+        "https://www.ycombinator.com/blog/the-number-one-goal-is-getting-started-avni-patel-thompson-of-poppy/",
+        "https://www.ycombinator.com/blog/what-shutting-down-your-startup-feels-like-avni-patel-thompson-of-poppy-with-kat-manalac/",
+        "https://webflow.com/nocodeconf/2019/speaker/avni-patel-thompson",
+        "https://indusbusinessjournal.com/2016/01/avni-patels-online-demand-childcare-poppy-raises-589305-from-angel-investors-for-expansion/",
+        "https://americanbazaaronline.com/2016/01/29/indian-american-entrepreneur-gets-funding-to-expand-childcare-platform-app-in-seattle/",
+        "https://scaledandfailed.substack.com/p/issue-6-babysitting",
+        "https://web.archive.org/web/20170226201207/http://www.meetpoppy.com:80/about",
+        "https://web.archive.org/web/20160309143113/http://www.meetpoppy.com:80/privacy-policy",
+        "https://web.archive.org/web/20160201103719/http://www.meetpoppy.com:80/terms",
+        "https://ised-isde.canada.ca/cbr/srch/api/v1/search?q=poppy%20care",
+        "https://icis.corp.delaware.gov/ecorp/entitysearch/NameSearch.aspx"
+      ],
+      "last_verified": "",
+      "notes": "Found by the YC Winter 2016 (W'16) sweep. Known as Poppy; listed under its legal name, Poppy Care Company, to tell it apart. Not the same company as Poppy the indoor air company (poppy.com), which is also on this list. FOUNDER: YC's page lists only Richerd Chan, with the University of Calgary; public profile data gives a BSc in computer engineering with distinction. Avni Patel Thompson, the founder and CEO, has a UBC BSc in chemistry (1998-2002 in public profile data, also on a conference speaker page) and states Canadian nationality on YC's podcast. CAP TABLE: the archived privacy policy names Poppy Care Company of Seattle; the archived 2016 terms name Poppy Labs LLC under Washington State law. Delaware has no Poppy Care Company, so it was probably a Washington corporation; the Washington registry was not checked. British Columbia registered it as a foreign company based in Seattle. HQ: Seattle (YC page and the archived About page). FUNDING: $589,305 in January 2016 including YC; the CEO put the total at a little over $2M. STATUS: closed at the end of 2018. meetpoppy.com now redirects to an unrelated site, so website is empty; the icon is the archived original."
+    }
+  },
+  {
+    "id": "silver",
+    "name": "Silver",
+    "website": "",
+    "description": "Developed a palm-sized Raman spectrometer for consumers. Paired with a phone and the company's nanoparticle test surfaces, it scanned food samples for contaminants such as pesticides, melamine and carcinogens.",
+    "hq_city": "San Francisco",
+    "hq_region": "CA",
+    "hq_country": "US",
+    "industry": "Consumer",
+    "stage": "Pre-Seed",
+    "status": "Inactive",
+    "founding_year": 2014,
+    "yc_batch": "W'16",
+    "icon_url": "",
+    "founders": [
+      {
+        "id": "victor-ng",
+        "name": "Victor Ng",
+        "role": "Co-Founder & CEO",
+        "linkedin": "https://www.linkedin.com/in/vicngtor",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Victor Ng was co-founder and CEO of Silver from 2014 to 2017. Ng holds a Bachelor of Computer Science from the University of Waterloo and worked at Google as a software engineer before starting the company.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Waterloo",
+        "canadian_institutions": [
+          "University of Waterloo"
+        ],
+        "canadian_city": "Waterloo, ON"
+      },
+      {
+        "id": "peter-xian",
+        "name": "Peter Xian",
+        "role": "Co-Founder & CTO",
+        "linkedin": "https://www.linkedin.com/in/peterxian",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Peter Xian was co-founder and CTO of Silver from 2014 to 2017 and led its hardware and optics. Xian holds a bachelor's degree in electrical engineering from the University of Waterloo and was previously a hardware engineer at NVIDIA.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Waterloo",
+        "canadian_institutions": [
+          "University of Waterloo"
+        ],
+        "canadian_city": "Waterloo, ON"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2016",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 120000,
+        "amount_display": "$120K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Y Combinator"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.ycombinator.com/companies/silver"
+        ],
+        "notes": "Standard YC deal (Winter 2016 batch)."
+      }
+    ],
+    "capital_raised_usd": 120000,
+    "capital_raised_display": "$120K",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.ycombinator.com/companies/silver",
+        "https://web.archive.org/web/20160409180404/http://www.scansilver.com:80/about.html",
+        "https://web.archive.org/web/20160423204431/http://www.scansilver.com:80/",
+        "https://web.archive.org/web/20160314155152/http://www.scansilver.com:80/device.html",
+        "https://icis.corp.delaware.gov/ecorp/entitysearch/NameSearch.aspx"
+      ],
+      "last_verified": "",
+      "notes": "Found by the YC Winter 2016 (W'16) sweep. FOUNDER: the company's archived About page gives a Bachelor of Computer Science for Victor Ng and an electrical engineering bachelor's for Peter Xian, both from the University of Waterloo; YC and public profile data agree. Ng's Tsinghua University time was an exchange within the Waterloo degree. Xian also attended Stephen Leacock high school, per YC. CAP TABLE: entity unconfirmed. The archived site names no legal entity, and neither Delaware nor the Canadian registry lists a ScanSilver. HQ: San Francisco per YC's page; another directory shows Cupertino, CA. FUNDING: only the standard YC deal is known. STATUS: YC marks it Inactive and both founders' profiles end in 2017. scansilver.com no longer serves a site, so website is empty; the only logo found is a 16-pixel favicon, so icon_url is empty."
     }
   }
 ]
