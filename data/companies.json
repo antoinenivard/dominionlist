@@ -104,16 +104,19 @@
         "name": "Matt Loszak",
         "linkedin": "https://www.linkedin.com/in/matt-loszak",
         "role": "Co-Founder & CEO",
-        "bio": "Co-Founder & CEO of Aalo Atomics. Previously co-founded Humi, a Canadian HR platform.",
-        "canadian_connection_type": "birthplace",
-        "canadian_institution": "",
-        "canadian_institutions": [],
+        "bio": "Co-Founder & CEO of Aalo Atomics. Studied engineering at Queen's University, class of 2012. Previously co-founded Humi (YC W17), a Canadian HR platform acquired by Employment Hero in 2025.",
+        "canadian_connection_type": "birthplace_education",
+        "canadian_institution": "Queen's University",
+        "canadian_institutions": [
+          "Queen's University"
+        ],
         "wikipedia_url": "",
         "x_url": "",
         "photo_url": "https://cdn.prod.website-files.com/6a4b99ecaf48385ceb81b784/6a4b99ecaf48385ceb81ba54_6a3e4dbaba6aa4fd5e4c651e_MattLoszak.webp",
         "image_source_type": "company_website",
         "image_source_page": "https://www.aalo.com/company",
-        "image_last_checked_at": "2026-09-01T20:30:00Z"
+        "image_last_checked_at": "2026-09-01T20:30:00Z",
+        "canadian_city": "Kingston, ON"
       }
     ],
     "funding_rounds": [
@@ -182,7 +185,9 @@
       "sources": [
         "https://www.aalo.com/post/aalo-atomics-raises-6-26m-seed-round",
         "https://betakit.com/canadian-led-aalo-atomics-raises-100-million-usd-series-b/",
-        "https://www.businesswire.com/news/home/20250820559252/en/Aalo-Atomics-Secures-$100-Million-in-Series-B-Funding"
+        "https://www.businesswire.com/news/home/20250820559252/en/Aalo-Atomics-Secures-$100-Million-in-Series-B-Funding",
+        "https://www.queensu.ca/alumni/news/alumnus-matt-loszak-is-building-nuclear-power-for-the-ai-age",
+        "https://betakit.com/humi-acquired-by-australian-hr-software-company-employment-hero/"
       ],
       "valuation_usd": null,
       "valuation_display": "",
@@ -78677,6 +78682,391 @@
       ],
       "last_verified": "",
       "notes": "Found by the YC Summer 2017 (S'17) sweep as a follow-on to Lyrebird. FOUNDER: Alexandre de Brébisson (CTO) was a PhD student at LISA/MILA and left in 2017 (personal site); public profile data gives 2015 to 2017. The company's About page says 'PhD in deep learning at MILA', while the personal site says the degree was not finished. Co-founder and CEO Alex Dalyac (earlier co-founder of Tractable) studied at Imperial College London; no Canadian link found. CAP TABLE: the terms and privacy policy name Strange Attractor Technologies Inc. Delaware lists it as file 4949996, incorporated September 4, 2024. Quebec's registry lists the same name (1180385677, same date) with its office in Dover, Delaware, which fits a Delaware company registered to operate in Quebec. HQ: the site footer gives 575 Lexington Ave, New York, and the terms say 'New York, United States'. That building is a WeWork location, so it may be a shared or mail address; the About page describes a team across three continents. FUNDING: none announced."
+    }
+  },
+  {
+    "id": "alemhealth",
+    "name": "AlemHealth",
+    "website": "https://alemhealth.com",
+    "description": "Teleradiology and medical imaging platform for hospitals, imaging centres and radiologists, mainly in emerging markets. It combines cloud software for storing and viewing scans, a hardware box that sends images over poor internet connections, and AI-assisted report drafting, and it connects facilities with radiologists in other countries.",
+    "hq_city": "",
+    "hq_region": "",
+    "hq_country": "US",
+    "industry": "Health",
+    "stage": "Seed",
+    "status": "Private",
+    "founding_year": 2014,
+    "yc_batch": "W'17",
+    "icon_url": "https://alemhealth.com/favicon.ico",
+    "founders": [
+      {
+        "id": "sajjad-kamal",
+        "name": "Sajjad Kamal",
+        "role": "Co-Founder (former CTO)",
+        "linkedin": "https://www.linkedin.com/in/sajjadkamal/",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Co-founder of AlemHealth (YC W17) and its CTO from 2014 to 2019. Holds a Bachelor of Mathematics from the University of Waterloo, where Kamal studied combinatorics, optimization and computer science. Worked on higher-education technology at Apple, and also co-founded Beneple, a health-insurance software company, and The Coding Circle, which taught programming to children. Later was CTO of an innovation centre in Saudi Arabia and a healthtech partner at Global Ventures, and is now CEO of OnSet Health, which makes software for specialist clinics and hospitals in Australia.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Waterloo",
+        "canadian_institutions": [
+          "University of Waterloo"
+        ],
+        "canadian_city": "Waterloo, ON"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2015-05",
+        "round": "Seed",
+        "kind": "funding",
+        "amount_usd": 151000,
+        "amount_display": "$151K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "WOMENA"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://womena.co/05-2/",
+          "https://www.entrepreneur.com/leadership/this-startup-is-fixing-health-carein-kabul/278729"
+        ],
+        "notes": "Angel investment by members of WOMENA, a Dubai angel group, which called it its second investment. Made before the Delaware company was formed."
+      },
+      {
+        "date": "2017",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 120000,
+        "amount_display": "$120K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Y Combinator"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.ycombinator.com/companies/alemhealth"
+        ],
+        "notes": "Standard YC deal (Winter 2017 batch)."
+      }
+    ],
+    "capital_raised_usd": 271000,
+    "capital_raised_display": "$271K",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.ycombinator.com/companies/alemhealth",
+        "https://alemhealth.com",
+        "https://www.alemhealth.com/terms-of-service",
+        "https://www.alemhealth.com/privacy-policy",
+        "https://web.archive.org/web/20231201141703/https://www.alemhealth.com/terms",
+        "https://web.archive.org/web/20190818005018/https://alemhealth.com/privacypolicy/",
+        "https://icis.corp.delaware.gov/ecorp/entitysearch/NameSearch.aspx",
+        "https://conffab.com/presenter/sajjad-kamal/",
+        "https://solve.mit.edu/solutions/3780",
+        "https://solve.mit.edu/solutions/101410",
+        "https://womena.co/05-2/",
+        "https://www.entrepreneur.com/leadership/this-startup-is-fixing-health-carein-kabul/278729"
+      ],
+      "last_verified": "",
+      "notes": "Found by the YC Winter 2017 (W'17) sweep. FOUNDER: Sajjad Kamal, co-founder and first CTO, qualifies on a completed degree. The Conffab conference bio says Kamal 'holds a degree in Mathematics from the University of Waterloo'; public profile data gives a BMath in combinatorics, optimization and computer science, 2005 to 2010; YC lists Waterloo too. Kamal was CTO from October 2014 to December 2019 per public profile data, YC marks Kamal as no longer active at the company, and Kamal now runs OnSet Health. Co-founder and CEO Aschkan Abdul-Malek (Vanderbilt, UCLA) has no known Canadian link and is omitted. CAP TABLE: the current terms of service say the services are provided by 'AlemHealth Technologies, Inc. together with its related entities, including AlemHealth Pte. Ltd. and AlemHealth (Nigeria) Ltd.', and the privacy policy also names 'AlemHealth Technologies, Inc. and its related companies'. Delaware's registry lists ALEMHEALTH TECHNOLOGIES INC. (file 6226026), a domestic corporation incorporated November 22, 2016, just before the YC batch. The terms archived in December 2023 were a contract with AlemHealth Technologies, Inc. under Delaware law. Older pages (2016 to 2020) named the Singapore company, AlemHealth Pte. Ltd., as the operator, though the 2019 privacy policy already spoke of protecting the 'rights and property of AlemHealth Technologies, Inc.' The current terms are governed by Singapore law. No page states in so many words that the Delaware company owns the Singapore one; that is read from the order in which the terms name them. HQ: left empty. The company is based in Singapore (YC, MIT Solve in 2018 and 2025, and the address on its own policies) and no US office was found. STATUS: the site was rebuilt in 2026 and is live, MIT Solve's 2025 challenge lists Abdul-Malek as CEO, and YC says Active. FUNDING: WOMENA, a Dubai angel group, announced a $151,000 investment in May 2015, and Entrepreneur repeats the figure. The other row is YC's standard deal, which databases show as a $120K seed on March 20, 2017. Databases also list StartUp Health (early 2015), Nest.vc (April 2016), DCVC and Enabling Future as investors with no amounts and no announcement, so those are not recorded; search snippets from Wellfound ($85K) and CB Insights ($210K) show totals that do not match the announced rounds."
+    }
+  },
+  {
+    "id": "origin",
+    "name": "Origin",
+    "website": "",
+    "description": "Origin made a smoothie kiosk for offices. Employees bought pre-packed pods from a freezer and the machine turned each one into a fresh smoothie in about 30 seconds. The company presented at YC's demo day in March 2017 and has since closed.",
+    "hq_city": "San Francisco",
+    "hq_region": "CA",
+    "hq_country": "US",
+    "industry": "Consumer",
+    "stage": "Pre-Seed",
+    "status": "Inactive",
+    "founding_year": 2016,
+    "yc_batch": "W'17",
+    "icon_url": "",
+    "founders": [
+      {
+        "id": "oliver-takach",
+        "name": "Oliver Takach",
+        "role": "Co-Founder & CEO",
+        "linkedin": "https://www.linkedin.com/in/oliver-takach-a5499b68",
+        "x_url": "https://x.com/TheTakach",
+        "wikipedia_url": "",
+        "bio": "Co-founder and CEO of Origin (YC W17), which made smoothie kiosks for offices. Earned an M.Sc. in molecular neuroscience from Simon Fraser University in 2013, with a thesis on insulin signaling in an Alzheimer's disease model. Earlier founded CareLedger (YC S15), which helped employers lower healthcare costs. In 2021 co-founded Keep, a corporate card and finance platform for Canadian small businesses, and is its CEO.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "Simon Fraser University",
+        "canadian_institutions": [
+          "Simon Fraser University"
+        ],
+        "canadian_city": "Burnaby, BC"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2017",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 120000,
+        "amount_display": "$120K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Y Combinator"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.ycombinator.com/companies/origin"
+        ],
+        "notes": "Standard YC deal (Winter 2017 batch)."
+      }
+    ],
+    "capital_raised_usd": 120000,
+    "capital_raised_display": "$120K",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.ycombinator.com/companies/origin",
+        "https://www.ycombinator.com/founders/617-oliver-takach",
+        "https://foundertrace.com/founders/oliver-takach/",
+        "https://api.openalex.org/works/W578473477",
+        "https://doi.org/10.1016/j.neurobiolaging.2014.11.018",
+        "https://foundertrace.com/founders/eric-meadows/",
+        "https://techcrunch.com/2017/03/20/yc-demo-day-winter-2017/",
+        "https://techcrunch.com/2025/05/20/keep-raises-12m-in-increasingly-competitive-canadian-corporate-spend-market/",
+        "https://www.cbinsights.com/company/calmlee",
+        "https://icis.corp.delaware.gov/ecorp/entitysearch/NameSearch.aspx"
+      ],
+      "last_verified": "",
+      "notes": "Found by the YC Winter 2017 (W'17) sweep. FOUNDER: Oliver Takach completed an M.Sc. in molecular neuroscience at Simon Fraser University (2011-2013, public profile data and FounderTrace). SFU's thesis repository holds Takach's 2013 thesis, 'Modulation of Neuronal Insulin Signaling Rescues Axonal Transport Defects in an Alzheimer's Disease Model' (seen through its OpenAlex record, since the repository shows a bot check), and a 2014 Neurobiology of Aging paper gives Takach's address as SFU's Department of Molecular Biology and Biochemistry. The University of Northern Colorado and Semmelweis entries on YC came before SFU. Co-founder and CTO Eric Meadows (Ohio State University) has no known Canadian link and is omitted; YC lists only Takach. CAP TABLE: CB Insights, read in a search summary, gives the legal name as Calmlee, doing business as Origin. CALMLEE, INC. is a Delaware corporation incorporated June 21, 2016 (ICIS file 6075180), and no Canadian corporation of that name exists. HQ: San Francisco per YC. STATUS: YC lists the company as Inactive, eatorigin.com no longer resolves, and Takach's role ended in January 2019; TechCrunch called it inactive in May 2025. No acquisition was found. The website is left blank, and no logo survives (YC has none). FUNDING: only the $120K YC deal is documented. Aviato, an aggregator, also attaches Pareto Holdings, Edward Lando and Jon Oringer to the 2017 seed without a separate amount."
+    }
+  },
+  {
+    "id": "scopeai",
+    "name": "ScopeAI",
+    "website": "",
+    "description": "ScopeAI analyzed customer-support conversations. It read messages from tools such as Zendesk and Intercom, tagged them by topic and showed product and operations teams how complaints and requests changed over time. Observe.AI, which makes conversation-analysis software for contact centers, acquired it in 2021.",
+    "hq_city": "Los Angeles",
+    "hq_region": "CA",
+    "hq_country": "US",
+    "industry": "AI",
+    "stage": "Seed",
+    "status": "Acquired",
+    "founding_year": 2016,
+    "yc_batch": "W'17",
+    "icon_url": "https://bookface-images.s3.amazonaws.com/small_logos/2ef928ade4bf8ee9ed7a1a6f031e860f272f0a2b.png",
+    "founders": [
+      {
+        "id": "natalie-abeysena",
+        "name": "Natalie Abeysena",
+        "role": "Co-Founder & CEO",
+        "linkedin": "https://www.linkedin.com/in/natalieabeysena",
+        "x_url": "https://x.com/natalieabeysena",
+        "wikipedia_url": "",
+        "bio": "Co-founder and CEO of ScopeAI (YC W17), acquired by Observe.AI. Earned a bachelor's degree from Western University in 2015 and a master's in technology, innovation and education from Harvard in 2016, and worked as a user experience researcher at Google. After the acquisition led Observe.AI's omnichannel product line until 2023, then held product roles at Replicant and Deepgram.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "Western University",
+        "canadian_institutions": [
+          "Western University"
+        ],
+        "canadian_city": "London, ON"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2017",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 120000,
+        "amount_display": "$120K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Y Combinator"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.ycombinator.com/companies/scopeai"
+        ],
+        "notes": "Standard YC deal (Winter 2017 batch)."
+      },
+      {
+        "date": "2018-03-01",
+        "round": "Seed",
+        "kind": "funding",
+        "amount_usd": null,
+        "amount_display": "Undisclosed",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [
+          "Menlo Ventures",
+          "Social Capital",
+          "Salesforce Ventures",
+          "Michael Seibel",
+          "Lee Linden",
+          "Ray Bradford"
+        ],
+        "source_urls": [
+          "https://techcrunch.com/2018/03/01/scopeai-seed-funding/"
+        ],
+        "notes": "TechCrunch reported the round without an amount and named Y Combinator among the investors; YC's standard deal is the separate row. Aviato, an aggregator, shows $1.5M led by Quiet Capital, which no other source confirmed, so the amount is left out."
+      },
+      {
+        "date": "2021-08-31",
+        "round": "Acquired",
+        "kind": "event",
+        "amount_usd": null,
+        "amount_display": "Undisclosed",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [],
+        "source_urls": [
+          "https://observe.ai/blog/observe-ai-scopeai-join-forces-to-deliver-omnichannel-conversation-intelligence",
+          "https://venturebeat.com/business/observe-ai-acquires-scopeai-to-advance-omnichannel-ambitions/",
+          "https://siliconangle.com/2021/08/31/call-center-intelligence-startup-observe-ai-buys-scopeai-expands-web-chats/"
+        ],
+        "notes": "Observe.AI announced the deal on August 31, 2021 and said the two teams had already worked together in stealth for a few months. Public profile data for both founders ends their ScopeAI roles in 2020, so the deal probably closed earlier.",
+        "acquirer": "Observe.AI"
+      }
+    ],
+    "capital_raised_usd": 120000,
+    "capital_raised_display": "$120K",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.ycombinator.com/companies/scopeai",
+        "https://thestartupconference.com/speakers/natalie-abeysena/",
+        "https://foundertrace.com/founders/natalie-abeysena/",
+        "https://foundertrace.com/founders/luciano-arango/",
+        "https://techcrunch.com/2018/03/01/scopeai-seed-funding/",
+        "https://observe.ai/blog/observe-ai-scopeai-join-forces-to-deliver-omnichannel-conversation-intelligence",
+        "https://venturebeat.com/business/observe-ai-acquires-scopeai-to-advance-omnichannel-ambitions/",
+        "https://siliconangle.com/2021/08/31/call-center-intelligence-startup-observe-ai-buys-scopeai-expands-web-chats/",
+        "https://www.cbinsights.com/investor/quiki",
+        "https://icis.corp.delaware.gov/ecorp/entitysearch/NameSearch.aspx"
+      ],
+      "last_verified": "",
+      "notes": "Found by the YC Winter 2017 (W'17) sweep. FOUNDER: Natalie Abeysena completed a bachelor's degree at Western University (2011-2015, public profile data). The Startup Conference's speaker bio calls it a BSc in Cognitive Neuroscience; the profile data says medical sciences and psychology. Co-founder and CTO Luciano Arango (Harvard) has no known Canadian link and is omitted. CAP TABLE: ScopeAI was first called Quiki, the name still used in its LinkedIn address and on CB Insights. QUIKI INC. is a Delaware corporation incorporated January 9, 2017 (ICIS file 6277531), the month the batch began; the match is by name and date. No Canadian corporation named ScopeAI exists, and the Delaware company SCOPE AI, INC. (November 2025) is unrelated. HQ: Los Angeles per YC; a Wizeline podcast page called it San Francisco based. STATUS: acquired by Observe.AI, announced August 31, 2021. getscopeai.com now carries a copied version of the old site with links to a domain seller, so the website is left blank and the icon is YC's logo. FUNDING: the $120K YC deal plus a seed round of undisclosed size announced in March 2018 (Aviato shows $1.5M, unconfirmed), so the true total is higher."
+    }
+  },
+  {
+    "id": "keep",
+    "name": "Keep",
+    "website": "https://www.trykeep.com",
+    "description": "Keep is a finance platform for small and mid-sized businesses in Canada. It combines a corporate credit card, expense management, multi-currency accounts and bill payments, and offers capital advances. It launched its card in 2023.",
+    "hq_city": "",
+    "hq_region": "",
+    "hq_country": "US",
+    "industry": "Fintech",
+    "stage": "Series A",
+    "status": "Private",
+    "founding_year": 2021,
+    "yc_batch": "",
+    "icon_url": "https://cdn.prod.website-files.com/6a6113dbecc418b733de24d8/6a6113dbecc418b733de2590_6793dab7d94408f8109ba5cc_fav256.png",
+    "founders": [
+      {
+        "id": "oliver-takach",
+        "name": "Oliver Takach",
+        "role": "Co-Founder & CEO",
+        "linkedin": "https://www.linkedin.com/in/oliver-takach-a5499b68",
+        "x_url": "https://x.com/TheTakach",
+        "wikipedia_url": "",
+        "bio": "Co-founder and CEO of Keep, a corporate card and finance platform for Canadian small businesses. Earned an M.Sc. in molecular neuroscience from Simon Fraser University in 2013. Earlier founded two YC companies: CareLedger (S15), which helped employers lower healthcare costs, and Origin (W17), which made smoothie kiosks for offices.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "Simon Fraser University",
+        "canadian_institutions": [
+          "Simon Fraser University"
+        ],
+        "canadian_city": "Burnaby, BC"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2021-11",
+        "round": "Seed",
+        "kind": "funding",
+        "amount_usd": 8000000,
+        "amount_display": "$8M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [],
+        "source_urls": [
+          "https://techcrunch.com/2025/05/20/keep-raises-12m-in-increasingly-competitive-canadian-corporate-spend-market/"
+        ],
+        "notes": "Amount and month from TechCrunch, which names no investors for the round."
+      },
+      {
+        "date": "2023-05",
+        "round": "Series A",
+        "kind": "funding",
+        "amount_usd": 8000000,
+        "amount_display": "$8M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Tribe Capital"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://techcrunch.com/2025/05/20/keep-raises-12m-in-increasingly-competitive-canadian-corporate-spend-market/"
+        ],
+        "notes": "Amount, month and lead from TechCrunch."
+      },
+      {
+        "date": "2025-05-20",
+        "round": "Series A Extension",
+        "kind": "funding",
+        "amount_usd": 12000000,
+        "amount_display": "$12M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Tribe Capital"
+        ],
+        "other_investors": [
+          "Rebel Fund",
+          "Liquid 2 Ventures",
+          "Cambrian",
+          "Assurant Ventures"
+        ],
+        "source_urls": [
+          "https://techcrunch.com/2025/05/20/keep-raises-12m-in-increasingly-competitive-canadian-corporate-spend-market/",
+          "https://www.newswire.ca/news-releases/keep-raises-c-108m-to-transform-small-business-banking-in-canada-879787919.html"
+        ],
+        "notes": "The company calls it a Series A1. Angels include Arash Ferdowsi, Vlad Magdalin, Tommy Nicholas, Laura Spiekerman and Marc Bhargava. Announced with a $50M credit facility from Treville Capital Group and a $3M Silicon Valley Bank venture debt line, which are not counted."
+      }
+    ],
+    "capital_raised_usd": 28000000,
+    "capital_raised_display": "$28M",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.trykeep.com",
+        "https://www.trykeep.com/legal/platform-agreement",
+        "https://techcrunch.com/2025/05/20/keep-raises-12m-in-increasingly-competitive-canadian-corporate-spend-market/",
+        "https://www.newswire.ca/news-releases/keep-raises-c-108m-to-transform-small-business-banking-in-canada-879787919.html",
+        "https://sacra.com/c/keep",
+        "https://www.trykeep.com/resources/careers",
+        "https://remote.com/jobs/keep-technologies-inc-c1bhz34q",
+        "https://foundertrace.com/founders/oliver-takach/",
+        "https://api.openalex.org/works/W578473477",
+        "https://doi.org/10.1016/j.neurobiolaging.2014.11.018",
+        "https://ised-isde.canada.ca/cbr/srch/api/v1/search?q=Keep%20Technologies",
+        "https://icis.corp.delaware.gov/ecorp/entitysearch/NameSearch.aspx",
+        "https://techcrunch.com/2021/09/22/keep-technologies-wants-to-turn-a-cup-holder-into-a-security-guard-for-your-car/"
+      ],
+      "last_verified": "",
+      "notes": "Found as a follow-on to Origin in the YC Winter 2017 (W'17) sweep. FOUNDER: Oliver Takach completed an M.Sc. in molecular neuroscience at Simon Fraser University (2011-2013); a 2013 thesis is in SFU's repository and a 2014 paper carries an SFU address. Co-founder and CTO Helson Taveras (Columbia University) has no known Canadian link and is omitted. CAP TABLE: the legal pages name Keep Technologies Corp., an Ontario corporation incorporated October 27, 2021 (1000010054), and document no US parent. KEEP TECHNOLOGIES INC. was incorporated in Delaware on October 18, 2021, nine days earlier (ICIS file 6314879), and Remote.com's employer page for trykeep.com uses that exact name. The Delaware company is read as the parent by inference; an unrelated Atlanta car-security startup also used the name Keep Technologies in 2021. HQ: left empty; the company is based in Toronto, has remote staff in the United States, and publishes no US office. FUNDING: TechCrunch itemises a seed ($8M, November 2021), a Series A ($8M, May 2023) and a Series A1 ($12M, 2025), which matches Sacra's figure of about $28M in equity. The May 2025 announcement put total equity at $23M (C$33M) without saying which rounds that covers. Debt is not counted: a $50M credit facility from Treville Capital Group and a $3M venture debt line from Silicon Valley Bank. The CEO told TechCrunch the valuation was five times the Series A's but gave no figure."
     }
   }
 ]
