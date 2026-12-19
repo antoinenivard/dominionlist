@@ -12873,94 +12873,82 @@
     "id": "taplytics",
     "name": "DevCycle",
     "website": "https://devcycle.com",
-    "description": "A/B testing and feature management platform enabling product teams to experiment and optimize user experiences.",
-    "hq_city": "San Francisco",
-    "hq_region": "CA",
+    "description": "Feature flag and feature management platform for software developers, built on the OpenFeature standard. Teams use it to release features gradually, run experiments and switch off faulty code. The company began as Taplytics, a mobile app testing tool, and its platform is now part of Dynatrace.",
+    "hq_city": "",
+    "hq_region": "",
     "hq_country": "US",
-    "founding_year": 2013,
+    "founding_year": 2011,
     "industry": "Enterprise",
-    "stage": "Seed",
+    "stage": "Series A",
     "status": "Acquired",
     "yc_batch": "W'14",
     "founders": [
       {
+        "id": "andrew-norris",
+        "name": "Andrew Norris",
+        "role": "Co-Founder & CEO",
+        "linkedin": "https://www.linkedin.com/in/andrewsnorris",
+        "x_url": "https://x.com/andrewnorris",
+        "wikipedia_url": "",
+        "bio": "Andrew Norris co-founded Taplytics, now DevCycle, and was CEO when Dynatrace bought the platform in 2026. Norris studied mechanical engineering at Queen's University.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "Queen's University",
+        "canadian_institutions": [
+          "Queen's University"
+        ],
+        "canadian_city": "Kingston, ON"
+      },
+      {
+        "id": "jonathan-norris",
+        "name": "Jonathan Norris",
+        "role": "Co-Founder & CTO",
+        "linkedin": "https://www.linkedin.com/in/jonathantnorris",
+        "x_url": "https://x.com/jonathannorris",
+        "wikipedia_url": "",
+        "bio": "Jonathan Norris is co-founder and CTO of DevCycle, formerly Taplytics. Norris studied mechanical engineering at Queen's University.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "Queen's University",
+        "canadian_institutions": [
+          "Queen's University"
+        ],
+        "canadian_city": "Kingston, ON"
+      },
+      {
         "id": "cobi-druxerman",
         "name": "Cobi Druxerman",
+        "role": "Co-Founder & Chief People Officer",
         "linkedin": "https://www.linkedin.com/in/druxerman",
-        "role": "Co-Founder",
-        "bio": "Co-Founder of DevCycle/Taplytics. BCom from Queen's University, MBA from Rotman School of Management (University of Toronto).",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Cobi Druxerman is co-founder and chief people officer of DevCycle, formerly Taplytics. Druxerman earned a Bachelor of Commerce at Queen's University and an MBA at the University of Toronto's Rotman School of Management.",
         "canadian_connection_type": "education",
         "canadian_institution": "Queen's University",
         "canadian_institutions": [
           "Queen's University",
           "University of Toronto"
         ],
-        "wikipedia_url": "",
-        "x_url": ""
+        "canadian_city": "Kingston, ON"
       },
       {
         "id": "aaron-glazer",
         "name": "Aaron Glazer",
+        "role": "Co-Founder (former CEO)",
         "linkedin": "https://www.linkedin.com/in/aaronglazer",
-        "role": "Co-Founder",
-        "bio": "Co-Founder of DevCycle/Taplytics. MBA from Rotman School of Management (University of Toronto).",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Aaron Glazer co-founded Taplytics, now DevCycle, and was its first CEO. Glazer earned a mechanical engineering degree at Queen's University and an MBA at the University of Toronto's Rotman School of Management.",
         "canadian_connection_type": "education",
-        "canadian_institution": "University of Toronto",
+        "canadian_institution": "Queen's University",
         "canadian_institutions": [
+          "Queen's University",
           "University of Toronto"
         ],
-        "wikipedia_url": "",
-        "x_url": ""
-      },
-      {
-        "id": "andrew-norris",
-        "name": "Andrew Norris",
-        "linkedin": "https://www.linkedin.com/in/andrewsnorris",
-        "role": "Co-Founder",
-        "bio": "Co-Founder of DevCycle/Taplytics. BSc Applied Science (Mechanical Engineering) from Queen's University. Based in Toronto.",
-        "canadian_connection_type": "birthplace_education",
-        "canadian_institution": "Queen's University",
-        "canadian_institutions": [
-          "Queen's University"
-        ],
-        "wikipedia_url": "",
-        "x_url": ""
-      },
-      {
-        "id": "jonathan-norris",
-        "name": "Jonathan Norris",
-        "linkedin": "https://www.linkedin.com/in/jonathantnorris",
-        "role": "Co-Founder",
-        "bio": "Co-Founder of DevCycle/Taplytics. Attended Queen's University. Based in Toronto.",
-        "canadian_connection_type": "birthplace_education",
-        "canadian_institution": "Queen's University",
-        "canadian_institutions": [
-          "Queen's University"
-        ],
-        "wikipedia_url": "",
-        "x_url": ""
+        "canadian_city": "Kingston, ON"
       }
     ],
     "funding_rounds": [
       {
-        "date": "",
-        "round": "Pre-Seed",
-        "kind": "funding",
-        "amount_usd": null,
-        "amount_display": "Unknown",
-        "valuation_usd": null,
-        "valuation_display": "",
-        "lead_investors": [],
-        "other_investors": [
-          "Y Combinator"
-        ],
-        "source_urls": [
-          "https://www.crunchbase.com/organization/devcycle"
-        ],
-        "notes": ""
-      },
-      {
-        "date": "",
+        "date": "2014",
         "round": "Seed",
         "kind": "funding",
         "amount_usd": 2400000,
@@ -12968,11 +12956,44 @@
         "valuation_usd": null,
         "valuation_display": "",
         "lead_investors": [],
+        "other_investors": [
+          "Y Combinator",
+          "Mark Pincus",
+          "Alexis Ohanian",
+          "Paul Buchheit",
+          "Aaron Harris",
+          "ACE & Company",
+          "Matt Cutts",
+          "Daniel Debow",
+          "Kevin Hale",
+          "Justin Kan",
+          "Jonathan Lister",
+          "Roger Martin",
+          "Jean Pigozzi",
+          "Som Seif",
+          "Garry Tan",
+          "Farhan Thawar"
+        ],
+        "source_urls": [
+          "https://techcrunch.com/2015/05/20/taplytics-seed-funding/",
+          "https://www.newswire.com/newsroom/en/taplytics-raises-2.4-million-in-seed-funding-1448960"
+        ],
+        "notes": "Closed in summer 2014 and announced on May 20, 2015. Y Combinator is named as an investor, so the standard YC deal is not shown separately. No lead was named."
+      },
+      {
+        "date": "",
+        "round": "Venture",
+        "kind": "funding",
+        "amount_usd": 5000000,
+        "amount_display": "$5M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
         "other_investors": [],
         "source_urls": [
-          "https://www.crunchbase.com/organization/devcycle"
+          "https://betakit.com/yc-alum-devcycle-bought-by-dynatrace-to-help-developers-move-fast-but-hopefully-not-break-things/"
         ],
-        "notes": ""
+        "notes": "Not announced. BetaKit says the company announced $7.4 million over its lifetime; this is that total less the 2014 seed. It includes a June 2017 Series A led by Spider Capital with NHN Investment and ACE & Company, whose size is reported as both about $4 million and US$2.235 million in search snippets. BetaKit does not state the currency; US dollars assumed."
       },
       {
         "date": "2026-01-13",
@@ -12986,21 +13007,31 @@
         "other_investors": [],
         "source_urls": [
           "https://www.dynatrace.com/news/blog/dynatrace-acquires-devcycle-to-strengthen-feature-delivery/",
-          "https://betakit.com/yc-alum-devcycle-bought-by-dynatrace-to-help-developers-move-fast-but-hopefully-not-break-things/"
+          "https://betakit.com/yc-alum-devcycle-bought-by-dynatrace-to-help-developers-move-fast-but-hopefully-not-break-things/",
+          "https://devcycle.com/company/terms-conditions"
         ],
-        "notes": "Terms not disclosed.",
+        "notes": "Dynatrace bought the DevCycle platform. The company's site calls it an asset purchase. Terms not disclosed.",
         "acquirer": "Dynatrace"
       }
     ],
     "metadata": {
-      "sources": [],
+      "sources": [
+        "https://www.ycombinator.com/companies/devcycle",
+        "https://betakit.com/yc-alum-devcycle-bought-by-dynatrace-to-help-developers-move-fast-but-hopefully-not-break-things/",
+        "https://www.dynatrace.com/news/blog/dynatrace-acquires-devcycle-to-strengthen-feature-delivery/",
+        "https://techcrunch.com/2015/05/20/taplytics-seed-funding/",
+        "https://www.newswire.com/newsroom/en/taplytics-raises-2.4-million-in-seed-funding-1448960",
+        "https://devcycle.com/company/about-us",
+        "https://devcycle.com/company/terms-conditions",
+        "https://icis.corp.delaware.gov/ecorp/entitysearch/NameSearch.aspx"
+      ],
       "last_verified": "2026-12-11T12:00:00-08:00",
       "valuation_usd": null,
       "valuation_display": "",
-      "notes": ""
+      "notes": "YC Winter 2014 (W'14), as Taplytics. FOUNDER: BetaKit and YC name the founders. Degrees are from YC's school field and public profile data: Andrew Norris (Queen's, 2003-2007), Jonathan Norris (Queen's, 2007-2011), Cobi Druxerman (Queen's BCom 2004-2008, Rotman MBA 2012-2014), Aaron Glazer (Queen's 2002-2006, Rotman MBA 2008-2010). No birthplace source was found for the Norrises. CAP TABLE: TAPLYTICS, INC. is a Delaware corporation (file 5510780, April 3, 2014), the DevCycle terms use Delaware law, and no Canadian company named Taplytics or DevCycle was found in the registries. HQ: left empty. YC and BetaKit say Toronto; a May 2015 release said San Francisco and nothing since shows a US office. STATUS: Dynatrace bought the platform on January 13, 2026. The site calls it an asset purchase, so Taplytics Inc. itself may still exist. FUNDING: $2.4 million seed (2014) plus the remainder of BetaKit's $7.4 million total."
     },
-    "capital_raised_usd": 2525000,
-    "capital_raised_display": "$2.52M",
+    "capital_raised_usd": 7400000,
+    "capital_raised_display": "$7.4M",
     "icon_url": "https://devcycle.com/apple-icon.png?1d62bb615e6d0102"
   },
   {
@@ -86398,6 +86429,253 @@
       ],
       "last_verified": "",
       "notes": "Found by the YC Summer 2014 (S'14) sweep as a later company of Neptune.io co-founder Kiran Gollu; Oodle AI was not in YC. FOUNDER: Gollu's University of Toronto master's (2006-2008) comes from public profile data (read 2026-12-18) and YC's school list; the 2008 Lockr research paper also lists Gollu at the university's computer science department. No Canadian link was found for co-founders Vijay Karthik, Gaurav Maheshwari and Tao Wan, who are not listed. CAP TABLE: the terms name Oodle AI, Inc. as a Delaware corporation; the state record is file 7599518, formed on August 1, 2023. No federal Canadian corporation of that name was found. HQ: San Jose, CA, per the company page. FUNDING: one seed round, amount not published."
+    }
+  },
+  {
+    "id": "hoverchat",
+    "name": "HoverChat",
+    "website": "",
+    "description": "Android messaging app that showed conversations in a floating window on top of other apps, so people could reply without leaving what they were doing. It began as Ninja SMS for text messages and added its own internet chat in 2014. The app is no longer available.",
+    "hq_city": "San Francisco",
+    "hq_region": "CA",
+    "hq_country": "US",
+    "industry": "Consumer",
+    "stage": "Seed",
+    "status": "Inactive",
+    "founding_year": 2013,
+    "yc_batch": "W'14",
+    "icon_url": "",
+    "founders": [
+      {
+        "id": "wael-nafee",
+        "name": "Wael Nafee",
+        "role": "Co-Founder & CEO",
+        "linkedin": "https://www.linkedin.com/in/wael-nafee-2b78abb/",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Wael Nafee co-founded HoverChat, first called Ninja SMS, and was its CEO. Nafee studied computer engineering at the University of Waterloo. Nafee later worked at Careem and is a general partner at Raed Ventures.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Waterloo",
+        "canadian_institutions": [
+          "University of Waterloo"
+        ],
+        "canadian_city": "Waterloo, ON"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2013",
+        "round": "Seed",
+        "kind": "funding",
+        "amount_usd": null,
+        "amount_display": "Undisclosed",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [
+          "Tamkeen Capital"
+        ],
+        "source_urls": [
+          "https://techcrunch.com/2014/03/14/hoverchat-for-android-lets-you-message-your-friends-without-switching-screens/",
+          "https://www.wamda.com/2014/01/egyptian-app-starts-acceleration-at-y-combinator"
+        ],
+        "notes": "Seed money from Tamkeen Capital, an Egyptian investor, by July 2013. The amount was not published; TechCrunch called it roughly in line with YC's own funding."
+      },
+      {
+        "date": "2014",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 97000,
+        "amount_display": "$97K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Y Combinator"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.ycombinator.com/companies/hoverchat",
+          "https://www.medianama.com/2014/04/223-y-combinator-rejigs-deal-model-120k-7-stake-no-vc-co-investors-startupcentral/"
+        ],
+        "notes": "Standard YC deal at the time (Winter 2014 batch): about $17K from YC plus an $80K note from the YCVC investor group."
+      }
+    ],
+    "capital_raised_usd": 97000,
+    "capital_raised_display": "$97K",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.ycombinator.com/companies/hoverchat",
+        "https://techcrunch.com/2014/03/14/hoverchat-for-android-lets-you-message-your-friends-without-switching-screens/",
+        "https://www.wamda.com/2014/01/egyptian-app-starts-acceleration-at-y-combinator",
+        "https://icis.corp.delaware.gov/ecorp/entitysearch/NameSearch.aspx",
+        "https://ised-isde.canada.ca/cbr/srch/api/v1/search?q=HoverChat",
+        "https://www.medianama.com/2014/04/223-y-combinator-rejigs-deal-model-120k-7-stake-no-vc-co-investors-startupcentral/"
+      ],
+      "last_verified": "",
+      "notes": "Found by the YC Winter 2014 (W'14) sweep. FOUNDER: Wael Nafee, University of Waterloo: TechCrunch says Nafee studied engineering there, YC lists the school, and public profile data gives computer engineering, 2001-2006. Co-founders Ahmed Galal (Banha University) and Mostafa Gazar (Alexandria University) have no Canadian link found and are not listed. CAP TABLE: unconfirmed. No HoverChat or Ninja SMS company was found in the Delaware or Canadian registries, no trademark was found, and no terms page survives. The app was started in Egypt, so a foreign parent cannot be ruled out. HQ: San Francisco per YC; TechCrunch called the company Santa Clara-based in March 2014. STATUS: inactive per YC; hoverchat.com is for sale through a domain broker, so the website is left empty. Public profile data has Nafee leaving in August 2015. FUNDING: the 2013 seed from Tamkeen Capital has no published amount, so capital raised is understated."
+    }
+  },
+  {
+    "id": "chargehound",
+    "name": "Chargehound",
+    "website": "https://www.chargehound.com",
+    "description": "Software that answers credit card chargebacks and payment disputes for online merchants. It collects the order data from the payment processor, then writes and submits the response automatically. The company went through YC as Beacon, a crowdfunding site for journalism, and changed direction in 2016.",
+    "hq_city": "Oakland",
+    "hq_region": "CA",
+    "hq_country": "US",
+    "industry": "Fintech",
+    "stage": "Seed",
+    "status": "Acquired",
+    "founding_year": 2013,
+    "yc_batch": "W'14",
+    "icon_url": "https://bookface-images.s3.amazonaws.com/small_logos/d854b9187c55d7cd329f7ac3f47400db9cf48138.png",
+    "founders": [
+      {
+        "id": "dmitri-cherniak",
+        "name": "Dmitri Cherniak",
+        "role": "Co-Founder & CTO",
+        "linkedin": "",
+        "x_url": "https://x.com/dmitricherniak",
+        "wikipedia_url": "",
+        "bio": "Dmitri Cherniak co-founded Chargehound, which began as the journalism platform Beacon, and was its CTO through the sale to PayPal. Cherniak was born in Canada and studied physiology and computer science at McGill University. Cherniak is also a generative artist, known for the Ringers series.",
+        "canadian_connection_type": "birthplace_education",
+        "canadian_institution": "McGill University",
+        "canadian_institutions": [
+          "McGill University"
+        ],
+        "canadian_city": "Montreal, QC"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2014",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 97000,
+        "amount_display": "$97K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Y Combinator"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.ycombinator.com/companies/chargehound",
+          "https://www.medianama.com/2014/04/223-y-combinator-rejigs-deal-model-120k-7-stake-no-vc-co-investors-startupcentral/"
+        ],
+        "notes": "Standard YC deal at the time (Winter 2014 batch): about $17K from YC plus an $80K note from the YCVC investor group. The company was then called Beacon."
+      },
+      {
+        "date": "2019",
+        "round": "Strategic",
+        "kind": "funding",
+        "amount_usd": null,
+        "amount_display": "Undisclosed",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "PayPal"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.arizent.com/payments/news/how-a-startup-is-easing-paypals-chargeback-issues-during-the-coronavirus-pandemic",
+          "https://thepaypers.com/fraud-and-fincrime/news/paypal-chargehound-work-together-to-allow-merchants-to-automate-chargebacks-and-claims"
+        ],
+        "notes": "Strategic investment by PayPal; amount not disclosed."
+      },
+      {
+        "date": "2021-05",
+        "round": "Acquired",
+        "kind": "event",
+        "amount_usd": null,
+        "amount_display": "Undisclosed",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.ycombinator.com/companies/chargehound",
+          "https://www.chargehound.com/terms"
+        ],
+        "notes": "Acquired by PayPal. Terms were not disclosed. The month comes from search snippets.",
+        "acquirer": "PayPal"
+      }
+    ],
+    "capital_raised_usd": 97000,
+    "capital_raised_display": "$97K",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.ycombinator.com/companies/chargehound",
+        "https://infiniteimages.toledomuseum.org/artist/dmitri-cherniak",
+        "https://avantarte.com/artists/dmitri-cherniak",
+        "https://www.rightclicksave.com/article/an-interview-with-dmitri-cherniak",
+        "https://iq.wiki/wiki/dmitri-cherniak",
+        "https://www.masterworks.com/academy/artists/dmitri-cherniak",
+        "https://techcrunch.com/2014/02/12/beacon-y-combinator-launch/",
+        "https://www.ycombinator.com/blog/beacon-yc-w14-offers-a-new-approach-to-crowdfunding-journalism",
+        "https://www.poynter.org/business-work/2016/beacon-reader-a-journalism-crowdfunding-platform-is-closing-down/",
+        "https://www.chargehound.com/terms",
+        "https://www.chargehound.com/about",
+        "https://www.arizent.com/payments/news/how-a-startup-is-easing-paypals-chargeback-issues-during-the-coronavirus-pandemic",
+        "https://thepaypers.com/fraud-and-fincrime/news/paypal-chargehound-work-together-to-allow-merchants-to-automate-chargebacks-and-claims",
+        "https://icis.corp.delaware.gov/ecorp/entitysearch/NameSearch.aspx",
+        "https://www.medianama.com/2014/04/223-y-combinator-rejigs-deal-model-120k-7-stake-no-vc-co-investors-startupcentral/"
+      ],
+      "last_verified": "",
+      "notes": "Found by the YC Winter 2014 (W'14) sweep. FOUNDER: Dmitri Cherniak, born in Canada in 1988 per the Toledo Museum of Art's Infinite Images site and Avant Arte; Right Click Save and Art Blocks also call Cherniak a Canadian artist. No source gives the city. McGill University (physiology and computer science) rests on IQ.wiki and Masterworks, which may share a source; no McGill page was found, so the birthplace carries the entry. YC lists Cherniak and Daniel Fletcher (Northwestern); Adrian Sanders (Bennington College), CEO, was also a co-founder. Neither has a Canadian link. CAP TABLE: CHARGEHOUND LLC, Delaware (file 5200597, formed September 17, 2012), a subsidiary of PayPal, Inc.; older text in the terms says CHARGEHOUND Inc. HQ: the About page says Oakland and Brooklyn, and 2020 press says Oakland; YC says San Francisco. The address now in the terms is PayPal's in San Jose. STATUS: acquired by PayPal. FUNDING: only the standard YC deal has a known amount. Beacon also raised seed money in 2014; a search snippet of a Nieman Lab story names YC among the funders, with no amount. PayPal's 2019 investment was not sized. Capital raised is understated. The founding year is Beacon's; YC gives 2016, when Chargehound launched."
+    }
+  },
+  {
+    "id": "canny",
+    "name": "Canny",
+    "website": "https://canny.io",
+    "description": "Customer feedback software for product teams. It collects requests from sales calls, support conversations and a public portal where customers post and vote, then groups them so teams can decide what to build. It also provides roadmaps and changelogs.",
+    "hq_city": "",
+    "hq_region": "",
+    "hq_country": "US",
+    "industry": "Enterprise",
+    "stage": "Bootstrapped",
+    "status": "Private",
+    "founding_year": 2017,
+    "yc_batch": "",
+    "icon_url": "https://assets.canny.io/4482650b8ce9f1864b3587966615ca8ebcaebbc8/apple-touch-icon.png",
+    "founders": [
+      {
+        "id": "sarah-hum",
+        "name": "Sarah Hum",
+        "role": "Co-Founder",
+        "linkedin": "https://www.linkedin.com/in/sarahhum",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Sarah Hum co-founded Canny with Andrew Rasmussen and runs product. Hum studied graphic design at York University in Toronto and was a product designer at Facebook before Canny.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "York University",
+        "canadian_institutions": [
+          "York University"
+        ],
+        "canadian_city": "Toronto, ON"
+      }
+    ],
+    "funding_rounds": [],
+    "capital_raised_usd": 0,
+    "capital_raised_display": "$0",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://canny.io/about",
+        "https://canny.io/terms",
+        "https://www.yorku.ca/alumniandfriends/2015/01/facebook-likes-yorku-a-look-into-the-social-media-giants-search-for-budding-design-talent-at-york/",
+        "https://practicalfounders.com/podcast/27-bootstrapped-to-over-3m-arr-with-software-for-saas-product-managers-sarah-hum/",
+        "https://techcrunch.com/2013/04/29/42-is-the-answer-to-everything-in-personalized-analytics-for-retail/",
+        "https://icis.corp.delaware.gov/ecorp/entitysearch/NameSearch.aspx"
+      ],
+      "last_verified": "",
+      "notes": "Found by the YC Winter 2014 (W'14) sweep, through Sarah Hum's early part-time role at 42. Canny did not go through YC. FOUNDER: Sarah Hum, design, York University: the York alumni site has Hum getting a Facebook internship in third year; public profile data gives a Bachelor of Design from the joint York and Sheridan College program, 2010-2014. Co-founder Andrew Rasmussen: no Canadian link known, not checked in depth. CAP TABLE: the About page says the company is incorporated in the United States; the terms name Canny Inc and use California law. Delaware has two companies of that name, and which one is this company is unconfirmed. HQ: left empty; the company is fully remote, and a Practical Founders podcast page gives Toronto as the location. FUNDING: none. The company says it is bootstrapped and has been profitable since 2017."
     }
   }
 ]
