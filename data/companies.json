@@ -3475,7 +3475,8 @@
           "University of Waterloo"
         ],
         "wikipedia_url": "",
-        "x_url": "https://x.com/olegkostour"
+        "x_url": "https://x.com/olegkostour",
+        "canadian_city": "Waterloo, ON"
       },
       {
         "id": "anton-krutiansky",
@@ -3489,7 +3490,8 @@
           "University of Waterloo"
         ],
         "wikipedia_url": "",
-        "x_url": ""
+        "x_url": "",
+        "canadian_city": "Waterloo, ON"
       }
     ],
     "funding_rounds": [
@@ -55268,9 +55270,9 @@
         "id": "alex-karpenko",
         "name": "Alex Karpenko",
         "role": "Co-Founder & CEO",
-        "linkedin": "",
+        "linkedin": "https://www.linkedin.com/in/alexka",
         "x_url": "",
-        "bio": "Co-Founder and CEO of Rylo. Bachelor’s and master’s in computer engineering from the University of Toronto, then a Stanford PhD he left; his gyroscope-based video stabilisation research became Luma Camera, Instagram’s first acquisition, and then Hyperlapse. Now a research engineer at OpenAI.",
+        "bio": "Co-Founder and CEO of Rylo. Earned a bachelor's and a master's degree in computer engineering from the University of Toronto, then left a PhD at Stanford. Research there on gyroscope-based video stabilisation became Luma Camera, Instagram's first acquisition, and then Hyperlapse. Now a research engineer at OpenAI.",
         "wikipedia_url": "",
         "canadian_connection_type": "education",
         "canadian_institution": "University of Toronto",
@@ -55346,9 +55348,12 @@
       "valuation_usd": 120250000,
       "valuation_display": "$120.25M",
       "last_verified": "2026-09-19T18:00:00Z",
-      "notes": "Incorporated as Magenta Labs Inc. before renaming. HQ from its own archived terms — California governing law, mailing address San Francisco 94107 — and the Form D street address, 363 Clementina Street, Delaware incorporation. BOTH CANADIAN TIES ARE AGGREGATOR-SOURCED: Cunningham’s McMaster degree from Crunchbase, Karpenko’s Toronto degrees from profiles citing his LinkedIn. No university page, thesis or interview confirms either. Karpenko’s own site says \"Stanford dropout\", so Toronto is where his degrees actually came from, which makes the tie more load-bearing, not less — worth a primary source.",
+      "notes": "Incorporated as Magenta Labs Inc. before renaming. HQ from its own archived terms — California governing law, mailing address San Francisco 94107 — and the Form D street address, 363 Clementina Street, Delaware incorporation. FOUNDERS: a University of Toronto news release of December 2008, carried by ScienceDaily, describes Alex Karpenko as a computer engineering graduate student there; the degrees themselves come from public profile data. Chris Cunningham's McMaster degree still rests on databases.",
       "valuation_type": "post_money",
-      "valuation_as_of": "2018-10"
+      "valuation_as_of": "2018-10",
+      "sources": [
+        "https://www.sciencedaily.com/releases/2008/12/081208114308.htm"
+      ]
     }
   },
   {
@@ -56343,7 +56348,7 @@
     "stage": "Series C",
     "status": "Private",
     "founding_year": 2008,
-    "yc_batch": "",
+    "yc_batch": "S'10",
     "icon_url": "https://www.docker.com/favicon.ico",
     "founders": [
       {
@@ -57104,7 +57109,7 @@
     "stage": "Private (PE)",
     "status": "Acquired",
     "founding_year": 2011,
-    "yc_batch": "",
+    "yc_batch": "W'11",
     "icon_url": "https://www.singlestore.com/icons/icon-512x512.png",
     "founders": [
       {
@@ -86676,6 +86681,3007 @@
       ],
       "last_verified": "",
       "notes": "Found by the YC Winter 2014 (W'14) sweep, through Sarah Hum's early part-time role at 42. Canny did not go through YC. FOUNDER: Sarah Hum, design, York University: the York alumni site has Hum getting a Facebook internship in third year; public profile data gives a Bachelor of Design from the joint York and Sheridan College program, 2010-2014. Co-founder Andrew Rasmussen: no Canadian link known, not checked in depth. CAP TABLE: the About page says the company is incorporated in the United States; the terms name Canny Inc and use California law. Delaware has two companies of that name, and which one is this company is unconfirmed. HQ: left empty; the company is fully remote, and a Practical Founders podcast page gives Toronto as the location. FUNDING: none. The company says it is bootstrapped and has been profitable since 2017."
+    }
+  },
+  {
+    "id": "amulyte",
+    "name": "Amulyte",
+    "website": "",
+    "description": "Wearable pendant for older adults with a help button, location tracking and activity monitoring. It connected over cellular and Wi-Fi without a home base station, and families followed along in an online portal. It took preorders at $99 with a $30 monthly subscription.",
+    "hq_city": "San Francisco",
+    "hq_region": "CA",
+    "hq_country": "US",
+    "industry": "Health",
+    "stage": "Pre-Seed",
+    "status": "Inactive",
+    "founding_year": 2013,
+    "yc_batch": "S'13",
+    "icon_url": "",
+    "founders": [
+      {
+        "id": "jaclyn-konzelmann",
+        "name": "Jaclyn Konzelmann",
+        "role": "Co-Founder",
+        "linkedin": "https://www.linkedin.com/in/jaclynkonzelmann",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Co-founder of Amulyte (YC S13), at the company from January 2013 to March 2014. Earned a Bachelor of Applied Science in mechatronics engineering from the University of Waterloo in 2010. Previously worked at Microsoft, and later became a director of product management at Google.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Waterloo",
+        "canadian_institutions": [
+          "University of Waterloo"
+        ],
+        "canadian_city": "Waterloo, ON"
+      },
+      {
+        "id": "perry-haldenby",
+        "name": "Perry Haldenby",
+        "role": "Co-Founder",
+        "linkedin": "https://www.linkedin.com/in/perryhaldenby",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Co-founder of Amulyte (YC S13). Earned a Bachelor of Applied Science in mechatronics engineering from the University of Waterloo in 2010. Later chief technology officer of Bunz and a co-founder of Parallel Studios, which makes the Parallel trading card game.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Waterloo",
+        "canadian_institutions": [
+          "University of Waterloo"
+        ],
+        "canadian_city": "Waterloo, ON"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2013",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 97000,
+        "amount_display": "$97K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Y Combinator"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.ycombinator.com/companies/amulyte",
+          "https://thenextweb.com/news/y-combinator-reducing-investments-to-80k-per-startup-but-including-office-hours-from-all-vcs",
+          "https://www.medianama.com/2014/04/223-y-combinator-rejigs-deal-model-120k-7-stake-no-vc-co-investors-startupcentral/"
+        ],
+        "notes": "Standard YC terms at the time (Summer 2013 batch): about $17K from YC plus an $80K note from the YCVC investor group."
+      }
+    ],
+    "capital_raised_usd": 97000,
+    "capital_raised_display": "$97K",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.ycombinator.com/companies/amulyte",
+        "https://techcrunch.com/2013/08/16/yc-backed-amulyte-is-building-a-better-lifeline-for-seniors-on-the-move/",
+        "https://www.ycombinator.com/blog/amulyte-yc-s13-is-building-a-modern-senior-monitoring-system-so-you-can-keep-your-grandparents-safe/",
+        "https://brainstation.io/magazine/y-combinator-backed-canadian-startup-amulyte-launches-to-build-wearable-technology-for-seniors",
+        "https://thenextweb.com/news/y-combinator-reducing-investments-to-80k-per-startup-but-including-office-hours-from-all-vcs",
+        "https://www.medianama.com/2014/04/223-y-combinator-rejigs-deal-model-120k-7-stake-no-vc-co-investors-startupcentral/",
+        "https://icis.corp.delaware.gov/ecorp/entitysearch/NameSearch.aspx",
+        "https://ised-isde.canada.ca/cbr/srch/api/v1/search?q=amulyte"
+      ],
+      "last_verified": "",
+      "notes": "Found by the YC Summer 2013 (S'13) sweep. FOUNDER: TechCrunch (August 16, 2013) and YC's blog call both founders University of Waterloo alumni. Public profile data gives both a BASc in mechatronics engineering, 2005 to 2010. YC's founder page lists no founders beyond these two. CAP TABLE: Amulyte, Inc. is a Delaware corporation formed on June 25, 2013 (file 5356755), during the batch. The Canadian federal registry search shows no company of that name. HQ: YC lists San Francisco. BrainStation described Amulyte in 2013 as a Toronto-born company, and one database gives Mountain View. The domain amulyte.com now belongs to an unrelated health blog, so the website is left empty. FUNDING: only the standard YC deal is counted. A Wefunder equity campaign was announced in September 2013, but its result was not found. Investor databases show a seed round of about $255K to $260K in 2013 (search snippets only), which is left out. No closing date was found; Konzelmann left in March 2014 and YC marks the company Inactive."
+    }
+  },
+  {
+    "id": "audobox",
+    "name": "Audobox",
+    "website": "",
+    "description": "Audio feedback tool for mobile app developers. Developers added a small library to their app so users could record spoken feedback instead of typing a bug report. Audobox also offered a voice recorder that organized recordings by people and places.",
+    "hq_city": "",
+    "hq_region": "",
+    "hq_country": "US",
+    "industry": "Enterprise",
+    "stage": "Pre-Seed",
+    "status": "Inactive",
+    "founding_year": 2013,
+    "yc_batch": "S'13",
+    "icon_url": "",
+    "founders": [
+      {
+        "id": "ted-lee",
+        "name": "Ted Lee",
+        "role": "Co-Founder",
+        "linkedin": "https://www.linkedin.com/in/tedleeprofile/",
+        "x_url": "https://x.com/tedlee",
+        "wikipedia_url": "",
+        "bio": "Co-founder of Audobox (YC S13) and of Moonshot Labs, the company behind it, where Lee led iOS development until 2017. Attended Queen's University in Kingston from 2008 to 2012. Now an engineer at Patreon.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "Queen's University",
+        "canadian_institutions": [
+          "Queen's University"
+        ],
+        "canadian_city": "Kingston, ON"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2013",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 100000,
+        "amount_display": "$100K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Y Combinator"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.ycombinator.com/companies/audobox",
+          "https://thenextweb.com/news/y-combinator-reducing-investments-to-80k-per-startup-but-including-office-hours-from-all-vcs",
+          "https://www.medianama.com/2014/04/223-y-combinator-rejigs-deal-model-120k-7-stake-no-vc-co-investors-startupcentral/"
+        ],
+        "notes": "Standard YC terms at the time (Summer 2013 batch): about $20K from YC plus an $80K note from the YCVC investor group."
+      }
+    ],
+    "capital_raised_usd": 100000,
+    "capital_raised_display": "$100K",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.ycombinator.com/companies/audobox",
+        "http://web.archive.org/web/20130818074819/https://www.audobox.com/",
+        "https://thenextweb.com/news/y-combinator-reducing-investments-to-80k-per-startup-but-including-office-hours-from-all-vcs",
+        "https://www.medianama.com/2014/04/223-y-combinator-rejigs-deal-model-120k-7-stake-no-vc-co-investors-startupcentral/",
+        "https://icis.corp.delaware.gov/ecorp/entitysearch/NameSearch.aspx",
+        "https://ised-isde.canada.ca/cbr/srch/api/v1/search?q=Moonshot%20Labs"
+      ],
+      "last_verified": "",
+      "notes": "Found by the YC Summer 2013 (S'13) sweep. FOUNDER: Ted Lee attended Queen's University from 2008 to 2012 according to public profile data, and YC's founder page also lists Queen's. No degree is named, but four years as a student meets the attendance rule. Co-founders George Tankersley and Will Whitney (MIT) have no known Canadian link. CAP TABLE: the archived August 2013 site is signed \"Moonshot Labs\", and Lee's profile lists Moonshot Labs from 2013 to 2017. Moonshot Labs, Inc. is a Delaware corporation formed on May 15, 2013 (file 5334980). The Canadian registry shows only unrelated companies with similar names, registered in 2022 and 2025. HQ: no location was found, and YC gives none. The domain audobox.com now hosts an unrelated audio product, so the website is left empty. FUNDING: only the standard YC deal was found."
+    }
+  },
+  {
+    "id": "meta-augmented-reality",
+    "name": "Meta (augmented reality)",
+    "website": "",
+    "description": "Maker of augmented reality headsets that overlaid three-dimensional images on the real world and let people move them by hand. It sold the Meta 1 and Meta 2 developer kits to software developers and businesses. It is not related to Meta Platforms, the parent of Facebook.",
+    "hq_city": "Redwood City",
+    "hq_region": "CA",
+    "hq_country": "US",
+    "industry": "Consumer",
+    "stage": "Series B",
+    "status": "Inactive",
+    "founding_year": 2012,
+    "yc_batch": "S'13",
+    "icon_url": "",
+    "founders": [
+      {
+        "id": "raymond-lo",
+        "name": "Raymond Lo",
+        "role": "Co-Founder & CTO",
+        "linkedin": "https://www.linkedin.com/in/raymondlo84/",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Co-founder and chief technology officer of Meta, the augmented reality headset company (YC S13), from 2013 to 2017. Earned a bachelor's degree in computer science, a Master of Applied Science and a PhD in computer engineering from the University of Toronto. Later worked at Intel and NVIDIA.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Toronto",
+        "canadian_institutions": [
+          "University of Toronto"
+        ],
+        "canadian_city": "Toronto, ON"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2013",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 100000,
+        "amount_display": "$100K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Y Combinator"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.ycombinator.com/companies/meta",
+          "https://thenextweb.com/news/y-combinator-reducing-investments-to-80k-per-startup-but-including-office-hours-from-all-vcs",
+          "https://www.medianama.com/2014/04/223-y-combinator-rejigs-deal-model-120k-7-stake-no-vc-co-investors-startupcentral/"
+        ],
+        "notes": "Standard YC terms at the time (Summer 2013 batch): about $20K from YC plus an $80K note from the YCVC investor group."
+      },
+      {
+        "date": "2015-01-28",
+        "round": "Series A",
+        "kind": "funding",
+        "amount_usd": 23000000,
+        "amount_display": "$23M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Horizons Ventures"
+        ],
+        "other_investors": [
+          "Tim Draper",
+          "BOE Optoelectronics",
+          "Garry Tan",
+          "Alexis Ohanian",
+          "Danhua Capital",
+          "Comodore Partners",
+          "Vegas Tech Fund"
+        ],
+        "source_urls": [
+          "https://techcrunch.com/2016/06/13/meta-raises-another-50m-as-it-gears-up-for-the-next-version-of-its-ar-headset-and-china/",
+          "https://en.wikipedia.org/wiki/Meta_(augmented_reality_company)",
+          "https://globalventuring.com/blog/2016/06/13/corporates-go-meta-in-50m-series-b/?format=md"
+        ],
+        "notes": "TechCrunch and Wikipedia give $23M. Global Corporate Venturing rounds it to $24M and says BOE co-led."
+      },
+      {
+        "date": "2016-06-13",
+        "round": "Series B",
+        "kind": "funding",
+        "amount_usd": 50000000,
+        "amount_display": "$50M",
+        "valuation_usd": 307000000,
+        "valuation_display": "$307M",
+        "lead_investors": [],
+        "other_investors": [
+          "Horizons Ventures",
+          "Lenovo",
+          "Tencent",
+          "Banyan Capital",
+          "Comcast Ventures",
+          "GQY"
+        ],
+        "source_urls": [
+          "https://techcrunch.com/2016/06/13/meta-raises-another-50m-as-it-gears-up-for-the-next-version-of-its-ar-headset-and-china/",
+          "https://siliconangle.com/2016/06/13/augmented-reality-startup-meta-raises-50m-series-b/",
+          "https://globalventuring.com/blog/2016/06/13/corporates-go-meta-in-50m-series-b/?format=md"
+        ],
+        "notes": "TechCrunch, citing filing documents supplied by VC Experts, reported a valuation of up to $307M after the round. The company did not confirm it."
+      },
+      {
+        "date": "2019-01",
+        "round": "Wind Down",
+        "kind": "event",
+        "amount_usd": null,
+        "amount_display": "",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [],
+        "source_urls": [
+          "https://roadtovr.com/meta-shuts-amidst-patent-infringement-lawsuit-asset-liquidation/",
+          "https://variety.com/2019/digital/features/meta-ar-startup-asset-sale-1203111585/",
+          "https://techcrunch.com/2019/05/28/vcs-give-failed-ar-startup-meta-a-do-over-with-new-ceo-corporate-entity/"
+        ],
+        "notes": "The lender foreclosed and sold all assets for less than the loan outstanding. The chief financial officer told a court in January 2019 that the company was insolvent. The buyer was Olive Tree Ventures, which put the assets into a new, unaffiliated company, Meta View (renamed Campfire in 2021)."
+      }
+    ],
+    "capital_raised_usd": 73100000,
+    "capital_raised_display": "$73.1M",
+    "metadata": {
+      "valuation_usd": 0,
+      "valuation_display": "Inactive",
+      "valuation_type": "post_bankruptcy",
+      "valuation_as_of": "2019-01",
+      "valuation_source_url": "https://roadtovr.com/meta-shuts-amidst-patent-infringement-lawsuit-asset-liquidation/",
+      "sources": [
+        "https://www.ycombinator.com/companies/meta",
+        "https://techcrunch.com/2016/06/13/meta-raises-another-50m-as-it-gears-up-for-the-next-version-of-its-ar-headset-and-china/",
+        "https://siliconangle.com/2016/06/13/augmented-reality-startup-meta-raises-50m-series-b/",
+        "https://globalventuring.com/blog/2016/06/13/corporates-go-meta-in-50m-series-b/?format=md",
+        "https://roadtovr.com/meta-shuts-amidst-patent-infringement-lawsuit-asset-liquidation/",
+        "https://variety.com/2019/digital/features/meta-ar-startup-asset-sale-1203111585/",
+        "https://techcrunch.com/2019/05/28/vcs-give-failed-ar-startup-meta-a-do-over-with-new-ceo-corporate-entity/",
+        "https://en.wikipedia.org/wiki/Meta_(augmented_reality_company)",
+        "https://techcrunch.com/2013/05/21/meta-the-worlds-first-entry-level-vr-glasses-brings-on-steve-cyborg-mann-father-of-wearable-computing/",
+        "https://embeddedvisionsummit.com/2021/speaker/raymond-lo/",
+        "https://thenextweb.com/news/y-combinator-reducing-investments-to-80k-per-startup-but-including-office-hours-from-all-vcs",
+        "https://www.medianama.com/2014/04/223-y-combinator-rejigs-deal-model-120k-7-stake-no-vc-co-investors-startupcentral/",
+        "https://icis.corp.delaware.gov/ecorp/entitysearch/NameSearch.aspx"
+      ],
+      "last_verified": "",
+      "notes": "Found by the YC Summer 2013 (S'13) sweep. NAME: the company was called Meta and its legal name was Meta Company. The label is added to separate it from Meta Platforms. FOUNDER: Raymond Lo has a BSc in computer science (2003 to 2007), an MASc (2007 to 2009) and a PhD in computer engineering (2009 to 2017) from the University of Toronto, according to public profile data; Lo's YC biography confirms the doctorate. YC lists Lo as Founder/CTO and a 2021 conference biography says Lo co-founded Meta. Other sources differ: MIT Technology Review (August 2013) credits Meron Gribetz and Ben Sand, and Wikipedia credits Gribetz only. Gribetz (Columbia) and Sand (Sydney) have no known Canadian link. Steve Mann, the University of Toronto professor, joined as chief scientist in 2013 and was not a co-founder. CAP TABLE: Meta Company, a Delaware corporation formed on December 4, 2012 (file 5251878). HQ: Redwood City, California, per TechCrunch in 2016. YC lists San Francisco, and a 2015 listing gave Portola Valley (search snippet). The site metavision.com is dead. FUNDING: Variety, TechCrunch, SiliconANGLE and Road to VR put the total at $73M, which is the Series A plus the Series B; the YC deal is added. Lo's 2021 conference biography says over $80M, without a breakdown. Not counted: $194,444 of Kickstarter preorders (2013) and about $10M of debt (2017). An early angel round with YC and Fenox Capital is mentioned by Global Corporate Venturing without an amount. A further round of about $20M fell through in 2018, and two thirds of staff were furloughed that September. Status is Inactive rather than Acquired because only the assets were sold, by the lender."
+    }
+  },
+  {
+    "id": "kalibrr",
+    "name": "Kalibrr",
+    "website": "https://www.kalibrr.com",
+    "description": "Hiring platform for employers and job seekers in the Philippines and Indonesia. It combines a job board with skills assessments and applicant tracking. It began as a training and testing service for call center jobs.",
+    "hq_city": "",
+    "hq_region": "",
+    "hq_country": "US",
+    "industry": "Enterprise",
+    "stage": "Seed",
+    "status": "Private",
+    "founding_year": 2012,
+    "yc_batch": "W'13",
+    "icon_url": "https://bookface-images.s3.amazonaws.com/small_logos/6c8f5c4943929604147699496cec762e6182921b.png",
+    "founders": [
+      {
+        "id": "danny-castonguay",
+        "name": "Danny Castonguay",
+        "role": "Co-Founder & former CTO",
+        "linkedin": "https://www.linkedin.com/in/dannycastonguay/",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Co-founder of Kalibrr (YC W13) and its first chief technology officer, from 2012 to 2013. Earned a bachelor's degree in engineering and a master's degree in computer engineering from McGill University, then an MBA from MIT. Later an associate partner at McKinsey, and now co-founder and CEO of bld.ai.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "McGill University",
+        "canadian_institutions": [
+          "McGill University"
+        ],
+        "canadian_city": "Montreal, QC"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2012-11-19",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 97000,
+        "amount_display": "$97K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Kickstart Ventures"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.philstar.com/business/2012/11/19/868293/globe-unit-injects-p4-million-tech-start-up"
+        ],
+        "notes": "Reported as more than P4 million, converted at about 41 pesos to the dollar."
+      },
+      {
+        "date": "2013",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 100000,
+        "amount_display": "$100K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Y Combinator"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.ycombinator.com/companies/kalibrr",
+          "https://thenextweb.com/news/y-combinator-reducing-investments-to-80k-per-startup-but-including-office-hours-from-all-vcs",
+          "https://www.medianama.com/2014/04/223-y-combinator-rejigs-deal-model-120k-7-stake-no-vc-co-investors-startupcentral/"
+        ],
+        "notes": "Standard YC terms at the time (Winter 2013 batch): about $20K from YC plus an $80K note from the YCVC investor group."
+      },
+      {
+        "date": "2013-12-04",
+        "round": "Seed",
+        "kind": "funding",
+        "amount_usd": 1900000,
+        "amount_display": "$1.9M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Kickstart Ventures"
+        ],
+        "other_investors": [
+          "Omidyar Network",
+          "Siemer Ventures",
+          "Learn Capital"
+        ],
+        "source_urls": [
+          "https://www.philstar.com/business/business-as-usual/2013/12/16/1268544/start-firm-launches-revolutionary-recruitment-platform",
+          "https://vcnewsdaily.com/kalibrr/venture-capital-funding/vnzlzpdnwr"
+        ],
+        "notes": "P83 million, reported as $1.9M. The Philippine Star says Kickstart Ventures, the venture arm of Globe Telecom, led. The date is that of the Omidyar Network announcement."
+      }
+    ],
+    "capital_raised_usd": 2097000,
+    "capital_raised_display": "$2.1M",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.ycombinator.com/companies/kalibrr",
+        "https://resume.dannycastonguay.com",
+        "https://www.kalibrr.com/eula",
+        "https://www.kalibrr.com/about",
+        "https://www.philstar.com/business/2012/11/19/868293/globe-unit-injects-p4-million-tech-start-up",
+        "https://www.philstar.com/business/business-as-usual/2013/12/16/1268544/start-firm-launches-revolutionary-recruitment-platform",
+        "https://vcnewsdaily.com/kalibrr/venture-capital-funding/vnzlzpdnwr",
+        "https://pkgcenter.mit.edu/iap-13-danny-castonguay-g/",
+        "https://en.wikipedia.org/wiki/Kalibrr",
+        "https://www.dealstreetasia.com/stories/ph-job-search-startup-kalibrr-raises-2m-in-funding-from-y-combinator-4132",
+        "https://thenextweb.com/news/y-combinator-reducing-investments-to-80k-per-startup-but-including-office-hours-from-all-vcs",
+        "https://www.medianama.com/2014/04/223-y-combinator-rejigs-deal-model-120k-7-stake-no-vc-co-investors-startupcentral/",
+        "https://icis.corp.delaware.gov/ecorp/entitysearch/NameSearch.aspx"
+      ],
+      "last_verified": "",
+      "notes": "Found by the YC Winter 2013 (W'13) sweep. FOUNDER: Danny Castonguay has a BEng (2001 to 2004) and a master's degree in computer engineering (2005 to 2006) from McGill University, according to public profile data; Castonguay's public resume and YC biography agree. YC and Wikipedia both name Castonguay as a co-founder. The earliest press (November 2012) names only Paul Rivera and Dexter Ligot-Gordon, who started the company in January 2012; Castonguay joined that year while at MIT. Rivera, Ligot-Gordon and Sanuk Tandon, whom Wikipedia lists as a later co-founder, have no known Canadian link. CAP TABLE: the licence agreement on kalibrr.com says the software is owned by Kalibrr Inc., a Delaware corporation, and licensed in the Philippines to Kalibrr Technology Ventures Inc., a Philippine corporation. Kalibrr Inc. was formed on December 28, 2012 (file 5266981). No document states who holds the shares of the Philippine company, so the parent role is inferred from the ownership of the software. HQ: empty, because the team is in Makati and no working US office was found. STATUS: YC marks the company Acquired, but no buyer or date was found and the product is still running, so it is listed as Private. FUNDING: in March 2015 DealStreetAsia reported $2M led by Y Combinator; the figure and investors match the rounds above added together, so it is not counted again. A $5.5M Series A in January 2017 appears only in investor databases (search snippets) and is left out. A 2015 Asian Development Bank grant is not counted."
+    }
+  },
+  {
+    "id": "bld-ai",
+    "name": "bld.ai",
+    "website": "https://www.bld.ai",
+    "description": "Company that builds custom AI and software systems for large businesses. It runs an online platform where clients hire engineers, designers and consultants from a network of outside partners to work on their projects.",
+    "hq_city": "Boca Raton",
+    "hq_region": "FL",
+    "hq_country": "US",
+    "industry": "Enterprise",
+    "stage": "Early Stage",
+    "status": "Private",
+    "founding_year": 2017,
+    "yc_batch": "",
+    "icon_url": "https://www.bld.ai/apple-touch-icon.png",
+    "founders": [
+      {
+        "id": "danny-castonguay",
+        "name": "Danny Castonguay",
+        "role": "Co-Founder & CEO",
+        "linkedin": "https://www.linkedin.com/in/dannycastonguay/",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Co-founder and CEO of bld.ai since 2017. Earned a bachelor's degree in engineering and a master's degree in computer engineering from McGill University, then an MBA from MIT. Previously an associate partner at McKinsey and a co-founder of Kalibrr (YC W13).",
+        "canadian_connection_type": "education",
+        "canadian_institution": "McGill University",
+        "canadian_institutions": [
+          "McGill University"
+        ],
+        "canadian_city": "Montreal, QC"
+      }
+    ],
+    "funding_rounds": [],
+    "capital_raised_usd": null,
+    "capital_raised_display": "",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.bld.ai/legal",
+        "https://www.bld.ai/",
+        "https://resume.dannycastonguay.com",
+        "https://blog.dannycastonguay.com/On-FairStock-Trade/",
+        "https://www.ycombinator.com/companies/kalibrr",
+        "https://icis.corp.delaware.gov/ecorp/entitysearch/NameSearch.aspx"
+      ],
+      "last_verified": "",
+      "notes": "Found by the YC Winter 2013 (W'13) sweep as a follow-on to Kalibrr; bld.ai itself was not in YC. FOUNDER: Danny Castonguay has a BEng and a master's degree from McGill University, according to public profile data; Castonguay's public resume and YC biography agree. The resume says Founder & CEO since 2018, while profile data says co-founder since December 2017; no other co-founder was identified. CAP TABLE: the client, service provider, solution vendor and confidentiality agreements on the legal page all name Talented App Inc., a Delaware corporation formed on August 28, 2017 (file 6525451). The website terms of June 2025 name bld.ai, Inc., a Delaware corporation formed on July 21, 2025 (file 10267980). A Singapore company, BLD AI Pte Ltd, is mentioned in a declined Wikipedia draft (search snippet); its place in the group is not documented. HQ: Boca Raton, Florida, from company data, and the contracts put disputes in Palm Beach County courts. FUNDING: no outside investment was found."
+    }
+  },
+  {
+    "id": "meldium",
+    "name": "Meldium",
+    "website": "",
+    "description": "Password manager and single sign-on service for teams. Companies used it to share access to web apps without sharing the passwords themselves, and to remove that access when someone left. LogMeIn bought it in 2014.",
+    "hq_city": "San Francisco",
+    "hq_region": "CA",
+    "hq_country": "US",
+    "industry": "Enterprise",
+    "stage": "Seed",
+    "status": "Acquired",
+    "founding_year": 2012,
+    "yc_batch": "W'13",
+    "icon_url": "https://bookface-images.s3.amazonaws.com/small_logos/e01b3234d6048fe3e9f02ccbc928599dc7005921.png",
+    "founders": [
+      {
+        "id": "boris-jabes",
+        "name": "Boris Jabes",
+        "role": "Co-Founder & CEO",
+        "linkedin": "https://www.linkedin.com/in/borisjabes",
+        "x_url": "https://x.com/borisjabes",
+        "wikipedia_url": "",
+        "bio": "Co-founder and CEO of Meldium (YC W13), which LogMeIn acquired in 2014. Earned a Bachelor of Mathematics in computer science from the University of Waterloo. Previously worked at Microsoft on Visual Studio, and later co-founded Census.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Waterloo",
+        "canadian_institutions": [
+          "University of Waterloo"
+        ],
+        "canadian_city": "Waterloo, ON",
+        "photo_url": "https://borisjabes.com/boris-profile-sep-2018.jpg",
+        "image_source_type": "personal_site",
+        "image_source_page": "https://borisjabes.com/",
+        "image_last_checked_at": "2026-09-01T20:30:00Z"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2013-07-17",
+        "round": "Seed",
+        "kind": "funding",
+        "amount_usd": 1000000,
+        "amount_display": "$1M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Draper Associates",
+          "Founders' Co-op"
+        ],
+        "other_investors": [
+          "Y Combinator",
+          "FundersClub"
+        ],
+        "source_urls": [
+          "https://www.ycombinator.com/blog/meldium-yc-w13-raises-1m-in-seed-funding-to-help-teams-manage-their-passwords-securely/",
+          "https://startupbeat.com/funding-and-acquisitions-roundup-meldium-secures-1m-for-its-enterprise-password-management-service-id3336/6584/",
+          "https://startups.rip/company/meldium"
+        ],
+        "notes": "StartUp Beat names Draper Associates and Founders' Co-op. Startups.RIP, citing GigaOm, says those two co-led and that YC and FundersClub took part, so this one row includes YC."
+      },
+      {
+        "date": "2014-09-04",
+        "round": "Acquired",
+        "kind": "event",
+        "amount_usd": 15000000,
+        "amount_display": "$15M",
+        "valuation_usd": 15000000,
+        "valuation_display": "$15M",
+        "lead_investors": [],
+        "other_investors": [],
+        "source_urls": [
+          "https://techcrunch.com/2014/09/04/logmein-buys-yc-backed-meldium-for-15m-to-add-single-sign-on-services/"
+        ],
+        "notes": "LogMeIn said it paid $15M for BBA, the legal name of Meldium, including an earn-out tied to performance and retention.",
+        "acquirer": "LogMeIn"
+      }
+    ],
+    "capital_raised_usd": 1000000,
+    "capital_raised_display": "$1M",
+    "metadata": {
+      "valuation_usd": 15000000,
+      "valuation_display": "$15M",
+      "valuation_type": "acquisition",
+      "valuation_as_of": "2014-09",
+      "valuation_source_url": "https://techcrunch.com/2014/09/04/logmein-buys-yc-backed-meldium-for-15m-to-add-single-sign-on-services/",
+      "sources": [
+        "https://www.ycombinator.com/companies/meldium",
+        "https://techcrunch.com/2014/09/04/logmein-buys-yc-backed-meldium-for-15m-to-add-single-sign-on-services/",
+        "https://www.ycombinator.com/blog/meldium-yc-w13-raises-1m-in-seed-funding-to-help-teams-manage-their-passwords-securely/",
+        "https://startupbeat.com/funding-and-acquisitions-roundup-meldium-secures-1m-for-its-enterprise-password-management-service-id3336/6584/",
+        "https://startups.rip/company/meldium",
+        "https://icis.corp.delaware.gov/ecorp/entitysearch/NameSearch.aspx"
+      ],
+      "last_verified": "",
+      "notes": "Found by the YC Winter 2013 (W'13) sweep. FOUNDER: Boris Jabes has a BMath in computer science from the University of Waterloo (1998 to 2003) according to public profile data, and is already listed under Census. Co-founders Brad Buda and Anton Vaynshtok have no known Canadian link. CAP TABLE: TechCrunch gives the legal name as BBA; BBA, Inc. is a Delaware corporation formed on May 25, 2012 (file 5160710). HQ: San Francisco, per YC and StartUp Beat; one trade site says Seattle (search snippet). The domain meldium.com now hosts an unrelated business blog, so the website is left empty. FUNDING: one $1M seed round. The YC deal is not added separately because YC is reported as taking part in that round; the original GigaOm article no longer loads, so this rests on a secondary report. One investor database shows a total of about $1.02M (search snippet)."
+    }
+  },
+  {
+    "id": "kytephone",
+    "name": "Kytephone",
+    "website": "",
+    "description": "Android app that turned a smartphone into a restricted phone for children. Parents chose the apps and phone numbers a child could use, and followed location and activity from a web page. A companion app, Kytetime, was made for teenagers.",
+    "hq_city": "",
+    "hq_region": "",
+    "hq_country": "US",
+    "industry": "Consumer",
+    "stage": "Pre-Seed",
+    "status": "Inactive",
+    "founding_year": 2011,
+    "yc_batch": "W'12",
+    "icon_url": "https://www.kytephone.com/assets/logo_square_72-dac5bdaca01ab0a995ebe026bfb57024.jpg",
+    "founders": [
+      {
+        "id": "martin-drashkov",
+        "name": "Martin Drashkov",
+        "role": "Co-Founder",
+        "linkedin": "https://www.linkedin.com/in/martindrashkov",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Co-founder of Kytephone (YC W12). Attended the University of Toronto from 2002 to 2007. Later made the BarSense weightlifting app and worked as an engineer at Block.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Toronto",
+        "canadian_institutions": [
+          "University of Toronto"
+        ],
+        "canadian_city": "Toronto, ON"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2012",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 20000,
+        "amount_display": "$20K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Y Combinator"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.ycombinator.com/companies/barsense",
+          "http://web.archive.org/web/20100620125359/http://ycombinator.com/faq.html"
+        ],
+        "notes": "Standard YC terms at the time (Winter 2012 batch): $11,000 plus $3,000 per founder, up to three founders."
+      }
+    ],
+    "capital_raised_usd": 20000,
+    "capital_raised_display": "$20K",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.ycombinator.com/companies/barsense",
+        "http://www.kytephone.com/",
+        "http://www.kytephone.com/terms/",
+        "http://www.kytephone.com/about/",
+        "https://techcrunch.com/2012/06/12/kytephone-officially-launches-app-to-turn-android-phones-into-kid-safe-devices/",
+        "https://betakit.com/kytephone-officially-debuts-its-kid-friendly-android-lockdown-tool/",
+        "https://brainstation.io/magazine/torontos-kytephone-graduates-from-y-combinator-launches-first-smartphone-for-kids",
+        "https://techcrunch.com/2012/05/30/play-safe-for-android-locks-down-your-phone-so-kids-can-safely-play/",
+        "http://web.archive.org/web/20100620125359/http://ycombinator.com/faq.html",
+        "https://techcrunch.com/2011/01/28/yuri-milner-sv-angel-offer-every-new-y-combinator-startup-150k/",
+        "https://icis.corp.delaware.gov/ecorp/entitysearch/NameSearch.aspx",
+        "https://ised-isde.canada.ca/cbr/srch/api/v1/search?q=kytephone",
+        "https://ised-isde.canada.ca/cbr/srch/api/v1/search?q=scanly"
+      ],
+      "last_verified": "",
+      "notes": "Found by the YC Winter 2012 (W'12) sweep. NAME: YC lists the company as BarSense, the name of a weightlifting app that Martin Drashkov released in 2013. The company in the batch was Kytephone. FOUNDER: Drashkov attended the University of Toronto from 2002 to 2007 according to public profile data, and YC lists the same school; no degree is named. CEO Renat Gataullin studied in St. Petersburg and has no known Canadian link. Boris Vaisman, whom YC lists as a founder with Ryerson University, left during the batch to start Play Safe; the school is unconfirmed, so Vaisman is not listed. Anooj Shah (University of Toronto, Ivey) was described as a business partner, not a co-founder. CAP TABLE: the Kytephone terms name Scanly, Inc., a Delaware corporation, under California law. It was formed on November 28, 2011 (file 5071608). Two federal Canadian companies are also on record: Scanly INC. (August 15, 2011, inactive) and Kytephone Inc. (June 21, 2012, dissolved). How they related to the Delaware company is not documented; the product's own terms are followed here. HQ: empty. The About page says the company was based in Toronto, and no US office was found. The site still loads but has not changed since 2014, and the app is gone from Google Play, so the website is left empty. FUNDING: only the standard YC deal is counted. An outside fund also offered each startup in the batch a $150K note; nothing shows whether Kytephone took it."
+    }
+  },
+  {
+    "id": "couple",
+    "name": "Couple",
+    "website": "",
+    "description": "Private messaging app for two people in a relationship, first released as Pair. Partners shared messages, photos, drawings and a calendar that only the two of them could see. Life360 bought it in 2016.",
+    "hq_city": "Mountain View",
+    "hq_region": "CA",
+    "hq_country": "US",
+    "industry": "Consumer",
+    "stage": "Seed",
+    "status": "Acquired",
+    "founding_year": 2012,
+    "yc_batch": "W'12",
+    "icon_url": "",
+    "founders": [
+      {
+        "id": "oleg-kostour",
+        "name": "Oleg Kostour",
+        "role": "Co-Founder & CEO",
+        "linkedin": "https://www.linkedin.com/in/olegkostour",
+        "x_url": "https://x.com/olegkostour",
+        "wikipedia_url": "",
+        "bio": "Co-founder and CEO of Couple, first called Pair (YC W12). Earned a Bachelor of Applied Science from the University of Waterloo in 2012. Led growth at Life360 after it acquired Couple, and later co-founded AtlasGrid.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Waterloo",
+        "canadian_institutions": [
+          "University of Waterloo"
+        ],
+        "canadian_city": "Waterloo, ON"
+      },
+      {
+        "id": "anton-krutiansky",
+        "name": "Anton Krutiansky",
+        "role": "Co-Founder",
+        "linkedin": "https://www.linkedin.com/in/antonkrutiansky",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Co-founder of Couple, first called Pair (YC W12). Earned a Bachelor of Applied Science from the University of Waterloo in 2011. Later a tech lead at Dropbox and a co-founder of AtlasGrid.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Waterloo",
+        "canadian_institutions": [
+          "University of Waterloo"
+        ],
+        "canadian_city": "Waterloo, ON"
+      },
+      {
+        "id": "aswin-rajendiran",
+        "name": "Aswin Rajendiran",
+        "role": "Co-Founder",
+        "linkedin": "https://www.linkedin.com/in/aswinrajendiran/",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Co-founder of Couple, first called Pair (YC W12). Earned a Bachelor of Applied Science from the University of Waterloo in 2009. Later the first employee at Rippling, and then founder and CEO of the billing company Maple, now called Measure.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Waterloo",
+        "canadian_institutions": [
+          "University of Waterloo"
+        ],
+        "canadian_city": "Waterloo, ON"
+      },
+      {
+        "id": "michael-petrov",
+        "name": "Michael Petrov",
+        "role": "Co-Founder",
+        "linkedin": "https://www.linkedin.com/in/petrovmichael/",
+        "x_url": "https://x.com/mpetrov",
+        "wikipedia_url": "",
+        "bio": "Co-founder of Couple, first called Pair (YC W12). Attended the University of Waterloo, where the founders met, and Ryerson University. Later worked on iOS at Dropbox and then at OpenAI.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Waterloo",
+        "canadian_institutions": [
+          "University of Waterloo",
+          "Ryerson University"
+        ],
+        "canadian_city": "Waterloo, ON"
+      },
+      {
+        "id": "jamie-murai",
+        "name": "Jamie Murai",
+        "role": "Co-Founder",
+        "linkedin": "",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Co-founder of Couple, first called Pair (YC W12). Attended the University of Waterloo, where the founders met in 2011.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Waterloo",
+        "canadian_institutions": [
+          "University of Waterloo"
+        ],
+        "canadian_city": "Waterloo, ON"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2012",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 20000,
+        "amount_display": "$20K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Y Combinator"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.ycombinator.com/companies/couple",
+          "http://web.archive.org/web/20100620125359/http://ycombinator.com/faq.html"
+        ],
+        "notes": "Standard YC terms at the time (Winter 2012 batch): $11,000 plus $3,000 per founder, up to three founders."
+      },
+      {
+        "date": "2012-05-01",
+        "round": "Seed",
+        "kind": "funding",
+        "amount_usd": 4200000,
+        "amount_display": "$4.2M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [
+          "A-Grade Investments",
+          "Dave Morin",
+          "Paul Buchheit",
+          "Founder Collective",
+          "SV Angel",
+          "Lerer Ventures",
+          "Michael Birch",
+          "Sam Altman",
+          "CrunchFund",
+          "Tencent",
+          "Yuri Milner",
+          "Betaworks",
+          "Alexis Ohanian",
+          "Garry Tan",
+          "Harjeet Taggar",
+          "Gary Vaynerchuk",
+          "Brandee Barker",
+          "Brian Pokorny",
+          "Elad Gil",
+          "Susan Wu"
+        ],
+        "source_urls": [
+          "https://techcrunch.com/2012/05/01/yuri-milner-dave-morin-sv-angel-crunchfund-and-more-hook-up-pair-with-4-2m/"
+        ],
+        "notes": "TechCrunch names the investors without a lead. Y Combinator itself is not among them."
+      },
+      {
+        "date": "2016-02-12",
+        "round": "Acquired",
+        "kind": "event",
+        "amount_usd": null,
+        "amount_display": "Undisclosed",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [],
+        "source_urls": [
+          "https://techcrunch.com/2016/02/12/family-app-life360-acquires-couple-a-private-messaging-app-for-two/"
+        ],
+        "notes": "Cash and stock for the team and assets, per TechCrunch. The price was not disclosed.",
+        "acquirer": "Life360"
+      }
+    ],
+    "capital_raised_usd": 4220000,
+    "capital_raised_display": "$4.22M",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.ycombinator.com/companies/couple",
+        "https://techcrunch.com/2012/05/01/yuri-milner-dave-morin-sv-angel-crunchfund-and-more-hook-up-pair-with-4-2m/",
+        "https://uwaterloo.ca/news/are-you-connecting-your-love-theres-app",
+        "https://techcrunch.com/2016/02/12/family-app-life360-acquires-couple-a-private-messaging-app-for-two/",
+        "https://techcrunch.com/2013/02/02/pair-the-mobile-app-for-two-buys-uks-cupple-and-rebrands-as-couple/",
+        "http://web.archive.org/web/20100620125359/http://ycombinator.com/faq.html",
+        "https://techcrunch.com/2011/01/28/yuri-milner-sv-angel-offer-every-new-y-combinator-startup-150k/",
+        "https://icis.corp.delaware.gov/ecorp/entitysearch/NameSearch.aspx"
+      ],
+      "last_verified": "",
+      "notes": "Found by the YC Winter 2012 (W'12) sweep. NAME: launched as Pair in March 2012 and renamed Couple in February 2013 after buying the UK app Cupple. FOUNDER: University of Waterloo News (February 2013) names Oleg Kostour (BAS 2012), Anton Krutiansky (BASc 2011) and Aswin Rajendiran (BASc 2009) as graduates, and Michael Petrov and Jamie Murai as former students. The length of study for Petrov and Murai is not published and is inferred; the same article calls all five alumni. Kostour and Krutiansky are also listed under AtlasGrid. CAP TABLE: TenthBit Inc., a Delaware corporation formed on January 23, 2012 (file 5099318). An earlier product by the same team, Maide, had a Delaware company and a federal Canadian company, now dissolved; no Canadian TenthBit was found. HQ: Mountain View, California, per TechCrunch at the time of the sale; YC lists San Francisco. The old domains are parked or reused, so the website is left empty. FUNDING: the $4.2M seed plus the standard YC deal. An outside fund also offered each startup in the batch a $150K note. Its backers, Yuri Milner and SV Angel, are among the seed investors, so any such note may already be in the $4.2M. Founder biographies on YC say Dropbox hired part of the team; public profile data dates that to 2014. Life360 bought the company later."
+    }
+  },
+  {
+    "id": "medmonk",
+    "name": "Medmonk",
+    "website": "https://medmonk.com",
+    "description": "Software that drug makers use to help patients afford and start prescribed medicines. Pharmacies can apply copay assistance at the counter, and drug companies get enrollment support, prior authorization services and reporting. It began as a tool for pharmacists to find funding for patients who could not pay.",
+    "hq_city": "Itasca",
+    "hq_region": "IL",
+    "hq_country": "US",
+    "industry": "Health",
+    "stage": "Pre-Seed",
+    "status": "Private",
+    "founding_year": 2012,
+    "yc_batch": "W'12",
+    "icon_url": "",
+    "founders": [
+      {
+        "id": "abbas-mehdi",
+        "name": "Abbas Mehdi",
+        "role": "Co-Founder & Chief Product Officer",
+        "linkedin": "https://www.linkedin.com/in/amehdi",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Co-founder of Medmonk (YC W12) and its CEO for eleven years before becoming chief product officer. Earned a Bachelor of Applied Science in electrical and computer engineering from the University of British Columbia.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of British Columbia",
+        "canadian_institutions": [
+          "University of British Columbia"
+        ],
+        "canadian_city": "Vancouver, BC"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2012",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 20000,
+        "amount_display": "$20K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Y Combinator"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.ycombinator.com/companies/medmonk",
+          "http://web.archive.org/web/20100620125359/http://ycombinator.com/faq.html"
+        ],
+        "notes": "Standard YC terms at the time (Winter 2012 batch): $11,000 plus $3,000 per founder, up to three founders."
+      }
+    ],
+    "capital_raised_usd": 20000,
+    "capital_raised_display": "$20K",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.ycombinator.com/companies/medmonk",
+        "https://medmonk.com/",
+        "https://medmonk.com/about-us/",
+        "https://www.ycombinator.com/blog/female-founder-stories-somaira-punjwani-founder-of-medmonk-yc-w12/",
+        "https://www.imedicalapps.com/2012/06/talented-class-of-health-startups-graduates-rock-health/",
+        "https://www.techdogs.com/tech-news/business-wire/kindred-announces-acquihire-of-mango-appoints-founder-as-cto",
+        "http://web.archive.org/web/20100620125359/http://ycombinator.com/faq.html",
+        "https://techcrunch.com/2011/01/28/yuri-milner-sv-angel-offer-every-new-y-combinator-startup-150k/",
+        "https://icis.corp.delaware.gov/ecorp/entitysearch/NameSearch.aspx"
+      ],
+      "last_verified": "",
+      "notes": "Found by the YC Winter 2012 (W'12) sweep. FOUNDER: the company site says Abbas Mehdi holds a BASc in electrical and computer engineering from the University of British Columbia; public profile data dates it 2002 to 2006. YC lists only Mehdi and Somaira Punjwani (Palm Beach Atlantic University, no known Canadian link). iMedicalApps (June 2012) and a 2023 Kindred press release also name Bryan Li as a co-founder. Li is not listed: the only record of a UBC degree mixes two people of the same name, and a YC interview mentions a UBC classmate called Yong without saying that this is Li. CAP TABLE: Medmonk, Inc., a Delaware corporation formed on November 21, 2011 (file 5069073). HQ: Itasca, Illinois, from the company site; YC still lists Milpitas, California. ICON: the site has only a wide white wordmark, so none is set. FUNDING: only the standard YC deal is counted. The company was also in Rock Health's second class in 2012. Investor databases show totals of $150K and $170K (search snippets), which would fit the $150K note an outside fund offered each startup in the batch, but no source says Medmonk took it. An unrelated Indian company also called Medmonk is mixed into some databases."
+    }
+  },
+  {
+    "id": "luma-camera",
+    "name": "Luma Camera",
+    "website": "",
+    "description": "iPhone app for recording and sharing video, with stabilization, filters and zoom that could be changed after filming. It was first called Midnox. Instagram bought it in 2013 and shut it down.",
+    "hq_city": "San Francisco",
+    "hq_region": "CA",
+    "hq_country": "US",
+    "industry": "Consumer",
+    "stage": "Pre-Seed",
+    "status": "Acquired",
+    "founding_year": 2011,
+    "yc_batch": "W'12",
+    "icon_url": "",
+    "founders": [
+      {
+        "id": "alex-karpenko",
+        "name": "Alex Karpenko",
+        "role": "Co-Founder",
+        "linkedin": "https://www.linkedin.com/in/alexka",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Co-founder of Luma Camera (YC W12), which Instagram acquired in 2013. Earned a bachelor's and a master's degree in computer engineering from the University of Toronto, then left a PhD at Stanford. Went on to create Hyperlapse at Instagram, co-found the camera maker Rylo, and work as a research engineer at OpenAI.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Toronto",
+        "canadian_institutions": [
+          "University of Toronto"
+        ],
+        "canadian_city": "Toronto, ON"
+      },
+      {
+        "id": "alexei-karpenko",
+        "name": "Alexei Karpenko",
+        "role": "Co-Founder",
+        "linkedin": "https://www.linkedin.com/in/alexeikarpenko",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Co-founder of Luma Camera (YC W12), which Instagram acquired in 2013. Earned a bachelor's degree in computer science from the University of Waterloo. Later an engineer at Instagram, Global Illumination and OpenAI.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Waterloo",
+        "canadian_institutions": [
+          "University of Waterloo"
+        ],
+        "canadian_city": "Waterloo, ON"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2012",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 17000,
+        "amount_display": "$17K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Y Combinator"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.ycombinator.com/companies/midnox",
+          "http://web.archive.org/web/20100620125359/http://ycombinator.com/faq.html"
+        ],
+        "notes": "Standard YC terms at the time (Winter 2012 batch): $11,000 plus $3,000 per founder."
+      },
+      {
+        "date": "2013-08-23",
+        "round": "Acquired",
+        "kind": "event",
+        "amount_usd": null,
+        "amount_display": "Undisclosed",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [],
+        "source_urls": [
+          "https://techcrunch.com/2013/08/23/instagram-acquires-tech-and-team-of-video-sharing-app-luma-which-will-shut-down/"
+        ],
+        "notes": "Announced by Instagram, then part of Facebook, as its first acquisition. The app was shut down and the price was not disclosed.",
+        "acquirer": "Instagram (Facebook)"
+      }
+    ],
+    "capital_raised_usd": 17000,
+    "capital_raised_display": "$17K",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.ycombinator.com/companies/midnox",
+        "https://techcrunch.com/2013/08/23/instagram-acquires-tech-and-team-of-video-sharing-app-luma-which-will-shut-down/",
+        "https://www.sciencedaily.com/releases/2008/12/081208114308.htm",
+        "http://web.archive.org/web/20100620125359/http://ycombinator.com/faq.html",
+        "https://techcrunch.com/2011/01/28/yuri-milner-sv-angel-offer-every-new-y-combinator-startup-150k/",
+        "https://icis.corp.delaware.gov/ecorp/entitysearch/NameSearch.aspx"
+      ],
+      "last_verified": "",
+      "notes": "Found by the YC Winter 2012 (W'12) sweep. NAME: the company entered YC as Midnox, its legal name, and became known as Luma. FOUNDER: a University of Toronto release from December 2008, carried by ScienceDaily, describes Alex Karpenko as a computer engineering graduate student there. Public profile data gives Toronto degrees from 2007 and 2009; the Stanford doctorate was not finished. Alexei Karpenko has a bachelor's degree in computer science from the University of Waterloo, according to public profile data and YC's school list; no other source was found. CAP TABLE: Midnox Inc., a Delaware corporation formed on December 7, 2011 (file 5076670). No Canadian company of that name was found. HQ: San Francisco, per YC; Palo Alto also appears in one listing. The sites midnox.com and lumacamera.com are dead. FUNDING: only the standard YC deal is counted. The company was also in the StartX accelerator. An outside fund offered each startup in the batch a $150K note; nothing shows whether it was taken."
+    }
+  },
+  {
+    "id": "registrylove",
+    "name": "RegistryLove",
+    "website": "",
+    "description": "Wedding registry that let couples put gifts from any store, including small independent shops, on one list. It launched from Y Combinator in 2012 and has since closed.",
+    "hq_city": "San Francisco",
+    "hq_region": "CA",
+    "hq_country": "US",
+    "industry": "Consumer",
+    "stage": "Pre-Seed",
+    "status": "Inactive",
+    "founding_year": 2012,
+    "yc_batch": "S'12",
+    "icon_url": "https://web.archive.org/web/20120914022526id_/http://registrylove.com/heart.ico",
+    "founders": [
+      {
+        "id": "sofia-chen",
+        "name": "Sofia Chen",
+        "role": "Co-Founder",
+        "linkedin": "https://www.linkedin.com/in/sofia-chen",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Sofia Chen co-founded RegistryLove and learned to code to build its first version. Chen later co-founded the web development shop RailsMuffin and the human resources platform GetHR, and holds a Bachelor of Arts in business administration from Western University (2011).",
+        "canadian_connection_type": "education",
+        "canadian_institution": "Western University",
+        "canadian_institutions": [
+          "Western University"
+        ],
+        "canadian_city": "London, ON"
+      },
+      {
+        "id": "jeremy-poteck",
+        "name": "Jeremy Poteck",
+        "role": "Co-Founder",
+        "linkedin": "https://www.linkedin.com/in/jerpo",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Jeremy Poteck co-founded RegistryLove and ran operations and sales in 2012. Poteck previously sold software at Achievers and Salesforce, later started the energy consultancy Poteck Power, and holds a Bachelor of Arts from Western University.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "Western University",
+        "canadian_institutions": [
+          "Western University"
+        ],
+        "canadian_city": "London, ON"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2012",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 20000,
+        "amount_display": "$20K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Y Combinator"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.ycombinator.com/companies/registrylove",
+          "http://web.archive.org/web/20100620125359/http://ycombinator.com/faq.html"
+        ],
+        "notes": "Standard YC terms at the time (Summer 2012 batch): $11,000 plus $3,000 per founder, three founders."
+      },
+      {
+        "date": "2012",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 150000,
+        "amount_display": "$150K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Start Fund"
+        ],
+        "other_investors": [
+          "Yuri Milner",
+          "SV Angel",
+          "a16z"
+        ],
+        "source_urls": [
+          "https://techcrunch.com/2011/01/28/yuri-milner-sv-angel-offer-every-new-y-combinator-startup-150k/"
+        ],
+        "notes": "Convertible note offered to every YC startup at the time. That RegistryLove took it rests on Jeremy Poteck's public profile, which gives a $170K total including YC. The linked article describes the offer, not this company."
+      }
+    ],
+    "capital_raised_usd": 170000,
+    "capital_raised_display": "$170K",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.ycombinator.com/companies/registrylove",
+        "https://techcrunch.com/2012/08/16/yc-backed-wedding-startup-registrylove-lets-couples-register-for-anything/",
+        "https://foundertrace.com/founders/marika-chen/",
+        "https://foundertrace.com/founders/karan-bhangui/",
+        "http://web.archive.org/web/20120629053156/http://registrylove.com:80/privacy",
+        "http://web.archive.org/web/20120629053616/http://registrylove.com:80/about",
+        "http://web.archive.org/web/20100620125359/http://ycombinator.com/faq.html",
+        "https://techcrunch.com/2011/01/28/yuri-milner-sv-angel-offer-every-new-y-combinator-startup-150k/",
+        "https://icis.corp.delaware.gov/ecorp/entitysearch/NameSearch.aspx",
+        "https://ised-isde.canada.ca/cbr/srch/api/v1/search?q=registrylove"
+      ],
+      "last_verified": "",
+      "notes": "Found by the YC Summer 2012 (S'12) sweep. FOUNDERS: TechCrunch (August 16, 2012) says a team of three made the service: Marika Chen, Sofia Chen and Jeremy Poteck. Sofia Chen earned a Bachelor of Arts in business administration at Western University, 2007-2011 (public profile data and FounderTrace). Jeremy Poteck earned a Bachelor of Arts in management and organizational studies at Western, undated, after an Ontario high school (public profile data only, one source). Marika Chen is not listed: YC shows Western next to that name, but the LinkedIn address on the YC record is Sofia Chen's, and Marika Chen's own public profile shows no school, so YC's entry seems to mix two people. Karan Bhangui is not listed: a public profile and FounderTrace give the title CEO and founder in 2012 and computer engineering at the University of Waterloo, 2008-2010, but YC and TechCrunch do not name Bhangui as a founder. CAP TABLE: entity unconfirmed. The 2012 site names no corporation. Neither Delaware's registry nor the Canadian registries list a RegistryLove. HQ: San Francisco per YC; the company's June 2012 privacy page gave a Cupertino, California address. FUNDING: YC's standard $20K plus the $150K note that the Start Fund offered each YC startup. That the company took the note rests on one source, Poteck's public profile, which says it raised $170K from Paul Graham, a16z, Yuri Milner and SV Angel. A third-party database shows only the $20K (search snippet). STATUS: Inactive per YC. registrylove.com had unrelated content by September 2017 and now forwards to someone else's site, so the website is left empty."
+    }
+  },
+  {
+    "id": "scoutzie",
+    "name": "Scoutzie",
+    "website": "",
+    "description": "Online marketplace where companies hired vetted designers for mobile apps. It launched in 2011, went through Y Combinator in 2012 and closed at the end of 2014.",
+    "hq_city": "San Francisco",
+    "hq_region": "CA",
+    "hq_country": "US",
+    "industry": "Enterprise",
+    "stage": "Seed",
+    "status": "Inactive",
+    "founding_year": 2011,
+    "yc_batch": "S'12",
+    "icon_url": "https://web.archive.org/web/20121025183946id_/http://www.scoutzie.com/assets/favicon.png",
+    "founders": [
+      {
+        "id": "kirill-zubovsky",
+        "name": "Kirill Zubovsky",
+        "role": "Founder & former CEO",
+        "linkedin": "https://www.linkedin.com/in/kirillzubovsky",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Kirill Zubovsky founded Scoutzie and ran it until it closed in 2014. Zubovsky has since built a series of small software products, worked as a business intelligence engineer at Telus before Scoutzie, and holds a Bachelor of Applied Science in industrial engineering from the University of Toronto (2010).",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Toronto",
+        "canadian_institutions": [
+          "University of Toronto"
+        ],
+        "canadian_city": "Toronto, ON"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2012",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 20000,
+        "amount_display": "$20K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Y Combinator"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.ycombinator.com/companies/scoutzie",
+          "http://web.archive.org/web/20100620125359/http://ycombinator.com/faq.html"
+        ],
+        "notes": "Standard YC terms at the time (Summer 2012 batch): $11,000 plus $3,000 per founder, three founders."
+      },
+      {
+        "date": "2012",
+        "round": "Seed",
+        "kind": "funding",
+        "amount_usd": null,
+        "amount_display": "Undisclosed",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [
+          "500 Startups",
+          "SV Angel"
+        ],
+        "source_urls": [
+          "https://techcrunch.com/2012/08/10/scoutzie-is-a-more-curated-thoughtful-marketplace-for-designers/"
+        ],
+        "notes": "Named as backers at the August 2012 launch; no amount was published."
+      }
+    ],
+    "capital_raised_usd": 20000,
+    "capital_raised_display": "$20K",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.ycombinator.com/companies/scoutzie",
+        "https://techcrunch.com/2012/08/10/scoutzie-is-a-more-curated-thoughtful-marketplace-for-designers/",
+        "https://foundertrace.com/founders/kirill-zubovsky/",
+        "http://web.archive.org/web/20111201190132/http://www.scoutzie.com:80/about",
+        "http://web.archive.org/web/20150220091130/https://scoutzie.com/blog/the-end",
+        "https://scoutzie.com/",
+        "http://web.archive.org/web/20100620125359/http://ycombinator.com/faq.html",
+        "https://techcrunch.com/2011/01/28/yuri-milner-sv-angel-offer-every-new-y-combinator-startup-150k/",
+        "https://icis.corp.delaware.gov/ecorp/entitysearch/NameSearch.aspx"
+      ],
+      "last_verified": "",
+      "notes": "Found by the YC Summer 2012 (S'12) sweep. FOUNDER: Kirill Zubovsky, Bachelor of Applied Science in industrial engineering, University of Toronto, 2010 (FounderTrace and public profile data; YC lists the school). The same profile shows a full undergraduate stay: research assistant in 2007, editor of the engineering student newspaper in 2007-08, a 15-month work term at Telus and a thesis in 2009-10. This is a degree, not an exchange. Jennifer Toda, named as co-founder by TechCrunch (Carnegie Mellon, Oxford), and Jaigouk Kim, named as a founder by YC (Seoul National University of Science and Technology), have no known Canadian link and are not listed. CAP TABLE: Delaware's registry lists SCOUTZIE, INC. (file 5114233), incorporated February 23, 2012. The 2011 site footer read Scoutzie LLC. No Canadian company of that name was found. HQ: San Francisco per YC. Zubovsky was described as based in Seattle in 2011. STATUS: the marketplace shut on December 31, 2014, as announced on the company blog the day before. WEBSITE: left empty because scoutzie.com now sells a different service, a two-week software-building agency run by Zubovsky. FUNDING: YC's standard deal, counted for three founders ($17K if YC counted two). TechCrunch (August 10, 2012) names 500 Startups and SV Angel as backers, with no amounts. SV Angel may refer to the Start Fund's $150K note offered to every YC startup; no source says Scoutzie took it, so it is not counted. A third-party database gives a $20K total and adds Steve Blank as an investor (search snippet)."
+    }
+  },
+  {
+    "id": "tapengage",
+    "name": "TapEngage",
+    "website": "",
+    "description": "Service that let advertisers run ads designed for tablets and helped publishers earn more from them. Dropbox bought the company in July 2012, a year after it went through Y Combinator.",
+    "hq_city": "San Francisco",
+    "hq_region": "CA",
+    "hq_country": "US",
+    "industry": "Enterprise",
+    "stage": "Pre-Seed",
+    "status": "Acquired",
+    "founding_year": 2011,
+    "yc_batch": "S'11",
+    "icon_url": "https://bookface-images.s3.amazonaws.com/small_logos/9f8322001e5c21ab69bf80d5c18f9323d677e241.png",
+    "founders": [
+      {
+        "id": "sean-lynch",
+        "name": "Sean Lynch",
+        "role": "Co-Founder",
+        "linkedin": "https://www.linkedin.com/in/seanplynch",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Sean Lynch co-founded TapEngage, joined Dropbox when it bought the company in 2012, and later co-founded Census. Lynch was earlier a product manager at Google and holds a Bachelor of Computer Science from the University of Waterloo (2008).",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Waterloo",
+        "canadian_institutions": [
+          "University of Waterloo"
+        ],
+        "canadian_city": "Waterloo, ON"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2011",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 17000,
+        "amount_display": "$17K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Y Combinator"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.ycombinator.com/companies/tapengage",
+          "http://web.archive.org/web/20100620125359/http://ycombinator.com/faq.html"
+        ],
+        "notes": "Standard YC terms at the time (Summer 2011 batch): $11,000 plus $3,000 per founder, two founders."
+      },
+      {
+        "date": "2012-07-17",
+        "round": "Acquired",
+        "kind": "event",
+        "amount_usd": null,
+        "amount_display": "Undisclosed",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [],
+        "source_urls": [
+          "https://techcrunch.com/2012/07/17/dropbox-acquires-small-tablet-marketing-company-tapengage/"
+        ],
+        "notes": "Terms were not disclosed. Both founders joined Dropbox.",
+        "acquirer": "Dropbox"
+      }
+    ],
+    "capital_raised_usd": 17000,
+    "capital_raised_display": "$17K",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.ycombinator.com/companies/tapengage",
+        "https://techcrunch.com/2012/07/17/dropbox-acquires-small-tablet-marketing-company-tapengage/",
+        "https://foundertrace.com/companies/tapengage/",
+        "http://web.archive.org/web/20120422135755/http://tapengage.com/",
+        "http://web.archive.org/web/20100620125359/http://ycombinator.com/faq.html",
+        "https://techcrunch.com/2011/01/28/yuri-milner-sv-angel-offer-every-new-y-combinator-startup-150k/",
+        "https://icis.corp.delaware.gov/ecorp/entitysearch/NameSearch.aspx"
+      ],
+      "last_verified": "",
+      "notes": "Found by the YC Summer 2011 (S'11) sweep. FOUNDER: Sean Lynch, as already recorded under Census: University of Waterloo, Bachelor of Computer Science, 2008 (public profile data; YC lists the school). Co-founder and CEO Matt Holden (Pomona College, Cambridge, University of Chicago) has no known Canadian link and is not listed. CAP TABLE: entity unconfirmed. Delaware's registry lists no TapEngage or Tap Engage, and neither do the Canadian registries. HQ: San Francisco, per YC, TechCrunch and the company's own 2012 site. STATUS: acquired by Dropbox, announced July 17, 2012, terms undisclosed. TechCrunch did not say what would happen to the product. FUNDING: only YC's standard deal for two founders. The Start Fund also offered every YC startup a $150K convertible note; no source says TapEngage took it, so it is not counted. Third-party databases disagree, giving totals of $20K and $120K and naming Quotidian Ventures and TSVC as investors (search snippets). WEBSITE: tapengage.com now forwards to an unrelated company, so it is left empty."
+    }
+  },
+  {
+    "id": "insight-data-science",
+    "name": "Insight Data Science",
+    "website": "",
+    "description": "Seven-week fellowship that prepared PhDs and software engineers for jobs in data science, data engineering and AI, with no upfront tuition. It began at Y Combinator in 2011 as Noteleaf, a service that texted people background on who they were about to meet. The program has closed.",
+    "hq_city": "Palo Alto",
+    "hq_region": "CA",
+    "hq_country": "US",
+    "industry": "Enterprise",
+    "stage": "Seed",
+    "status": "Inactive",
+    "founding_year": 2010,
+    "yc_batch": "W'11",
+    "icon_url": "",
+    "founders": [
+      {
+        "id": "jake-klamka",
+        "name": "Jake Klamka",
+        "role": "Founder & CEO",
+        "linkedin": "https://www.linkedin.com/in/jakeklamka",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Jake Klamka founded Insight Data Science after co-founding its first product, Noteleaf. Klamka holds a bachelor's degree in mathematics and physics (2005) and a master's in physics (2006) from the University of Toronto, and left a physics PhD there in 2010.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Toronto",
+        "canadian_institutions": [
+          "University of Toronto"
+        ],
+        "canadian_city": "Toronto, ON"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2011",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 17000,
+        "amount_display": "$17K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Y Combinator"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.ycombinator.com/companies/insight-data-science",
+          "http://web.archive.org/web/20100620125359/http://ycombinator.com/faq.html"
+        ],
+        "notes": "Standard YC terms at the time (Winter 2011 batch): $11,000 plus $3,000 per founder, two founders."
+      },
+      {
+        "date": "2011-03",
+        "round": "Seed",
+        "kind": "funding",
+        "amount_usd": null,
+        "amount_display": "Undisclosed",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [
+          "SV Angel"
+        ],
+        "source_urls": [
+          "https://techcrunch.com/2011/03/03/noteleaf/",
+          "https://www.ycombinator.com/companies/insight-data-science"
+        ],
+        "notes": "Named as a backer of Noteleaf at its launch, separately from the Start Fund; no amount was published."
+      }
+    ],
+    "capital_raised_usd": 17000,
+    "capital_raised_display": "$17K",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.ycombinator.com/companies/insight-data-science",
+        "https://techcrunch.com/2011/03/03/noteleaf/",
+        "https://thenextweb.com/news/noteleaf-timely-reminders-to-your-phone-tell-you-who-youre-meeting",
+        "https://www.physics.utoronto.ca/news-and-events/news/physics-news/jake-klamka-who-did-his-masters-and-undergraduate-degree-at-u-of-t-physics-mentioned-in-nature/",
+        "https://foundertrace.com/founders/jake-klamka/",
+        "http://web.archive.org/web/20110306174823/http://noteleaf.com:80/frontdoor/termsofuse",
+        "https://www.coursereport.com/schools/insight-data-science",
+        "http://web.archive.org/web/20100620125359/http://ycombinator.com/faq.html",
+        "https://icis.corp.delaware.gov/ecorp/entitysearch/NameSearch.aspx"
+      ],
+      "last_verified": "",
+      "notes": "Found by the YC Winter 2011 (W'11) sweep. PRODUCT: during YC the company was Noteleaf, which texted people a profile of whoever they were about to meet. It later became Insight, which YC lists under this batch. FOUNDER: Jake Klamka, bachelor's degree in mathematics and physics (2005) and master's in physics (2006), University of Toronto (the university's physics department; FounderTrace for the years). Klamka then left a physics PhD there in 2010. Noteleaf co-founder Wil Chung (Johns Hopkins, University of Illinois) has no known Canadian link and is not listed. CAP TABLE: the 2011 Noteleaf terms name Noteleaf, Inc., and Delaware's registry lists NOTELEAF, INC. (file 4907652), incorporated December 3, 2010. Delaware has no Insight Data Science or Insight Fellows, so it is inferred, not documented, that Insight ran through the same corporation. The BC company Noteleaf Canada Inc. dates from 2018 and looks unrelated. HQ: Palo Alto, per YC's description and Nature; YC's location field says San Francisco. FUNDING: YC's standard deal for two founders. TechCrunch (March 3, 2011) says SV Angel also backed Noteleaf, separately from the Start Fund, with no amount. YC's page repeats that Insight was funded by YC and SV Angel. The Start Fund's $150K note is not counted. STATUS: Inactive per YC. Course Report, a directory, also says the program has closed, without a date. Admissions for a Winter 2021 session were the last activity found (search snippet). insightdatascience.com forwards to insightfellows.com, which no longer loads."
+    }
+  },
+  {
+    "id": "opzi",
+    "name": "Opzi",
+    "website": "",
+    "description": "Private question-and-answer software that helped companies collect and search what their employees know. The software became First Round Capital's internal network for its startups, and Opzi later made mobile games before closing.",
+    "hq_city": "San Francisco",
+    "hq_region": "CA",
+    "hq_country": "US",
+    "industry": "Enterprise",
+    "stage": "Seed",
+    "status": "Inactive",
+    "founding_year": 2010,
+    "yc_batch": "S'10",
+    "icon_url": "",
+    "founders": [
+      {
+        "id": "euwyn-poon",
+        "name": "Euwyn Poon",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/euwyn",
+        "x_url": "https://x.com/euwyn",
+        "wikipedia_url": "https://en.wikipedia.org/wiki/Euwyn_Poon",
+        "bio": "Euwyn Poon founded Opzi after practicing law at Simpson Thacher, then co-founded the scooter company Spin, which Ford bought in 2018, and is founder and CEO of Orbital. Poon grew up in Vancouver from age 10 and holds BS and JD degrees from Cornell.",
+        "canadian_connection_type": "birthplace",
+        "canadian_institution": "",
+        "canadian_institutions": [],
+        "canadian_city": "Vancouver, BC",
+        "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Euwyn_2020.png/330px-Euwyn_2020.png",
+        "image_source_type": "wikipedia",
+        "image_source_page": "https://en.wikipedia.org/wiki/Euwyn_Poon",
+        "image_last_checked_at": "2026-04-12T04:42:29Z"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2010",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 20000,
+        "amount_display": "$20K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Y Combinator"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.ycombinator.com/companies/opzi",
+          "http://web.archive.org/web/20100620125359/http://ycombinator.com/faq.html"
+        ],
+        "notes": "Standard YC terms at the time (Summer 2010 batch): $11,000 plus $3,000 per founder, three founders."
+      },
+      {
+        "date": "2010-09-27",
+        "round": "Seed",
+        "kind": "funding",
+        "amount_usd": 1000000,
+        "amount_display": "$1M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [
+          "SV Angel",
+          "First Round Capital",
+          "SoftTech VC",
+          "Naval Ravikant",
+          "Hadi Partovi",
+          "Ali Partovi",
+          "Paul Buchheit",
+          "Fritz Lanman",
+          "Raymond Tonsing"
+        ],
+        "source_urls": [
+          "https://techcrunch.com/2010/09/27/opzi-a-quora-for-the-enterprise/",
+          "https://mixergy.com/interviews/spin-with-euwyn-poon/"
+        ],
+        "notes": "Already raised when the company launched at TechCrunch Disrupt; the exact date was not published."
+      }
+    ],
+    "capital_raised_usd": 1020000,
+    "capital_raised_display": "$1.02M",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.ycombinator.com/companies/opzi",
+        "https://techcrunch.com/2010/09/27/opzi-a-quora-for-the-enterprise/",
+        "https://mixergy.com/interviews/spin-with-euwyn-poon/",
+        "http://web.archive.org/web/20101027182134/http://www.opzi.com:80/about",
+        "http://web.archive.org/web/20101029065333/http://www.opzi.com:80/terms",
+        "http://web.archive.org/web/20130810104146/http://www.opzi.com:80/company.html",
+        "https://foundertrace.com/companies/opzi/",
+        "http://web.archive.org/web/20100620125359/http://ycombinator.com/faq.html",
+        "https://icis.corp.delaware.gov/ecorp/entitysearch/NameSearch.aspx",
+        "https://ised-isde.canada.ca/cbr/srch/api/v1/search?q=opzi"
+      ],
+      "last_verified": "",
+      "notes": "Found by the YC Summer 2010 (S'10) sweep. FOUNDER: Euwyn Poon, as already recorded under Orbital, Metro Labs, Spin and 3dot. Poon was born in Singapore and moved to Vancouver at age 10, so the birthplace label carried over from those entries is not exact. Benjamin Preston (Cornell, Oxford) and Nathan Speller (Cornell), whom YC also lists as founders, have no known Canadian link and are not listed; the company's own 2010 page names only Poon as founder. CAP TABLE: the 2010 terms name Opzi Inc., and Delaware's registry lists OPZI INC. (file 4818053), incorporated April 29, 2010. Opzi North Inc., a federal company in Vancouver (March 5, 2012, since dissolved), looks like a Canadian subsidiary; that is inferred from the name and dates. HQ: San Francisco per YC. The site said Palo Alto in October 2010, and Vancouver and San Francisco in August 2013. PRODUCT: by August 2013 the site described a maker of social games for iOS and Android. Poon told Mixergy that the question-and-answer software was transferred to First Round Capital, where it became the First Round Network; that was a technology transfer, so no acquisition is recorded. FUNDING: $1M from angels by September 2010 (TechCrunch) plus YC's standard deal for three founders, since TechCrunch's investor list does not include YC. STATUS: Inactive per YC; opzi.com no longer works."
+    }
+  },
+  {
+    "id": "socialpicks",
+    "name": "SocialPicks",
+    "website": "",
+    "description": "Online community where investors exchanged stock ideas and followed how well each other's picks performed. FinancialContent bought it in 2009.",
+    "hq_city": "Mountain View",
+    "hq_region": "CA",
+    "hq_country": "US",
+    "industry": "Fintech",
+    "stage": "Seed",
+    "status": "Acquired",
+    "founding_year": 2006,
+    "yc_batch": "S'07",
+    "icon_url": "https://web.archive.org/web/20070715190452id_/http://socialpicks.com/favicon.ico",
+    "founders": [
+      {
+        "id": "weiting-liu",
+        "name": "Weiting Liu",
+        "role": "Co-Founder & former CEO",
+        "linkedin": "https://www.linkedin.com/in/weitingliu",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Weiting Liu co-founded SocialPicks and led it until 2009, then co-founded the journal app Everyday.me and founded Codementor and Arc. Liu holds a Bachelor of Applied Science in computer engineering from the University of British Columbia (2003) and a master's from Stanford (2005).",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of British Columbia",
+        "canadian_institutions": [
+          "University of British Columbia"
+        ],
+        "canadian_city": "Vancouver, BC"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2007",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 15000,
+        "amount_display": "$15K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Y Combinator"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.ycombinator.com/companies/socialpicks",
+          "http://web.archive.org/web/20080913143522/http://ycombinator.com/faq.html"
+        ],
+        "notes": "Standard YC terms at the time (Summer 2007 batch): $5,000 plus $5,000 per founder, two founders."
+      },
+      {
+        "date": "2007-12",
+        "round": "Seed",
+        "kind": "funding",
+        "amount_usd": 500000,
+        "amount_display": "$500K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Bay Partners"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://mr6.cc/socialpicks-acquisition-financialcontent-entrepreneur-career/"
+        ],
+        "notes": "Bay Partners, plus the founders of Bebo and HOTorNOT as angels (2009 blog post). The $500,000 amount and the month come from search results, not from a page that was opened."
+      },
+      {
+        "date": "2009-04",
+        "round": "Acquired",
+        "kind": "event",
+        "amount_usd": null,
+        "amount_display": "Undisclosed",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [],
+        "source_urls": [
+          "https://mr6.cc/socialpicks-acquisition-financialcontent-entrepreneur-career/",
+          "http://web.archive.org/web/20090601120709/http://www.socialpicks.com/"
+        ],
+        "notes": "FinancialContent bought SocialPicks in spring 2009; by June 2009 the site carried the FinancialContent Network name. Terms were not disclosed. It sold the site to SocialInSight in May 2012 (search snippet).",
+        "acquirer": "FinancialContent"
+      }
+    ],
+    "capital_raised_usd": 515000,
+    "capital_raised_display": "$515K",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.ycombinator.com/companies/socialpicks",
+        "https://techcrunch.com/2006/08/21/socialpicks-enables-collaborative-investment-research/",
+        "http://web.archive.org/web/20080608063324/http://socialpicks.com/about",
+        "https://www.codementor.io/blog/introducing-arc-7f6q0boco3",
+        "https://foundertrace.com/founders/weiting-liu/",
+        "http://web.archive.org/web/20080913143522/http://ycombinator.com/faq.html",
+        "https://icis.corp.delaware.gov/ecorp/entitysearch/NameSearch.aspx",
+        "https://mr6.cc/socialpicks-acquisition-financialcontent-entrepreneur-career/",
+        "http://web.archive.org/web/20090601120709/http://www.socialpicks.com/"
+      ],
+      "last_verified": "",
+      "notes": "Found by the YC Summer 2007 (S'07) sweep. FOUNDERS: Weiting Liu, Bachelor of Applied Science in computer engineering, University of British Columbia, 1998-2003 (public profile data and FounderTrace; YC lists the school). This is a full degree taken before the Stanford master's, not an exchange or transfer year. Co-founder Keven Lin is not listed yet: YC gives the University of Waterloo, and Liu has written that Lin worked from Vancouver in 2006, but no source gives a degree or dates. The company's 2008 page says the team met in graduate programs at Stanford, without naming anyone. CAP TABLE: Delaware's registry lists SOCIALPICKS, INC. (file 4152117), incorporated May 1, 2006. No Canadian company of that name was found. HQ: Mountain View, California, per press coverage in 2007 and 2009 (search results); YC says New York City. The team worked remotely, with Lin in Vancouver and an engineer in Toronto. FUNDING: YC's standard deal for two founders, plus $500,000 from Bay Partners and others in December 2007. STATUS: recorded as Acquired. A May 5, 2009 blog post describes the sale to FinancialContent, and the site carried that company's name by June 2009; terms undisclosed. FinancialContent sold the site to SocialInSight in May 2012 (search snippets of the press release and Xconomy). YC shows Inactive. WEBSITE: socialpicks.com is live with a different product, so it is left empty."
+    }
+  },
+  {
+    "id": "everyday-me",
+    "name": "Everyday.me",
+    "website": "",
+    "description": "Private journal app for iPhone and the web that gathered a person's posts from Facebook, Twitter and Instagram in one timeline. It launched from Y Combinator in 2012 and has since closed.",
+    "hq_city": "",
+    "hq_region": "",
+    "hq_country": "US",
+    "industry": "Consumer",
+    "stage": "Pre-Seed",
+    "status": "Inactive",
+    "founding_year": 2012,
+    "yc_batch": "S'12",
+    "icon_url": "https://web.archive.org/web/20120920000106id_/http://everyday.me/favicon.ico",
+    "founders": [
+      {
+        "id": "weiting-liu",
+        "name": "Weiting Liu",
+        "role": "Co-Founder",
+        "linkedin": "https://www.linkedin.com/in/weitingliu",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Weiting Liu co-founded Everyday.me in 2012 after leading SocialPicks, an investing community bought by FinancialContent, and went on to found Codementor and Arc. Liu holds a Bachelor of Applied Science in computer engineering from the University of British Columbia (2003) and a master's from Stanford (2005).",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of British Columbia",
+        "canadian_institutions": [
+          "University of British Columbia"
+        ],
+        "canadian_city": "Vancouver, BC"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2012",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 20000,
+        "amount_display": "$20K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Y Combinator"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.ycombinator.com/companies/everyday-me",
+          "http://web.archive.org/web/20100620125359/http://ycombinator.com/faq.html"
+        ],
+        "notes": "Standard YC terms at the time (Summer 2012 batch): $11,000 plus $3,000 per founder, three founders."
+      }
+    ],
+    "capital_raised_usd": 20000,
+    "capital_raised_display": "$20K",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.ycombinator.com/companies/everyday-me",
+        "https://techcrunch.com/2012/08/09/y-combinator-backed-noodle-labs-launches-everyday-me-an-evernote-for-your-life/",
+        "http://web.archive.org/web/20120811174347/http://everyday.me:80/web/about/",
+        "http://web.archive.org/web/20130302113805/http://everyday.me:80/web/terms/",
+        "https://www.bnext.com.tw/article/26407/BN-ARTICLE-26407",
+        "https://foundertrace.com/founders/weiting-liu/",
+        "http://web.archive.org/web/20100620125359/http://ycombinator.com/faq.html",
+        "https://techcrunch.com/2011/01/28/yuri-milner-sv-angel-offer-every-new-y-combinator-startup-150k/",
+        "https://icis.corp.delaware.gov/ecorp/entitysearch/NameSearch.aspx"
+      ],
+      "last_verified": "",
+      "notes": "Found by the YC Summer 2012 (S'12) sweep. FOUNDER: Weiting Liu, Bachelor of Applied Science in computer engineering, University of British Columbia, 1998-2003 (public profile data and FounderTrace; YC lists the school). Co-founders Yu-Kuan Lin (CEO; Stanford) and Yu-Te Lin (CTO; National Chengchi University, Stanford) have no known Canadian link and are not listed. Liu's own profile dates the role to 2012 only. CAP TABLE: the site and terms name Noodle Labs, Inc., under California law, and Delaware's registry lists NOODLE LABS, INC. (file 5149645), incorporated May 2, 2012. HQ: left empty. YC gives no location, and Taiwan's Business Next (February 2013) says only Silicon Valley. FUNDING: YC's standard deal for three founders. The company's 2012 page lists YC as its only investor. The Start Fund also offered every YC startup a $150K convertible note; no source says the company took it, so it is not counted. STATUS: Inactive per YC. CEO Yu-Kuan Lin's profile ends the role in January 2014. WEBSITE: everyday.me no longer responds, so it is left empty."
+    }
+  },
+  {
+    "id": "codementor",
+    "name": "Codementor",
+    "website": "https://www.codementor.io",
+    "description": "Online service that connects programmers with experienced mentors for live help and code review. The same company runs Arc, a marketplace for hiring remote software developers, designers and marketers.",
+    "hq_city": "Palo Alto",
+    "hq_region": "CA",
+    "hq_country": "US",
+    "industry": "Enterprise",
+    "stage": "Seed",
+    "status": "Acquired",
+    "founding_year": 2013,
+    "yc_batch": "",
+    "icon_url": "https://assets.codementor.io/icons/apple-touch-icon.png",
+    "founders": [
+      {
+        "id": "weiting-liu",
+        "name": "Weiting Liu",
+        "role": "Founder & former CEO",
+        "linkedin": "https://www.linkedin.com/in/weitingliu",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Weiting Liu founded Codementor in 2013 and Arc in 2019 and led both until 2025. Liu earlier co-founded SocialPicks and Everyday.me, both backed by Y Combinator. Liu holds a Bachelor of Applied Science in computer engineering from the University of British Columbia (2003) and a master's from Stanford (2005).",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of British Columbia",
+        "canadian_institutions": [
+          "University of British Columbia"
+        ],
+        "canadian_city": "Vancouver, BC"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2014-03-24",
+        "round": "Seed",
+        "kind": "funding",
+        "amount_usd": 600000,
+        "amount_display": "$600K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [
+          "David Cohen",
+          "Will Ballard",
+          "Fabrice Grinda",
+          "Jose Marin",
+          "Alec Oxenford",
+          "Anil Dharni",
+          "TMI"
+        ],
+        "source_urls": [
+          "https://techcrunch.com/2014/03/24/one-on-one-programming-help-site-codementor-raises-600000/"
+        ],
+        "notes": "Other angels also took part."
+      },
+      {
+        "date": "2015-08-26",
+        "round": "Seed",
+        "kind": "funding",
+        "amount_usd": 600000,
+        "amount_display": "$600K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [
+          "Techstars Ventures",
+          "500 Startups",
+          "FG Angel"
+        ],
+        "source_urls": [
+          "https://techcrunch.com/2015/08/26/codementor-live-classes/"
+        ],
+        "notes": "The company said its seed funding had doubled to $1.2M; this row is the difference from the $600K announced in March 2014."
+      },
+      {
+        "date": "2016-12-14",
+        "round": "Seed",
+        "kind": "funding",
+        "amount_usd": 1600000,
+        "amount_display": "$1.6M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "WI Harper"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://techcrunch.com/2016/12/14/codementor-raises-1-6-million-to-become-elite-marketplace-for-freelance-developers/"
+        ],
+        "notes": "TechCrunch says $1.2M had been raised before this round."
+      },
+      {
+        "date": "2021-08",
+        "round": "Crowdfund",
+        "kind": "funding",
+        "amount_usd": 869439,
+        "amount_display": "$869K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [],
+        "source_urls": [
+          "https://wefunder.com/arc",
+          "https://techcrunch.com/2021/04/28/arc-opens-its-remote-career-platform-to-all-software-developers/"
+        ],
+        "notes": "Equity crowdfunding on Wefunder from 776 investors, closed in August 2021. TechCrunch had reported about $950,000 while the campaign was open."
+      },
+      {
+        "date": "2025",
+        "round": "Acquired",
+        "kind": "event",
+        "amount_usd": null,
+        "amount_display": "Undisclosed",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [],
+        "source_urls": [
+          "https://foundertrace.com/founders/weiting-liu/"
+        ],
+        "notes": "Liu's own profiles say the company was acquired in 2025 (read only as search excerpts). The buyer and price have not been published. The linked page shows Liu's CEO role ending in March 2025.",
+        "acquirer": "Undisclosed"
+      }
+    ],
+    "capital_raised_usd": 3669439,
+    "capital_raised_display": "$3.67M",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.codementor.io",
+        "https://arc.dev/about-us",
+        "https://www.codementor.io/privacy",
+        "https://arc.dev/terms",
+        "https://techcrunch.com/2014/03/24/one-on-one-programming-help-site-codementor-raises-600000/",
+        "https://techcrunch.com/2015/08/26/codementor-live-classes/",
+        "https://techcrunch.com/2016/12/14/codementor-raises-1-6-million-to-become-elite-marketplace-for-freelance-developers/",
+        "https://techcrunch.com/2019/09/17/the-team-behind-codementor-launches-arc-to-help-companies-find-talented-developers-around-the-world/",
+        "https://techcrunch.com/2021/04/28/arc-opens-its-remote-career-platform-to-all-software-developers/",
+        "https://www.codementor.io/blog/introducing-arc-7f6q0boco3",
+        "https://en.wikipedia.org/wiki/Codementor",
+        "https://foundertrace.com/founders/weiting-liu/",
+        "https://icis.corp.delaware.gov/ecorp/entitysearch/NameSearch.aspx",
+        "https://wefunder.com/arc"
+      ],
+      "last_verified": "",
+      "notes": "Found by the YC Summer 2007 (S'07) sweep as a later company of SocialPicks co-founder Weiting Liu. Codementor itself was not in YC; it went through Techstars Seattle in 2013. FOUNDER: Weiting Liu, Bachelor of Applied Science in computer engineering, University of British Columbia, 1998-2003 (public profile data and FounderTrace). Gage Tseng, whose public profile says co-founder and later CEO of Arc (National Chung Hsing and National Taiwan universities), has no known Canadian link and is not listed. NAME: Codementor is used because the database already has an unrelated company called Arc. The same company runs arc.dev, launched in 2019 for hiring remote workers. CAP TABLE: the privacy policies of both sites (September 30, 2026) name Peeridea, Inc., and Delaware's registry lists PEERIDEA, INC. (file 5363781), incorporated July 9, 2013. No Canadian company was found. HQ: Palo Alto, from company profile data; TechCrunch said Mountain View in 2016, with a development office in Taiwan. The team is now distributed and the policies give only a Wilmington, Delaware mailing address. FUNDING: $600K (March 2014), doubled to $1.2M (August 2015), $1.6M led by WI Harper (December 2016), and $869,439 from equity crowdfunding on Wefunder, closed in August 2021 (Wefunder's page, read as a search snippet). A third-party database gives a higher total of $5.62M over 13 rounds (search snippet), so some later notes may be missing. STATUS: recorded as Acquired in 2025, from search excerpts of Liu's own profiles that call Arc a company acquired in 2025. Liu's CEO role ended in March 2025 and Tseng's in mid-2025, which fits. No announcement, buyer or price was found, and the sites are still run by Peeridea, Inc."
+    }
+  },
+  {
+    "id": "backtype",
+    "name": "BackType",
+    "website": "",
+    "description": "Social media analytics for businesses. BackType tracked how links, blog posts and products were discussed on Twitter, blogs and other networks, and sold that data through an API and its BackTweets product. Twitter bought the company in July 2011 and closed the product.",
+    "hq_city": "San Francisco",
+    "hq_region": "CA",
+    "hq_country": "US",
+    "industry": "Enterprise",
+    "stage": "Seed",
+    "status": "Acquired",
+    "founding_year": 2008,
+    "yc_batch": "S'08",
+    "icon_url": "https://web.archive.org/web/20090704052724id_/http://www.backtype.com/favicon.ico",
+    "founders": [
+      {
+        "id": "christopher-golda",
+        "name": "Christopher Golda",
+        "role": "Co-Founder & CEO",
+        "linkedin": "https://www.linkedin.com/in/christophergolda/",
+        "x_url": "https://x.com/golda",
+        "wikipedia_url": "",
+        "bio": "Co-founder and CEO of BackType, which Twitter bought in 2011. Earned a BASc in electrical engineering at the University of Toronto. Worked on product at Twitter until 2014, launching and running the Twitter Ad Center, and helped open source Apache Storm, which began at BackType. Now a general partner at Y Combinator.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Toronto",
+        "canadian_institutions": [
+          "University of Toronto"
+        ],
+        "canadian_city": "Toronto, ON"
+      },
+      {
+        "id": "mike-montano",
+        "name": "Mike Montano",
+        "role": "Co-Founder",
+        "linkedin": "https://www.linkedin.com/in/mikemontano",
+        "x_url": "https://x.com/michaelmontano",
+        "wikipedia_url": "",
+        "bio": "Co-founder of BackType, which Twitter bought in 2011. Earned a B.A.Sc. in electrical and computer engineering at the University of Toronto. Stayed at Twitter for ten years and was head of engineering from 2018 to 2021. Now a partner at True Ventures, the first venture firm to back BackType.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Toronto",
+        "canadian_institutions": [
+          "University of Toronto"
+        ],
+        "canadian_city": "Toronto, ON"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2008",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 15000,
+        "amount_display": "$15K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Y Combinator"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.ycombinator.com/companies/backtype",
+          "http://web.archive.org/web/20080913143522/http://ycombinator.com/faq.html"
+        ],
+        "notes": "Standard YC terms at the time (Summer 2008 batch): $5,000 plus $5,000 per founder, two founders. TechCrunch confirmed the $15K figure in March 2009."
+      },
+      {
+        "date": "2009-03-06",
+        "round": "Seed",
+        "kind": "funding",
+        "amount_usd": 300000,
+        "amount_display": "$300K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "True Ventures"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://techcrunch.com/2009/03/06/backtype-gets-more-conversation-tracking-features-seed-funding/",
+          "https://www.trueventures.com/writings/congratulations-to-backtype"
+        ],
+        "notes": "Toni Schneider led the investment for True Ventures. True says it invested in January 2009; the round was announced on March 6, 2009."
+      },
+      {
+        "date": "2010",
+        "round": "Seed",
+        "kind": "funding",
+        "amount_usd": 1000000,
+        "amount_display": "$1M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "True Ventures"
+        ],
+        "other_investors": [
+          "K9 Ventures",
+          "Freestyle Capital",
+          "Lowercase Capital",
+          "500 Startups",
+          "Founder Collective",
+          "Raymond Tonsing"
+        ],
+        "source_urls": [
+          "https://www.trueventures.com/writings/congratulations-to-backtype",
+          "https://www.research-live.com/article/news/twitter-buys-backtweets-developer/id/4005551",
+          "https://en.wikipedia.org/wiki/BackType"
+        ],
+        "notes": "True says it led this round in summer 2010, and all the investors were already on BackType's site in December 2010. The press reported it in March 2011."
+      },
+      {
+        "date": "2011-07-05",
+        "round": "Acquired",
+        "kind": "event",
+        "amount_usd": null,
+        "amount_display": "Undisclosed",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.research-live.com/article/news/twitter-buys-backtweets-developer/id/4005551",
+          "https://www.trueventures.com/writings/congratulations-to-backtype",
+          "https://en.wikipedia.org/wiki/BackType"
+        ],
+        "notes": "Twitter bought BackType on July 5, 2011; price undisclosed.",
+        "acquirer": "Twitter"
+      }
+    ],
+    "capital_raised_usd": 1315000,
+    "capital_raised_display": "$1.32M",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.ycombinator.com/companies/backtype",
+        "https://www.ycombinator.com/people/christopher-golda",
+        "https://foundertrace.com/founders/christopher-golda/",
+        "https://foundertrace.com/founders/mike-montano/",
+        "https://www.trueventures.com/team/mike-montano",
+        "https://www.trueventures.com/writings/congratulations-to-backtype",
+        "https://techcrunch.com/2009/03/06/backtype-gets-more-conversation-tracking-features-seed-funding/",
+        "https://www.research-live.com/article/news/twitter-buys-backtweets-developer/id/4005551",
+        "https://en.wikipedia.org/wiki/BackType",
+        "http://web.archive.org/web/20101202101729/http://www.backtype.com/about",
+        "https://icis.corp.delaware.gov/ecorp/entitysearch/NameSearch.aspx"
+      ],
+      "last_verified": "",
+      "notes": "Found by the YC Summer 2008 (S'08) sweep. FOUNDER: Golda's University of Toronto degree is in the YC biography; Montano's is on the YC profile and in public profile data. True Ventures calls Canada their native country. Nathan Marz, often linked to BackType, was the lead engineer and not a founder. CAP TABLE: BackType, Inc., Delaware file 4562419, incorporated June 16, 2008, with the same name in the site footer. No Canadian company of that name was found. HQ: San Francisco, per YC and True Ventures. FUNDING: $15K + $300K + $1M = $1.315M, which matches the total on Wikipedia. WEBSITE: backtype.com is now blank, so the field is empty. ICON: the company's own 2009 favicon (16 pixels, archived); YC's copy is a wordmark that cannot be read at small size."
+    }
+  },
+  {
+    "id": "precognate",
+    "name": "Precognate",
+    "website": "",
+    "description": "Short-lived startup from Y Combinator's Summer 2008 batch, which also used the name MindMobs. No public description of its product has survived, and the founders had moved on by October 2008.",
+    "hq_city": "",
+    "hq_region": "",
+    "hq_country": "US",
+    "industry": "Consumer",
+    "stage": "Pre-Seed",
+    "status": "Inactive",
+    "founding_year": 2008,
+    "yc_batch": "S'08",
+    "icon_url": "",
+    "founders": [
+      {
+        "id": "mike-marrone",
+        "name": "Mike Marrone",
+        "role": "Co-Founder",
+        "linkedin": "https://www.linkedin.com/in/mmarrone",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Co-founder of Precognate. Earned a BSc in computer science at Trent University in 2005 and worked as a web developer at Chaordix and a front-end engineer at Yahoo. After Precognate, worked at Big Fish Games, ESPN and Publishers Clearing House, and started Marrone Software in 2017.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "Trent University",
+        "canadian_institutions": [
+          "Trent University"
+        ],
+        "canadian_city": "Peterborough, ON"
+      },
+      {
+        "id": "michael-parkatti",
+        "name": "Michael Parkatti",
+        "role": "Co-Founder",
+        "linkedin": "https://linkedin.com/in/mparkatti",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Co-founder of Precognate. Holds a Bachelor of Commerce from the University of Alberta, a master's in operations research from the London School of Economics and a master's in analytics from Georgia Tech. Was a product manager at Chaordix, later led economic analysis for the Government of Alberta, and is now vice president of hockey analytics and technology for the Edmonton Oilers.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Alberta",
+        "canadian_institutions": [
+          "University of Alberta"
+        ],
+        "canadian_city": "Edmonton, AB"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2008",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 15000,
+        "amount_display": "$15K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Y Combinator"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.ycombinator.com/companies/precognate",
+          "http://web.archive.org/web/20080913143522/http://ycombinator.com/faq.html"
+        ],
+        "notes": "Standard YC terms at the time (Summer 2008 batch): $5,000 plus $5,000 per founder, two founders."
+      }
+    ],
+    "capital_raised_usd": 15000,
+    "capital_raised_display": "$15K",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.ycombinator.com/companies/precognate",
+        "https://foundertrace.com/founders/mike-marrone/",
+        "https://foundertrace.com/founders/michael-parkatti/",
+        "https://www.nhl.com/oilers/news/release-michael-parkatti-named-oilers-senior-director-data-analytics",
+        "https://icis.corp.delaware.gov/ecorp/entitysearch/NameSearch.aspx"
+      ],
+      "last_verified": "",
+      "notes": "Found by the YC Summer 2008 (S'08) sweep. FOUNDER: Marrone's Trent degree is on the YC profile and in public profile data. Parkatti's University of Alberta degree is confirmed by an Edmonton Oilers release. CAP TABLE: inferred from Precognate, Inc., Delaware file 4565490, incorporated June 23, 2008, as the batch began. No Canadian company of that name was found and no document ties the Delaware company to the founders; recheck if anything turns up (same basis as Penta Medical and Avro). HQ: no location is published, so the field is empty. FUNDING: the YC deal only. PRODUCT: unknown; the Consumer label is a guess. WEBSITE: precognate.com is blank, so the field is empty. ICON: none available."
+    }
+  },
+  {
+    "id": "habit-labs",
+    "name": "Habit Labs",
+    "website": "",
+    "description": "Consumer health startup that turned healthy habits into games. It began as Contagion Health, whose Get Up and Move site let people challenge friends to small healthy acts, and merged with the game Health Month in August 2011. It later closed and sold Health Month.",
+    "hq_city": "Seattle",
+    "hq_region": "WA",
+    "hq_country": "US",
+    "industry": "Health",
+    "stage": "Seed",
+    "status": "Inactive",
+    "founding_year": 2010,
+    "yc_batch": "S'10",
+    "icon_url": "",
+    "founders": [
+      {
+        "id": "andrey-petrov",
+        "name": "Andrey Petrov",
+        "role": "Co-Founder & former CTO (Contagion Health)",
+        "linkedin": "https://www.linkedin.com/in/shazow",
+        "x_url": "https://x.com/shazow",
+        "wikipedia_url": "",
+        "bio": "Co-founder and first CTO of Contagion Health, the YC Summer 2010 company that became Habit Labs after a 2011 merger; left in October 2010. Earned an H.BSc in computer science at the University of Toronto in 2007. Created urllib3, the widely used Python HTTP library. Then founded the Twitter analytics startup SocialGrapple and joined Google in 2011.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Toronto",
+        "canadian_institutions": [
+          "University of Toronto"
+        ],
+        "canadian_city": "Toronto, ON"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2010",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 17000,
+        "amount_display": "$17K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Y Combinator"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.ycombinator.com/companies/habit-labs",
+          "http://web.archive.org/web/20100620125359/http://ycombinator.com/faq.html"
+        ],
+        "notes": "Standard YC terms at the time (Summer 2010 batch): $11,000 plus $3,000 per founder, two founders. Made to Contagion Health."
+      },
+      {
+        "date": "2010",
+        "round": "Seed",
+        "kind": "funding",
+        "amount_usd": 275000,
+        "amount_display": "$275K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "FF Angel"
+        ],
+        "other_investors": [
+          "Esther Dyson"
+        ],
+        "source_urls": [
+          "https://switchthefuture.com/2011/08/15/20110815y-combinator-alum-jen-mccabe-merges-contagion-health-with-seattle-game-startup-health-month/",
+          "http://web.archive.org/web/20111006153038/http://blog.habitlabs.com/investors"
+        ],
+        "notes": "Raised by Contagion Health before the merger. No source says whether the figure includes the YC deal, so both are listed."
+      },
+      {
+        "date": "2011-08-14",
+        "round": "Angel",
+        "kind": "funding",
+        "amount_usd": 250000,
+        "amount_display": "$250K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [
+          "Dave McClure",
+          "Founders Co-op",
+          "Rick Webb",
+          "Apricot Capital"
+        ],
+        "source_urls": [
+          "https://techcrunch.com/2011/08/14/habit-labs-gets-250k-to-turn-leading-a-healthier-life-into-a-game/",
+          "https://switchthefuture.com/2011/08/15/20110815y-combinator-alum-jen-mccabe-merges-contagion-health-with-seattle-game-startup-health-month/"
+        ],
+        "notes": "Raised by the merged company and announced with the merger."
+      }
+    ],
+    "capital_raised_usd": 542000,
+    "capital_raised_display": "$542K",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.ycombinator.com/companies/habit-labs",
+        "https://foundertrace.com/founders/andrey-petrov/",
+        "https://shazow.net",
+        "https://techcrunch.com/2011/08/14/habit-labs-gets-250k-to-turn-leading-a-healthier-life-into-a-game/",
+        "https://switchthefuture.com/2011/08/15/20110815y-combinator-alum-jen-mccabe-merges-contagion-health-with-seattle-game-startup-health-month/",
+        "http://web.archive.org/web/20111006153038/http://blog.habitlabs.com/team",
+        "http://web.archive.org/web/20111006153038/http://blog.habitlabs.com/investors",
+        "https://icis.corp.delaware.gov/ecorp/entitysearch/NameSearch.aspx"
+      ],
+      "last_verified": "",
+      "notes": "Found by the YC Summer 2010 (S'10) sweep. FOUNDER: Petrov's University of Toronto degree is on the YC profile and in public profile data. Petrov co-founded Contagion Health, the predecessor YC funded, and left before the merger that created Habit Labs; its later team page names only Jen McCabe and Buster Benson. Neither has a known Canadian link. CAP TABLE: Habit Labs, Inc., Delaware file 4613817, incorporated October 20, 2008, before either product, so the match is by name only. HQ: Seattle, per YC and TechCrunch; Contagion Health was in San Francisco. FUNDING: $17K + $275K + $250K = $542K. CB Insights shows $770K (search snippet), not adopted. STATUS: closed after running out of money and sold Health Month (GeekWire, search snippet; the date is unclear, probably 2012). FOUNDING YEAR: 2010 follows McCabe's own account; Petrov's profile says November 2009. WEBSITE: habitlabs.com no longer belongs to the company. ICON: none available."
+    }
+  },
+  {
+    "id": "tapzilla",
+    "name": "TapZilla",
+    "website": "",
+    "description": "Daily deals for paid iPhone apps. TapZilla gave users a paid app free each day by refunding the purchase price, and charged app developers for the promotion.",
+    "hq_city": "Seattle",
+    "hq_region": "WA",
+    "hq_country": "US",
+    "industry": "Consumer",
+    "stage": "Pre-Seed",
+    "status": "Acquired",
+    "founding_year": 2010,
+    "yc_batch": "S'10",
+    "icon_url": "https://web.archive.org/web/20110201124623id_/http://tapzilla.com/favicon.ico",
+    "founders": [
+      {
+        "id": "edmond-yue",
+        "name": "Edmond Yue",
+        "role": "Co-Founder & COO",
+        "linkedin": "https://www.linkedin.com/in/edmond-yue-491a983",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Co-founder and COO of TapZilla and its parent company, Ignition Mobile. Studied computer engineering at the University of Waterloo (2005), then spent about five years as a software engineer at Microsoft. Went on to co-found the Seattle warehousing company Flexe in 2013 and was its COO until 2019.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Waterloo",
+        "canadian_institutions": [
+          "University of Waterloo"
+        ],
+        "canadian_city": "Waterloo, ON"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2010",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 17000,
+        "amount_display": "$17K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Y Combinator"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.ycombinator.com/companies/tapzilla",
+          "http://web.archive.org/web/20100620125359/http://ycombinator.com/faq.html"
+        ],
+        "notes": "Standard YC terms at the time (Summer 2010 batch): $11,000 plus $3,000 per founder, two founders."
+      }
+    ],
+    "capital_raised_usd": 17000,
+    "capital_raised_display": "$17K",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.ycombinator.com/companies/tapzilla",
+        "https://www.ycombinator.com/blog/tapzilla-s10-offers-daily-deals-for-paid-mobi/",
+        "https://techcrunch.com/2010/10/13/tapzilla-offers-daily-deals-for-paid-mobile-apps/",
+        "https://foundertrace.com/founders/edmond-yue/",
+        "https://www.djc.com/news/bzz.html?id=12079923",
+        "http://web.archive.org/web/20110314190702/http://tapzilla.com/terms-of-use",
+        "http://web.archive.org/web/20110315070714/http://tapzilla.com/about",
+        "https://icis.corp.delaware.gov/ecorp/entitysearch/NameSearch.aspx"
+      ],
+      "last_verified": "",
+      "notes": "Found by the YC Summer 2010 (S'10) sweep. FOUNDER: Yue's University of Waterloo studies are on the YC profile and in public profile data. Co-founder Francis Duong is from Australia and has no known Canadian link. CAP TABLE: the site's 2011 terms name Ignition Mobile Corporation; Ignition Mobile, Inc., Delaware file 4848742, was incorporated July 15, 2010. The suffix differs, so the match is inferred. HQ: Seattle, per YC. FUNDING: the YC deal only. STATUS: YC says Acquired; no source gives a buyer, so there is no acquisition row. WEBSITE: tapzilla.com is for sale, so the field is empty. ICON: the company's own favicon (16 pixels, archived)."
+    }
+  },
+  {
+    "id": "movity",
+    "name": "Movity",
+    "website": "",
+    "description": "Neighbourhood data for people choosing where to live. Movity mapped things like crime, noise and prices to help home buyers decide. Real estate site Trulia bought the company in December 2010.",
+    "hq_city": "San Francisco",
+    "hq_region": "CA",
+    "hq_country": "US",
+    "industry": "Consumer",
+    "stage": "Pre-Seed",
+    "status": "Acquired",
+    "founding_year": 2010,
+    "yc_batch": "W'10",
+    "icon_url": "",
+    "founders": [
+      {
+        "id": "vaughn-koch",
+        "name": "Vaughn Koch",
+        "role": "Co-Founder & CTO",
+        "linkedin": "https://www.linkedin.com/in/vaughnkoch",
+        "x_url": "https://x.com/vaughnkoch",
+        "wikipedia_url": "",
+        "bio": "Co-founder and CTO of Movity, which Trulia bought in 2010. Earned a B.A.Sc. in computer engineering at the University of Toronto (1996–2000). Was a software development manager at Expedia and at Microsoft's Bing and founded InstantVIP. Led engineering at Trulia until 2013, then co-founded Datamode (YC W19) and Kivo Health.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Toronto",
+        "canadian_institutions": [
+          "University of Toronto"
+        ],
+        "canadian_city": "Toronto, ON"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2010",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 20000,
+        "amount_display": "$20K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Y Combinator"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.ycombinator.com/companies/movity",
+          "http://web.archive.org/web/20100620125359/http://ycombinator.com/faq.html"
+        ],
+        "notes": "Standard YC terms at the time (Winter 2010 batch): $11,000 plus $3,000 per founder, three founders."
+      },
+      {
+        "date": "2010-12-21",
+        "round": "Acquired",
+        "kind": "event",
+        "amount_usd": null,
+        "amount_display": "Undisclosed",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.housingwire.com/articles/trulia-acquires-movity-moves-new-office/",
+          "https://www.ycombinator.com/companies/movity"
+        ],
+        "notes": "Trulia bought Movity; terms were not disclosed. HousingWire reported it on December 22, 2010; the December 21 date comes from Trulia's release (search snippet).",
+        "acquirer": "Trulia"
+      }
+    ],
+    "capital_raised_usd": 20000,
+    "capital_raised_display": "$20K",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.ycombinator.com/companies/movity",
+        "https://foundertrace.com/founders/vaughn-koch/",
+        "https://seattleflow.org/person/vaughn-koch/organizations",
+        "https://www.housingwire.com/articles/trulia-acquires-movity-moves-new-office/",
+        "https://icis.corp.delaware.gov/ecorp/entitysearch/NameSearch.aspx"
+      ],
+      "last_verified": "",
+      "notes": "Found by the YC Winter 2010 (W'10) sweep. FOUNDER: Vaughn Koch is already listed under Kivo Health. Co-founders Eric Wu and Sha Hwang have no known Canadian link. CAP TABLE: Movity, Inc., Delaware file 4768157, incorporated December 21, 2009. HQ: San Francisco, per YC. FUNDING: the YC deal. CB Insights also lists Felicis and Dogpatch Labs with no amount (search snippet), so they are not recorded. WEBSITE: movity.com no longer belongs to the company, so the field is empty. ICON: none available."
+    }
+  },
+  {
+    "id": "nowmov",
+    "name": "Nowmov",
+    "website": "",
+    "description": "Turned popular YouTube clips into a continuous stream that played like a TV channel. The website closed in 2011 and the team relaunched as Nowbox, a personalized video guide for the iPad, which shut down in 2013.",
+    "hq_city": "San Francisco",
+    "hq_region": "CA",
+    "hq_country": "US",
+    "industry": "Consumer",
+    "stage": "Seed",
+    "status": "Inactive",
+    "founding_year": 2009,
+    "yc_batch": "W'10",
+    "icon_url": "",
+    "founders": [
+      {
+        "id": "thomas-pun",
+        "name": "Thomas Pun",
+        "role": "Co-Founder",
+        "linkedin": "https://www.linkedin.com/in/thomaspun/",
+        "x_url": "https://x.com/thomaspun",
+        "wikipedia_url": "",
+        "bio": "Co-founder of Nowmov and its successor, the iPad app Nowbox. Earned a bachelor's in computer engineering at the University of British Columbia and a master's in electrical engineering at Stanford. Spent six years at Apple managing video encoding work, including H.264. Later founded Double and the recruiting firm Fair Engine in Hong Kong.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of British Columbia",
+        "canadian_institutions": [
+          "University of British Columbia"
+        ],
+        "canadian_city": "Vancouver, BC"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2010",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 20000,
+        "amount_display": "$20K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Y Combinator"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.ycombinator.com/companies/nowmov",
+          "http://web.archive.org/web/20100620125359/http://ycombinator.com/faq.html"
+        ],
+        "notes": "Standard YC terms at the time (Winter 2010 batch): $11,000 plus $3,000 per founder, three founders."
+      },
+      {
+        "date": "2010-05-07",
+        "round": "Seed",
+        "kind": "funding",
+        "amount_usd": null,
+        "amount_display": "Undisclosed",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [
+          "Jeff Clavier",
+          "Paul Buchheit",
+          "Shervin Pishevar",
+          "Ron Conway",
+          "CRV",
+          "Ashton Kutcher"
+        ],
+        "source_urls": [
+          "https://techcrunch.com/2010/05/07/yc-funded-nowmov-sit-back-relax-and-watch-an-endless-stream-of-youtube-videos/",
+          "https://thenextweb.com/news/nowbox-is-the-slickest-way-to-watch-youtube-videos-on-your-ipad"
+        ],
+        "notes": "TechCrunch listed these investors at launch; the amount was not disclosed."
+      }
+    ],
+    "capital_raised_usd": 20000,
+    "capital_raised_display": "$20K",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.ycombinator.com/companies/nowmov",
+        "https://foundertrace.com/founders/thomas-pun/",
+        "https://techcrunch.com/2010/05/07/yc-funded-nowmov-sit-back-relax-and-watch-an-endless-stream-of-youtube-videos/",
+        "https://thenextweb.com/news/nowbox-is-the-slickest-way-to-watch-youtube-videos-on-your-ipad",
+        "http://web.archive.org/web/20110707113817/http://blog.nowmov.com/post/7235612855/where-did-the-videos-go",
+        "https://web.archive.org/web/20120711225440/http://nowbox.com/about",
+        "https://web.archive.org/web/20130403155445/http://nowbox.com/",
+        "https://icis.corp.delaware.gov/ecorp/entitysearch/NameSearch.aspx"
+      ],
+      "last_verified": "",
+      "notes": "Found by the YC Winter 2010 (W'10) sweep. FOUNDER: Pun's University of British Columbia degree is on the YC profile and in public profile data. Co-founders David Kelso and James Felix Black have no known Canadian link. CAP TABLE: Pipely Inc., named as parent on the Nowbox site; Delaware file 4760282, incorporated December 3, 2009. HQ: San Francisco, per YC. FUNDING: the total covers the YC deal only; the angel round's amount is undisclosed. STATUS: YC says Acquired, but the company's 2013 notice says it was shutting down and no buyer is named. WEBSITE: nowmov.com and nowbox.com are dead. ICON: none available."
+    }
+  },
+  {
+    "id": "foodoro",
+    "name": "Foodoro",
+    "website": "",
+    "description": "Online marketplace where shoppers bought specialty food directly from small producers, such as cheese, chocolate, jam and cured meats. Foodoro took a 15% commission and gave producers a widget for selling on their own sites.",
+    "hq_city": "San Francisco",
+    "hq_region": "CA",
+    "hq_country": "US",
+    "industry": "Consumer",
+    "stage": "Pre-Seed",
+    "status": "Inactive",
+    "founding_year": 2008,
+    "yc_batch": "W'09",
+    "icon_url": "",
+    "founders": [
+      {
+        "id": "dannie-chu",
+        "name": "Dannie Chu",
+        "role": "Co-Founder",
+        "linkedin": "https://www.linkedin.com/in/daniel-chu-8455b76/",
+        "x_url": "https://x.com/dannieb",
+        "wikipedia_url": "",
+        "bio": "Co-founder of Foodoro from 2008 to 2012. Earned a Bachelor of Mathematics in computer science and software engineering at the University of Waterloo in 2007, then worked as an engineer at BlackRock. Led growth engineering at Pinterest, co-founded the digital art marketplace MakersPlace in 2018, and joined Coinbase in 2025.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Waterloo",
+        "canadian_institutions": [
+          "University of Waterloo"
+        ],
+        "canadian_city": "Waterloo, ON"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2009",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 15000,
+        "amount_display": "$15K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Y Combinator"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.ycombinator.com/companies/foodoro",
+          "http://web.archive.org/web/20080913143522/http://ycombinator.com/faq.html"
+        ],
+        "notes": "Standard YC terms at the time (Winter 2009 batch): $5,000 plus $5,000 per founder, assuming two founders (Dannie Chu and Jay Moon); YC lists only Chu."
+      }
+    ],
+    "capital_raised_usd": 15000,
+    "capital_raised_display": "$15K",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.ycombinator.com/companies/foodoro",
+        "https://foundertrace.com/founders/dannie-chu/",
+        "https://techcrunch.com/2009/03/10/calling-all-foodies-y-combinators-foodoro-launches-online-farmers-market/",
+        "http://web.archive.org/web/20110527150515/http://foodoro.com/terms",
+        "http://web.archive.org/web/20110417005228/http://foodoro.com/about",
+        "https://icis.corp.delaware.gov/ecorp/entitysearch/NameSearch.aspx"
+      ],
+      "last_verified": "",
+      "notes": "Found by the YC Winter 2009 (W'09) sweep. FOUNDER: Chu's University of Waterloo degree is on the YC profile and in public profile data. TechCrunch also calls Jay Moon a founder; no Canadian link is known. CAP TABLE: the terms name Foodoro, Inc., a Delaware corporation; Delaware file 4581190, incorporated July 28, 2008. HQ: San Francisco, per YC and the terms. FUNDING: the YC deal only. An investor posting on Hacker News as joshu mentions backing Foodoro, with no amount (https://news.ycombinator.com/item?id=926276). STATUS: YC says Inactive. WEBSITE: foodoro.com now forwards to Goldbelly, another food marketplace; no acquisition was found, so the field is empty. ICON: none available."
+    }
+  },
+  {
+    "id": "skysheet",
+    "name": "Skysheet",
+    "website": "",
+    "description": "Built a spreadsheet that ran in the web browser. The founders worked on it from 2008 to 2012 but never released it publicly. Both went on to moderate Hacker News.",
+    "hq_city": "",
+    "hq_region": "",
+    "hq_country": "US",
+    "industry": "Enterprise",
+    "stage": "Seed",
+    "status": "Inactive",
+    "founding_year": 2008,
+    "yc_batch": "W'09",
+    "icon_url": "",
+    "founders": [
+      {
+        "id": "daniel-gackle",
+        "name": "Daniel Gackle",
+        "role": "Co-Founder",
+        "linkedin": "",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Co-founder of Skysheet. Canadian, and met co-founder Scott Bell through a Lisp user group in Calgary in the early 2000s. Wrote a master's thesis at Stanford. Joined Y Combinator after Skysheet and has run moderation of Hacker News, posting as dang.",
+        "canadian_connection_type": "citizenship",
+        "canadian_institution": "",
+        "canadian_institutions": [],
+        "canadian_city": "Calgary, AB"
+      },
+      {
+        "id": "scott-bell",
+        "name": "Scott Bell",
+        "role": "Co-Founder",
+        "linkedin": "",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Co-founder of Skysheet. Studied network engineering at the Southern Alberta Institute of Technology in Calgary and met co-founder Daniel Gackle through a local Lisp user group. Left Skysheet in 2012 and later moderated Hacker News with Gackle until 2019.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "Southern Alberta Institute of Technology",
+        "canadian_institutions": [
+          "Southern Alberta Institute of Technology"
+        ],
+        "canadian_city": "Calgary, AB"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2009",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 15000,
+        "amount_display": "$15K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Y Combinator"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.ycombinator.com/companies/skysheet",
+          "http://web.archive.org/web/20080913143522/http://ycombinator.com/faq.html"
+        ],
+        "notes": "Standard YC terms at the time (Winter 2009 batch): $5,000 plus $5,000 per founder, two founders."
+      },
+      {
+        "date": "2009",
+        "round": "Seed",
+        "kind": "funding",
+        "amount_usd": 180000,
+        "amount_display": "$180K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.newyorker.com/news/letter-from-silicon-valley/the-lonely-work-of-moderating-hacker-news"
+        ],
+        "notes": "The New Yorker says the founders raised $180,000 after YC; investors are not named and the year is inferred from the batch. Treated as separate from the YC deal."
+      }
+    ],
+    "capital_raised_usd": 195000,
+    "capital_raised_display": "$195K",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.ycombinator.com/companies/skysheet",
+        "https://www.newyorker.com/news/letter-from-silicon-valley/the-lonely-work-of-moderating-hacker-news",
+        "https://news.ycombinator.com/item?id=30106654",
+        "https://news.ycombinator.com/item?id=9337579",
+        "https://news.ycombinator.com/item?id=46775557",
+        "https://news.ycombinator.com/item?id=22767204",
+        "https://icis.corp.delaware.gov/ecorp/entitysearch/NameSearch.aspx"
+      ],
+      "last_verified": "",
+      "notes": "Found by the YC Winter 2009 (W'09) sweep. FOUNDER: Bell attended the Southern Alberta Institute of Technology (New Yorker, August 2019, and the YC profile); whether the program was completed is not stated. Gackle's own posts say Canadian; birthplace and earlier schooling are not published. CAP TABLE: Skysheet Corp., Delaware file 4634140, incorporated December 16, 2008; Gackle wrote in 2026 that the two incorporated in the US. No Canadian company of that name was found. HQ: the founders returned to Canada to build the product and no US office is documented, so the field is empty. FUNDING: $15K + $180K = $195K. STATUS: ran out of money in 2012. WEBSITE: skysheet.com is dead. ICON: none available."
+    }
+  },
+  {
+    "id": "snipshot",
+    "name": "Snipshot",
+    "website": "",
+    "description": "One of the first photo editors that ran in a web browser. People could crop, resize and adjust pictures without installing software, and other websites could build the editor into their own pages. Sold to the messaging startup Ansa in 2013.",
+    "hq_city": "",
+    "hq_region": "",
+    "hq_country": "US",
+    "industry": "Consumer",
+    "stage": "Pre-Seed",
+    "status": "Acquired",
+    "founding_year": 2006,
+    "yc_batch": "W'06",
+    "icon_url": "https://bookface-images.s3.amazonaws.com/small_logos/02d2fb1eae3b3a865422c86e00ad3ef6ce29f421.png",
+    "founders": [
+      {
+        "id": "greg-dingle",
+        "name": "Greg Dingle",
+        "role": "Co-Founder",
+        "linkedin": "https://www.linkedin.com/in/greg-dingle-63425b3",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Co-founder of Snipshot, started with a friend from first grade. Earned a BA in economics at the University of Victoria and an MSc in psychology at McMaster University. Was an engineer at Facebook from 2008 to 2016 and later co-founded the web-scraping company ParseHub.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Victoria",
+        "canadian_institutions": [
+          "University of Victoria",
+          "McMaster University"
+        ],
+        "canadian_city": "Victoria, BC"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2006",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 12000,
+        "amount_display": "$12K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Y Combinator"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.ycombinator.com/companies/snipshot",
+          "http://web.archive.org/web/20060612074934/http://ycombinator.com/faq.html"
+        ],
+        "notes": "Standard YC terms at the time (Winter 2006 batch): $6,000 per founder, two founders."
+      },
+      {
+        "date": "2013",
+        "round": "Acquired",
+        "kind": "event",
+        "amount_usd": null,
+        "amount_display": "Undisclosed",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.ycombinator.com/companies/snipshot"
+        ],
+        "notes": "YC's page says the founders sold Snipshot to Ansa in 2013. No other source was found and the price is unknown.",
+        "acquirer": "Ansa"
+      }
+    ],
+    "capital_raised_usd": 12000,
+    "capital_raised_display": "$12K",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.ycombinator.com/companies/snipshot",
+        "https://pydata.org/sfo2016/speaker/profile/73/",
+        "https://web.archive.org/web/20070510014812/http://startupstories.com/2006/12/11/a-good-idea-is-only-a-small-part-of-the-battle-greg-dingle-and-beau-hartshorne-co-founders-of-snipshotcom/",
+        "http://web.archive.org/web/20081216153355/http://snipshot.com/terms/",
+        "http://web.archive.org/web/20081216153324/http://snipshot.com/contact/",
+        "https://icis.corp.delaware.gov/ecorp/entitysearch/NameSearch.aspx"
+      ],
+      "last_verified": "",
+      "notes": "Found by the YC Winter 2006 (W'06) sweep. FOUNDER: Dingle's schools (University of Victoria, McMaster and the University of Ottawa) are on the YC profile; the degrees and dates for the first two come from RocketReach (search snippet). Co-founder Beau Hartshorne is based in Victoria, BC, but no Canadian schooling, birthplace or citizenship is published. CAP TABLE: Treefly, Inc., named in the site's terms; Delaware file 4077879, incorporated December 15, 2005. No Canadian company of that name was found. HQ: no location is published, so the field is empty. FUNDING: the YC deal only. STATUS: YC labels it Inactive but also says it was sold to Ansa in 2013. WEBSITE: snipshot.com is dead. ICON: YC's copy of the logo."
+    }
+  },
+  {
+    "id": "flexe",
+    "name": "Flexe",
+    "website": "https://www.flexe.com",
+    "description": "Flexible warehousing for retailers and brands. Flexe connects companies that need storage, order fulfilment or distribution with a network of warehouses that have spare space, and runs it all through one software system.",
+    "hq_city": "Seattle",
+    "hq_region": "WA",
+    "hq_country": "US",
+    "industry": "Industrial",
+    "stage": "Series D",
+    "status": "Private",
+    "founding_year": 2013,
+    "yc_batch": "",
+    "icon_url": "https://img.logo.dev/flexe.com?token=pk_TMPlbc0JR9SVBY_55sZSPQ&retina=true&fallback=404",
+    "founders": [
+      {
+        "id": "edmond-yue",
+        "name": "Edmond Yue",
+        "role": "Co-Founder & former COO",
+        "linkedin": "https://www.linkedin.com/in/edmond-yue-491a983",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Co-founder of Flexe, COO from 2013 to 2019 and an adviser since. Studied computer engineering at the University of Waterloo (2005), then spent about five years as a software engineer at Microsoft. Before Flexe, co-founded the mobile app company Ignition Mobile, which ran TapZilla (YC S10).",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Waterloo",
+        "canadian_institutions": [
+          "University of Waterloo"
+        ],
+        "canadian_city": "Waterloo, ON"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "",
+        "round": "Seed",
+        "kind": "funding",
+        "amount_usd": 1900000,
+        "amount_display": "$1.9M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.prnewswire.com/news-releases/flexe-raises-44m-to-fuel-growth-of-on-demand-warehousing-business-300177154.html"
+        ],
+        "notes": "Raised before November 2015; the date and investors were not given."
+      },
+      {
+        "date": "2015-11-12",
+        "round": "Seed",
+        "kind": "funding",
+        "amount_usd": 4400000,
+        "amount_display": "$4.4M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [
+          "Fritz Lanman",
+          "Hank Vigil",
+          "Second Avenue Partners",
+          "SV Angel"
+        ],
+        "source_urls": [
+          "https://www.prnewswire.com/news-releases/flexe-raises-44m-to-fuel-growth-of-on-demand-warehousing-business-300177154.html"
+        ],
+        "notes": "Brought the total raised to $6.3M."
+      },
+      {
+        "date": "2016-07",
+        "round": "Series A",
+        "kind": "funding",
+        "amount_usd": 14250000,
+        "amount_display": "$14.25M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.freightwaves.com/news/flexe-lands-43m-in-series-b"
+        ],
+        "notes": "Amount and month from search snippets (Seattle Times, Seedtable). It fits the published totals: $6.3M before this round and $63.5M after the $43M Series B. Lead investor not confirmed."
+      },
+      {
+        "date": "2019-05-07",
+        "round": "Series B",
+        "kind": "funding",
+        "amount_usd": 43000000,
+        "amount_display": "$43M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Activate Capital",
+          "Tiger Global"
+        ],
+        "other_investors": [
+          "Madrona",
+          "Redpoint Ventures",
+          "Prologis Ventures"
+        ],
+        "source_urls": [
+          "https://www.freightwaves.com/news/flexe-lands-43m-in-series-b"
+        ],
+        "notes": "Brought the total raised to $63.5M."
+      },
+      {
+        "date": "2020-12-01",
+        "round": "Series C",
+        "kind": "funding",
+        "amount_usd": 70000000,
+        "amount_display": "$70M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "T. Rowe Price"
+        ],
+        "other_investors": [
+          "Activate Capital",
+          "Tiger Global",
+          "Madrona",
+          "Redpoint Ventures",
+          "Prologis Ventures"
+        ],
+        "source_urls": [
+          "https://www.freightwaves.com/news/on-demand-warehousing-startup-raises-70m-series-c",
+          "https://archive.citybuzz.co/article/641157/t-rowe-price-accounts-invest-in-70-million-series-c-for-flexe/"
+        ],
+        "notes": ""
+      },
+      {
+        "date": "2021-01",
+        "round": "Series C Extension",
+        "kind": "funding",
+        "amount_usd": 10000000,
+        "amount_display": "$10M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [],
+        "source_urls": [
+          "https://news.crunchbase.com/transportation/logistics-startup-unicorn-flexe/",
+          "https://settervc.com/company/flexe"
+        ],
+        "notes": "Crunchbase News puts the whole Series C at $80M, closed in early 2021; Setter lists the extra $10M in January 2021."
+      },
+      {
+        "date": "2022-07-06",
+        "round": "Series D",
+        "kind": "funding",
+        "amount_usd": 119000000,
+        "amount_display": "$119M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [
+          "BlackRock",
+          "Activate Capital",
+          "Madrona",
+          "Prologis Ventures",
+          "Redpoint Ventures",
+          "T. Rowe Price",
+          "Tiger Global"
+        ],
+        "source_urls": [
+          "https://www.prnewswire.com/news-releases/flexe-raises-119m-as-enterprises-accelerate-flexe-logistics-program-adoption-301580941.html",
+          "https://www.freightwaves.com/news/flexe-achieves-unicorn-status-at-1b-valuation-with-new-funding",
+          "https://news.crunchbase.com/transportation/logistics-startup-unicorn-flexe/"
+        ],
+        "notes": "Announced at a post-money valuation of more than $1B. BlackRock was the new investor."
+      },
+      {
+        "date": "",
+        "round": "Not announced",
+        "kind": "funding",
+        "amount_usd": 2450000,
+        "amount_display": "$2.45M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.freightwaves.com/news/flexe-achieves-unicorn-status-at-1b-valuation-with-new-funding"
+        ],
+        "notes": "The difference between the $265M total reported in July 2022 and the itemised rounds; may be rounding."
+      }
+    ],
+    "capital_raised_usd": 265000000,
+    "capital_raised_display": "$265M",
+    "metadata": {
+      "valuation_usd": 1000000000,
+      "valuation_display": "$1B",
+      "valuation_type": "post_money",
+      "valuation_as_of": "2022-07",
+      "valuation_source_url": "https://www.prnewswire.com/news-releases/flexe-raises-119m-as-enterprises-accelerate-flexe-logistics-program-adoption-301580941.html",
+      "sources": [
+        "https://www.djc.com/news/bzz.html?id=12079923",
+        "https://foundertrace.com/founders/edmond-yue/",
+        "https://icis.corp.delaware.gov/ecorp/entitysearch/NameSearch.aspx",
+        "https://www.prnewswire.com/news-releases/flexe-raises-44m-to-fuel-growth-of-on-demand-warehousing-business-300177154.html",
+        "https://www.freightwaves.com/news/flexe-lands-43m-in-series-b",
+        "https://www.freightwaves.com/news/on-demand-warehousing-startup-raises-70m-series-c",
+        "https://www.prnewswire.com/news-releases/flexe-raises-119m-as-enterprises-accelerate-flexe-logistics-program-adoption-301580941.html",
+        "https://www.freightwaves.com/news/flexe-achieves-unicorn-status-at-1b-valuation-with-new-funding",
+        "https://news.crunchbase.com/transportation/logistics-startup-unicorn-flexe/",
+        "https://settervc.com/company/flexe",
+        "https://www.supplychaindive.com/news/flexe-cuts-38-percent-workforce-labor-seattle-logistics/703993/"
+      ],
+      "last_verified": "",
+      "notes": "Found by the YC Summer 2010 (S'10) sweep, as a later company by Edmond Yue of TapZilla; Flexe itself did not go through YC. FOUNDER: Yue's University of Waterloo studies are on the YC profile and in public profile data. CEO Karl Siebrecht and co-founder Francis Duong have no known Canadian link. CAP TABLE: Flexe, Inc., Delaware file 5379074, incorporated August 6, 2013. HQ: Seattle, per the company's releases. FUNDING: rounds add up to the $265M total FreightWaves reported in July 2022, with $2.45M unexplained. VALUATION: more than $1B post-money in July 2022; nothing newer was found, and Flexe cut staff by about a third in 2023 and 38% in January 2024, so treat it as dated. ICON: from logo.dev, like other entries, because flexe.com refuses automated visits."
+    }
+  },
+  {
+    "id": "makersplace",
+    "name": "MakersPlace",
+    "website": "https://makersplace.com",
+    "description": "Marketplace for buying and selling digital art as NFTs, and the platform behind Beeple's $69.3M sale at Christie's in 2021. It closed in 2025 after the NFT market collapsed.",
+    "hq_city": "San Francisco",
+    "hq_region": "CA",
+    "hq_country": "US",
+    "industry": "Crypto",
+    "stage": "Series A",
+    "status": "Inactive",
+    "founding_year": 2018,
+    "yc_batch": "",
+    "icon_url": "https://makersplace.com/apple-touch-icon.dd7176cf.png",
+    "founders": [
+      {
+        "id": "dannie-chu",
+        "name": "Dannie Chu",
+        "role": "Co-Founder & former CEO",
+        "linkedin": "https://www.linkedin.com/in/daniel-chu-8455b76/",
+        "x_url": "https://x.com/dannieb",
+        "wikipedia_url": "",
+        "bio": "Co-founder of MakersPlace, CEO until 2022 and then executive chairman. Earned a Bachelor of Mathematics in computer science and software engineering at the University of Waterloo in 2007. Co-founded the food marketplace Foodoro (YC W09), then led growth engineering at Pinterest for several years. Joined Coinbase in 2025.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Waterloo",
+        "canadian_institutions": [
+          "University of Waterloo"
+        ],
+        "canadian_city": "Waterloo, ON"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2019-04-24",
+        "round": "Seed",
+        "kind": "funding",
+        "amount_usd": 2000000,
+        "amount_display": "$2M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Uncork Capital"
+        ],
+        "other_investors": [
+          "Draper Dragon",
+          "Abstract Ventures"
+        ],
+        "source_urls": [
+          "https://techcrunch.com/2019/04/24/makersplace-blockchain-art/",
+          "https://makersplace.com/"
+        ],
+        "notes": "Angels from Pinterest, Facebook, Zillow and Coinbase also took part. MakersPlace says the round closed in May 2019."
+      },
+      {
+        "date": "2021-08-04",
+        "round": "Series A",
+        "kind": "funding",
+        "amount_usd": 30000000,
+        "amount_display": "$30M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Bessemer Venture Partners",
+          "Pantera Capital"
+        ],
+        "other_investors": [
+          "Uncork Capital",
+          "Coinbase Ventures",
+          "Sony Music Entertainment",
+          "Draper Dragon",
+          "9Yards Capital"
+        ],
+        "source_urls": [
+          "https://www.theblock.co/news/web3/2021-08-04-nft-marketplace-makersplace-secures-30-million-in-series-a-round-113494",
+          "https://forklog.com/en/nft-marketplace-makersplace-raises-30-million-from-pantera-capital-and-other-investors/"
+        ],
+        "notes": ""
+      }
+    ],
+    "capital_raised_usd": 32000000,
+    "capital_raised_display": "$32M",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://makersplace.com/",
+        "https://foundertrace.com/founders/dannie-chu/",
+        "https://web.archive.org/web/20200513002203/https://makersplace.com/terms/",
+        "https://techcrunch.com/2019/04/24/makersplace-blockchain-art/",
+        "https://www.theblock.co/news/web3/2021-08-04-nft-marketplace-makersplace-secures-30-million-in-series-a-round-113494",
+        "https://forklog.com/en/nft-marketplace-makersplace-raises-30-million-from-pantera-capital-and-other-investors/",
+        "https://cointelegraph.com/news/makersplace-shuts-down-nft-decline",
+        "https://crypto.news/makersplace-announces-market-exit/",
+        "https://icis.corp.delaware.gov/ecorp/entitysearch/NameSearch.aspx"
+      ],
+      "last_verified": "",
+      "notes": "Found by the YC Winter 2009 (W'09) sweep, as a later company by Dannie Chu of Foodoro; MakersPlace itself did not go through YC. FOUNDER: Chu's University of Waterloo degree is on the YC profile and in public profile data. Co-founders Yash Nelapati and Ryoma Ito have no known Canadian link. CAP TABLE: Onchain Labs, Inc., named in the 2020 terms; Delaware file 6910117, incorporated May 31, 2018. HQ: San Francisco, per the terms. FUNDING: $2M + $30M = $32M. STATUS: shutdown announced in January 2025, with unused money returned to investors. WEBSITE: still up as a page telling the company's story. ICON: from the company's site; it may go offline."
+    }
+  },
+  {
+    "id": "datamode",
+    "name": "Datamode",
+    "website": "",
+    "description": "Software that helped data engineers find and fix problems in their data pipelines. It connected to the tools a team already used and gave them one place to start investigating.",
+    "hq_city": "Seattle",
+    "hq_region": "WA",
+    "hq_country": "US",
+    "industry": "Enterprise",
+    "stage": "Pre-Seed",
+    "status": "Inactive",
+    "founding_year": 2018,
+    "yc_batch": "W'19",
+    "icon_url": "https://bookface-images.s3.amazonaws.com/small_logos/028000b4921cd21235c9b7b837cd86a36f92a101.png",
+    "founders": [
+      {
+        "id": "vaughn-koch",
+        "name": "Vaughn Koch",
+        "role": "Co-Founder",
+        "linkedin": "https://www.linkedin.com/in/vaughnkoch",
+        "x_url": "https://x.com/vaughnkoch",
+        "wikipedia_url": "",
+        "bio": "Co-founder of Datamode from 2018 to 2020. Earned a B.A.Sc. in computer engineering at the University of Toronto (1996–2000). Was a software development manager at Expedia and at Microsoft's Bing, founded InstantVIP, and co-founded Movity (YC W10), which Trulia bought. Started Kivo Health in 2021.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Toronto",
+        "canadian_institutions": [
+          "University of Toronto"
+        ],
+        "canadian_city": "Toronto, ON"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2019",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 150000,
+        "amount_display": "$150K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Y Combinator"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.ycombinator.com/companies/datamode"
+        ],
+        "notes": "Standard YC deal (Winter 2019 batch)."
+      }
+    ],
+    "capital_raised_usd": 150000,
+    "capital_raised_display": "$150K",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.ycombinator.com/companies/datamode",
+        "https://foundertrace.com/founders/andrew-kim-datamode/",
+        "https://foundertrace.com/founders/vaughn-koch/",
+        "https://seattleflow.org/person/vaughn-koch/coverage",
+        "https://icis.corp.delaware.gov/ecorp/entitysearch/NameSearch.aspx"
+      ],
+      "last_verified": "",
+      "notes": "Found by the YC Winter 2010 (W'10) sweep, as a later company by Vaughn Koch of Movity; the Winter 2019 sweep missed it because YC lists only Andrew Kim. FOUNDER: Koch is already listed under Kivo Health. Kim has no known Canadian link. CAP TABLE: Datamode, Inc., Delaware file 7190260, incorporated December 12, 2018. HQ: Seattle, per YC. FUNDING: the YC deal only. WEBSITE: datamode.com does not respond, so the field is empty. ICON: YC's copy of the logo."
     }
   }
 ]
