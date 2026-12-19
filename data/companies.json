@@ -16697,7 +16697,8 @@
           "University of Saskatchewan"
         ],
         "wikipedia_url": "",
-        "x_url": "https://x.com/AndrewArruda"
+        "x_url": "https://x.com/AndrewArruda",
+        "canadian_city": "Toronto, ON"
       }
     ],
     "funding_rounds": [
@@ -38917,7 +38918,7 @@
         "id": "andrew-arruda",
         "name": "Andrew Arruda",
         "linkedin": "https://www.linkedin.com/in/andrewarruda",
-        "role": "Founder",
+        "role": "Co-Founder & CEO",
         "bio": "CEO and co-founder of ROSS Intelligence, Forbes 30 under 30 member and TED speaker who pioneered legal AI at University of Toronto.",
         "canadian_connection_type": "education",
         "canadian_institution": "University of Toronto",
@@ -38926,7 +38927,23 @@
           "University of Saskatchewan"
         ],
         "wikipedia_url": "",
-        "x_url": "https://x.com/AndrewArruda"
+        "x_url": "https://x.com/AndrewArruda",
+        "canadian_city": "Toronto, ON"
+      },
+      {
+        "id": "jimoh-ovbiagele",
+        "name": "Jimoh Ovbiagele",
+        "role": "Co-Founder & CTO",
+        "linkedin": "https://www.linkedin.com/in/jimohovb",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Jimoh Ovbiagele co-founded ROSS Intelligence and was its CTO until it shut down. Ovbiagele studied computer science at the University of Toronto after transferring from the University of Texas at Austin, was named to the Forbes 30 Under 30, and is now co-founder and CEO of Bench IQ.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Toronto",
+        "canadian_institutions": [
+          "University of Toronto"
+        ],
+        "canadian_city": "Toronto, ON"
       }
     ],
     "funding_rounds": [
@@ -38980,12 +38997,19 @@
       "sources": [
         "https://blog.rossintelligence.com/post/ross-intelligence-secures-13-million",
         "https://betakit.com/ross-intelligence-raises-8-7-million-series-a/",
-        "https://www.lawnext.com/2020/12/legal-research-company-ross-to-shut-down-under-pressure-of-thomson-reuters-lawsuit.html"
+        "https://www.lawnext.com/2020/12/legal-research-company-ross-to-shut-down-under-pressure-of-thomson-reuters-lawsuit.html",
+        "https://www.ycombinator.com/companies/ross-intelligence",
+        "https://www.utoronto.ca/news/ai-success-story-u-t-s-ross-intelligence-returns-toronto-open-new-research-headquarters",
+        "https://www.abajournal.com/legalrebels/article/jimoh_ovbiagele_profile",
+        "https://hatchery.engineering.utoronto.ca/speakers/jimoh-ovbiagele/",
+        "https://benchiq.com/about",
+        "https://icis.corp.delaware.gov/ecorp/entitysearch/NameSearch.aspx",
+        "https://ised-isde.canada.ca/cc/lgcy/fdrlCrpDtls.html?corpId=9159592"
       ],
       "last_verified": "2026-04-13T00:00:00Z",
       "valuation_usd": null,
       "valuation_display": "",
-      "notes": "Shut down Jan 2021 due to Thomson Reuters lawsuit."
+      "notes": "Shut down Jan 2021 due to Thomson Reuters lawsuit. FOUNDERS: Jimoh Ovbiagele was added by the YC Summer 2015 (S'15) sweep. Ovbiagele transferred to the University of Toronto's computer science program from the University of Texas at Austin and was studying there when ROSS was founded in 2014; U of T News calls Ovbiagele an alumnus. The dates of study are not published and no degree was found, so the length is inferred. The third co-founder, Pargles Dall'Oglio, is not listed: U of T News describes Dall'Oglio as an exchange student at the time. CAP TABLE: Delaware's registry lists ROSS INTELLIGENCE, INC. (file 5708611), incorporated March 12, 2015. A Canadian ROSS Intelligence Inc. (CBCA 915959-2) was formed in January 2015 and dissolved in December 2022. FOLLOW-ON: Ovbiagele co-founded Bench IQ in 2023, also on this list."
     },
     "capital_raised_usd": 13000000,
     "capital_raised_display": "$13M",
@@ -45722,11 +45746,26 @@
         "canadian_institutions": [
           "University of Toronto"
         ],
-        "role": "",
+        "role": "Co-Founder & CEO",
         "photo_url": "https://cdn.prod.website-files.com/627d359d0e0aa265b7817bcf/66a94a0614c05e65ee5debbd_Brad%20Menezes.jpg",
         "image_source_type": "company_website",
         "image_source_page": "https://www.superblocks.com/about",
         "image_last_checked_at": "2026-09-01T20:30:00Z"
+      },
+      {
+        "id": "ran-ma",
+        "name": "Ran Ma",
+        "role": "Co-Founder & CTO",
+        "linkedin": "https://www.linkedin.com/in/ranma",
+        "x_url": "https://x.com/ranmz8",
+        "wikipedia_url": "",
+        "bio": "Co-founder and CTO of Superblocks. Studied computer engineering at the University of Waterloo. Previously an engineering lead at Confluent, a software engineer at Morgan Stanley, and co-founder of the medical house-call service Apollo Health (YC S15) with Brad Menezes.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Waterloo",
+        "canadian_institutions": [
+          "University of Waterloo"
+        ],
+        "canadian_city": "Waterloo, ON"
       }
     ],
     "funding_rounds": [
@@ -45779,12 +45818,14 @@
         "https://www.superblocks.com/",
         "https://www.crunchbase.com/organization/superblocks-de08",
         "https://pulse2.com/superblocks-profile-brad-menezes-interview/",
-        "https://www.linkedin.com/in/bradmenezes"
+        "https://techcrunch.com/2022/08/11/superblocks-secures-37m-to-help-companies-build-and-maintain-internal-apps/",
+        "https://foundertrace.com/founders/ran-ma/",
+        "https://www.ycombinator.com/companies/apollo-health"
       ],
       "last_verified": "2026-08-14T12:00:00-08:00",
       "valuation_usd": null,
       "valuation_display": "",
-      "notes": "Checked 2026-08-14 in full financing sweep — no new round/exit found."
+      "notes": "Checked 2026-08-14 in full financing sweep — no new round/exit found. FOUNDER: co-founder and CTO Ran Ma was added in the YC Summer 2015 (S'15) sweep. Ma studied computer engineering at the University of Waterloo (YC, FounderTrace and public profile data; no degree dates are published). Ma and Brad Menezes earlier co-founded Apollo Health (YC S'15). This is not the Ran Ma who founded Siren."
     },
     "capital_raised_usd": 60000000,
     "capital_raised_display": "$60M"
@@ -82975,7 +83016,7 @@
         "https://icis.corp.delaware.gov/ecorp/entitysearch/NameSearch.aspx"
       ],
       "last_verified": "",
-      "notes": "Found by the YC Winter 2016 (W'16) sweep. Known as Poppy; listed under its legal name, Poppy Care Company, to tell it apart. Not the same company as Poppy the indoor air company (poppy.com), which is also on this list. FOUNDER: YC's page lists only Richerd Chan, with the University of Calgary; public profile data gives a BSc in computer engineering with distinction. Avni Patel Thompson, the founder and CEO, has a UBC BSc in chemistry (1998-2002 in public profile data, also on a conference speaker page) and states Canadian nationality on YC's podcast. CAP TABLE: the archived privacy policy names Poppy Care Company of Seattle; the archived 2016 terms name Poppy Labs LLC under Washington State law. Delaware has no Poppy Care Company, so it was probably a Washington corporation; the Washington registry was not checked. British Columbia registered it as a foreign company based in Seattle. HQ: Seattle (YC page and the archived About page). FUNDING: $589,305 in January 2016 including YC; the CEO put the total at a little over $2M. STATUS: closed at the end of 2018. meetpoppy.com now redirects to an unrelated site, so website is empty; the icon is the archived original."
+      "notes": "Found by the YC Winter 2016 (W'16) sweep. Known as Poppy; listed under its legal name, Poppy Care Company, to tell it apart. Not the same company as Poppy the indoor air company (poppy.com), which is also on this list. FOUNDER: YC's page lists only Richerd Chan, with the University of Calgary; public profile data gives a BSc in computer engineering with distinction. Avni Patel Thompson, the founder and CEO, has a UBC BSc in chemistry (1998-2002 in public profile data, also on a conference speaker page) and states Canadian nationality on YC's podcast. CAP TABLE: the archived privacy policy names Poppy Care Company of Seattle; the archived 2016 terms name Poppy Labs LLC under Washington State law. Delaware has no Poppy Care Company, so it was probably a Washington corporation; the Washington registry was not checked. British Columbia registered it as a foreign company based in Seattle. HQ: Seattle (YC page and the archived About page). FUNDING: $589,305 in January 2016 including YC; the CEO put the total at a little over $2M. STATUS: closed at the end of 2018. meetpoppy.com now redirects to an unrelated site, so website is empty; the icon is the archived original. FOLLOW-ON: Patel Thompson later founded Milo (YC W'20), also on this list."
     }
   },
   {
@@ -83057,6 +83098,1111 @@
       ],
       "last_verified": "",
       "notes": "Found by the YC Winter 2016 (W'16) sweep. FOUNDER: the company's archived About page gives a Bachelor of Computer Science for Victor Ng and an electrical engineering bachelor's for Peter Xian, both from the University of Waterloo; YC and public profile data agree. Ng's Tsinghua University time was an exchange within the Waterloo degree. Xian also attended Stephen Leacock high school, per YC. CAP TABLE: entity unconfirmed. The archived site names no legal entity, and neither Delaware nor the Canadian registry lists a ScanSilver. HQ: San Francisco per YC's page; another directory shows Cupertino, CA. FUNDING: only the standard YC deal is known. STATUS: YC marks it Inactive and both founders' profiles end in 2017. scansilver.com no longer serves a site, so website is empty; the only logo found is a 16-pixel favicon, so icon_url is empty."
+    }
+  },
+  {
+    "id": "partnerstack",
+    "name": "PartnerStack",
+    "website": "https://partnerstack.com",
+    "description": "Partner relationship management platform for B2B software companies. It helps them recruit affiliates, referral partners and resellers, track the sales those partners bring in, and pay their commissions. It also runs a marketplace where partners find programs to join. The company was called GrowSumo until 2018.",
+    "hq_city": "",
+    "hq_region": "",
+    "hq_country": "US",
+    "industry": "Enterprise",
+    "stage": "Series B",
+    "status": "Acquired",
+    "founding_year": 2015,
+    "yc_batch": "S'15",
+    "icon_url": "https://cdn.prod.website-files.com/655381e691678a2583615d93/655381e691678a2583616010_webclip.png",
+    "founders": [
+      {
+        "id": "bryn-jones",
+        "name": "Bryn Jones",
+        "role": "Co-Founder & CEO",
+        "linkedin": "https://www.linkedin.com/in/bryn-jones",
+        "x_url": "https://x.com/bryncdn",
+        "wikipedia_url": "",
+        "bio": "Bryn Jones co-founded PartnerStack, led it as CEO until AppDirect acquired it in 2026, and now runs it as general manager. Jones earned a Bachelor of Arts at Western University and swam for Canada's national team.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "Western University",
+        "canadian_institutions": [
+          "Western University"
+        ],
+        "canadian_city": "London, ON"
+      },
+      {
+        "id": "luke-swanek",
+        "name": "Luke Swanek",
+        "role": "Co-Founder",
+        "linkedin": "https://www.linkedin.com/in/lswanek",
+        "x_url": "https://x.com/lukeswanek",
+        "wikipedia_url": "",
+        "bio": "Luke Swanek is a co-founder of PartnerStack and its VP of Business Development. Swanek studied history and philosophy at Western University.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "Western University",
+        "canadian_institutions": [
+          "Western University"
+        ],
+        "canadian_city": "London, ON"
+      },
+      {
+        "id": "jonathan-mendes",
+        "name": "Jonathan Mendes",
+        "role": "Co-Founder",
+        "linkedin": "https://www.linkedin.com/in/jonathanmendes",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Jonathan Mendes co-founded PartnerStack and was its senior product designer. Mendes earned a bachelor's degree in computer science at Western University.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "Western University",
+        "canadian_institutions": [
+          "Western University"
+        ],
+        "canadian_city": "London, ON"
+      },
+      {
+        "id": "neil-chudleigh",
+        "name": "Neil Chudleigh",
+        "role": "Co-Founder & former CTO",
+        "linkedin": "https://www.linkedin.com/in/neilchudleigh",
+        "x_url": "https://x.com/neilsuperduper",
+        "wikipedia_url": "",
+        "bio": "Neil Chudleigh co-founded PartnerStack and was its CTO until the end of 2023. Chudleigh studied mechanical engineering and computer science at Western University and is now the founder of Superwhisper.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "Western University",
+        "canadian_institutions": [
+          "Western University"
+        ],
+        "canadian_city": "London, ON"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2015",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 120000,
+        "amount_display": "$120K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Y Combinator"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.ycombinator.com/companies/partnerstack"
+        ],
+        "notes": "Standard YC deal (Summer 2015 batch)."
+      },
+      {
+        "date": "",
+        "round": "Venture",
+        "kind": "funding",
+        "amount_usd": 8880000,
+        "amount_display": "$8.88M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Real Ventures"
+        ],
+        "other_investors": [
+          "RRE Ventures"
+        ],
+        "source_urls": [
+          "https://www.osler.com/en/about-us/representative-work/partnerstack/",
+          "https://partnerstack.com/articles/series-b",
+          "https://www.prnewswire.com/news-releases/partnerstack-the-leading-partnerships-platform-for-saas-closes-29-million-series-b-funding-round-301299828.html"
+        ],
+        "notes": "Not announced. Osler put total funding at US$38 million after the Series B; this is that total less the Series B and the standard YC deal. Real Ventures led the seed, and the Series B release calls RRE Ventures an existing investor. Databases list a Series A of about $7M in 2019, which the company did not announce as far as found."
+      },
+      {
+        "date": "2021-05-26",
+        "round": "Series B",
+        "kind": "funding",
+        "amount_usd": 29000000,
+        "amount_display": "$29M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "3L Capital"
+        ],
+        "other_investors": [
+          "Whitecap",
+          "HarbourVest",
+          "RRE Ventures"
+        ],
+        "source_urls": [
+          "https://www.prnewswire.com/news-releases/partnerstack-the-leading-partnerships-platform-for-saas-closes-29-million-series-b-funding-round-301299828.html",
+          "https://www.osler.com/en/about-us/representative-work/partnerstack/"
+        ],
+        "notes": "US$29M."
+      },
+      {
+        "date": "2026-04-14",
+        "round": "Acquired",
+        "kind": "event",
+        "amount_usd": null,
+        "amount_display": "Undisclosed",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.appdirect.com/about/press/releases/appdirect-acquires-partnerstack-creating-the-unified-subscription-commerce-platform-for-partner-led-growth",
+          "https://www.osler.com/en/about-us/representative-work/partnerstack-2/",
+          "https://thelogic.co/briefing/appdirect-acquires-toronto-based-partnerstack/"
+        ],
+        "notes": "Acquired by AppDirect of San Francisco. Terms were not disclosed.",
+        "acquirer": "AppDirect"
+      }
+    ],
+    "capital_raised_usd": 38000000,
+    "capital_raised_display": "$38M",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.ycombinator.com/companies/partnerstack",
+        "https://partnerstack.com/legal/saas-agreement",
+        "https://partnerstack.com/legal/partner-agreement",
+        "https://partnerstack.com/legal/w-9-form",
+        "https://partnerstack.com/company",
+        "https://icis.corp.delaware.gov/ecorp/entitysearch/NameSearch.aspx",
+        "https://ised-isde.canada.ca/cc/lgcy/fdrlCrpDtls.html?corpId=9563172",
+        "https://www.prnewswire.com/news-releases/partnerstack-the-leading-partnerships-platform-for-saas-closes-29-million-series-b-funding-round-301299828.html",
+        "https://www.osler.com/en/about-us/representative-work/partnerstack/",
+        "https://www.osler.com/en/about-us/representative-work/partnerstack-2/",
+        "https://partnerstack.com/articles/series-b",
+        "https://getlatka.com/companies/growsumo/interviews/growsumo-luke-swanek-2018",
+        "https://www.appdirect.com/about/press/releases/appdirect-acquires-partnerstack-creating-the-unified-subscription-commerce-platform-for-partner-led-growth",
+        "https://thelogic.co/briefing/appdirect-acquires-toronto-based-partnerstack/",
+        "https://thenextweb.com/news/appdirect-acquires-partnerstack-partner-led-growth-b2b-commerce"
+      ],
+      "last_verified": "",
+      "notes": "Found by the YC Summer 2015 (S'15) sweep. FOUNDERS: YC lists Western University for all four. Public profile data adds Bryn Jones, Bachelor of Arts, 2007-2011; Luke Swanek, history and philosophy, 2006-2011; Jonathan Mendes, bachelor's in computer science, 2010-2014, after a year at the University of the West Indies; Neil Chudleigh, mechanical engineering and computer science, 2011-2015, with no degree stated outright. CAP TABLE: US corporation at the top. The SaaS and partner agreements name PartnerStack Inc.; Delaware's registry lists PARTNERSTACK INC. (file 5741333), incorporated May 5, 2015. The Canadian company is PartnerStack Canada Inc. (CBCA 956317-2, formed December 23, 2015 as GrowSumo Canada Inc.), whose February 2026 control filing lists no one with significant control. The ownership link is inferred from the names, dates and that filing. After the sale the company's W-9 names PARTNERSTACK, LLC (Delaware, March 2026) as a disregarded entity of AppDirect, Inc. HQ: Toronto, so hq_city and hq_region are empty. FUNDING: $38M in total, per Osler. The $29M Series B is documented; $8.88M of earlier money is not itemized by the company. The Next Web gives $38.2M over five rounds. Acquired by AppDirect on April 14, 2026, for an undisclosed price."
+    }
+  },
+  {
+    "id": "scope-ar",
+    "name": "Scope AR",
+    "website": "https://www.scopear.com",
+    "description": "Augmented reality software for industrial work. Its WorkLink platform lets manufacturing, aviation and defense companies build step-by-step 3D instructions that technicians follow on a phone, tablet or headset, and get live help from a remote expert. Customers have included Lockheed Martin, Boeing and Honeywell.",
+    "hq_city": "San Francisco",
+    "hq_region": "CA",
+    "hq_country": "US",
+    "industry": "Industrial",
+    "stage": "Series A",
+    "status": "Acquired",
+    "founding_year": 2011,
+    "yc_batch": "S'15",
+    "icon_url": "https://bookface-images.s3.amazonaws.com/small_logos/dd2618fd17df77d59e89a4d1e0fb7a94d311b090.png",
+    "founders": [
+      {
+        "id": "scott-montgomerie",
+        "name": "Scott Montgomerie",
+        "role": "Co-Founder & CEO",
+        "linkedin": "https://www.linkedin.com/in/scottmontgomerie",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Scott Montgomerie co-founded Scope AR and led it as CEO through its 2026 acquisition by Flatirons Solutions. Montgomerie earned a bachelor's degree in computer science at the University of Alberta and worked there in bioinformatics.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Alberta",
+        "canadian_institutions": [
+          "University of Alberta"
+        ],
+        "canadian_city": "Edmonton, AB"
+      },
+      {
+        "id": "david-nedohin",
+        "name": "David Nedohin",
+        "role": "Co-Founder & President",
+        "linkedin": "https://www.linkedin.com/in/davidnedohin",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "David Nedohin is co-founder and president of Scope AR. Nedohin earned a civil engineering degree at the University of Manitoba and was CTO of Yardstick Technologies in Edmonton before Scope AR.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Manitoba",
+        "canadian_institutions": [
+          "University of Manitoba"
+        ],
+        "canadian_city": "Winnipeg, MB"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2015",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 120000,
+        "amount_display": "$120K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Y Combinator"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.ycombinator.com/companies/scope-ar"
+        ],
+        "notes": "Standard YC deal (Summer 2015 batch)."
+      },
+      {
+        "date": "2016-07-15",
+        "round": "Seed",
+        "kind": "funding",
+        "amount_usd": 2000000,
+        "amount_display": "$2M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [
+          "Susa Ventures",
+          "Presence Capital",
+          "New Stack Ventures"
+        ],
+        "source_urls": [
+          "https://www.prnewswire.com/news-releases/scope-ar-secures-2-million-in-seed-funding-to-accelerate-augmented-reality-adoption-among-a-growing-industry-300299360.html"
+        ],
+        "notes": "US$2M. No lead was named."
+      },
+      {
+        "date": "",
+        "round": "Venture",
+        "kind": "funding",
+        "amount_usd": 3980000,
+        "amount_display": "$3.98M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [
+          "SignalFire",
+          "Haystack"
+        ],
+        "source_urls": [
+          "https://www.scopear.com/resources/scope-ar-closes-9-7-million-series-a-funding-to-help-make-any-worker-an-instant-expert-with-augmented-reality"
+        ],
+        "notes": "Not announced. The company gave total funding of $15.8 million after the Series A; this is that total less the Series A, the 2016 seed and the standard YC deal. SignalFire and Haystack are called existing investors in the Series A release but were not named in the 2016 seed."
+      },
+      {
+        "date": "2019-03-20",
+        "round": "Series A",
+        "kind": "funding",
+        "amount_usd": 9700000,
+        "amount_display": "$9.7M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Romulus Capital"
+        ],
+        "other_investors": [
+          "SignalFire",
+          "Susa Ventures",
+          "Haystack",
+          "New Stack Ventures",
+          "North American Corporation",
+          "AngelList"
+        ],
+        "source_urls": [
+          "https://www.scopear.com/resources/scope-ar-closes-9-7-million-series-a-funding-to-help-make-any-worker-an-instant-expert-with-augmented-reality"
+        ],
+        "notes": "US$9.7M."
+      },
+      {
+        "date": "2026-06-16",
+        "round": "Acquired",
+        "kind": "event",
+        "amount_usd": null,
+        "amount_display": "Undisclosed",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.scopear.com/resources/flatirons-solutions-acquires-scope-ar"
+        ],
+        "notes": "Acquired by Flatirons Solutions, a TELEO Capital portfolio company. Terms were not disclosed.",
+        "acquirer": "Flatirons Solutions"
+      }
+    ],
+    "capital_raised_usd": 15800000,
+    "capital_raised_display": "$15.8M",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.ycombinator.com/companies/scope-ar",
+        "https://www.scopear.com/privacy-policy",
+        "https://www.scopear.com/msa",
+        "https://www.scopear.com/about-us",
+        "https://icis.corp.delaware.gov/ecorp/entitysearch/NameSearch.aspx",
+        "https://ised-isde.canada.ca/cbr/srch/api/v1/search?q=scope%20technologies",
+        "https://patents.justia.com/assignee/scope-technologies-us-inc",
+        "https://www.prnewswire.com/news-releases/scope-ar-secures-2-million-in-seed-funding-to-accelerate-augmented-reality-adoption-among-a-growing-industry-300299360.html",
+        "https://www.scopear.com/resources/scope-ar-closes-9-7-million-series-a-funding-to-help-make-any-worker-an-instant-expert-with-augmented-reality",
+        "https://www.scopear.com/resources/flatirons-solutions-acquires-scope-ar",
+        "https://calgary.tech/2023/04/18/scope-workforce-training-ar/",
+        "https://globalnews.ca/news/5076588/the-future-just-got-far-more-promising-for-an-edmonton-based-augmented-reality-firm/"
+      ],
+      "last_verified": "",
+      "notes": "Found by the YC Summer 2015 (S'15) sweep. FOUNDERS: Scott Montgomerie, bachelor's in computer science, University of Alberta, 2000-2004 (public profile data; YC lists the school). David Nedohin, civil engineering, University of Manitoba, 2001-2006 (public profile data; YC lists the school). A third co-founder, Graham Melley, is Canada-based, but no schooling or citizenship was found, so Melley is not listed. CAP TABLE: the privacy policy and master agreement name Scope Technologies US Inc., which Delaware's registry lists as file 5620053, incorporated October 13, 2014; the company's patents are assigned to it. An Alberta company, Scope Technologies Inc. (2016237907, Edmonton, 2011), is still active and appears to be the original company. No document says which owns the other, so the parent is unconfirmed. HQ: San Francisco, 575 Market Street, per the company; it also has an Edmonton office. FUNDING: $15.8M in total, per the company in March 2019; $3.98M of that is not itemized. Crunchbase lists an undisclosed round in January 2023 that was not verified. Acquired by Flatirons Solutions, announced June 16, 2026; the combined company is based in Boulder, Colorado. YC still marks the company Inactive."
+    }
+  },
+  {
+    "id": "snapmagic",
+    "name": "SnapMagic",
+    "website": "https://www.snapmagic.com",
+    "description": "Design tools for electronics engineers. SnapMagic Search is a free library of symbols, footprints and 3D models for electronic parts, paid for by the component makers. SnapMagic Copilot uses AI to automate steps in circuit board design. The company was called SnapEDA until 2023.",
+    "hq_city": "San Francisco",
+    "hq_region": "CA",
+    "hq_country": "US",
+    "industry": "Enterprise",
+    "stage": "Seed",
+    "status": "Private",
+    "founding_year": 2013,
+    "yc_batch": "S'15",
+    "icon_url": "https://cdn.prod.website-files.com/648e7465292fcaf911b3f151/662b1bf36b730669dd2965ed_SnapMagic-logo-icon-orange_256x256.png",
+    "founders": [
+      {
+        "id": "natasha-baker",
+        "name": "Natasha Baker",
+        "role": "Founder & CEO",
+        "linkedin": "https://www.linkedin.com/in/natashaabaker",
+        "x_url": "https://x.com/natashaabaker",
+        "wikipedia_url": "",
+        "bio": "Natasha Baker is the founder and CEO of SnapMagic, which Baker started as SnapEDA in 2013. Baker earned a Bachelor of Applied Science in electrical and computer engineering at the University of Toronto.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Toronto",
+        "canadian_institutions": [
+          "University of Toronto"
+        ],
+        "canadian_city": "Toronto, ON"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2015",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 120000,
+        "amount_display": "$120K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Y Combinator"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.ycombinator.com/companies/snapmagic"
+        ],
+        "notes": "Standard YC deal (Summer 2015 batch)."
+      },
+      {
+        "date": "2023-10-10",
+        "round": "Venture",
+        "kind": "funding",
+        "amount_usd": null,
+        "amount_display": "Undisclosed",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Bow Capital"
+        ],
+        "other_investors": [
+          "Jeff Dean",
+          "Tom Preston-Werner",
+          "Friends & Family Capital",
+          "Jude Gomila",
+          "David Hodge",
+          "Andreas Schobel",
+          "Alok Tayi"
+        ],
+        "source_urls": [
+          "https://techcrunch.com/2023/10/10/snapeda-becomes-snapmagic-and-debuts-an-ai-copilot-to-help-automate-circuit-board-design/"
+        ],
+        "notes": "Announced with the rebrand from SnapEDA to SnapMagic. Neither the amount nor the round name was disclosed."
+      }
+    ],
+    "capital_raised_usd": 120000,
+    "capital_raised_display": "$120K",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.ycombinator.com/companies/snapmagic",
+        "https://www.snapmagic.com/msa",
+        "https://icis.corp.delaware.gov/ecorp/entitysearch/NameSearch.aspx",
+        "https://ised-isde.canada.ca/cc/lgcy/fdrlCrpDtls.html?corpId=8589372",
+        "https://www.ece.utoronto.ca/news/start-success-alumni-talk-entrepreneurship-bizskule-event-palo-alto/",
+        "https://techcrunch.com/2023/10/10/snapeda-becomes-snapmagic-and-debuts-an-ai-copilot-to-help-automate-circuit-board-design/",
+        "https://techcrunch.com/2013/09/11/snapeda-wants-to-help-fuel-hardware-startups-with-a-github-like-community-for-cad/",
+        "https://www.eenewseurope.com/en/snapeda-adds-ai-copilot-for-electronics-design-rebrands/"
+      ],
+      "last_verified": "",
+      "notes": "Found by the YC Summer 2015 (S'15) sweep. FOUNDER: Natasha Baker, BASc in electrical and computer engineering, University of Toronto, 2003-2008 (the department's news page gives the class of 2008; public profile data gives the dates). CAP TABLE: the master services agreement names SnapEDA, Inc., a Delaware corporation; the registry lists it as file 5747823, incorporated May 14, 2015. A Canadian SnapEDA, Inc. (CBCA 858937-2, Toronto, 2013) came first and was dissolved by the company in August 2023. HQ: San Francisco, per YC. FUNDING: only the standard YC deal has a known amount. A round led by Bow Capital was announced in October 2023 without an amount, so capital raised is understated."
+    }
+  },
+  {
+    "id": "appcanary",
+    "name": "Appcanary",
+    "website": "https://appcanary.com",
+    "description": "Security monitoring for servers and applications. It tracked which software packages a customer's systems used and sent an alert when one of them had a known vulnerability. The service was shut down on June 1, 2018, after the team joined GitHub.",
+    "hq_city": "",
+    "hq_region": "",
+    "hq_country": "US",
+    "industry": "Enterprise",
+    "stage": "Pre-Seed",
+    "status": "Acquired",
+    "founding_year": 2015,
+    "yc_batch": "S'15",
+    "icon_url": "https://bookface-images.s3.amazonaws.com/small_logos/812e3473cee76ddf3c226c05edc2883848c5fb14.png",
+    "founders": [
+      {
+        "id": "max-veytsman",
+        "name": "Max Veytsman",
+        "role": "Co-Founder",
+        "linkedin": "https://www.linkedin.com/in/mveytsman",
+        "x_url": "https://x.com/mveytsman",
+        "wikipedia_url": "",
+        "bio": "Max Veytsman co-founded Appcanary and the open-source project Rubysec, then worked on security at GitHub until 2020. Veytsman earned a Bachelor of Science in computer science at the University of Toronto and is a co-founder of 1RG, a coworking space and software practice in Toronto.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Toronto",
+        "canadian_institutions": [
+          "University of Toronto"
+        ],
+        "canadian_city": "Toronto, ON"
+      },
+      {
+        "id": "filipa-mendon-a-vieira",
+        "name": "Filipa Mendonça-Vieira",
+        "role": "Co-Founder",
+        "linkedin": "https://www.linkedin.com/in/phillmv",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Filipa Mendonça-Vieira co-founded Appcanary and the open-source project Rubysec, and is a staff software engineer at GitHub. Mendonça-Vieira earned a Bachelor of Science in computer science at Ryerson University, now Toronto Metropolitan University.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "Ryerson University",
+        "canadian_institutions": [
+          "Ryerson University"
+        ],
+        "canadian_city": "Toronto, ON"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2015",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 120000,
+        "amount_display": "$120K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Y Combinator"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.ycombinator.com/companies/appcanary"
+        ],
+        "notes": "Standard YC deal (Summer 2015 batch)."
+      },
+      {
+        "date": "2018-01-04",
+        "round": "Acquired",
+        "kind": "event",
+        "amount_usd": null,
+        "amount_display": "Undisclosed",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [],
+        "source_urls": [
+          "https://techcrunch.com/2018/01/04/appcanary-shuts-down-its-vulnerability-scanning-service-as-the-team-joins-github/",
+          "https://blog.appcanary.com/2018/goodbye.html"
+        ],
+        "notes": "The team joined GitHub and the product was shut down on June 1, 2018. Terms were not disclosed; TechCrunch understood it to be mainly an acqui-hire. YC marks the company Acquired.",
+        "acquirer": "GitHub"
+      }
+    ],
+    "capital_raised_usd": 120000,
+    "capital_raised_display": "$120K",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.ycombinator.com/companies/appcanary",
+        "https://web.archive.org/web/20170603213215/https://appcanary.com/",
+        "https://icis.corp.delaware.gov/ecorp/entitysearch/NameSearch.aspx",
+        "https://ised-isde.canada.ca/cbr/srch/api/v1/search?q=canary%20computer%20corporation",
+        "https://blog.appcanary.com/2018/goodbye.html",
+        "https://techcrunch.com/2018/01/04/appcanary-shuts-down-its-vulnerability-scanning-service-as-the-team-joins-github/",
+        "https://max.computer/about/",
+        "https://civictech.ca/people/Max%20Veytsman/"
+      ],
+      "last_verified": "",
+      "notes": "Found by the YC Summer 2015 (S'15) sweep. FOUNDERS: Max Veytsman, BSc in computer science, University of Toronto, 2006-2011 (public profile data; Veytsman's own site names the school). Filipa Mendonça-Vieira, B.Sc. in computer science, Ryerson University (public profile data, no dates; YC lists the school). CAP TABLE: the archived site footer names Canary Computer Corporation. Delaware's registry lists it as file 5749511, incorporated May 18, 2015, and no Canadian corporation of that name was found. HQ: left empty; YC gives Toronto and no US office was found. FUNDING: only the standard YC deal was found. The team joined GitHub in January 2018. WEBSITE: appcanary.com now forwards to the company's old blog, which still carries the closing announcement."
+    }
+  },
+  {
+    "id": "bench-iq",
+    "name": "Bench IQ",
+    "website": "https://benchiq.com",
+    "description": "Legal research software that shows litigators how individual US judges make decisions. It searches hearing transcripts, filings and federal dockets, and covers rulings that judges gave from the bench without a written opinion. Its customers are mainly large law firms.",
+    "hq_city": "",
+    "hq_region": "",
+    "hq_country": "US",
+    "industry": "AI",
+    "stage": "Seed",
+    "status": "Private",
+    "founding_year": 2023,
+    "yc_batch": "",
+    "icon_url": "https://framerusercontent.com/images/hT706y50LGLdVHEYbUGiE0MGc0.png",
+    "founders": [
+      {
+        "id": "jimoh-ovbiagele",
+        "name": "Jimoh Ovbiagele",
+        "role": "Co-Founder & CEO",
+        "linkedin": "https://www.linkedin.com/in/jimohovb",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Jimoh Ovbiagele is co-founder and CEO of Bench IQ. Ovbiagele studied computer science at the University of Toronto after transferring from the University of Texas at Austin, and previously co-founded the legal AI company ROSS Intelligence (YC S'15).",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Toronto",
+        "canadian_institutions": [
+          "University of Toronto"
+        ],
+        "canadian_city": "Toronto, ON"
+      },
+      {
+        "id": "maxim-isakov",
+        "name": "Maxim Isakov",
+        "role": "Co-Founder & CTO",
+        "linkedin": "https://www.linkedin.com/in/maxim-isakov-8486218b",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Maxim Isakov is co-founder and CTO of Bench IQ. Isakov earned an honours bachelor's degree in computer science and political science at the University of Toronto and was the founding engineer at ROSS Intelligence.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Toronto",
+        "canadian_institutions": [
+          "University of Toronto"
+        ],
+        "canadian_city": "Toronto, ON"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2024-02",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 2100000,
+        "amount_display": "$2.1M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Maple VC",
+          "Haystack"
+        ],
+        "other_investors": [
+          "Cooley",
+          "Fenwick",
+          "Wilson Sonsini",
+          "Jason Boehmig",
+          "Qasar Younis"
+        ],
+        "source_urls": [
+          "https://www.lawnext.com/2024/02/ross-cofounder-returns-to-legal-tech-with-startup-using-ai-to-surface-judges-decision-making-patterns.html"
+        ],
+        "notes": "US$2.1M. Dated by the February 2024 report, which says it had recently closed; CB Insights lists August 2023."
+      },
+      {
+        "date": "2025-08-27",
+        "round": "Seed",
+        "kind": "funding",
+        "amount_usd": 4250000,
+        "amount_display": "$4.25M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Battery Ventures",
+          "Inovia Capital"
+        ],
+        "other_investors": [
+          "Maple VC",
+          "Haystack",
+          "MVP Ventures"
+        ],
+        "source_urls": [
+          "https://thelogic.co/briefing/bench-iq-raises-us5-25m-seed-for-legal-ai-tool/",
+          "https://betakit.com/bench-iq-raises-7-3-million-cad-for-ai-platform-analyzing-judicial-rulings/",
+          "https://www.lawnext.com/2025/08/bench-iq-ai-startup-led-by-former-ross-cofounder-to-understand-judges-decision-patterns-raises-5-3m-seed.html"
+        ],
+        "notes": "Announced as US$5.3M, which included US$1M of debt that is not counted here."
+      }
+    ],
+    "capital_raised_usd": 6350000,
+    "capital_raised_display": "$6.35M",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://benchiq.com/privacy-policy",
+        "https://benchiq.com/terms-of-service",
+        "https://benchiq.com/about",
+        "https://icis.corp.delaware.gov/ecorp/entitysearch/NameSearch.aspx",
+        "https://ised-isde.canada.ca/cc/lgcy/fdrlCrpDtls.html?corpId=15272327",
+        "https://www.lawnext.com/2024/02/ross-cofounder-returns-to-legal-tech-with-startup-using-ai-to-surface-judges-decision-making-patterns.html",
+        "https://www.lawnext.com/2025/08/bench-iq-ai-startup-led-by-former-ross-cofounder-to-understand-judges-decision-patterns-raises-5-3m-seed.html",
+        "https://thelogic.co/briefing/bench-iq-raises-us5-25m-seed-for-legal-ai-tool/",
+        "https://betakit.com/bench-iq-raises-7-3-million-cad-for-ai-platform-analyzing-judicial-rulings/",
+        "https://innovationbanking.cibc.com/en/news/deal/cibc-innovation-banking-provides-growth-capital-financing-to-bench-iq",
+        "https://www.abajournal.com/legalrebels/article/jimoh_ovbiagele_profile",
+        "https://hatchery.engineering.utoronto.ca/speakers/jimoh-ovbiagele/"
+      ],
+      "last_verified": "",
+      "notes": "Found by the YC Summer 2015 (S'15) sweep, as a follow-on to ROSS Intelligence (YC S'15). Bench IQ is not itself a YC company. FOUNDERS: Jimoh Ovbiagele transferred into computer science at the University of Toronto from the University of Texas at Austin (ABA Journal; company site); the dates are not published and no degree was found, so the length is inferred. Maxim Isakov, honours bachelor's in computer science and political science, University of Toronto (Trinity College), 2012-2016 (public profile data; the company site names the school). The third co-founder, Jeff Gettleman, has no Canadian link. CAP TABLE: the privacy policy says Bench IQ, Inc. is a corporation organized in the United States; Delaware's registry lists it as file 7572618, incorporated July 17, 2023. Bench IQ Canada, Inc. (CBCA 1527232-7) reports the founders as indirect holders. HQ: left empty. The press calls the company Toronto-based, and its San Francisco address is a numbered mailbox. FUNDING: $6.35M of equity. The company's $7.35M total also counts $1M of debt raised with the seed; CIBC Innovation Banking provided growth capital at the same time."
+    }
+  },
+  {
+    "id": "superwhisper",
+    "name": "Superwhisper",
+    "website": "https://superwhisper.com",
+    "description": "Dictation app for Mac, Windows, iPhone and Android that turns speech into written text in any application. Users choose which AI models transcribe and rewrite what they say, including models that run on the device without an internet connection. It also records and transcribes meetings.",
+    "hq_city": "",
+    "hq_region": "",
+    "hq_country": "US",
+    "industry": "AI",
+    "stage": "Bootstrapped",
+    "status": "Private",
+    "founding_year": 2023,
+    "yc_batch": "",
+    "icon_url": "https://superwhisper.com/apple-icon.png",
+    "founders": [
+      {
+        "id": "neil-chudleigh",
+        "name": "Neil Chudleigh",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/neilchudleigh",
+        "x_url": "https://x.com/neilsuperduper",
+        "wikipedia_url": "",
+        "bio": "Neil Chudleigh is the founder of Superwhisper. Chudleigh studied mechanical engineering and computer science at Western University and previously co-founded PartnerStack (YC S'15), where Chudleigh was CTO until the end of 2023.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "Western University",
+        "canadian_institutions": [
+          "Western University"
+        ],
+        "canadian_city": "London, ON"
+      }
+    ],
+    "funding_rounds": [],
+    "capital_raised_usd": 0,
+    "capital_raised_display": "$0",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://superwhisper.com/terms",
+        "https://superwhisper.com/privacy",
+        "https://icis.corp.delaware.gov/ecorp/entitysearch/NameSearch.aspx",
+        "https://ised-isde.canada.ca/cbr/srch/api/v1/search?q=superultra",
+        "https://betakit.com/superwhisper-cohere-partner-on-meeting-recorder-to-challenge-enterprise-clients/",
+        "https://betakit.com/superwhisper-partners-with-cohere-for-all-canadian-voice-to-text-ai/",
+        "https://me.sh/profile/neil-chudleigh",
+        "https://www.ycombinator.com/companies/partnerstack"
+      ],
+      "last_verified": "",
+      "notes": "Found by the YC Summer 2015 (S'15) sweep, as a follow-on to PartnerStack (YC S'15). Superwhisper is not itself a YC company. FOUNDER: Neil Chudleigh, mechanical engineering and computer science, Western University, 2011-2015 (public profile data; YC lists the school). No degree is stated outright; four years of study qualifies either way. CAP TABLE: the terms and privacy policy name SuperUltra, Inc. and the terms choose Delaware law; Delaware's registry lists SUPERULTRA, INC. (file 2618028), incorporated November 13, 2023. An Ontario company, SuperUltra Software Inc., was formed in May 2025 and looks like the Canadian operating company. HQ: Toronto, per BetaKit, so hq_city and hq_region are empty. FUNDING: none found. Secondary sources citing a May 2026 Globe and Mail profile say the company is bootstrapped; that article was not read."
+    }
+  },
+  {
+    "id": "milo",
+    "name": "Milo",
+    "website": "https://www.joinmilo.com",
+    "description": "Assistant for parents that worked over text messages. It combined large language models with human reviewers to keep track of family calendars, school notices and reminders. It began as Modern Village.",
+    "hq_city": "",
+    "hq_region": "",
+    "hq_country": "US",
+    "industry": "Consumer",
+    "stage": "Seed",
+    "status": "Inactive",
+    "founding_year": 2019,
+    "yc_batch": "W'20",
+    "icon_url": "https://www.joinmilo.com/apple-touch-icon.png",
+    "founders": [
+      {
+        "id": "avni-patel-thompson",
+        "name": "Avni Patel Thompson",
+        "role": "Founder & CEO",
+        "linkedin": "https://www.linkedin.com/in/apatelthompson",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Avni Patel Thompson founded Milo and was its CEO from 2019 to 2025. Patel Thompson is Canadian and holds a Bachelor of Science in chemistry from the University of British Columbia and an MBA from Harvard Business School. Patel Thompson previously founded Poppy, an on-demand childcare service (YC W'16).",
+        "canadian_connection_type": "education_citizenship",
+        "canadian_institution": "University of British Columbia",
+        "canadian_institutions": [
+          "University of British Columbia"
+        ],
+        "canadian_city": "Vancouver, BC"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2020",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 150000,
+        "amount_display": "$150K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Y Combinator"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.ycombinator.com/companies/milo"
+        ],
+        "notes": "Standard YC deal (Winter 2020 batch)."
+      },
+      {
+        "date": "",
+        "round": "Seed",
+        "kind": "funding",
+        "amount_usd": null,
+        "amount_display": "Undisclosed",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [
+          "OpenAI",
+          "Magnify Ventures",
+          "Bronze Ventures"
+        ],
+        "source_urls": [
+          "https://tech.yahoo.com/ai/articles/message-openais-sam-altman-ai-100001909.html"
+        ],
+        "notes": "Business Insider reported in August 2023 that the pre-seed and seed amounts were undisclosed. Investor databases disagree on the total ($2.5M to $5.5M), so no amount is recorded."
+      }
+    ],
+    "capital_raised_usd": 150000,
+    "capital_raised_display": "$150K",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.ycombinator.com/companies/milo",
+        "https://www.joinmilo.com/terms",
+        "https://www.joinmilo.com/privacy",
+        "https://web.archive.org/web/20200805185054/https://www.modernvillage.com/privacy-policy",
+        "https://tech.yahoo.com/ai/articles/message-openais-sam-altman-ai-100001909.html",
+        "https://webflow.com/nocodeconf/2019/speaker/avni-patel-thompson",
+        "https://www.ycombinator.com/blog/the-number-one-goal-is-getting-started-avni-patel-thompson-of-poppy/",
+        "https://ised-isde.canada.ca/cbr/srch/api/v1/search?q=commons%20company",
+        "https://icis.corp.delaware.gov/ecorp/entitysearch/NameSearch.aspx"
+      ],
+      "last_verified": "",
+      "notes": "Found by the YC Winter 2016 (W'16) sweep as a follow-on to Poppy; Milo itself was in YC Winter 2020 (W'20), where YC's page lists no founders. FOUNDER: Avni Patel Thompson, founder and CEO, has a UBC BSc in chemistry and states Canadian nationality on YC's podcast. Archa Jain, co-founder and CTO from 2023 to 2025 (Carnegie Mellon, Stanford), has no known Canadian link and is omitted. CAP TABLE: the US entity is inferred, not confirmed; added on the owner's decision. The terms name The Commons Company without a jurisdiction, at a Seattle mailing address and under Washington law; the same name and address appear on the Modern Village privacy policy effective February 15, 2020. The Milo Commons Company Inc. was incorporated in British Columbia on May 13, 2021 and is now inactive, so it looks like a later subsidiary. Delaware's name search could not settle whether a Commons Company is registered there, because it ignores the word 'company' and cuts off at 50 results; a MODERNVILLAGE, INC. (Delaware file 7398467, April 30, 2019) could not be tied to this company. HQ: empty. YC says San Francisco, the legal address is a Seattle mailbox and the founder's public profile is in Vancouver. FUNDING: the standard YC deal; later amounts were not disclosed. STATUS: YC marks it Inactive and the founder's public profile ends the role in December 2025; the website still loads."
+    }
+  },
+  {
+    "id": "apollo-health",
+    "name": "Apollo Health",
+    "website": "",
+    "description": "House-call medical service in the San Francisco Bay Area. Patients booked online and an emergency-trained doctor, nurse practitioner or physician assistant came to them the same day for urgent, pediatric or primary care at a flat price.",
+    "hq_city": "",
+    "hq_region": "",
+    "hq_country": "US",
+    "industry": "Health",
+    "stage": "Pre-Seed",
+    "status": "Inactive",
+    "founding_year": 2015,
+    "yc_batch": "S'15",
+    "icon_url": "https://web.archive.org/web/20150927122416id_/http://www.tryapollo.com/static/img/favicon.ico",
+    "founders": [
+      {
+        "id": "brad-menezes",
+        "name": "Brad Menezes",
+        "role": "Co-Founder",
+        "linkedin": "https://www.linkedin.com/in/bradmenezes",
+        "x_url": "https://x.com/bradmenezes",
+        "wikipedia_url": "",
+        "bio": "Co-founder of Apollo Health (YC S15), which ran medical house calls in the San Francisco Bay Area. Earned a BASc in mechanical engineering from the University of Toronto in 2012 and was a product lead at Yelp. Later a senior director of product management at Datadog, and since 2021 co-founder and CEO of Superblocks.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Toronto",
+        "canadian_institutions": [
+          "University of Toronto"
+        ],
+        "canadian_city": "Toronto, ON"
+      },
+      {
+        "id": "ran-ma",
+        "name": "Ran Ma",
+        "role": "Co-Founder",
+        "linkedin": "https://www.linkedin.com/in/ranma",
+        "x_url": "https://x.com/ranmz8",
+        "wikipedia_url": "",
+        "bio": "Co-founder of Apollo Health (YC S15), which ran medical house calls in the San Francisco Bay Area. Studied computer engineering at the University of Waterloo and was a software engineer at Morgan Stanley. Later an engineering lead at Confluent, and since 2021 co-founder and CTO of Superblocks.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Waterloo",
+        "canadian_institutions": [
+          "University of Waterloo"
+        ],
+        "canadian_city": "Waterloo, ON"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2015",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 120000,
+        "amount_display": "$120K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Y Combinator"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.ycombinator.com/companies/apollo-health"
+        ],
+        "notes": "Standard YC deal (Summer 2015 batch)."
+      }
+    ],
+    "capital_raised_usd": 120000,
+    "capital_raised_display": "$120K",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.ycombinator.com/companies/apollo-health",
+        "https://foundertrace.com/founders/ran-ma/",
+        "https://pulse2.com/superblocks-profile-brad-menezes-interview/",
+        "https://www.ycdb.co/company/apollo-health",
+        "http://web.archive.org/web/20150921094824/http://www.tryapollo.com/",
+        "http://web.archive.org/web/20150409061057/http://www.tryapollo.com:80/faqs",
+        "https://icis.corp.delaware.gov/ecorp/entitysearch/NameSearch.aspx"
+      ],
+      "last_verified": "",
+      "notes": "Found by the YC Summer 2015 (S'15) sweep. FOUNDER: both founders qualify on education. Brad Menezes: BASc in mechanical engineering, University of Toronto, 2007-2012, as already recorded under Superblocks. Ran Ma: computer engineering at the University of Waterloo (YC, FounderTrace and public profile data agree; no degree dates are published). This is not the Ran Ma who founded Siren, who studied at Johns Hopkins and Northwestern. YC gives both the title Founder, so no CEO is named. CAP TABLE: the archived site's footer names Apollo Health Inc. Delaware's registry lists APOLLO HEALTH, INC. (file 5711115), incorporated March 17, 2015. Canadian corporations with Apollo Health in the name date from other years and are unrelated. HQ: left empty. YC publishes no location and the site names no office, only a service area of San Francisco, Oakland and Berkeley, so San Francisco is likely but unconfirmed. STATUS: YC lists the company as Inactive. The last archived copy of the service's site seen is from November 2016, and tryapollo.com now belongs to an unrelated gambling site, so website is empty. FUNDING: only the YC deal is known. Both founders went on to start Superblocks, which is already on the list."
+    }
+  },
+  {
+    "id": "careledger",
+    "name": "CareLedger",
+    "website": "",
+    "description": "Healthcare cost service for US employers. It compared price and quality data on local medical providers and sent employees to well-rated, lower-cost ones, with the savings covering the employee's share of the bill.",
+    "hq_city": "San Francisco",
+    "hq_region": "CA",
+    "hq_country": "US",
+    "industry": "Health",
+    "stage": "Pre-Seed",
+    "status": "Inactive",
+    "founding_year": 2014,
+    "yc_batch": "S'15",
+    "icon_url": "",
+    "founders": [
+      {
+        "id": "oliver-takach",
+        "name": "Oliver Takach",
+        "role": "Co-Founder & CEO",
+        "linkedin": "https://www.linkedin.com/in/oliver-takach-a5499b68",
+        "x_url": "https://x.com/TheTakach",
+        "wikipedia_url": "",
+        "bio": "Co-founder and CEO of CareLedger (YC S15), which helped employers lower healthcare costs. Earned an M.Sc. in molecular neuroscience from Simon Fraser University in 2013. Later co-founded Origin (YC W17), which made smoothie kiosks for offices, and Keep, a corporate card and finance platform for Canadian small businesses.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "Simon Fraser University",
+        "canadian_institutions": [
+          "Simon Fraser University"
+        ],
+        "canadian_city": "Burnaby, BC"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2015",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 120000,
+        "amount_display": "$120K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Y Combinator"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.ycombinator.com/companies/careledger"
+        ],
+        "notes": "Standard YC deal (Summer 2015 batch)."
+      }
+    ],
+    "capital_raised_usd": 120000,
+    "capital_raised_display": "$120K",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.ycombinator.com/companies/careledger",
+        "https://techcrunch.com/2015/07/21/y-combinator-backed-careledger-aims-to-provide-free-medical-care-to-employees/",
+        "https://www.ycombinator.com/blog/careledger-yc-s15-helps-companies-give-their-employees-free-top-quality-healthcare",
+        "http://web.archive.org/web/20150716200520/http://www.careledger.com:80/employer/",
+        "https://foundertrace.com/founders/oliver-takach/",
+        "https://api.openalex.org/works/W578473477",
+        "https://doi.org/10.1016/j.neurobiolaging.2014.11.018",
+        "https://www.ycdb.co/company/careledger",
+        "https://icis.corp.delaware.gov/ecorp/entitysearch/NameSearch.aspx"
+      ],
+      "last_verified": "",
+      "notes": "Found by the YC Summer 2015 (S'15) sweep. FOUNDER: Oliver Takach, M.Sc. in molecular neuroscience, Simon Fraser University, 2013, as already recorded under Origin and Keep. Public profile data dates the CareLedger role from November 2014 to February 2017. Co-founders Klaus Mergener (Heidelberg) and CTO Nik Swain (Sheffield Hallam) have no known Canadian link and are omitted. CAP TABLE: Delaware's registry lists CARELEDGER, INC. (file 5729333), incorporated April 15, 2015, just before the batch. No CareLedger was found in the Canadian registry. HQ: San Francisco, per YC. CB Insights (search snippet) gives Sunnyvale instead. STATUS: YC lists the company as Inactive, and careledger.com no longer loads, so website is empty. No logo that loads was found. Founding year 2014 follows the start of Takach's role; the corporation dates from 2015. FUNDING: only the YC deal is itemised. CB Insights (search snippet) also names Social Starts as a seed investor, with no amount."
+    }
+  },
+  {
+    "id": "oolu",
+    "name": "Oolu",
+    "website": "",
+    "description": "Off-grid solar company operating in West Africa, including Senegal, Mali, Burkina Faso, Niger and Nigeria. It sold home solar kits with lights and phone charging to rural households, who paid for them in instalments.",
+    "hq_city": "",
+    "hq_region": "",
+    "hq_country": "US",
+    "industry": "Industrial",
+    "stage": "Series B",
+    "status": "Acquired",
+    "founding_year": 2015,
+    "yc_batch": "S'15",
+    "icon_url": "https://bookface-images.s3.amazonaws.com/small_logos/3751af1542889901d13184741ecfc6fe958d8930.png",
+    "founders": [
+      {
+        "id": "nilmi-senaratna",
+        "name": "Nilmi Senaratna",
+        "role": "Co-Founder & former CEO",
+        "linkedin": "https://www.linkedin.com/in/nilmi",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Co-founder of Oolu (YC S15), first as CEO and later as chief business development officer. Earned a bachelor's degree in environmental science (2011) and a Master of Environment and Sustainability (2012) from Western University. Earlier worked on development projects in East and West Africa, and now runs a consulting practice.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "Western University",
+        "canadian_institutions": [
+          "Western University"
+        ],
+        "canadian_city": "London, ON"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2015",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 120000,
+        "amount_display": "$120K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Y Combinator"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.ycombinator.com/companies/oolu"
+        ],
+        "notes": "Standard YC deal (Summer 2015 batch)."
+      },
+      {
+        "date": "2017-10-09",
+        "round": "Series A",
+        "kind": "funding",
+        "amount_usd": 3200000,
+        "amount_display": "$3.2M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Persistent Energy Capital"
+        ],
+        "other_investors": [
+          "Y Combinator"
+        ],
+        "source_urls": [
+          "http://web.archive.org/web/20190413124359/https://oolusolar.com/pressarticles/2017/10/9/disrupt-africa-oolu-raises-32m-in-series-a-funding-led-by-persistent-energy-capital-with-participation-from-ycombinator-and-others",
+          "https://old.disruptafrica.com/2017/10/09/senegalese-solar-startup-oolu-raises-3-2m-funding/"
+        ],
+        "notes": "Equity round that followed the 2015 seed."
+      },
+      {
+        "date": "2018-07",
+        "round": "Venture",
+        "kind": "funding",
+        "amount_usd": null,
+        "amount_display": "Undisclosed",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [
+          "Gaia Impact Fund"
+        ],
+        "source_urls": [
+          "http://web.archive.org/web/20180728023355/https://oolusolar.com/pressarticles/oolu-announces-gaia-impact-fund-investment"
+        ],
+        "notes": "Strategic investment; amount not published."
+      },
+      {
+        "date": "2020-12-14",
+        "round": "Series B",
+        "kind": "funding",
+        "amount_usd": 8500000,
+        "amount_display": "$8.5M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "RP Global"
+        ],
+        "other_investors": [
+          "Persistent Energy Capital",
+          "All On",
+          "Gaia Impact Fund",
+          "DPI Energy Ventures"
+        ],
+        "source_urls": [
+          "http://web.archive.org/web/20201216135903/https://oolusolar.com/pressarticles/2020/12/14/mky7th4cd1xlizlaysdbtscbxh3e3f"
+        ],
+        "notes": "Closing of the round led by RP Global, with the earlier investors Persistent Energy Capital and Gaia Impact Fund taking part."
+      },
+      {
+        "date": "2024-04-25",
+        "round": "Acquired",
+        "kind": "event",
+        "amount_usd": null,
+        "amount_display": "Undisclosed",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [],
+        "source_urls": [
+          "https://nextbillion.net/news/press-release-ignite-power-scales-up-distribution-renewable-energy-access-in-4-west-african-countries-through-acquisition-of-oolu/",
+          "https://www.einpresswire.com/article/706274768/ignite-power-scales-up-dre-access-in-4-west-african-countries-through-acquisition-of-oolu"
+        ],
+        "notes": "Ignite Power, an off-grid solar company, acquired Oolu. Terms were not published.",
+        "acquirer": "Ignite Power"
+      }
+    ],
+    "capital_raised_usd": 11820000,
+    "capital_raised_display": "$11.82M",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.ycombinator.com/companies/oolu",
+        "https://techcrunch.com/2015/07/31/oolu-is-bringing-solar-energy-to-west-africas-off-grid-population/",
+        "http://web.archive.org/web/20190413101109/https://oolusolar.com/en/teambiographies",
+        "https://foundertrace.com/founders/nilmi-senaratna/",
+        "http://web.archive.org/web/20161008201312/http://www.oolusolar.com:80/contact-us/",
+        "http://web.archive.org/web/20190821012543/https://oolusolar.com/en/oolucreditanalyst",
+        "https://icis.corp.delaware.gov/ecorp/entitysearch/NameSearch.aspx",
+        "https://api.gleif.org/api/v1/lei-records/984500DA5F4E0DD13706",
+        "https://old.disruptafrica.com/2015/08/12/solar-startup-oolu-raises-funding-to-expand-outside-senegal/",
+        "http://web.archive.org/web/20190413124359/https://oolusolar.com/pressarticles/2017/10/9/disrupt-africa-oolu-raises-32m-in-series-a-funding-led-by-persistent-energy-capital-with-participation-from-ycombinator-and-others",
+        "https://old.disruptafrica.com/2017/10/09/senegalese-solar-startup-oolu-raises-3-2m-funding/",
+        "http://web.archive.org/web/20180728023355/https://oolusolar.com/pressarticles/oolu-announces-gaia-impact-fund-investment",
+        "http://web.archive.org/web/20201216135903/https://oolusolar.com/pressarticles/2020/12/14/mky7th4cd1xlizlaysdbtscbxh3e3f",
+        "https://nextbillion.net/news/press-release-ignite-power-scales-up-distribution-renewable-energy-access-in-4-west-african-countries-through-acquisition-of-oolu/"
+      ],
+      "last_verified": "",
+      "notes": "Found by the YC Summer 2015 (S'15) sweep. FOUNDER: Nilmi Senaratna, BS (2011) and MES (2012), Western University (the company's own team page, YC and public profile data). Co-founder Dan Rosa (American University), COO at first and CEO by 2020, has no known Canadian link and is omitted. CAP TABLE: the 2016 site footer names Oolu Inc., and archived copies from after 2017 carry the footer 'copyright: 2017 Oolu LLC'. Delaware's registry lists OOLU, INC. (file 5711625), incorporated March 17, 2015, and OOLU LLC (file 6386513), formed April 20, 2017; the LLC also has a legal entity identifier record giving Delaware. The LLC appears to have replaced the corporation before the Series A, which is inferred and not documented. A Delaware OOLU USA, INC. (2021) could not be tied to the company. No Canadian company of that name was found. HQ: left empty. The company was run from Dakar, Senegal, and no US office was found. STATUS: Ignite Power announced the acquisition on April 25, 2024. oolusolar.com now redirects to the buyer's site, so website is empty. FUNDING: the total is the sum of the published rounds and excludes angel investors in the 2015 seed and the 2018 Gaia Impact Fund investment, whose amounts were not published. Press at the Series B put the total at $11.7M (search snippets). A EUR 2.5M contract with the Beyond the Grid Fund for Africa (Burkina Faso, 2022) is not counted."
     }
   }
 ]
