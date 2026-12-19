@@ -85571,5 +85571,833 @@
       "last_verified": "",
       "notes": "Found by the YC Winter 2015 (W'15) sweep. FOUNDER: Charlie (Charles-Eric) Gascon, Cristian Asenjo and Mikhail Levkovsky qualify as Concordia University graduates, per a February 2015 Concordia article; public profile data confirms Gascon and Levkovsky. The article also names James Traf as a co-founder but not as a graduate. YC does not list Traf and no Canadian link was found, so Traf is omitted. CAP TABLE: the US parent is inferred, not documented. Delaware lists SPOIL INC. (file 5653118, December 8, 2014), formed between the YC application and the start of the batch. No Canadian corporation of exactly that name was found. HQ: San Francisco per YC; the Concordia article says the team moved from Montreal to Mountain View, California for the program. FUNDING: only the standard YC deal was found. STATUS: the app was still offered in March 2017; YC lists the company as inactive. Website left empty: spoil.co now belongs to an unrelated site."
     }
+  },
+  {
+    "id": "hive",
+    "name": "Hive",
+    "website": "https://www.hive.co",
+    "description": "Marketing software for live events. Promoters, venues and festivals use it to combine ticket-buyer data with email, text message and ad campaigns, and to run presale sign-ups and contests. It connects to ticketing systems such as Ticketmaster.",
+    "hq_city": "",
+    "hq_region": "",
+    "hq_country": "US",
+    "industry": "Enterprise",
+    "stage": "Series B",
+    "status": "Private",
+    "founding_year": 2014,
+    "yc_batch": "S'14",
+    "icon_url": "https://cdn.prod.website-files.com/60a44f9f6f0feb58e51ad877/65a5b29b18ba9d23ea305f48_Webclip%402x%20(1).png",
+    "founders": [
+      {
+        "id": "ian-roberts",
+        "name": "Ian Roberts",
+        "role": "Co-Founder & CEO",
+        "linkedin": "https://www.linkedin.com/in/igroberts",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Co-founder and CEO of Hive (YC S14), which began as the ticketing company TicketLabs. Earned a bachelor's degree in Science and Business (Biochemistry) from the University of Waterloo in 2014, and started the company with Patrick Hannigan in a Waterloo computer lab.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Waterloo",
+        "canadian_institutions": [
+          "University of Waterloo"
+        ],
+        "canadian_city": "Waterloo, ON"
+      },
+      {
+        "id": "patrick-hannigan",
+        "name": "Patrick Hannigan",
+        "role": "Co-Founder & CTO",
+        "linkedin": "https://www.linkedin.com/in/patrickhannigan",
+        "x_url": "https://x.com/patrickhannigan",
+        "wikipedia_url": "",
+        "bio": "Co-founder and CTO of Hive (YC S14). Earned a Bachelor of Computer Science with a business option from the University of Waterloo in 2014. Earlier worked as a product designer at Desire2Learn and a growth engineer at Bunch.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Waterloo",
+        "canadian_institutions": [
+          "University of Waterloo"
+        ],
+        "canadian_city": "Waterloo, ON"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2014",
+        "round": "Seed",
+        "kind": "funding",
+        "amount_usd": 750000,
+        "amount_display": "$750K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [
+          "Y Combinator"
+        ],
+        "source_urls": [
+          "https://betakit.com/live-event-marketing-tech-startup-hive-brings-on-frontier-growth-with-series-b/",
+          "https://www.ycombinator.com/companies/hive"
+        ],
+        "notes": "Seed round from Y Combinator, small funds and angels, raised the year the company joined YC (BetaKit). Includes YC's standard $120K deal, so there is no separate YC row."
+      },
+      {
+        "date": "2023",
+        "round": "Series A",
+        "kind": "funding",
+        "amount_usd": 7000000,
+        "amount_display": "$7M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Avenue Growth Partners"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://betakit.com/live-event-marketing-tech-startup-hive-brings-on-frontier-growth-with-series-b/"
+        ],
+        "notes": "Led by Avenue Growth Partners, Hive's first institutional investor (BetaKit). Hive's own timeline lists growth funding in 2023 without an amount."
+      },
+      {
+        "date": "2026-10-21",
+        "round": "Secondary",
+        "kind": "event",
+        "amount_usd": 27000000,
+        "amount_display": "$27M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Frontier Growth"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://betakit.com/live-event-marketing-tech-startup-hive-brings-on-frontier-growth-with-series-b/",
+          "https://www.musicbusinessworldwide.com/live-events-marketing-platform-hive-raises-27m-series-b-from-frontier-growth/",
+          "https://www.digitalmusicnews.com/2026/10/21/hive-investment-2026/"
+        ],
+        "notes": "Announced by the company as a $27M Series B. BetaKit reports that the vast majority was secondary, buying out nearly all of Avenue Growth Partners' stake, with a small primary part whose size was not published. Recorded as a secondary sale and not counted in capital raised."
+      }
+    ],
+    "capital_raised_usd": 7750000,
+    "capital_raised_display": "$7.75M",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.ycombinator.com/companies/hive",
+        "https://www.hive.co/about",
+        "https://www.hive.co/team/ian-roberts",
+        "https://www.hive.co/team/patrick-hannigan",
+        "https://foundertrace.com/founders/ian-roberts/",
+        "https://foundertrace.com/founders/patrick-hannigan/",
+        "https://betakit.com/live-event-marketing-tech-startup-hive-brings-on-frontier-growth-with-series-b/",
+        "https://www.musicbusinessworldwide.com/live-events-marketing-platform-hive-raises-27m-series-b-from-frontier-growth/",
+        "https://www.digitalmusicnews.com/2026/10/21/hive-investment-2026/",
+        "https://techcrunch.com/2014/08/12/yc-backed-ticket-labs-helps-small-music-venues-get-more-fans-through-the-door/",
+        "https://cdn.prod.website-files.com/60a44f9f6f0feb58e51ad877/6b257ec6f3809971af558f64_Privacy%20Policy%20Dec%202026.pdf",
+        "https://cdn.prod.website-files.com/60a44f9f6f0feb58e51ad877/6a7f531ed0d556d8700002c3_6f3c4c3ac12022d3ce6d0aa4b7cce475_Hive%20-%20Enterprise%20Terms%20and%20Conditions%20-%20Effective%20August%2031%2C%202026.pdf",
+        "https://www.hive.co/terms-of-use",
+        "https://web.archive.org/web/20180904030146/https://www.ticketlabs.com/terms/",
+        "https://tsdr.uspto.gov/#caseNumber=86573902&caseType=SERIAL_NO&searchType=statusSearch",
+        "https://icis.corp.delaware.gov/ecorp/entitysearch/NameSearch.aspx",
+        "https://ised-isde.canada.ca/cc/lgcy/fdrlCrpDtls.html?corpId=8893381",
+        "https://search.open.canada.ca/grants/record/nrc-cnrc%2C172-2020-2021-Q1-952549%2Ccurrent"
+      ],
+      "last_verified": "",
+      "notes": "Found by the YC Summer 2014 (S'14) sweep. This is hive.co (formerly TicketLabs), not hive.com, Hive AI or Hive Technologies. FOUNDER: both co-founders studied at the University of Waterloo, 2009-2014. FounderTrace and public profile data give Roberts a bachelor's in Science and Business (Biochemistry) and Hannigan a Bachelor of Computer Science with a business option; YC lists Waterloo for both, and BetaKit and MBW say they started the company in a Waterloo computer lab as students. CAP TABLE: the privacy policy (effective December 18, 2026) and the enterprise terms (effective November 6, 2026) both name 'TicketLabs Inc., a Delaware corporation', and the terms of use are under Delaware law. Delaware's registry lists TICKETLABS INC. (file 5528537), incorporated May 6, 2014. The 2015 US trademark filing for HIVE also gives the owner as TicketLabs, Inc., a Delaware corporation, then with a San Francisco address. The Canadian company is a separate entity, TicketLabs Can Inc. (federal, 889338-1), incorporated May 21, 2014 and used for a National Research Council grant in 2020. An earlier federal TicketLabs Inc. (875905-7), with different directors, was dissolved on May 21, 2014. AGAINST: the significant-control filing of TicketLabs Can Inc. (May 25, 2026) still lists Roberts and Hannigan as direct holders of 25-50% each since 2014, and no document states that the Delaware company owns it. Terms on the original ticketing site, ticketlabs.com (November 2017), also used Ontario law. HQ: left empty. The Delaware company gives a Waterloo, Ontario address, YC says Kitchener, and no US office was found; BetaKit says 70% of the team is in Canada. FUNDING: $750K seed (2014, includes YC) plus $7M Series A (2023). The $27M Series B of October 2026 was mostly secondary and is not counted. BetaKit puts the total at about $35M including secondary sales, which matches the three rounds. The valuation was not disclosed. Also received a Canadian government grant of C$91,476 (April to June 2020)."
+    }
+  },
+  {
+    "id": "efani",
+    "name": "Efani",
+    "website": "https://www.efani.com",
+    "description": "Secure mobile phone service that protects customers against SIM-swap attacks, in which a criminal takes over a phone number to break into accounts. It is aimed at executives, public figures and crypto investors, and includes up to $5 million of insurance cover.",
+    "hq_city": "",
+    "hq_region": "",
+    "hq_country": "US",
+    "industry": "Consumer",
+    "stage": "Seed",
+    "status": "Private",
+    "founding_year": 2019,
+    "yc_batch": "",
+    "icon_url": "https://cdn.prod.website-files.com/60e68f916e520536b13e32aa/649ab6d53c2752b4323fbd15_Favicon%20256.png",
+    "founders": [
+      {
+        "id": "haseeb-awan",
+        "name": "Haseeb Awan",
+        "role": "Founder & CEO",
+        "linkedin": "https://www.linkedin.com/in/haseebawan",
+        "x_url": "https://x.com/haseeb",
+        "wikipedia_url": "",
+        "bio": "Founder and CEO of Efani, started after falling victim to several SIM-swap attacks. Earned a master's degree in engineering management from the University of Ottawa in 2011. Earlier co-founded Bitaccess (YC S14), an Ottawa maker of Bitcoin ATMs.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Ottawa",
+        "canadian_institutions": [
+          "University of Ottawa"
+        ],
+        "canadian_city": "Ottawa, ON"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2021",
+        "round": "Seed",
+        "kind": "funding",
+        "amount_usd": 2500000,
+        "amount_display": "$2.5M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [
+          "Ali Moiz",
+          "Matthew McDonald",
+          "Joe Levy",
+          "Cindy Bi (Capital X)",
+          "Elizabeth Yin (Hustle Fund)"
+        ],
+        "source_urls": [
+          "https://blog.angellist.com/how-efani-raised-1m-from-customers-using-a-ruv"
+        ],
+        "notes": "AngelList puts the seed round at $2.5M, of which $1.3M came from 77 investors, many of them customers, through a single roll-up vehicle. No lead investor named. Dated by the article (December 9, 2021)."
+      }
+    ],
+    "capital_raised_usd": 2500000,
+    "capital_raised_display": "$2.5M",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.efani.com/company",
+        "https://www.efani.com/leadership",
+        "https://www.efani.com/investor-relations",
+        "https://www.efani.com/terms-conditions",
+        "https://foundertrace.com/founders/haseeb-awan/",
+        "https://www.ycombinator.com/companies/bitaccess",
+        "https://blog.angellist.com/how-efani-raised-1m-from-customers-using-a-ruv",
+        "https://tsdr.uspto.gov/#caseNumber=97068215&caseType=SERIAL_NO&searchType=statusSearch",
+        "https://web.archive.org/web/20200920013555/https://www.efani.com/privacy-policy/",
+        "https://icis.corp.delaware.gov/ecorp/entitysearch/NameSearch.aspx",
+        "https://ised-isde.canada.ca/cc/lgcy/fdrlCrpDtls.html?corpId=9649093"
+      ],
+      "last_verified": "",
+      "notes": "Found by the YC Summer 2014 (S'14) sweep as a later company of Bitaccess co-founder Haseeb Awan; Efani itself is not a YC company. FOUNDER: FounderTrace and public profile data give a master's in engineering/industrial management from the University of Ottawa (2010-2011), and YC lists the same school. Efani's site mentions the master's without naming the school. The LinkedIn address corrects a typo in YC's link. CAP TABLE: the US trademark record for E EFANI (serial 97068215, registered December 26, 2023) gives the owner as EFANI Inc., a Delaware corporation, and Delaware's registry lists EFANI INC. (file 7604917), incorporated September 12, 2019. AGAINST: the customer terms are with DontPort LLC, whose state and link to Efani Inc. are not given; it has no Delaware record, and Efani's site in 2020 was also published by it. A separate federal Canadian Efani Inc. (964909-3, 2016, Awan as director) gave up the name in January 2025 and was dissolved in April 2025. HQ: left empty, because only mailbox-style US addresses were found. FUNDING: $2.5M seed (AngelList). A search snippet from an investor database shows $1.3M, which matches the roll-up vehicle part."
+    }
+  },
+  {
+    "id": "kash",
+    "name": "Kash",
+    "website": "",
+    "description": "Let shoppers pay retailers straight from a bank account, without using the credit card networks. Merchants avoided card interchange fees and were guaranteed against chargebacks. The company was acquired in 2017.",
+    "hq_city": "San Francisco",
+    "hq_region": "CA",
+    "hq_country": "US",
+    "industry": "Fintech",
+    "stage": "Seed",
+    "status": "Acquired",
+    "founding_year": 2012,
+    "yc_batch": "S'14",
+    "icon_url": "",
+    "founders": [
+      {
+        "id": "kaz-nejatian",
+        "name": "Kaz Nejatian",
+        "role": "Co-Founder & CEO",
+        "linkedin": "https://www.linkedin.com/in/kasranejatian",
+        "x_url": "https://x.com/canadakaz",
+        "wikipedia_url": "",
+        "bio": "Co-founder and CEO of Kash, which was acquired in 2017. Nejatian later worked at Facebook, became COO of Shopify, and was named CEO of Opendoor in September 2025. Nejatian holds a Bachelor of Commerce from Queen's University and a law degree from the University of Toronto.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "Queen's University",
+        "canadian_institutions": [
+          "Queen's University",
+          "University of Toronto"
+        ],
+        "canadian_city": "Kingston, ON"
+      },
+      {
+        "id": "danny-su",
+        "name": "Danny Su",
+        "role": "Co-Founder & CTO",
+        "linkedin": "https://www.linkedin.com/in/dannysu",
+        "x_url": "https://x.com/cwdannysu",
+        "wikipedia_url": "",
+        "bio": "Co-founder and CTO of Kash. Su holds a Bachelor of Applied Science in computer engineering from the University of Waterloo (2007) and later joined Opendoor as a software engineer.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Waterloo",
+        "canadian_institutions": [
+          "University of Waterloo"
+        ],
+        "canadian_city": "Waterloo, ON"
+      },
+      {
+        "id": "geoff-flarity",
+        "name": "Geoff Flarity",
+        "role": "Co-Founder & COO",
+        "linkedin": "https://www.linkedin.com/in/gflarity",
+        "x_url": "https://x.com/gflarity",
+        "wikipedia_url": "",
+        "bio": "Co-founder of Kash, listed by YC as COO; Flarity's own profile gives the role as vice president of engineering. Flarity later worked on Cash App at Square, and then at Starburst, CentML and NVIDIA. Flarity holds a Bachelor of Mathematics in mathematics and computer science from the University of Waterloo (2003).",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Waterloo",
+        "canadian_institutions": [
+          "University of Waterloo"
+        ],
+        "canadian_city": "Waterloo, ON"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2014",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 120000,
+        "amount_display": "$120K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Y Combinator"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.ycombinator.com/companies/kash"
+        ],
+        "notes": "Standard YC deal (Summer 2014 batch)."
+      },
+      {
+        "date": "2014-11-05",
+        "round": "Seed",
+        "kind": "funding",
+        "amount_usd": 2000000,
+        "amount_display": "$2M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [
+          "Draper Associates",
+          "Green Visor Capital",
+          "Structure Capital"
+        ],
+        "source_urls": [
+          "https://www.privateequityinternational.com/canada-born-startup-kash-raises-2-mln-from-silicon-valley-vcs/"
+        ],
+        "notes": "No lead investor is named."
+      },
+      {
+        "date": "2015-09-02",
+        "round": "Seed",
+        "kind": "funding",
+        "amount_usd": null,
+        "amount_display": "Undisclosed",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Green Visor Capital"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.newswire.com/news/green-visor-capital-leads-series-seed-investment-in-kash-corp"
+        ],
+        "notes": "Announced as a Series Seed. The amount was not published. Joe Saunders, former chairman and CEO of Visa, joined the board."
+      },
+      {
+        "date": "",
+        "round": "Seed",
+        "kind": "funding",
+        "amount_usd": 1880000,
+        "amount_display": "$1.88M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [],
+        "source_urls": [
+          "https://techcrunch.com/2015/09/02/kash-now-offers-faster-and-cheaper-alternative-to-old-payment-networks/"
+        ],
+        "notes": "Not announced. TechCrunch put total funding at $4 million on September 2, 2015. This row is that total less the $120K YC deal and the $2M seed, and probably covers the undisclosed Series Seed of the same day and the notes raised before YC."
+      },
+      {
+        "date": "2017",
+        "round": "Acquired",
+        "kind": "event",
+        "amount_usd": null,
+        "amount_display": "Undisclosed",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.shopify.com/news/shopify-announces-leadership-changes"
+        ],
+        "notes": "The buyer has not been named. Shopify describes it only as one of the largest US fintech companies. See the notes for signs that it was Square.",
+        "acquirer": "Undisclosed"
+      }
+    ],
+    "capital_raised_usd": 4000000,
+    "capital_raised_display": "$4M",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.ycombinator.com/companies/kash",
+        "https://www.shopify.com/news/shopify-announces-leadership-changes",
+        "https://techcrunch.com/2014/07/30/y-combinator-backed-kash-lets-retailers-offer-starbucks-like-mobile-payments-while-cutting-out-credit-cards",
+        "https://techcrunch.com/2015/09/02/kash-now-offers-faster-and-cheaper-alternative-to-old-payment-networks/",
+        "https://www.privateequityinternational.com/canada-born-startup-kash-raises-2-mln-from-silicon-valley-vcs/",
+        "https://www.newswire.com/news/green-visor-capital-leads-series-seed-investment-in-kash-corp",
+        "https://getintoyc.com/company/kash/",
+        "https://jessicafurseth.com/2016/01/30/meet-kash-the-most-exciting-payment-startup-in-town/",
+        "https://ised-isde.canada.ca/cc/lgcy/api/corporations/8338302.json?lang=eng",
+        "https://icis.corp.delaware.gov/ecorp/entitysearch/NameSearch.aspx"
+      ],
+      "last_verified": "",
+      "notes": "Found by the YC Summer 2014 (S'14) sweep. FOUNDER: YC lists only Geoff Flarity; TechCrunch (September 2, 2015) names Danny Su and Flarity as Kaz Nejatian's partners and says both are Waterloo graduates. Shopify's announcement gives Nejatian's schools as Queen's and the University of Toronto Faculty of Law. Degree dates come from public profile data (read 2026-12-18). CAP TABLE: KASH CORP. is a Delaware corporation (file 5536909) formed on May 20, 2014, just before YC, and the press releases name Kash Corp. as the company funded. The founders' YC application says they first incorporated in Canada in November 2012, with the three founders as the only shareholders. That matches AvidTap Corp. (federal corporation 8338302, incorporated November 1, 2012, dissolved October 15, 2023); the match is inferred from the date and from the AvidTap product named in the application. No document found shows how the two companies were related, so it is not proven that the Delaware company is the parent. No Canadian corporation named Kash from that period was found to be linked. HQ: San Francisco. The company moved there from Canada for YC (TechCrunch, July 30, 2014). In January 2016 it had four people in San Francisco and three in Canada. FUNDING: TechCrunch's total of $4 million is the basis for the figure shown. Not counted separately: HyperDrive accelerator money ($40K for 7%) and $250K of convertible notes described in the YC application, which predate YC. STATUS: acquired in 2017 by a buyer described by Shopify as one of the largest US fintech companies. Dealroom and CB Insights (search snippets) name Block, then called Square, and Flarity joined Square's Cash App in December 2017, so Square is likely but unconfirmed. The old website no longer works. ICON: none found; YC has no logo on file."
+    }
+  },
+  {
+    "id": "listrunner",
+    "name": "ListRunner",
+    "website": "",
+    "description": "Made a secure mobile app that replaced the paper patient lists hospital doctors carry. Care teams used it to track patients, share updates and hand over tasks. The company was acquired by Commure.",
+    "hq_city": "San Francisco",
+    "hq_region": "CA",
+    "hq_country": "US",
+    "industry": "Health",
+    "stage": "Seed",
+    "status": "Acquired",
+    "founding_year": 2014,
+    "yc_batch": "S'14",
+    "icon_url": "https://web.archive.org/web/20180919232323id_/https://www.listrunnerapp.com/favicon/android-icon-192x192.png",
+    "founders": [
+      {
+        "id": "jeeshan-chowdhury",
+        "name": "Jeeshan Chowdhury",
+        "role": "Co-Founder",
+        "linkedin": "https://www.linkedin.com/in/jeeshanchowdhury",
+        "x_url": "https://x.com/jeeshanc",
+        "wikipedia_url": "",
+        "bio": "Co-founder of ListRunner, which was sold to Commure, and later founder and CEO of Journey Colab and co-founder of Pharia Health. Chowdhury also co-founded the non-profit Hacking Health with Dominic Savoie. Chowdhury earned a Bachelor of Medical Science and an MD from the University of Alberta and a doctorate at Oxford as a Rhodes Scholar.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Alberta",
+        "canadian_institutions": [
+          "University of Alberta"
+        ],
+        "canadian_city": "Edmonton, AB"
+      },
+      {
+        "id": "dominic-savoie",
+        "name": "Dominic Savoie",
+        "role": "Co-Founder & CTO",
+        "linkedin": "",
+        "x_url": "https://x.com/phzbox",
+        "wikipedia_url": "",
+        "bio": "Co-founder and CTO of ListRunner, which was sold to Commure. Savoie earlier co-founded Enlight Health and, with Jeeshan Chowdhury, the non-profit Hacking Health, and is now working on a hearing health startup. Savoie holds a Bachelor of Engineering in software engineering from Polytechnique Montréal.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "Polytechnique Montréal",
+        "canadian_institutions": [
+          "Polytechnique Montréal"
+        ],
+        "canadian_city": "Montreal, QC"
+      },
+      {
+        "id": "trevor-chan",
+        "name": "Trevor Chan",
+        "role": "Co-Founder & COO",
+        "linkedin": "https://www.linkedin.com/in/trevor-chan-66a7561",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Co-founder and COO of ListRunner, and a physician. Chan later founded Beyond Neighbours, a house-call clinic for seniors in Calgary. Chan holds a Bachelor of Science from the University of Calgary and an MD from the University of Alberta, where Chan also completed a residency in family medicine.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Alberta",
+        "canadian_institutions": [
+          "University of Alberta",
+          "University of Calgary"
+        ],
+        "canadian_city": "Edmonton, AB"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2014",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 120000,
+        "amount_display": "$120K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Y Combinator"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.ycombinator.com/companies/listrunner"
+        ],
+        "notes": "Standard YC deal (Summer 2014 batch)."
+      },
+      {
+        "date": "2014-08-18",
+        "round": "Seed",
+        "kind": "funding",
+        "amount_usd": 500000,
+        "amount_display": "$500K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [
+          "Creandum",
+          "Slow Ventures"
+        ],
+        "source_urls": [
+          "https://venturebeat.com/2014/08/18/listrunner-raises-500k-may-rid-doctors-of-paper-notes-texts-and-privacy-risks",
+          "https://creandum.com/commitments/listrunner/",
+          "http://web.archive.org/web/20160602143656/https://listrunnerapp.com/company/"
+        ],
+        "notes": "VentureBeat says the money came from independent physician investors and names no fund. Creandum's own page says it backed the company in 2014, and a Dealroom search snippet puts Slow Ventures in this round; placing both funds here is inferred."
+      },
+      {
+        "date": "2017-10",
+        "round": "Acquired",
+        "kind": "event",
+        "amount_usd": null,
+        "amount_display": "Undisclosed",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.aspenideas.org/speakers/jeeshan-chowdhury",
+          "https://www.ycombinator.com/companies/listrunner"
+        ],
+        "notes": "Price not published. Search snippets of database profiles give October 27, 2017, and Chowdhury joined Commure in November 2017; Savoie's YC profile says 2018.",
+        "acquirer": "Commure"
+      }
+    ],
+    "capital_raised_usd": 620000,
+    "capital_raised_display": "$620K",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.ycombinator.com/companies/listrunner",
+        "https://venturebeat.com/2014/08/18/listrunner-raises-500k-may-rid-doctors-of-paper-notes-texts-and-privacy-risks",
+        "https://www.ualberta.ca/en/giving/why-give/impact-stories/2016/january/forging-links.html",
+        "https://creandum.com/commitments/listrunner/",
+        "https://www.aspenideas.org/speakers/jeeshan-chowdhury",
+        "http://web.archive.org/web/20140725014035/http://www.listrunnerapp.com:80/company/about",
+        "http://web.archive.org/web/20160602143656/https://listrunnerapp.com/company/",
+        "http://web.archive.org/web/20190722142355/https://www.listrunnerapp.com/privacy/",
+        "http://web.archive.org/web/20190722144106/https://www.listrunnerapp.com/terms/",
+        "http://web.archive.org/web/20191207124030/https://www.listrunnerapp.com/contact/",
+        "https://ised-isde.canada.ca/cc/lgcy/api/corporations/8249199.json?lang=eng",
+        "https://icis.corp.delaware.gov/ecorp/entitysearch/NameSearch.aspx"
+      ],
+      "last_verified": "",
+      "notes": "Found by the YC Summer 2014 (S'14) sweep. FOUNDER: all three founders qualify. The University of Alberta confirms Chowdhury's two degrees (bachelor's 2005, MD 2014) and calls Trevor Chan an alumnus. Savoie's degree (2006-2010) and Chan's University of Calgary degree (1998-2002), MD (2006) and residency (2008) come from YC's school lists and public profile data (read 2026-12-18). YC lists Savoie's school as Université de Montréal, with which Polytechnique is affiliated. YC's LinkedIn link for Savoie does not clearly match, so it is left out. CAP TABLE: LISTRUNNER INC. is a Delaware corporation (file 5536964) formed on May 20, 2014. The archived 2019 privacy page names Listrunner, Inc. of San Francisco, and the terms use California law. No Canadian corporation named ListRunner was found. Savoie's earlier company, Enlight Health Inc. (federal corporation 8249199, 2012, dissolved 2018), is a separate entity, and no document linking the two was found. HQ: San Francisco; the 2019 contact page also shows a Montreal office. FUNDING: the $620K shown is the YC deal plus the announced $500K. ListRunner's 2016 company page also shows the logo of Maverick, whose round and amount are not published. Database totals, seen only in search snippets, range from $520K to $747K. STATUS: the former site now redirects to Commure, so no website is given. Creandum's page gives 2011 as the founding year; 2014 is the year ListRunner Inc. was formed. ICON: archived copy of the company's app icon."
+    }
+  },
+  {
+    "id": "neptune-io",
+    "name": "Neptune.io",
+    "website": "",
+    "description": "Built a platform that diagnosed and fixed server alerts automatically, so on-call engineers had fewer incidents to handle by hand. It served IT operations and DevOps teams.",
+    "hq_city": "San Mateo",
+    "hq_region": "CA",
+    "hq_country": "US",
+    "industry": "Enterprise",
+    "stage": "Seed",
+    "status": "Inactive",
+    "founding_year": 2013,
+    "yc_batch": "S'14",
+    "icon_url": "https://bookface-images.s3.amazonaws.com/small_logos/282992bccaef3812d15f0bc6b45e2cce6670a8d0.png",
+    "founders": [
+      {
+        "id": "kiran-gollu",
+        "name": "Kiran Gollu",
+        "role": "Co-Founder & CEO",
+        "linkedin": "https://www.linkedin.com/in/kirangollu/",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Co-founder and CEO of Neptune.io, and now co-founder and CEO of Oodle AI. Gollu was an early engineer at Amazon Web Services, working on S3 and DynamoDB, and later led cloud platform engineering at Rubrik. Gollu holds a master's degree in computer science from the University of Toronto (2008).",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Toronto",
+        "canadian_institutions": [
+          "University of Toronto"
+        ],
+        "canadian_city": "Toronto, ON"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2014-11",
+        "round": "Seed",
+        "kind": "funding",
+        "amount_usd": 1000000,
+        "amount_display": "$1M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [
+          "Y Combinator",
+          "Data Collective",
+          "Caffeinated Capital"
+        ],
+        "source_urls": [
+          "https://startupintros.com/orgs/neptune-io",
+          "http://web.archive.org/web/20150912143750/https://www.neptune.io/aboutUs.html"
+        ],
+        "notes": "One row covers the YC investment, because a Dealroom search snippet lists YC among the investors in this round. The company's own page names YC, Data Collective and Caffeinated Capital as backers without saying which round they joined."
+      }
+    ],
+    "capital_raised_usd": 1000000,
+    "capital_raised_display": "$1M",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.ycombinator.com/companies/neptune-io",
+        "http://web.archive.org/web/20150912143750/https://www.neptune.io/aboutUs.html",
+        "http://web.archive.org/web/20151031044448/https://www.neptune.io/account/termsOfUse.html",
+        "https://startupintros.com/orgs/neptune-io",
+        "http://conferences.sigcomm.org/sigcomm/2008/workshops/wosn/papers/p43.pdf",
+        "https://icis.corp.delaware.gov/ecorp/entitysearch/NameSearch.aspx"
+      ],
+      "last_verified": "",
+      "notes": "Found by the YC Summer 2014 (S'14) sweep. FOUNDER: Gollu's University of Toronto master's (2006-2008) comes from public profile data (read 2026-12-18) and YC's school list; the 2008 Lockr research paper also lists Gollu at the university's computer science department. No Canadian link was found for co-founder Satish Talluri, who is not listed. CAP TABLE: the archived terms name Neptune.io, Inc., a Delaware corporation; the state record is file 5389681, formed on August 27, 2013. No Canadian corporation of that name was found. HQ: San Mateo, CA, the address on the company's own terms and about page; YC lists San Francisco. FUNDING: the $1M seed is from StartupIntros and matches search snippets of Dealroom and Latka; no press release was found, and a Tracxn search snippet shows only $125K. StartupIntros also shows a 2022 Series A that belongs to a different company, Neptune.ai. STATUS: YC marks it inactive, and Gollu's profile ends the role in September 2017. No buyer was found. The neptune.io address now belongs to an unrelated project, so no website is given. ICON: YC's copy of the logo."
+    }
+  },
+  {
+    "id": "journey-colab",
+    "name": "Journey Colab",
+    "website": "",
+    "description": "Developed synthetic mescaline, combined with therapy, as a treatment for alcohol use disorder. The company shut down in 2025.",
+    "hq_city": "San Francisco",
+    "hq_region": "CA",
+    "hq_country": "US",
+    "industry": "Health",
+    "stage": "Series A",
+    "status": "Inactive",
+    "founding_year": 2020,
+    "yc_batch": "",
+    "icon_url": "https://cdn.prod.website-files.com/6200f272452a41582f47e080/62169a9b68381b5f4faba9e0_JC-2.png",
+    "founders": [
+      {
+        "id": "jeeshan-chowdhury",
+        "name": "Jeeshan Chowdhury",
+        "role": "Founder & CEO",
+        "linkedin": "https://www.linkedin.com/in/jeeshanchowdhury",
+        "x_url": "https://x.com/jeeshanc",
+        "wikipedia_url": "",
+        "bio": "Founder and CEO of Journey Colab, and later co-founder of Pharia Health. Chowdhury earlier co-founded ListRunner (YC S14), which was sold to Commure. Chowdhury earned a Bachelor of Medical Science and an MD from the University of Alberta and a doctorate at Oxford as a Rhodes Scholar.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Alberta",
+        "canadian_institutions": [
+          "University of Alberta"
+        ],
+        "canadian_city": "Edmonton, AB"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2020-10",
+        "round": "Seed",
+        "kind": "funding",
+        "amount_usd": 3000000,
+        "amount_display": "$3M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Apollo Projects"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.lucid.news/journey-colab-looks-to-mescaline-for-treating-alcohol-use-disorder/"
+        ],
+        "notes": "Lucid News names Apollo Projects as the source of the $3 million. The month comes from search snippets."
+      },
+      {
+        "date": "2021-09-07",
+        "round": "Series A",
+        "kind": "funding",
+        "amount_usd": 12000000,
+        "amount_display": "$12M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [
+          "MBX Capital",
+          "Delphi VC",
+          "Uprising",
+          "Lionheart Ventures",
+          "Sam Altman",
+          "Apollo Projects",
+          "Drew Houston"
+        ],
+        "source_urls": [
+          "http://web.archive.org/web/20210907190237/https://www.journeycolab.com/news/seriesa",
+          "https://psychedelicinvest.com/journey-colab-series-a-funding-for-alcohol-use-disorder/"
+        ],
+        "notes": "No lead investor is named."
+      },
+      {
+        "date": "",
+        "round": "Seed",
+        "kind": "funding",
+        "amount_usd": 1000000,
+        "amount_display": "$1M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.lucid.news/journey-colab-looks-to-mescaline-for-treating-alcohol-use-disorder/"
+        ],
+        "notes": "Not announced. Lucid News put the total raised at $16 million in May 2022. This row is that total less the two announced rounds; the figure may be rounded (a CB Insights search snippet shows $15.71M)."
+      },
+      {
+        "date": "2025-06",
+        "round": "Wind Down",
+        "kind": "event",
+        "amount_usd": null,
+        "amount_display": "",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [],
+        "source_urls": [
+          "https://themicrodose.substack.com/p/texas-passes-nations-first-ibogaine"
+        ],
+        "notes": "The Microdose newsletter reported in June 2025 that Chowdhury had announced the shutdown. Chowdhury's public profile also ends the role that month."
+      }
+    ],
+    "capital_raised_usd": 16000000,
+    "capital_raised_display": "$16M",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.lucid.news/journey-colab-looks-to-mescaline-for-treating-alcohol-use-disorder/",
+        "http://web.archive.org/web/20210907190237/https://www.journeycolab.com/news/seriesa",
+        "https://psychedelicinvest.com/journey-colab-series-a-funding-for-alcohol-use-disorder/",
+        "https://themicrodose.substack.com/p/texas-passes-nations-first-ibogaine",
+        "http://web.archive.org/web/20201101014423/https://www.journeycolab.com/team",
+        "https://www.ualberta.ca/en/giving/why-give/impact-stories/2016/january/forging-links.html",
+        "https://icis.corp.delaware.gov/ecorp/entitysearch/NameSearch.aspx"
+      ],
+      "last_verified": "",
+      "notes": "Found by the YC Summer 2014 (S'14) sweep as a later company of ListRunner co-founder Jeeshan Chowdhury; Journey Colab was not in YC. FOUNDER: the University of Alberta confirms Chowdhury's two degrees there. Lucid News calls Chowdhury the founder and chief executive. One search snippet calls COO Jennifer Pisansky a co-founder; no Canadian link was found, so Pisansky is not listed. CAP TABLE: JOURNEY COLAB CORP. is a Delaware corporation (file 7857366) formed on February 18, 2020. No Canadian corporation of that name was found. HQ: San Francisco, per Lucid News. FUNDING: two announced rounds total $15 million, and Lucid News gives $16 million overall. STATUS: the shutdown rests on one newsletter report of Chowdhury's own announcement, plus the end date on Chowdhury's profile. The website no longer loads, so none is given. ICON: the company's own site icon, still hosted by Webflow."
+    }
+  },
+  {
+    "id": "pharia-health",
+    "name": "Pharia Health",
+    "website": "https://www.phariahealth.com",
+    "description": "Offers one-day courses of transcranial magnetic stimulation (TMS), a non-invasive form of brain stimulation, aimed at focus, drive and emotional steadiness. Sessions are available in New York and the San Francisco Bay Area.",
+    "hq_city": "San Francisco",
+    "hq_region": "CA",
+    "hq_country": "US",
+    "industry": "Health",
+    "stage": "Early Stage",
+    "status": "Private",
+    "founding_year": 2025,
+    "yc_batch": "",
+    "icon_url": "https://www.phariahealth.com/apple-icon.png",
+    "founders": [
+      {
+        "id": "jeeshan-chowdhury",
+        "name": "Jeeshan Chowdhury",
+        "role": "Co-Founder",
+        "linkedin": "https://www.linkedin.com/in/jeeshanchowdhury",
+        "x_url": "https://x.com/jeeshanc",
+        "wikipedia_url": "",
+        "bio": "Co-founder of Pharia Health; Chowdhury's public profile also gives the title of chair. Chowdhury earlier founded Journey Colab and co-founded ListRunner (YC S14), which was sold to Commure. Chowdhury earned a Bachelor of Medical Science and an MD from the University of Alberta and a doctorate at Oxford as a Rhodes Scholar.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Alberta",
+        "canadian_institutions": [
+          "University of Alberta"
+        ],
+        "canadian_city": "Edmonton, AB"
+      }
+    ],
+    "funding_rounds": [],
+    "capital_raised_usd": null,
+    "capital_raised_display": "",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.phariahealth.com/",
+        "https://www.phariahealth.com/about-us",
+        "https://www.phariahealth.com/terms-and-conditions",
+        "https://www.deep-tech-week.com/organizations/pharia-health",
+        "https://www.ualberta.ca/en/giving/why-give/impact-stories/2016/january/forging-links.html",
+        "https://icis.corp.delaware.gov/ecorp/entitysearch/NameSearch.aspx"
+      ],
+      "last_verified": "",
+      "notes": "Found by the YC Summer 2014 (S'14) sweep as a later company of ListRunner co-founder Jeeshan Chowdhury; Pharia Health was not in YC. FOUNDER: the University of Alberta confirms Chowdhury's two degrees there. No Canadian link was found for co-founder Anna Martirosyan (UC Berkeley), who is not listed. CAP TABLE: the terms (effective February 27, 2026) name Pharia Health Company and use Delaware law; PHARIA HEALTH COMPANY is a Delaware corporation (file 10277761) formed on August 7, 2025. No federal or other Canadian registration of that name was found. HQ: San Francisco, from the company's Deep Tech Week listing, which is the only source found; the careers page lists jobs in New York. FUNDING: no amount or round has been published."
+    }
+  },
+  {
+    "id": "oodle-ai",
+    "name": "Oodle AI",
+    "website": "https://www.oodle.ai",
+    "description": "Provides an observability platform that brings together software metrics, logs, traces and performance monitoring. It is built to cost less than established tools, and uses AI to help engineers find the cause of incidents.",
+    "hq_city": "San Jose",
+    "hq_region": "CA",
+    "hq_country": "US",
+    "industry": "Enterprise",
+    "stage": "Seed",
+    "status": "Private",
+    "founding_year": 2023,
+    "yc_batch": "",
+    "icon_url": "https://www.oodle.ai/favicon.ico",
+    "founders": [
+      {
+        "id": "kiran-gollu",
+        "name": "Kiran Gollu",
+        "role": "Co-Founder & CEO",
+        "linkedin": "https://www.linkedin.com/in/kirangollu/",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Co-founder and CEO of Oodle AI. Gollu earlier co-founded Neptune.io (YC S14), led cloud platform engineering at Rubrik, and was an early engineer on S3 and DynamoDB at Amazon Web Services. Gollu holds a master's degree in computer science from the University of Toronto (2008).",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Toronto",
+        "canadian_institutions": [
+          "University of Toronto"
+        ],
+        "canadian_city": "Toronto, ON"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2024-12-18",
+        "round": "Seed",
+        "kind": "funding",
+        "amount_usd": null,
+        "amount_display": "Undisclosed",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Engineering Capital"
+        ],
+        "other_investors": [
+          "Pear VC",
+          "SNR.VC"
+        ],
+        "source_urls": [
+          "https://www.oodle.ai/blog/oodleai-game-changing-architecture-for-simple-and-cost-efficient-observability"
+        ],
+        "notes": "The company announced the round without an amount. Angel investors also took part. Search snippets of databases disagree: $5.5M (Airframe) and $7M (Caplight)."
+      }
+    ],
+    "capital_raised_usd": null,
+    "capital_raised_display": "",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.oodle.ai/company",
+        "https://www.oodle.ai/terms",
+        "https://www.oodle.ai/blog/oodleai-game-changing-architecture-for-simple-and-cost-efficient-observability",
+        "https://www.ycombinator.com/companies/neptune-io",
+        "http://conferences.sigcomm.org/sigcomm/2008/workshops/wosn/papers/p43.pdf",
+        "https://icis.corp.delaware.gov/ecorp/entitysearch/NameSearch.aspx"
+      ],
+      "last_verified": "",
+      "notes": "Found by the YC Summer 2014 (S'14) sweep as a later company of Neptune.io co-founder Kiran Gollu; Oodle AI was not in YC. FOUNDER: Gollu's University of Toronto master's (2006-2008) comes from public profile data (read 2026-12-18) and YC's school list; the 2008 Lockr research paper also lists Gollu at the university's computer science department. No Canadian link was found for co-founders Vijay Karthik, Gaurav Maheshwari and Tao Wan, who are not listed. CAP TABLE: the terms name Oodle AI, Inc. as a Delaware corporation; the state record is file 7599518, formed on August 1, 2023. No federal Canadian corporation of that name was found. HQ: San Jose, CA, per the company page. FUNDING: one seed round, amount not published."
+    }
   }
 ]
