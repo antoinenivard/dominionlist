@@ -29666,8 +29666,8 @@
         "id": "abraham-heifets",
         "name": "Abraham Heifets",
         "linkedin": "https://www.linkedin.com/in/abrahamheifets",
-        "role": "Founder",
-        "bio": "Co-founder of Atomwise (now Numerion Labs) in 2012 and its CEO until he left in 2024; he went on to found WonderTx (YC S26). PhD Computer Science from the University of Toronto; BSc/MSc from Cornell. Massey Fellow at U of T.",
+        "role": "Co-Founder & former CEO",
+        "bio": "Co-founder of Atomwise (now Numerion Labs) in 2012 and its CEO until 2024, then founder of WonderTx (YC S26). PhD Computer Science from the University of Toronto; BSc/MSc from Cornell. Massey Fellow at U of T.",
         "canadian_connection_type": "education",
         "canadian_institution": "University of Toronto",
         "canadian_institutions": [
@@ -29684,7 +29684,7 @@
         "id": "izhar-wallach",
         "name": "Izhar Wallach",
         "linkedin": "https://www.linkedin.com/in/izhar-wallach-a0403811",
-        "role": "Founder",
+        "role": "Co-Founder",
         "bio": "Co-Founder. PhD computational biology from University of Toronto.",
         "canadian_connection_type": "education",
         "canadian_institution": "University of Toronto",
@@ -29693,6 +29693,21 @@
         ],
         "wikipedia_url": "",
         "x_url": ""
+      },
+      {
+        "id": "alex-levy",
+        "name": "Alex Levy",
+        "role": "Co-Founder & former COO",
+        "linkedin": "https://www.linkedin.com/in/levyalex",
+        "x_url": "https://x.com/alevy",
+        "wikipedia_url": "",
+        "bio": "Alex Levy co-founded Atomwise, now Numerion Labs, and was its COO until 2018. Levy is co-founder and CEO of Atmo, attended the University of Toronto and led a computer vision research lab there.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Toronto",
+        "canadian_institutions": [
+          "University of Toronto"
+        ],
+        "canadian_city": "Toronto, ON"
       }
     ],
     "funding_rounds": [
@@ -29775,18 +29790,16 @@
         "date": "2025-02",
         "round": "Series C",
         "kind": "funding",
-        "amount_usd": 125000000,
-        "amount_display": "$125M",
+        "amount_usd": 45000000,
+        "amount_display": "$45M",
         "valuation_usd": null,
         "valuation_display": "",
         "lead_investors": [],
-        "other_investors": [
-          "Bill & Melinda Gates Foundation"
-        ],
+        "other_investors": [],
         "source_urls": [
-          "https://www.crunchbase.com/organization/atomwise"
+          "https://endpoints.news/exclusive-ai-biotech-atomwise-hires-new-ceo-raises-45m-series-c/"
         ],
-        "notes": "Rebranded from Atomwise to Numerion Labs around this period."
+        "notes": "About $45M, per Endpoints News. No lead is confirmed. Rebranded from Atomwise to Numerion Labs around this period."
       },
       {
         "date": "2026-03-19",
@@ -29813,7 +29826,10 @@
         "https://techcrunch.com/2018/03/07/atomwise-which-uses-ai-to-improve-drug-discovery-raises-45m-series-a/",
         "https://www.businesswire.com/news/home/20200811005313/en/Atomwise-Raises-123-Million-in-Series-B-Financing-Co-Led-by-B-Capital-Group-and-Sanabil",
         "https://www.utoronto.ca/news/co-founder-atomwise-returns-u-t-speak-about-starting-his-ai-powered-drug-discovery-business",
-        "https://endpoints.news/ai-company-atomwises-founding-ceo-exits-casting-doubt-over-startup/"
+        "https://endpoints.news/ai-company-atomwises-founding-ceo-exits-casting-doubt-over-startup/",
+        "https://endpoints.news/exclusive-ai-biotech-atomwise-hires-new-ceo-raises-45m-series-c/",
+        "https://www.ycombinator.com/companies/numerion-labs",
+        "https://foundertrace.com/founders/alex-levy/"
       ],
       "last_verified": "2026-08-14T12:00:00-08:00",
       "valuation_usd": 500000000,
@@ -29821,11 +29837,11 @@
       "valuation_type": "post_money",
       "valuation_confidence": "medium",
       "valuation_source_url": "https://www.crunchbase.com/organization/atomwise",
-      "notes": "Checked 2026-08-14 in full financing sweep — no new round/exit found. Valuation source: Series B 2020. 15 Dec 2026: Abraham Heifets left the company in 2024 (Endpoints News) and founded WonderTx (YC S26), which has its own entry; he stays listed here as a co-founder."
+      "notes": "Checked 2026-08-14 in full financing sweep — no new round/exit found. Valuation source: Series B 2020. 15 Dec 2026: Abraham Heifets left the company in 2024 (Endpoints News) and founded WonderTx (YC S26), which has its own entry and is still listed here as a co-founder. 18 Dec 2026 (YC Winter 2015 sweep): added co-founder Alex Levy, COO from 2013 to 2018, who attended the University of Toronto; no degree was confirmed. The February 2025 Series C was corrected from $125M to $45M (Endpoints News), and the Gates Foundation was removed as an investor because one database shows its money as a $2.3M grant in 2020. Steve Worland has been CEO since February 2025."
     },
     "icon_url": "https://numerionlabs.ai/wp-content/uploads/2025/11/nl-logomark-512x512-1-300x300.png",
-    "capital_raised_usd": 318790000,
-    "capital_raised_display": "$319M"
+    "capital_raised_usd": 238790000,
+    "capital_raised_display": "$239M"
   },
   {
     "id": "nuvalence",
@@ -80823,7 +80839,7 @@
         "linkedin": "https://www.linkedin.com/in/vlaurenlee",
         "x_url": "",
         "wikipedia_url": "",
-        "bio": "Co-founder of Sage Care. Studied mechatronics engineering at the University of Waterloo, where Lee was on the student team behind BufferBox. Earlier co-founded Canvas Labs, also a YC company; joined Shopify in 2017 and became a VP of Product there.",
+        "bio": "Co-founder of Sage Care. Studied mechatronics engineering at the University of Waterloo, where Lee was on the student team behind BufferBox. Earlier co-founded Canvas Labs, a workplace bookmarking tool; joined Shopify in 2017 and became a VP of Product there.",
         "canadian_connection_type": "education",
         "canadian_institution": "University of Waterloo",
         "canadian_institutions": [
@@ -83929,7 +83945,11 @@
         "canadian_institutions": [
           "University of Toronto"
         ],
-        "canadian_city": "Toronto, ON"
+        "canadian_city": "Toronto, ON",
+        "photo_url": "https://cdn.prod.website-files.com/627d359d0e0aa265b7817bcf/66a94a0614c05e65ee5debbd_Brad%20Menezes.jpg",
+        "image_source_type": "company_website",
+        "image_source_page": "https://www.superblocks.com/about",
+        "image_last_checked_at": "2026-09-01T20:30:00Z"
       },
       {
         "id": "ran-ma",
@@ -84203,6 +84223,1353 @@
       ],
       "last_verified": "",
       "notes": "Found by the YC Summer 2015 (S'15) sweep. FOUNDER: Nilmi Senaratna, BS (2011) and MES (2012), Western University (the company's own team page, YC and public profile data). Co-founder Dan Rosa (American University), COO at first and CEO by 2020, has no known Canadian link and is omitted. CAP TABLE: the 2016 site footer names Oolu Inc., and archived copies from after 2017 carry the footer 'copyright: 2017 Oolu LLC'. Delaware's registry lists OOLU, INC. (file 5711625), incorporated March 17, 2015, and OOLU LLC (file 6386513), formed April 20, 2017; the LLC also has a legal entity identifier record giving Delaware. The LLC appears to have replaced the corporation before the Series A, which is inferred and not documented. A Delaware OOLU USA, INC. (2021) could not be tied to the company. No Canadian company of that name was found. HQ: left empty. The company was run from Dakar, Senegal, and no US office was found. STATUS: Ignite Power announced the acquisition on April 25, 2024. oolusolar.com now redirects to the buyer's site, so website is empty. FUNDING: the total is the sum of the published rounds and excludes angel investors in the 2015 seed and the 2018 Gaia Impact Fund investment, whose amounts were not published. Press at the Series B put the total at $11.7M (search snippets). A EUR 2.5M contract with the Beyond the Grid Fund for Africa (Burkina Faso, 2022) is not counted."
+    }
+  },
+  {
+    "id": "branch8",
+    "name": "Branch8",
+    "website": "https://branch8.com",
+    "description": "E-commerce services company working with brands in Asia-Pacific. It builds and runs online stores and customer data systems on platforms such as Shopify Plus, Adobe Commerce and Salesforce. It began with software that let merchants list and manage products across several online marketplaces from one place.",
+    "hq_city": "",
+    "hq_region": "",
+    "hq_country": "US",
+    "industry": "Enterprise",
+    "stage": "Pre-Seed",
+    "status": "Private",
+    "founding_year": 2015,
+    "yc_batch": "S'15",
+    "icon_url": "https://branch8.com/favicon.ico",
+    "founders": [
+      {
+        "id": "matt-li",
+        "name": "Matt Li",
+        "role": "Co-Founder & CEO",
+        "linkedin": "https://www.linkedin.com/in/mattcsli",
+        "x_url": "https://x.com/mattcsli",
+        "wikipedia_url": "",
+        "bio": "Co-founder and CEO of Branch8 (YC S15). Earned a Bachelor of Commerce in finance and economics from the University of Toronto in 2010, after attending Luther College High School in Regina. Previously a vice president at HSBC, and also a co-founder of the hiring company Second Talent.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Toronto",
+        "canadian_institutions": [
+          "University of Toronto",
+          "Luther College High School"
+        ],
+        "canadian_city": "Toronto, ON"
+      },
+      {
+        "id": "elton-chan",
+        "name": "Elton Chan",
+        "role": "Co-Founder (former CEO)",
+        "linkedin": "https://www.linkedin.com/in/eltonchan852",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Co-founder of Branch8 and its CEO when it launched in 2015. Studied chemistry at the University of Toronto, then worked as a consultant at Accenture and as head of electronics at Lazada. Now co-founder and CEO of the hiring company Second Talent.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Toronto",
+        "canadian_institutions": [
+          "University of Toronto"
+        ],
+        "canadian_city": "Toronto, ON"
+      },
+      {
+        "id": "tim-mak",
+        "name": "Tim Mak",
+        "role": "Co-Founder",
+        "linkedin": "https://www.linkedin.com/in/tim-mak-87489258",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Co-founder of Branch8, at the company from 2015 to 2018. Earned a Bachelor of Business Administration from the University of Toronto in 2010. Previously head of operations at Sino Process, and later its e-commerce manager.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Toronto",
+        "canadian_institutions": [
+          "University of Toronto"
+        ],
+        "canadian_city": "Toronto, ON"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2015",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 120000,
+        "amount_display": "$120K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Y Combinator"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.ycombinator.com/companies/branch8"
+        ],
+        "notes": "Standard YC deal (Summer 2015 batch)."
+      }
+    ],
+    "capital_raised_usd": 120000,
+    "capital_raised_display": "$120K",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.ycombinator.com/companies/branch8",
+        "https://branch8.com/posts/hong-kong-supplement-brand-distributor-to-dtc-12-month-case-study",
+        "https://techcrunch.com/2015/08/11/branch8/",
+        "https://foundertrace.com/founders/matt-li/",
+        "https://foundertrace.com/founders/elton-chan/",
+        "https://me.sh/profile/matt-li",
+        "https://www.amasia.vc/branch8",
+        "http://web.archive.org/web/20160125155633/http://www.branch8.com:80/contact",
+        "http://web.archive.org/web/20210925042512/https://www.branch8.com/copy-of-privacy-policy",
+        "https://icis.corp.delaware.gov/ecorp/entitysearch/NameSearch.aspx",
+        "https://data.cr.gov.hk/cr/api/api/v1/api_builder/json/local/search"
+      ],
+      "last_verified": "",
+      "notes": "Found by the YC Summer 2015 (S'15) sweep. FOUNDER: three co-founders studied at the University of Toronto. Matt Li: BCom in finance and economics, 2006-2010 (Branch8's own author page, YC and public profile data), after Luther College High School, 2003-2006, taken to be the school in Regina. Tim Mak: BBA, 2005-2010 (public profile data only); co-founder named by Crunchbase (search snippet), May 2015 to July 2018. Elton Chan: FounderTrace and public profile data list the university, the latter with chemistry as the field, but give no degree or dates, so the length of study is inferred. YC lists only Li. TechCrunch named Chan as CEO at launch and mentioned a CTO from Facebook and Microsoft, who was not identified. CAP TABLE: the US parent is inferred, not documented; added on the owner's decision. Delaware's registry lists BRANCH8, INC. (file 5759744), incorporated June 4, 2015. Hong Kong's registry lists BRANCH8 LIMITED (64849826), a private company incorporated on the same day, as YC's batch began. Signs that the Delaware company is the parent: the shared date, contact pages in 2015 and 2016 that list a US office first and Hong Kong as the international office, and Mak's profile naming Branch8, Inc. Against: the 2021 site footer names Branch8 Limited, and the current terms use Hong Kong law and name no entity. No shareholder record was seen. HQ: left empty. YC and the company give Hong Kong, and the San Jose, California office on the 2015-2016 contact pages does not appear on the current site. FUNDING: only the YC deal is itemised. Amasia lists a seed investment, now exited, with no amount. Seedtable (search snippet) puts Amasia and Catapult Ventures in the same $120K round as YC."
+    }
+  },
+  {
+    "id": "3dot",
+    "name": "3dot",
+    "website": "",
+    "description": "Startup from Y Combinator's Winter 2015 batch, since closed. No published source says what it made.",
+    "hq_city": "",
+    "hq_region": "",
+    "hq_country": "US",
+    "industry": "Consumer",
+    "stage": "Pre-Seed",
+    "status": "Inactive",
+    "founding_year": 2015,
+    "yc_batch": "W'15",
+    "icon_url": "",
+    "founders": [
+      {
+        "id": "euwyn-poon",
+        "name": "Euwyn Poon",
+        "role": "Co-Founder",
+        "linkedin": "https://www.linkedin.com/in/euwyn",
+        "x_url": "https://x.com/euwyn",
+        "wikipedia_url": "https://en.wikipedia.org/wiki/Euwyn_Poon",
+        "bio": "Euwyn Poon co-founded 3dot, then the scooter company Spin, which Ford bought in 2018, and is founder and CEO of Orbital. Poon grew up in Vancouver from age 10 and holds BS and JD degrees from Cornell.",
+        "canadian_connection_type": "birthplace",
+        "canadian_institution": "",
+        "canadian_institutions": [],
+        "canadian_city": "Vancouver, BC",
+        "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Euwyn_2020.png/330px-Euwyn_2020.png",
+        "image_source_type": "wikipedia",
+        "image_source_page": "https://en.wikipedia.org/wiki/Euwyn_Poon",
+        "image_last_checked_at": "2026-04-12T04:42:29Z"
+      },
+      {
+        "id": "wilkins-chung",
+        "name": "Wilkins Chung",
+        "role": "Co-Founder",
+        "linkedin": "https://www.linkedin.com/in/wwhchung",
+        "x_url": "https://x.com/wwhchung",
+        "wikipedia_url": "",
+        "bio": "Wilkins Chung co-founded 3dot, the Vancouver mobile game studio A Thinking Ape (YC W08), which Chung led as CEO and CTO, and the NFT platform Manifold. Chung earned a Bachelor of Applied Science in computer engineering at the University of Waterloo in 2005 and worked at Amazon.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Waterloo",
+        "canadian_institutions": [
+          "University of Waterloo"
+        ],
+        "canadian_city": "Waterloo, ON"
+      },
+      {
+        "id": "michael-douglas",
+        "name": "Michael Douglas",
+        "role": "Co-Founder",
+        "linkedin": "https://www.linkedin.com/in/mjd-eng/",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Michael Douglas co-founded 3dot after working as a software engineer at A Thinking Ape in Vancouver, and has since been an engineer at Meta and Instagram. Douglas earned a Bachelor of Science in computer science at the University of British Columbia.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of British Columbia",
+        "canadian_institutions": [
+          "University of British Columbia"
+        ],
+        "canadian_city": "Vancouver, BC"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2015",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 120000,
+        "amount_display": "$120K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Y Combinator"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.ycombinator.com/companies/3dot"
+        ],
+        "notes": "Standard YC deal (Winter 2015 batch)."
+      }
+    ],
+    "capital_raised_usd": 120000,
+    "capital_raised_display": "$120K",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.ycombinator.com/companies/3dot",
+        "http://web.archive.org/web/20160124102154/http://www.3dot.com/",
+        "https://icis.corp.delaware.gov/ecorp/entitysearch/NameSearch.aspx",
+        "https://ised-isde.canada.ca/cbr/srch/api/v1/search?q=3dot",
+        "https://foundertrace.com/founders/wilkins-chung/",
+        "https://foundertrace.com/founders/michael-douglas/",
+        "https://startupseoul.com/mentor-euwynpoon/",
+        "https://mixergy.com/interviews/spin-with-euwyn-poon/"
+      ],
+      "last_verified": "",
+      "notes": "Found by the YC Winter 2015 (W'15) sweep. FOUNDERS: Euwyn Poon, as already recorded under Orbital and Metro Labs (moved to Vancouver at age 10). Wilkins Chung (YC gives the name Wilkins Wing-Hei Chung), BASc in computer engineering, University of Waterloo, 2000-2005 (public profile data; YC lists the school). Chung's own profile does not mention 3dot; YC is the only source for that role. Michael Douglas, BSc in computer science, University of British Columbia, no dates (public profile data; YC lists the school). CAP TABLE: Delaware's registry lists 3DOT INC. (file 5669861), incorporated January 7, 2015, and no Canadian corporation of that name was found. 3dot is not an earlier name of Spin, whose corporation is Skinny Labs Inc. (file 5964196, February 2016). HQ: left empty. The company's 2016 site gave a San Francisco address that looks like a rented mailbox, and two of the founders came from a Vancouver company. YC's location and description (a think tank in Ljubljana, Slovenia) appear to belong to an unrelated firm. PRODUCT: not stated by any source. Poon's biography says YC backed Delta, an interest-bearing bitcoin account begun in 2014, which fits this batch, but neither the biography nor a Mixergy interview names 3dot, so the link is inferred and left out of the description; the Consumer label is a guess from these hints. Douglas's profile mentions mobile gaming experiments from June 2015. WEBSITE: 3dot.com no longer shows the company. STATUS: Inactive per YC. FUNDING: only the standard YC deal is recorded. Poon names the Winklevoss twins and Initialized Capital as Delta investors; no amount was found."
+    }
+  },
+  {
+    "id": "spin",
+    "name": "Spin",
+    "website": "https://www.spin.app",
+    "description": "Shared electric scooters and bikes for US cities and college campuses, rented through a phone app. It launched in 2017 with bikes that needed no docking station, switched to scooters in 2018 and was bought by Ford that November. It was later sold to TIER and then to Bird.",
+    "hq_city": "San Francisco",
+    "hq_region": "CA",
+    "hq_country": "US",
+    "industry": "Consumer",
+    "stage": "Series A",
+    "status": "Acquired",
+    "founding_year": 2016,
+    "yc_batch": "",
+    "icon_url": "https://cdn.prod.website-files.com/5fb2e4805a0ce7d06b38668e/614364dde011cd48214ed563_spin-webclip.png",
+    "founders": [
+      {
+        "id": "euwyn-poon",
+        "name": "Euwyn Poon",
+        "role": "Co-Founder & former President",
+        "linkedin": "https://www.linkedin.com/in/euwyn",
+        "x_url": "https://x.com/euwyn",
+        "wikipedia_url": "https://en.wikipedia.org/wiki/Euwyn_Poon",
+        "bio": "Euwyn Poon co-founded Spin, the scooter and bike rental company Ford bought in 2018, and stayed until 2022. Poon is founder and CEO of Orbital, grew up in Vancouver from age 10 and holds BS and JD degrees from Cornell.",
+        "canadian_connection_type": "birthplace",
+        "canadian_institution": "",
+        "canadian_institutions": [],
+        "canadian_city": "Vancouver, BC",
+        "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Euwyn_2020.png/330px-Euwyn_2020.png",
+        "image_source_type": "wikipedia",
+        "image_source_page": "https://en.wikipedia.org/wiki/Euwyn_Poon",
+        "image_last_checked_at": "2026-04-12T04:42:29Z"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2017-05-25",
+        "round": "Series A",
+        "kind": "funding",
+        "amount_usd": 8000000,
+        "amount_display": "$8M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Grishin Robotics"
+        ],
+        "other_investors": [
+          "Exponent.VC",
+          "CRCM Ventures",
+          "Matt Brezina",
+          "Charlie Cheever"
+        ],
+        "source_urls": [
+          "https://techcrunch.com/2017/05/25/spin-raises-8-million-as-bike-sharing-battle-heats-up-in-the-us/"
+        ],
+        "notes": ""
+      },
+      {
+        "date": "2018-11-07",
+        "round": "Acquired",
+        "kind": "event",
+        "amount_usd": 100000000,
+        "amount_display": "$100M",
+        "valuation_usd": 100000000,
+        "valuation_display": "$100M",
+        "lead_investors": [],
+        "other_investors": [],
+        "source_urls": [
+          "https://techcrunch.com/2018/11/07/ford-buys-electric-scooter-startup-spin/",
+          "https://news.crunchbase.com/venture/ford-pursues-mobility-smorgasbord-goal-with-40m-acquisition-of-scooter-startup-spin/",
+          "https://www.npr.org/2018/11/16/668189361/why-ford-is-getting-into-the-scooter-business"
+        ],
+        "notes": "Acquired by Ford. The price is press-reported, not confirmed by either company: a source told Axios the total was close to $100M, after Axios first reported about $40M, and a Wall Street Journal figure of $80-90M is cited by Wikipedia. Ford sold Spin to TIER Mobility in March 2022 on undisclosed terms, and TIER sold it to Bird Global in September 2023 for $19M.",
+        "acquirer": "Ford"
+      }
+    ],
+    "capital_raised_usd": 8000000,
+    "capital_raised_display": "$8M",
+    "metadata": {
+      "valuation_usd": 100000000,
+      "valuation_display": "$100M",
+      "valuation_type": "acquisition",
+      "valuation_as_of": "2018-11",
+      "valuation_source_url": "https://techcrunch.com/2018/11/07/ford-buys-electric-scooter-startup-spin/",
+      "sources": [
+        "https://www.spin.app",
+        "https://techcrunch.com/2017/01/25/spin-wants-to-bring-dock-less-bike-sharing-to-the-us/",
+        "https://techcrunch.com/2017/05/25/spin-raises-8-million-as-bike-sharing-battle-heats-up-in-the-us/",
+        "https://techcrunch.com/2018/11/07/ford-buys-electric-scooter-startup-spin/",
+        "https://news.crunchbase.com/venture/ford-pursues-mobility-smorgasbord-goal-with-40m-acquisition-of-scooter-startup-spin/",
+        "https://www.npr.org/2018/11/16/668189361/why-ford-is-getting-into-the-scooter-business",
+        "https://techcrunch.com/2022/03/02/tier-mobility-acquires-spin-from-ford-marking-entry-into-north-america/",
+        "https://electricautonomy.ca/automakers/micro-mobility/2023-09-22/bird-spin-micro-mobility-acquisition/",
+        "https://techcrunch.com/2026/12/02/uber-rival-bolt-to-acquire-bird-and-spin-assets-in-north-america-expansion/",
+        "https://mixergy.com/interviews/spin-with-euwyn-poon/",
+        "https://startupseoul.com/mentor-euwynpoon/",
+        "https://en.wikipedia.org/wiki/Spin_(company)",
+        "https://icis.corp.delaware.gov/ecorp/entitysearch/NameSearch.aspx"
+      ],
+      "last_verified": "",
+      "notes": "Found by the YC Winter 2015 (W'15) sweep as a later company of 3dot co-founder Euwyn Poon. Spin itself was not in YC. FOUNDER: Euwyn Poon, as already recorded under Orbital and Metro Labs. Poon was born in Singapore and moved to Canada at age 10, so the birthplace label carried over from those entries is not exact. Co-founders Derrick Ko and Zaizhuang Cheng have no known Canadian link (public profile data) and are not listed. CAP TABLE: the legal entity is Skinny Labs Inc., which Delaware's registry lists as file 5964196, incorporated February 15, 2016. HQ: San Francisco, per the press at launch and at the sale to Ford. STATUS: one acquisition row is kept, for the sale of the startup to Ford (November 7, 2018). Later owners: TIER Mobility (March 2, 2022, terms undisclosed, Ford kept a strategic investment) and Bird Global (September 2023, $19M). Bird entered Chapter 11 in December 2023; its assets went to MidCap and Obelysk in a deal valued at $145M, and Third Lane Mobility became the parent of Bird and Spin. On December 2, 2026 Bolt agreed to buy selected North American markets and the rider apps and technology; the price was not disclosed. FUNDING: $8M in total, confirmed by TechCrunch and Crunchbase News. A $125M security token offering planned in 2018 is not counted. VALUATION: the reported Ford price; the latest known sale price is the $19M paid by Bird."
+    }
+  },
+  {
+    "id": "buildscience",
+    "name": "BuildScience",
+    "website": "",
+    "description": "Software that connected the separate control systems in large commercial buildings, such as heating, lighting and security, so that managers could run them from one place and cut energy use. It was used in a Class A office tower in Toronto. The company is no longer operating.",
+    "hq_city": "Mountain View",
+    "hq_region": "CA",
+    "hq_country": "US",
+    "industry": "Enterprise",
+    "stage": "Pre-Seed",
+    "status": "Inactive",
+    "founding_year": 2014,
+    "yc_batch": "W'15",
+    "icon_url": "",
+    "founders": [
+      {
+        "id": "ritesh-patel",
+        "name": "Ritesh Patel",
+        "role": "Co-Founder",
+        "linkedin": "https://www.linkedin.com/in/xitijpatel/",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Ritesh Patel co-founded BuildScience and later worked at Instagram. Patel earned a bachelor's degree in electrical engineering at the University of Waterloo and a Master of Science in medical biophysics at the University of Toronto.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Waterloo",
+        "canadian_institutions": [
+          "University of Waterloo",
+          "University of Toronto"
+        ],
+        "canadian_city": "Waterloo, ON"
+      },
+      {
+        "id": "jaimal-soni",
+        "name": "Jaimal Soni",
+        "role": "Co-Founder",
+        "linkedin": "https://www.linkedin.com/in/jaimal-soni",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Jaimal Soni co-founded BuildScience and led its product, then worked at Segment and Twilio, and is co-founder and CEO of Insight Health. Soni earned bachelor's and master's degrees in electrical engineering at the University of Waterloo.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Waterloo",
+        "canadian_institutions": [
+          "University of Waterloo"
+        ],
+        "canadian_city": "Waterloo, ON"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2015",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 120000,
+        "amount_display": "$120K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Y Combinator"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.ycombinator.com/companies/buildscience"
+        ],
+        "notes": "Standard YC deal (Winter 2015 batch)."
+      }
+    ],
+    "capital_raised_usd": 120000,
+    "capital_raised_display": "$120K",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.ycombinator.com/companies/buildscience",
+        "http://web.archive.org/web/20150310013507/http://buildscience.com:80/",
+        "https://techcrunch.com/2015/03/10/yc-backed-buildsciences-platform-ties-hardware-systems-together-in-big-office-buildings/",
+        "https://icis.corp.delaware.gov/ecorp/entitysearch/NameSearch.aspx",
+        "https://ised-isde.canada.ca/cbr/srch/api/v1/search?q=buildscience",
+        "https://foundertrace.com/founders/jaimal-soni/",
+        "https://www.insighthealth.ai/about-us"
+      ],
+      "last_verified": "",
+      "notes": "Found by the YC Winter 2015 (W'15) sweep. FOUNDERS: Ritesh Patel, bachelor's in electrical engineering, University of Waterloo, 2003-2008, and MSc in medical biophysics, University of Toronto, 2009-2012 (public profile data; YC lists both schools). Jaimal Soni, BASc 2008 and MASc 2010 in electrical engineering, University of Waterloo (public profile data; Soni's page at Insight Health confirms both degrees). YC lists only Patel; TechCrunch names Soni as co-founder. CAP TABLE: the 2015 site names BuildScience, Inc. Delaware's registry lists BUILDSCIENCE INC. (file 5664092), incorporated December 24, 2014, and no Canadian corporation of that name was found. HQ: Mountain View, per the company's 2015 site; YC gives Niagara Falls, NY. STATUS: YC still says Active, but buildscience.com no longer responds and Soni left in August 2015, so Inactive is inferred. ICON: YC's copy of the logo is a wide wordmark that cannot be read at icon size. FUNDING: only the standard YC deal was found."
+    }
+  },
+  {
+    "id": "insight-health",
+    "name": "Insight Health",
+    "website": "https://www.insighthealth.ai",
+    "description": "AI agents for medical practices. They call and text patients for intake and follow-up, read incoming faxes and referrals, book appointments and write up visit notes, working with the electronic health record the practice already uses.",
+    "hq_city": "Austin",
+    "hq_region": "TX",
+    "hq_country": "US",
+    "industry": "Health",
+    "stage": "Series A",
+    "status": "Private",
+    "founding_year": 2023,
+    "yc_batch": "",
+    "icon_url": "https://cdn.prod.website-files.com/6799c9df42ab4b722ef66675/67a0f667a2f7820c979f5742_Webclip.png",
+    "founders": [
+      {
+        "id": "jaimal-soni",
+        "name": "Jaimal Soni",
+        "role": "Co-Founder & CEO",
+        "linkedin": "https://www.linkedin.com/in/jaimal-soni",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Jaimal Soni is co-founder and CEO of Insight Health. Soni earlier co-founded BuildScience (YC W15) and held sales engineering and product roles at Segment and Twilio, and earned bachelor's and master's degrees in electrical engineering at the University of Waterloo.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Waterloo",
+        "canadian_institutions": [
+          "University of Waterloo"
+        ],
+        "canadian_city": "Waterloo, ON"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2025-06-25",
+        "round": "Seed",
+        "kind": "funding",
+        "amount_usd": 4600000,
+        "amount_display": "$4.6M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [
+          "Kindred Ventures"
+        ],
+        "source_urls": [
+          "https://kindredventures.com/announcement/insight-health-x-kindredventures/"
+        ],
+        "notes": "Reported by Fierce Healthcare, seen as a search snippet only. Kindred Ventures announced its investment the same day without an amount. No lead was confirmed."
+      },
+      {
+        "date": "2026-04-03",
+        "round": "Series A",
+        "kind": "funding",
+        "amount_usd": 11000000,
+        "amount_display": "$11M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Standard Capital"
+        ],
+        "other_investors": [
+          "Pear VC",
+          "Kindred Ventures",
+          "Eudemian",
+          "ElevenLabs",
+          "43"
+        ],
+        "source_urls": [
+          "https://www.thesaasnews.com/news/insight-health-raises-11-million-series-a/",
+          "https://pulse2.com/insight-health-11-million-raised-for-ai-clinical-agent-platform-tackling-healthcare-administrative-burden/"
+        ],
+        "notes": ""
+      }
+    ],
+    "capital_raised_usd": 15600000,
+    "capital_raised_display": "$15.6M",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.insighthealth.ai",
+        "https://www.insighthealth.ai/about-us",
+        "https://www.insighthealth.ai/terms-of-use",
+        "https://icis.corp.delaware.gov/ecorp/entitysearch/NameSearch.aspx",
+        "https://www.thesaasnews.com/news/insight-health-raises-11-million-series-a/",
+        "https://pulse2.com/insight-health-11-million-raised-for-ai-clinical-agent-platform-tackling-healthcare-administrative-burden/",
+        "https://kindredventures.com/announcement/insight-health-x-kindredventures/",
+        "https://foundertrace.com/founders/jaimal-soni/"
+      ],
+      "last_verified": "",
+      "notes": "Found by the YC Winter 2015 (W'15) sweep as a later company of BuildScience co-founder Jaimal Soni. It was not in YC. FOUNDER: Jaimal Soni, BASc 2008 and MASc 2010 in electrical engineering, University of Waterloo (public profile data; the company's site confirms both degrees). Co-founders Saran Siva (Penn State), Pankaj Gore (Virginia, Washington University) and Eric Stecker (Wisconsin, Michigan) have no known Canadian link and are not listed. CAP TABLE: the terms, privacy policy and site footer name Insight Health AI, Inc., which Delaware's registry lists as file 7618515, incorporated August 23, 2023. HQ: Austin, per The SaaS News; the company publishes only an Austin PO box. FUNDING: the $11M Series A is confirmed by two opened reports. The $4.6M seed rests on a Fierce Healthcare search snippet, and its date is the date of that report."
+    }
+  },
+  {
+    "id": "giveffect",
+    "name": "Giveffect",
+    "website": "https://www.giveffect.com",
+    "description": "Software that nonprofits use to raise money and keep track of donors. It brings online donations, events, volunteers, memberships, grants and a donor database into one system. It began in Toronto in 2012 as a crowdfunding site for charities.",
+    "hq_city": "New York",
+    "hq_region": "NY",
+    "hq_country": "US",
+    "industry": "Enterprise",
+    "stage": "Pre-Seed",
+    "status": "Private",
+    "founding_year": 2012,
+    "yc_batch": "W'15",
+    "icon_url": "https://www.giveffect.com/favicon.png",
+    "founders": [
+      {
+        "id": "anisa-mirza",
+        "name": "Anisa Mirza",
+        "role": "Co-Founder & former CEO",
+        "linkedin": "https://www.linkedin.com/in/anisa-mirza-2781a045/",
+        "x_url": "https://x.com/theanisamirza",
+        "wikipedia_url": "",
+        "bio": "Anisa Mirza co-founded Giveffect and was its CEO until 2020, then founded Litnerd, a reading and writing club for kids. Mirza was born in Canada, earned a bachelor's degree at McMaster University and worked in Hamilton's nonprofit sector before starting Giveffect.",
+        "canadian_connection_type": "birthplace_education",
+        "canadian_institution": "McMaster University",
+        "canadian_institutions": [
+          "McMaster University"
+        ],
+        "canadian_city": "Hamilton, ON"
+      },
+      {
+        "id": "allan-shin",
+        "name": "Allan Shin",
+        "role": "Co-Founder & CPO",
+        "linkedin": "https://www.linkedin.com/in/allanshin",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Allan Shin is co-founder and chief product officer of Giveffect and earlier co-founded Suitebase. Shin earned a Bachelor of Applied Science in computer engineering at the University of Waterloo and designed chips and on-screen displays at Genesis Microchip.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Waterloo",
+        "canadian_institutions": [
+          "University of Waterloo"
+        ],
+        "canadian_city": "Waterloo, ON"
+      },
+      {
+        "id": "kevin-shin",
+        "name": "Kevin Shin",
+        "role": "Co-Founder & COO",
+        "linkedin": "https://www.linkedin.com/in/kevinshinobi",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Kevin Shin co-founded Giveffect as chief operating officer and earlier co-founded Suitebase. Shin earned a Bachelor of Applied Science in computer engineering at the University of Waterloo and worked on compilers at IBM.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Waterloo",
+        "canadian_institutions": [
+          "University of Waterloo"
+        ],
+        "canadian_city": "Waterloo, ON"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2015",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 120000,
+        "amount_display": "$120K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Y Combinator"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.ycombinator.com/companies/giveffect"
+        ],
+        "notes": "Standard YC deal (Winter 2015 batch)."
+      }
+    ],
+    "capital_raised_usd": 120000,
+    "capital_raised_display": "$120K",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.giveffect.com",
+        "https://www.ycombinator.com/companies/giveffect",
+        "https://www.giveffect.com/privacy-policy",
+        "http://web.archive.org/web/20150205021800/http://www.giveffect.com:80/about",
+        "https://techcrunch.com/2015/02/10/giveffect-nonprofits/",
+        "https://www.cbc.ca/news/science/charity-crowdfunding-site-launched-by-toronto-firm-1.1337335",
+        "https://betakit.com/crowdfunding-for-charities-do-you-giveffect/",
+        "https://icis.corp.delaware.gov/ecorp/entitysearch/NameSearch.aspx",
+        "https://ised-isde.canada.ca/cbr/srch/api/v1/search?q=giveffect",
+        "https://foundertrace.com/founders/allan-shin/",
+        "https://foundertrace.com/founders/kevin-shin/"
+      ],
+      "last_verified": "",
+      "notes": "Found by the YC Winter 2015 (W'15) sweep. FOUNDERS: Anisa Mirza, as already recorded under Litnerd (McMaster University); co-founder and CEO from October 2012 to May 2020 (public profile data). YC omits Mirza, but the company's 2015 site, TechCrunch, CBC and BetaKit all name three co-founders. Allan Shin and Kevin Shin, each BASc in computer engineering, University of Waterloo, no dates (public profile data; the 2015 site and YC agree). Their titles come from the 2015 site and YC; the current CEO was not established. CAP TABLE: the privacy policy names Giveffect, Inc. and the terms use New York law. Delaware's registry lists GIVEFFECT INC. (file 5670228), incorporated January 8, 2015. The original company, Giveffect Incorporated (federal, 834230-0, Toronto, 2012), is still on the register, with returns overdue and a notice of intent to dissolve. Its control filing, confirmed in November 2025, lists Allan and Kevin Shin as direct holders. No document says how the two companies are related, so the US parent is inferred. HQ: New York, per YC and the privacy policy; the address there looks like a rented mailbox, and the careers page accepts staff only in NY, NJ, GA or CA. FUNDING: only the standard YC deal was confirmed. Database search snippets conflict: $8.83M, including an $8.7M seed dated January 2017, $9.2M, or only $120K. None could be verified."
+    }
+  },
+  {
+    "id": "groupahead",
+    "name": "GroupAhead",
+    "website": "",
+    "description": "Mobile apps for membership organizations such as clubs, schools and professional associations. Each group got its own branded app for messages, events, photos and a member directory. The service has shut down.",
+    "hq_city": "San Francisco",
+    "hq_region": "CA",
+    "hq_country": "US",
+    "industry": "Enterprise",
+    "stage": "Seed",
+    "status": "Inactive",
+    "founding_year": 2013,
+    "yc_batch": "W'15",
+    "icon_url": "https://bookface-images.s3.amazonaws.com/small_logos/fc62c7f765811725a1be28fa2f60f0afdf21ab3c.png",
+    "founders": [
+      {
+        "id": "brian-glick",
+        "name": "Brian Glick",
+        "role": "Co-Founder & CEO",
+        "linkedin": "https://www.linkedin.com/in/brianglick",
+        "x_url": "https://x.com/brianglick",
+        "wikipedia_url": "",
+        "bio": "Brian Glick co-founded GroupAhead and led it as CEO after working as a product manager at YouTube and Google, and later worked in product at Facebook and Shopify. Glick earned a Bachelor of Mathematics in computer science at the University of Waterloo.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Waterloo",
+        "canadian_institutions": [
+          "University of Waterloo"
+        ],
+        "canadian_city": "Waterloo, ON"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2015-02-04",
+        "round": "Seed",
+        "kind": "funding",
+        "amount_usd": 500000,
+        "amount_display": "~$500K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [
+          "Y Combinator",
+          "Chad Hurley",
+          "Steve Chen",
+          "Arjun Sethi"
+        ],
+        "source_urls": [
+          "https://techcrunch.com/2015/02/04/groupahead-gives-member-based-organizations-their-own-mobile-app/",
+          "http://web.archive.org/web/20150207082314/http://www.groupahead.com:80/about-us"
+        ],
+        "notes": "Just under $500K, per TechCrunch. The round closed shortly before the Winter 2015 batch and YC is named as a backer, so the standard YC deal is not listed separately. No lead was named. The date is that of the report."
+      }
+    ],
+    "capital_raised_usd": 500000,
+    "capital_raised_display": "$500K",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.ycombinator.com/companies/groupahead",
+        "http://web.archive.org/web/20150207082314/http://www.groupahead.com:80/about-us",
+        "http://web.archive.org/web/20210728051234/https://groupahead.com/",
+        "https://techcrunch.com/2015/02/04/groupahead-gives-member-based-organizations-their-own-mobile-app/",
+        "https://icis.corp.delaware.gov/ecorp/entitysearch/NameSearch.aspx",
+        "https://foundertrace.com/founders/brian-glick/"
+      ],
+      "last_verified": "",
+      "notes": "Found by the YC Winter 2015 (W'15) sweep. FOUNDER: Brian Glick, BMath, Honours Computer Science, University of Waterloo, no dates (public profile data; YC lists the school). Co-founder Julian Frumar (University of New South Wales) has no known Canadian link and is not listed. CAP TABLE: the archived site names GroupAhead Inc. Delaware's registry lists GROUPAHEAD, INC. (file 5441211), incorporated December 2, 2013, and no Canadian corporation of that name was found. HQ: San Francisco, per the company's 2015 site. WEBSITE: groupahead.com carried a closing notice by July 2021; the domain later showed an unrelated gambling page and now returns an error, so it is left empty. FUNDING: one seed round of just under $500K that includes YC. Search snippets give totals of $880K and $995K, not verified."
+    }
+  },
+  {
+    "id": "mezmo",
+    "name": "Mezmo",
+    "website": "https://www.mezmo.com",
+    "description": "Software that collects, searches and routes the logs and other data that applications produce, so engineers can find and fix problems. It was called LogDNA until May 2022. Newer products let AI agents investigate outages, with rules on what they may change.",
+    "hq_city": "San Jose",
+    "hq_region": "CA",
+    "hq_country": "US",
+    "industry": "Enterprise",
+    "stage": "Series D",
+    "status": "Private",
+    "founding_year": 2015,
+    "yc_batch": "W'15",
+    "icon_url": "https://cdn.prod.website-files.com/626ad01a9cdb24810e68c024/68daab6373fa3a84666303bd_favicon-mezmo-256.png",
+    "founders": [
+      {
+        "id": "chris-nguyen",
+        "name": "Chris Nguyen",
+        "role": "Co-Founder & former CEO",
+        "linkedin": "https://www.linkedin.com/in/christophernguyen",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Chris Nguyen co-founded LogDNA, now Mezmo, and was its CEO until 2020, after co-founding JobLoft and TeamSave. Nguyen is co-founder of Minicart and earned a Bachelor of Commerce in information technology at Ryerson University, now Toronto Metropolitan University.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "Ryerson University",
+        "canadian_institutions": [
+          "Ryerson University"
+        ],
+        "canadian_city": "Toronto, ON"
+      },
+      {
+        "id": "lee-liu",
+        "name": "Lee Liu",
+        "role": "Co-Founder & former CTO",
+        "linkedin": "https://www.linkedin.com/in/leeliu",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Lee Liu co-founded LogDNA, now Mezmo, and was its CTO until 2022, after co-founding JobLoft and TeamSave. Liu is co-founder of Minicart and earned a Bachelor of Commerce in information technology management at Ryerson University, now Toronto Metropolitan University.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "Ryerson University",
+        "canadian_institutions": [
+          "Ryerson University"
+        ],
+        "canadian_city": "Toronto, ON"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2015",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 120000,
+        "amount_display": "$120K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Y Combinator"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.ycombinator.com/companies/mezmo"
+        ],
+        "notes": "Standard YC deal (Winter 2015 batch)."
+      },
+      {
+        "date": "2016-07-20",
+        "round": "Seed",
+        "kind": "funding",
+        "amount_usd": 1300000,
+        "amount_display": "$1.3M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Initialized Capital"
+        ],
+        "other_investors": [
+          "Jaan Tallinn",
+          "Tamares Group"
+        ],
+        "source_urls": [
+          "https://betakit.com/logdna-raises-1-6-million-cad-to-become-the-apple-of-logging-systems/",
+          "https://betakit.com/canadian-founded-logdna-closes-9-million-cad-series-a/"
+        ],
+        "notes": "As LogDNA. BetaKit gives C$1.6M; the US$1.3M figure is from a VentureBeat search snippet."
+      },
+      {
+        "date": "2017-11-06",
+        "round": "Series A",
+        "kind": "funding",
+        "amount_usd": 7000000,
+        "amount_display": "$7M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Initialized Capital"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://siliconangle.com/2017/11/06/reddit-co-founders-venture-capital-fund-bets-7m-logdna/",
+          "https://betakit.com/canadian-founded-logdna-closes-9-million-cad-series-a/"
+        ],
+        "notes": "As LogDNA. A VentureBeat search snippet gives $6.7M."
+      },
+      {
+        "date": "2018-12-11",
+        "round": "Series B",
+        "kind": "funding",
+        "amount_usd": 25000000,
+        "amount_display": "$25M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Emergence Capital"
+        ],
+        "other_investors": [
+          "Initialized Capital",
+          "YC Continuity",
+          "Providence Equity"
+        ],
+        "source_urls": [
+          "https://siliconangle.com/2018/12/11/application-monitoring-startup-logdna-lands-25m-series-b-round/"
+        ],
+        "notes": "As LogDNA."
+      },
+      {
+        "date": "2020-07-09",
+        "round": "Series C",
+        "kind": "funding",
+        "amount_usd": 25000000,
+        "amount_display": "$25M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Emergence Capital"
+        ],
+        "other_investors": [
+          "Initialized Capital",
+          "Providence Equity",
+          "TI Platform Management",
+          "Radianx Capital",
+          "Top Tier Capital",
+          "Trend Forward Capital"
+        ],
+        "source_urls": [
+          "https://techcrunch.com/2020/07/09/logdna-announces-25m-series-c-investment-and-new-ceo/"
+        ],
+        "notes": "As LogDNA. Total raised given as $60M."
+      },
+      {
+        "date": "2021-12-06",
+        "round": "Series D",
+        "kind": "funding",
+        "amount_usd": 50000000,
+        "amount_display": "$50M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "NightDragon"
+        ],
+        "other_investors": [
+          "Emergence Capital",
+          "Initialized Capital"
+        ],
+        "source_urls": [
+          "https://www.thesaasnews.com/news/logdna-raises-50-million-in-series-d/"
+        ],
+        "notes": "As LogDNA. VentureBeat put the total raised at $110M (search snippet). The valuation was not disclosed."
+      }
+    ],
+    "capital_raised_usd": 108420000,
+    "capital_raised_display": "$108.42M",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.mezmo.com",
+        "https://www.mezmo.com/terms-of-service",
+        "https://www.mezmo.com/about",
+        "https://www.ycombinator.com/companies/mezmo",
+        "https://icis.corp.delaware.gov/ecorp/entitysearch/NameSearch.aspx",
+        "https://betakit.com/logdna-raises-1-6-million-cad-to-become-the-apple-of-logging-systems/",
+        "https://betakit.com/canadian-founded-logdna-closes-9-million-cad-series-a/",
+        "https://siliconangle.com/2017/11/06/reddit-co-founders-venture-capital-fund-bets-7m-logdna/",
+        "https://siliconangle.com/2018/12/11/application-monitoring-startup-logdna-lands-25m-series-b-round/",
+        "https://techcrunch.com/2020/07/09/logdna-announces-25m-series-c-investment-and-new-ceo/",
+        "https://www.thesaasnews.com/news/logdna-raises-50-million-in-series-d/",
+        "https://www.emcap.com/thoughts/a-multi-cloud-future-our-investment-in-logdna",
+        "https://foundertrace.com/founders/chris-nguyen/",
+        "https://foundertrace.com/founders/lee-liu/"
+      ],
+      "last_verified": "",
+      "notes": "Found by the YC Winter 2015 (W'15) sweep. FOUNDERS: Chris Nguyen, BCom in information technology, Ryerson University, 2001-2005, and Lee Liu, BCom (co-op) in information technology management, Ryerson University, 2001-2006 (public profile data; BetaKit calls both Ryerson graduates). No third co-founder is named by YC, BetaKit or Emergence. Tucker Callaway has been CEO since July 2020. CAP TABLE: the terms name Mezmo, Inc., a Delaware corporation. Delaware's registry lists it as file 5326202, incorporated April 29, 2013, before LogDNA existed; it is probably the founders' earlier Answerbook company renamed, which is inferred. HQ: San Jose, the principal place of business given in the terms, though the address looks like a rented mailbox; YC gives San Francisco. FOUNDING YEAR: 2015, per YC; LogDNA launched in February 2016. FUNDING: announced rounds and the YC deal come to $108.42M. LogDNA's own total after the Series C ($60M, per TechCrunch) is $1.58M above the rounds to that date, and VentureBeat's $110M after the Series D (search snippet) leaves the same gap. The gap may only be rounding, so it is not counted. Another search snippet gives $115.4M, not verified. No later round, valuation or sale was found through December 2026."
+    }
+  },
+  {
+    "id": "minicart",
+    "name": "Minicart",
+    "website": "https://minicart.com",
+    "description": "Online store builder for people who sell handmade goods, collectibles and other small-batch products. AI assistants set up the store, write social posts, answer customer questions and prepare shipping labels, and ask the owner to approve the important steps.",
+    "hq_city": "San Jose",
+    "hq_region": "CA",
+    "hq_country": "US",
+    "industry": "AI",
+    "stage": "Seed",
+    "status": "Private",
+    "founding_year": 2025,
+    "yc_batch": "",
+    "icon_url": "https://static.minicart.com/template/latest/apple-touch-icon.png",
+    "founders": [
+      {
+        "id": "chris-nguyen",
+        "name": "Chris Nguyen",
+        "role": "Co-Founder",
+        "linkedin": "https://www.linkedin.com/in/christophernguyen",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Chris Nguyen is co-founder of Minicart. Nguyen earlier co-founded JobLoft, TeamSave and LogDNA, now Mezmo (YC W15), and earned a Bachelor of Commerce in information technology at Ryerson University, now Toronto Metropolitan University.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "Ryerson University",
+        "canadian_institutions": [
+          "Ryerson University"
+        ],
+        "canadian_city": "Toronto, ON"
+      },
+      {
+        "id": "lee-liu",
+        "name": "Lee Liu",
+        "role": "Co-Founder",
+        "linkedin": "https://www.linkedin.com/in/leeliu",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Lee Liu is co-founder of Minicart. Liu earlier co-founded JobLoft, TeamSave and LogDNA, now Mezmo (YC W15), and earned a Bachelor of Commerce in information technology management at Ryerson University, now Toronto Metropolitan University.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "Ryerson University",
+        "canadian_institutions": [
+          "Ryerson University"
+        ],
+        "canadian_city": "Toronto, ON"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "",
+        "round": "Seed",
+        "kind": "funding",
+        "amount_usd": null,
+        "amount_display": "Undisclosed",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [
+          "Fika Ventures",
+          "Soma Capital",
+          "Alumni Ventures",
+          "UpHonest Capital",
+          "Oyster Ventures",
+          "Fjor",
+          "Elad Gil",
+          "Garry Tan",
+          "Jack Altman",
+          "Qasar Younis",
+          "Alex Haro",
+          "Jason Warner",
+          "John Kim"
+        ],
+        "source_urls": [
+          "https://minicart.com/about"
+        ],
+        "notes": "Amount and date not published. The investors are those shown on Minicart's site. A Crunchbase search snippet lists a seed round for Neurox with Soma Capital, Fika Ventures, Elad Gil and Alumni Ventures, so some or all of the money may predate Minicart."
+      }
+    ],
+    "capital_raised_usd": null,
+    "capital_raised_display": "",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://minicart.com",
+        "https://minicart.com/about",
+        "https://minicart.com/terms",
+        "https://minicart.com/privacy",
+        "https://icis.corp.delaware.gov/ecorp/entitysearch/NameSearch.aspx",
+        "https://ised-isde.canada.ca/cbr/srch/api/v1/search?q=neurox",
+        "https://foundertrace.com/founders/chris-nguyen/",
+        "https://foundertrace.com/founders/lee-liu/"
+      ],
+      "last_verified": "",
+      "notes": "Found by the YC Winter 2015 (W'15) sweep as a later company of Mezmo founders Chris Nguyen and Lee Liu. Minicart itself was not in YC. FOUNDERS: as recorded under Mezmo (Ryerson University). CAP TABLE: the terms name Neurox, Inc., doing business as Minicart, under Delaware law. Delaware's registry lists NEUROX INC. (file 5645265), dated March 24, 2021; that it is this company is inferred from the name. A federal Canadian Neurox Inc. (East Gwillimbury, Ontario, December 2024) and Neurox technologies inc. (Concord, Ontario, 2025) show no link to these founders. HQ: San Jose, the mailing address in the terms, which looks like a rented mailbox; the site says San Francisco Bay Area. FOUNDING YEAR: 2025, when both founders' profiles start Minicart; the company behind it, Neurox, earlier made GPU monitoring software, per search snippets. FUNDING: investors are named on the site, but no amount was found."
+    }
+  },
+  {
+    "id": "resolve",
+    "name": "Resolve",
+    "website": "https://www.resolvebim.com",
+    "description": "Software that lets construction teams open very large 3D building models on a VR headset or an iPad, check designs together and answer questions on site. It works with Autodesk and Procore. The company was formerly called InsiteVR.",
+    "hq_city": "New York",
+    "hq_region": "NY",
+    "hq_country": "US",
+    "industry": "Enterprise",
+    "stage": "Seed",
+    "status": "Private",
+    "founding_year": 2014,
+    "yc_batch": "W'15",
+    "icon_url": "https://cdn.prod.website-files.com/6944b77e6e6e77b07879dee5/6966877f5a22d0149dfbdb61_Icon%20-%20Electric%20Blue.png",
+    "founders": [
+      {
+        "id": "russell-varriale",
+        "name": "Russell Varriale",
+        "role": "Co-Founder & COO",
+        "linkedin": "https://www.linkedin.com/in/russellvarriale",
+        "x_url": "https://x.com/RussellVarriale",
+        "wikipedia_url": "",
+        "bio": "Russell Varriale is co-founder and COO of Resolve, formerly InsiteVR. Varriale studied philosophy and astronomy at McGill University in 2009-2010, then completed a bachelor's degree in philosophy at Columbia University.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "McGill University",
+        "canadian_institutions": [
+          "McGill University"
+        ],
+        "canadian_city": "Montreal, QC"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2016-08-19",
+        "round": "Seed",
+        "kind": "funding",
+        "amount_usd": 1500000,
+        "amount_display": "$1.5M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [
+          "Y Combinator",
+          "CyberAgent Ventures",
+          "GREE VR Fund",
+          "Tracy Young",
+          "Ralph Gootee",
+          "Greg Castle",
+          "Rothenberg Ventures"
+        ],
+        "source_urls": [
+          "https://techcrunch.com/2016/08/19/insitevr-grabs-1-5m-in-seed-funding-to-bring-3d-models-to-life-in-vr/"
+        ],
+        "notes": "As InsiteVR. YC is named as an investor, so the standard YC deal is not listed separately. No lead was named."
+      }
+    ],
+    "capital_raised_usd": 1500000,
+    "capital_raised_display": "$1.5M",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.resolvebim.com",
+        "https://www.resolvebim.com/legal/privacy-policy",
+        "https://www.ycombinator.com/companies/resolve",
+        "https://icis.corp.delaware.gov/ecorp/entitysearch/NameSearch.aspx",
+        "https://techcrunch.com/2016/08/19/insitevr-grabs-1-5m-in-seed-funding-to-bring-3d-models-to-life-in-vr/",
+        "https://foundertrace.com/founders/russell-varriale/"
+      ],
+      "last_verified": "",
+      "notes": "Found by the YC Winter 2015 (W'15) sweep. FOUNDER: Russell Varriale, McGill University, philosophy and astronomy, 2009-2010, before a BA in philosophy at Columbia, 2010-2013 (public profile data; YC lists both schools). The McGill year came first, straight after high school, so it reads as a transfer and not an exchange; full-time status is inferred from the dates. Co-founder and CEO Angel Alonso Say (Columbia) has no known Canadian link and is not listed. CAP TABLE: the privacy policy names Vrban, Inc, doing business as Resolve. Delaware's registry lists VRBAN, INC. (file 5586539), incorporated August 14, 2014. HQ: New York, per YC; no office address was found on the site, and the terms use California law. FUNDING: one $1.5M seed round that includes YC. A PitchBook search snippet lists a private secondary sale in August 2022, with no amount. Resolve AI is a different company."
+    }
+  },
+  {
+    "id": "higherme",
+    "name": "HigherMe",
+    "website": "https://higherme.com",
+    "description": "Hiring and onboarding software for restaurants, shops and other employers of hourly workers. It handles job postings, applications by text message, interview scheduling and new-hire paperwork.",
+    "hq_city": "",
+    "hq_region": "",
+    "hq_country": "US",
+    "industry": "Enterprise",
+    "stage": "Seed",
+    "status": "Acquired",
+    "founding_year": 2014,
+    "yc_batch": "W'15",
+    "icon_url": "https://21140470.fs1.hubspotusercontent-na1.net/hubfs/21140470/favicon.png",
+    "founders": [
+      {
+        "id": "rob-hunter",
+        "name": "Rob Hunter",
+        "role": "Co-Founder & former CEO",
+        "linkedin": "https://www.linkedin.com/in/robhunter7",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Rob Hunter co-founded HigherMe in 2014 and was its CEO until 2019. Hunter holds an HBA from the Ivey Business School at Western University (2007) and an MBA from Babson College (2014), and owned several Marble Slab Creamery franchises before starting the company. Hunter later co-founded Reset Button, now Lexria, and Franchise Foundry.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "Western University",
+        "canadian_institutions": [
+          "Western University"
+        ],
+        "canadian_city": "London, ON"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2016-10-19",
+        "round": "Seed",
+        "kind": "funding",
+        "amount_usd": 1500000,
+        "amount_display": "$1.5M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [
+          "Y Combinator",
+          "Barbara Corcoran Venture Partners",
+          "Gautam Gupta",
+          "Ryan Holmes",
+          "Tucker Max",
+          "TEEC Angel Fund",
+          "The Unofficial Syndicate"
+        ],
+        "source_urls": [
+          "https://techcrunch.com/2016/10/19/higherme-seed-funding/"
+        ],
+        "notes": "Announced total, which names Y Combinator as an investor, so the 2015 YC deal is included here and not listed separately."
+      },
+      {
+        "date": "2021",
+        "round": "Acquired",
+        "kind": "event",
+        "amount_usd": null,
+        "amount_display": "Undisclosed",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.ycombinator.com/companies/higherme",
+          "https://exitboard.ai/guests/rob-hunter",
+          "https://43north.org/portfolio-companies/higherme/"
+        ],
+        "notes": "Sold to a search fund. An interview profile puts the price in the low eight figures. Databases disagree on the buyer, so none is named.",
+        "acquirer": "Undisclosed"
+      }
+    ],
+    "capital_raised_usd": 1500000,
+    "capital_raised_display": "$1.5M",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.ycombinator.com/companies/higherme",
+        "https://techcrunch.com/2016/10/19/higherme-seed-funding/",
+        "https://higherme.com/terms-of-service",
+        "https://foundertrace.com/founders/rob-hunter/",
+        "https://entrepreneurship.babson.edu/magazine-archive/news/rob-hunter-2/",
+        "https://entrepreneurship.babson.edu/magazine-archive/news/colleen-heidinger-2/",
+        "https://43north.org/portfolio-companies/higherme/",
+        "https://exitboard.ai/guests/rob-hunter",
+        "https://tsdr.uspto.gov/#caseNumber=90283629&caseType=SERIAL_NO&searchType=statusSearch",
+        "https://icis.corp.delaware.gov/ecorp/entitysearch/NameSearch.aspx"
+      ],
+      "last_verified": "",
+      "notes": "Found by the YC Winter 2015 (W'15) sweep. FOUNDER: Rob Hunter qualifies through an HBA from Ivey at the University of Western Ontario (2003 to 2007), a full degree and not an exchange, per foundertrace and public profile data; Babson's alumni magazine also calls Hunter a native of Simcoe, Ontario. Co-founders Jef Chedeville (EPITECH, UC Berkeley) and Evan Lodge (Wesleyan, Babson) have no known Canadian link and are omitted. CAP TABLE: HigherMe Inc. is a Delaware corporation according to its US trademark registration, and Delaware lists HIGHERME, INC. (file 5503877, March 24, 2014). No Canadian corporation of that name was found. HQ: left empty. YC lists Toronto, 43North lists Boston, and the current terms give a mailbox in Claymont, Delaware and an address for legal notices in Covington, Louisiana. FUNDING: the $1.5M seed is the announced total. HigherMe also received $600,000 as a 2016 winner of 43North, a state-funded business competition in Buffalo. It is left out of capital raised because no source says whether it bought shares. A search snippet from CB Insights gives $2.44M in total. ACQUISITION: an interview profile says the buyer was a search fund. Search snippets name Hunter Search Capital (January 2021) and Saltoun Capital Partners (June 2021), and an investor directory names K Squared Fund; search funds usually have several backers, so all three may be partly right. HIGHERME HOLDINGS, INC. was formed in Delaware on May 5, 2021."
+    }
+  },
+  {
+    "id": "franchise-foundry",
+    "name": "Franchise Foundry",
+    "website": "https://franchisefoundry.ai",
+    "description": "Helps owners of local businesses turn them into franchises, using AI to prepare manuals, training and legal paperwork. It charges 1% of franchisee sales instead of upfront fees.",
+    "hq_city": "",
+    "hq_region": "",
+    "hq_country": "US",
+    "industry": "AI",
+    "stage": "Pre-Seed",
+    "status": "Private",
+    "founding_year": 2026,
+    "yc_batch": "",
+    "icon_url": "https://franchisefoundry.ai/assets/logo-CGk37jiF.png",
+    "founders": [
+      {
+        "id": "rob-hunter",
+        "name": "Rob Hunter",
+        "role": "Co-Founder & CEO",
+        "linkedin": "https://www.linkedin.com/in/robhunter7",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Rob Hunter co-founded Franchise Foundry in 2026 and is its CEO. Hunter previously co-founded HigherMe (YC W'15) and Reset Button, now Lexria. Hunter holds an HBA from the Ivey Business School at Western University (2007) and an MBA from Babson College (2014), and once owned several Marble Slab Creamery franchises.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "Western University",
+        "canadian_institutions": [
+          "Western University"
+        ],
+        "canadian_city": "London, ON"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2026-09",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": null,
+        "amount_display": "Undisclosed",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [],
+        "source_urls": [
+          "https://aventure.vc/companies/franchise-foundry-toronto-ca"
+        ],
+        "notes": "One database (aVenture) lists $220K and names Techstars Anywhere. Nothing from the company or Techstars confirms either, so the amount is not counted."
+      }
+    ],
+    "capital_raised_usd": null,
+    "capital_raised_display": "",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://franchisefoundry.ai/",
+        "https://franchisefoundry.ai/privacy",
+        "https://aventure.vc/companies/franchise-foundry-toronto-ca",
+        "https://exitboard.ai/guests/rob-hunter",
+        "https://foundertrace.com/founders/rob-hunter/",
+        "https://ised-isde.canada.ca/cbr/srch/api/v1/search?q=franchise%20foundry",
+        "https://icis.corp.delaware.gov/ecorp/entitysearch/NameSearch.aspx"
+      ],
+      "last_verified": "",
+      "notes": "Found by the YC Winter 2015 (W'15) sweep as a follow-on to HigherMe. FOUNDER: Rob Hunter qualifies through an HBA from Ivey at the University of Western Ontario (2003 to 2007). Co-founder Jef Chedeville has no known Canadian link and is omitted. Their roles come from public profile data. CAP TABLE: the US parent is inferred. Delaware lists FRANCHISE FOUNDRY, INC. (file 10711209, July 24, 2026). The privacy policy names no legal entity, and the only Canadian companies of that name are two inactive Calgary ones from 2008 that look unrelated. HQ: left empty. The privacy policy says the company is based in Canada, and aVenture gives Toronto. FUNDING: aVenture alone lists $220K and Techstars. Techstars' Fall 2026 class announcement does not name the company, so the amount is not counted."
+    }
+  },
+  {
+    "id": "lexria",
+    "name": "Lexria",
+    "website": "https://www.lexria.com",
+    "description": "Intake software for law firms, especially those handling consumer bankruptcy. It collects client information and documents online. It began as Reset Button, which helped borrowers seek discharge of student loans in bankruptcy.",
+    "hq_city": "",
+    "hq_region": "",
+    "hq_country": "US",
+    "industry": "Enterprise",
+    "stage": "Seed",
+    "status": "Private",
+    "founding_year": 2019,
+    "yc_batch": "",
+    "icon_url": "",
+    "founders": [
+      {
+        "id": "rob-hunter",
+        "name": "Rob Hunter",
+        "role": "Co-Founder & former CEO",
+        "linkedin": "https://www.linkedin.com/in/robhunter7",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Rob Hunter co-founded Reset Button, now Lexria, in 2019 and was its CEO until 2021. Hunter previously co-founded HigherMe (YC W'15) and later started Franchise Foundry. Hunter holds an HBA from the Ivey Business School at Western University (2007) and an MBA from Babson College (2014).",
+        "canadian_connection_type": "education",
+        "canadian_institution": "Western University",
+        "canadian_institutions": [
+          "Western University"
+        ],
+        "canadian_city": "London, ON"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2020-02",
+        "round": "Seed",
+        "kind": "funding",
+        "amount_usd": null,
+        "amount_display": "Undisclosed",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [
+          "Craft Ventures",
+          "Slow Ventures",
+          "Jeff Morris Jr."
+        ],
+        "source_urls": [
+          "https://techcrunch.com/2020/02/12/reset-button-is-approaching-student-debt-from-a-new-angle/"
+        ],
+        "notes": "Reported at launch as Reset Button; the company declined to give the amount. The round was not named, so Seed is a label chosen here."
+      }
+    ],
+    "capital_raised_usd": null,
+    "capital_raised_display": "",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.lexria.com/",
+        "https://www.lexria.com/terms",
+        "https://www.lexria.com/about-us",
+        "https://techcrunch.com/2020/02/12/reset-button-is-approaching-student-debt-from-a-new-angle/",
+        "https://foundertrace.com/founders/rob-hunter/",
+        "https://icis.corp.delaware.gov/ecorp/entitysearch/NameSearch.aspx"
+      ],
+      "last_verified": "",
+      "notes": "Found by the YC Winter 2015 (W'15) sweep as a follow-on to HigherMe. FOUNDER: Rob Hunter qualifies through an HBA from Ivey at the University of Western Ontario (2003 to 2007). Co-founder Jason Iuliano, then a Villanova law professor, has no known Canadian link and was not checked further. CAP TABLE: the terms name Lexria, Inc. under Delaware law. Delaware lists RESET BUTTON INC. (file 7527739, July 23, 2019) but no Lexria, Inc., so the current entity is not confirmed. The link between the two names comes from Hunter's public profile data. HQ: left empty; none is published. FUNDING: undisclosed. STATUS: the site is live, and its about page says a small team recently took over; no sale was announced. Icon left empty: the company's only mark is black on a transparent background and disappears on the site's dark background."
+    }
+  },
+  {
+    "id": "spoil",
+    "name": "Spoil",
+    "website": "",
+    "description": "Gift service that chose and sent a present based on a short description of the recipient. It later became an app for same-day gift delivery in the United States. The service has closed.",
+    "hq_city": "San Francisco",
+    "hq_region": "CA",
+    "hq_country": "US",
+    "industry": "Consumer",
+    "stage": "Pre-Seed",
+    "status": "Inactive",
+    "founding_year": 2014,
+    "yc_batch": "W'15",
+    "icon_url": "https://bookface-images.s3.amazonaws.com/logos/8ab17484bdbfebf852831530784960f5c289cde2.png",
+    "founders": [
+      {
+        "id": "charlie-gascon",
+        "name": "Charlie Gascon",
+        "role": "Co-Founder & CEO",
+        "linkedin": "https://www.linkedin.com/in/charlie-gascon",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Charlie Gascon co-founded Spoil and was its CEO. Gascon is a graduate of Concordia University in Montreal and started Spoil there in 2014 with two fellow graduates.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "Concordia University",
+        "canadian_institutions": [
+          "Concordia University"
+        ],
+        "canadian_city": "Montreal, QC"
+      },
+      {
+        "id": "cristian-asenjo",
+        "name": "Cristian Asenjo",
+        "role": "Co-Founder & CTO",
+        "linkedin": "",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Cristian Asenjo co-founded Spoil and was its CTO. Asenjo is a graduate of Concordia University in Montreal.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "Concordia University",
+        "canadian_institutions": [
+          "Concordia University"
+        ],
+        "canadian_city": "Montreal, QC"
+      },
+      {
+        "id": "mikhail-levkovsky",
+        "name": "Mikhail Levkovsky",
+        "role": "Co-Founder & Head of Engineering",
+        "linkedin": "https://www.linkedin.com/in/mikhaillevkovsky",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Mikhail Levkovsky co-founded Spoil and led its engineering. Levkovsky holds a Bachelor of Engineering from Concordia University (2013) and attended Dawson College in Montreal.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "Concordia University",
+        "canadian_institutions": [
+          "Concordia University",
+          "Dawson College"
+        ],
+        "canadian_city": "Montreal, QC"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2015",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 120000,
+        "amount_display": "$120K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Y Combinator"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.ycombinator.com/companies/spoil"
+        ],
+        "notes": "Standard YC deal (Winter 2015 batch)."
+      }
+    ],
+    "capital_raised_usd": 120000,
+    "capital_raised_display": "$120K",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.ycombinator.com/companies/spoil",
+        "https://www.concordia.ca/cunews/main/stories/2015/02/03/silicon-valleys-most-exclusive-accelerator-backs-concordians.html",
+        "https://techcrunch.com/2015/01/28/spoil-takes-the-hunt-out-of-gift-giving/",
+        "http://web.archive.org/web/20170326155711/https://www.spoil.co/?ref=breakoutlist",
+        "https://ised-isde.canada.ca/cbr/srch/api/v1/search?q=spoil%20inc",
+        "https://icis.corp.delaware.gov/ecorp/entitysearch/NameSearch.aspx"
+      ],
+      "last_verified": "",
+      "notes": "Found by the YC Winter 2015 (W'15) sweep. FOUNDER: Charlie (Charles-Eric) Gascon, Cristian Asenjo and Mikhail Levkovsky qualify as Concordia University graduates, per a February 2015 Concordia article; public profile data confirms Gascon and Levkovsky. The article also names James Traf as a co-founder but not as a graduate. YC does not list Traf and no Canadian link was found, so Traf is omitted. CAP TABLE: the US parent is inferred, not documented. Delaware lists SPOIL INC. (file 5653118, December 8, 2014), formed between the YC application and the start of the batch. No Canadian corporation of exactly that name was found. HQ: San Francisco per YC; the Concordia article says the team moved from Montreal to Mountain View, California for the program. FUNDING: only the standard YC deal was found. STATUS: the app was still offered in March 2017; YC lists the company as inactive. Website left empty: spoil.co now belongs to an unrelated site."
     }
   }
 ]
