@@ -1595,7 +1595,7 @@
       {
         "id": "alharith-hussin",
         "name": "Alharith Hussin",
-        "linkedin": "https://www.linkedin.com/in/alharithhussin",
+        "linkedin": "https://www.linkedin.com/in/hussin",
         "role": "Co-Founder & CEO",
         "bio": "Studied at the University of Toronto.",
         "canadian_connection_type": "education",
@@ -2333,11 +2333,9 @@
         "linkedin": "https://www.linkedin.com/in/nicolas-desmarais-8069a914",
         "role": "Founder",
         "bio": "",
-        "canadian_connection_type": "education",
-        "canadian_institution": "McGill University",
-        "canadian_institutions": [
-          "McGill University"
-        ],
+        "canadian_connection_type": "citizenship",
+        "canadian_institution": "",
+        "canadian_institutions": [],
         "wikipedia_url": "",
         "x_url": "",
         "photo_url": "https://dcnxfkgt2gjxz.cloudfront.net/Photography/Leadership/Nicolas_Desmarais.jpg",
@@ -2488,7 +2486,7 @@
       "valuation_type": "post_money",
       "valuation_confidence": "high",
       "valuation_source_url": "https://thelogic.co/news/appdirect-valued-at-north-of-us1-5-billion-after-closing-new-funding-round/",
-      "notes": "DEBT REMOVED 16 OCTOBER 2026 under the rule that this database does not track debt financings: Debt Financing $80M on 2021-06-23 from CDPQ, Debt Financing $100M on 2024-10-15 from CDPQ. Capital raised was reduced from $610,750,000 accordingly. Recorded here so the fact is not lost, but it is not a round and is not counted. Checked 2026-08-14 in full financing sweep — no new round/exit found. Valuation source: Series F 2020. Added CDPQ debt rounds ($80M 2021, $100M 2024); $1.5B valuation sourced from The Logic (Series F 2020)."
+      "notes": "DEBT REMOVED 16 OCTOBER 2026 under the rule that this database does not track debt financings: Debt Financing $80M on 2021-06-23 from CDPQ, Debt Financing $100M on 2024-10-15 from CDPQ. Capital raised was reduced from $610,750,000 accordingly. Recorded here so the fact is not lost, but it is not a round and is not counted. Checked 2026-08-14 in full financing sweep — no new round/exit found. Valuation source: Series F 2020. Added CDPQ debt rounds ($80M 2021, $100M 2024); $1.5B valuation sourced from The Logic (Series F 2020). NICOLAS DESMARAIS (December 2026): the founder link is Canadian nationality, which is owner-supplied. It replaces a McGill University listing that could not be supported: AppDirect's own site gives Amherst College."
     },
     "capital_raised_usd": 430750000,
     "capital_raised_display": "$430.8M",
@@ -3789,12 +3787,12 @@
         "linkedin": "https://www.linkedin.com/in/igoro",
         "wikipedia_url": "",
         "x_url": "",
-        "bio": "Founder of Augment Code, University of Toronto graduate, previously at Microsoft.",
+        "bio": "Co-founder and CTO of Augment Code. Holds a bachelor's degree in computer science from the University of British Columbia. Previously chief architect of FlashBlade at Pure Storage and a software engineer at Microsoft.",
         "canadian_connection_type": "education",
-        "canadian_institution": "University of Toronto",
-        "canadian_city": "Toronto, ON",
+        "canadian_institution": "University of British Columbia",
+        "canadian_city": "Vancouver, BC",
         "canadian_institutions": [
-          "University of Toronto"
+          "University of British Columbia"
         ],
         "role": ""
       }
@@ -3821,12 +3819,13 @@
     ],
     "metadata": {
       "sources": [
-        "https://augmentcode.com"
+        "https://augmentcode.com",
+        "http://igoro.com/about/"
       ],
       "valuation_usd": 977000000,
       "valuation_display": "$977M",
       "last_verified": "2026-09-30T16:00:00-08:00",
-      "notes": "Checked 2026-08-14 in full financing sweep — no new round/exit found.",
+      "notes": "Checked 2026-08-14 in full financing sweep — no new round/exit found. EDUCATION CORRECTED December 2026: Igor Ostrovsky was listed under the University of Toronto, but Ostrovsky's own site says the computer science degree is from the University of British Columbia.",
       "valuation_type": "post_money",
       "valuation_as_of": "2024-04"
     },
@@ -4718,69 +4717,6 @@
     "capital_raised_usd": 252000000,
     "capital_raised_display": "$252M",
     "icon_url": "https://www.aven.com/favicon.png"
-  },
-  {
-    "id": "avenir-ai",
-    "legacy_id": "355",
-    "name": "Avenir AI",
-    "website": "",
-    "description": "AI agents for employee benefits administration. a16z Speedrun backed.",
-    "hq_city": "San Francisco",
-    "hq_region": "CA",
-    "hq_country": "US",
-    "founding_year": 2024,
-    "industry": "AI",
-    "stage": "Pre-Seed",
-    "status": "Private",
-    "yc_batch": "",
-    "icon_url": "",
-    "founders": [
-      {
-        "id": "maria-zou",
-        "name": "Maria Zou",
-        "linkedin": "https://www.linkedin.com/in/maria-z-1a363a137",
-        "role": "Co-Founder",
-        "bio": "Co-Founder of Avenir AI. Attended the University of Toronto. Gordon Cressy Student Leadership Award recipient (2012). Fellow of the Canadian Institute of Actuaries.",
-        "canadian_connection_type": "education",
-        "canadian_institution": "University of Toronto",
-        "canadian_city": "Toronto, ON",
-        "canadian_institutions": [
-          "University of Toronto"
-        ],
-        "wikipedia_url": "",
-        "x_url": ""
-      }
-    ],
-    "funding_rounds": [
-      {
-        "date": "2024-04",
-        "round": "Pre-Seed",
-        "kind": "funding",
-        "amount_usd": 530000,
-        "amount_display": "$530K",
-        "valuation_usd": null,
-        "valuation_display": "",
-        "lead_investors": [
-          "SFC Capital"
-        ],
-        "other_investors": [
-          "Techstars"
-        ],
-        "source_urls": [],
-        "notes": ""
-      }
-    ],
-    "metadata": {
-      "sources": [
-        "https://speedrun.a16z.com/companies/avenir-ai"
-      ],
-      "last_verified": "2026-04-02T00:00:00Z",
-      "valuation_usd": null,
-      "valuation_display": "",
-      "notes": ""
-    },
-    "capital_raised_usd": 530000,
-    "capital_raised_display": "$530K"
   },
   {
     "id": "backstory",
@@ -7379,7 +7315,7 @@
         "id": "brian-machado",
         "name": "Brian Machado",
         "role": "Founder & CEO",
-        "linkedin": "https://www.linkedin.com/in/brian-machado",
+        "linkedin": "https://www.linkedin.com/in/sincethestudy",
         "x_url": "",
         "bio": "Founder & CEO of Bracket Bot. Mechatronics Engineering at the University of Waterloo, where the robot began as a final-year project. Previously at Uber ATG, Google X, Samsung Research, and Tesla Optimus; earlier co-founded Globe Engineer.",
         "wikipedia_url": "",
@@ -10468,12 +10404,12 @@
         "id": "amean-asad",
         "name": "Amean Asad",
         "linkedin": "https://www.linkedin.com/in/ameanasad",
-        "bio": "Co-Founder & CTO. University of Waterloo, Computing and Financial Management. Previously at Protocol Labs. Patent holder in machine learning.",
+        "bio": "Co-Founder & CTO. Studied engineering at Queen's University. Previously at Protocol Labs. Patent holder in machine learning.",
         "canadian_connection_type": "education",
-        "canadian_institution": "University of Waterloo",
-        "canadian_city": "Waterloo, ON",
+        "canadian_institution": "Queen's University",
+        "canadian_city": "Kingston, ON",
         "canadian_institutions": [
-          "University of Waterloo"
+          "Queen's University"
         ],
         "x_url": "",
         "wikipedia_url": "",
@@ -10485,7 +10421,7 @@
       "last_verified": "2026-05-05T17:26:00-08:00",
       "valuation_usd": null,
       "valuation_display": "",
-      "notes": "Formerly named Lunal (GitHub org lunal-dev). Not to be confused with Opaque Systems or Confident AI, both of which are frequently conflated with it. "
+      "notes": "Formerly named Lunal (GitHub org lunal-dev). Not to be confused with Opaque Systems or Confident AI, both of which are frequently conflated with it. EDUCATION CORRECTED December 2026: Amean Asad was listed under the University of Waterloo, but Asad's own profile data gives a Bachelor of Engineering from Queen's University (2017-2022) and no Waterloo study."
     },
     "id": "confidential-ai",
     "legacy_id": "407"
@@ -11070,7 +11006,7 @@
         "id": "natalie-gray",
         "name": "Natalie Gray",
         "role": "Co-Founder & Head of Product and Design",
-        "linkedin": "https://ca.linkedin.com/in/natalieevagray/",
+        "linkedin": "https://www.linkedin.com/in/natalieevagray",
         "x_url": "",
         "wikipedia_url": "",
         "bio": "Natalie Gray co-founded Cover and led its product and design. Gray has a Bachelor of Commerce and a BA in mathematics from Queen's University, and earlier co-founded Stylekick, whose team joined Shopify in 2015.",
@@ -12790,7 +12726,7 @@
       {
         "id": "qasim-mithani",
         "name": "Qasim Mithani",
-        "linkedin": "https://www.linkedin.com/in/qasimmithani",
+        "linkedin": "https://www.linkedin.com/in/qmithani",
         "wikipedia_url": "",
         "x_url": "",
         "bio": "UWaterloo Math grad (Spring 2015 Dean's Honours List). Co-Founder & CEO of depthfirst. Former Engineering Leader at Databricks and Amazon.",
@@ -14229,7 +14165,7 @@
         "id": "michael-skupien",
         "name": "Michael Skupien",
         "role": "Co-Founder",
-        "linkedin": "https://linkedin.com/in/michael-sk",
+        "linkedin": "https://www.linkedin.com/in/michael-sk",
         "x_url": "",
         "wikipedia_url": "",
         "bio": "Michael Skupien started Varden Labs, the self-driving shuttle company that became Embark, with Alex Rodrigues while both studied mechatronics engineering at the University of Waterloo. Skupien left Embark in 2017, completed the Waterloo degree in 2019 and later founded Bloomry.",
@@ -16794,7 +16730,7 @@
         "id": "rob-williams",
         "name": "Rob Williams",
         "role": "Co-Founder & CEO",
-        "linkedin": "https://www.linkedin.com/in/robwilliamsamzn",
+        "linkedin": "https://www.linkedin.com/in/robert-williams-b10539230",
         "x_url": "",
         "bio": "Co-Founder & CEO of Flourish. University of Waterloo, Computer Engineering (1988). Previously VP of Device Software at Amazon (2013-2025) on the S-team, running Alexa, Echo, Fire, and Kindle software.",
         "wikipedia_url": "",
@@ -17950,7 +17886,7 @@
       {
         "id": "rishabh-sambare",
         "name": "Rishabh Sambare",
-        "linkedin": "https://www.linkedin.com/in/rishabh-sambare-a3937a14a",
+        "linkedin": "https://www.linkedin.com/in/rishabhsamb",
         "role": "Founder",
         "bio": "CTO and co-founder, Math & CS at University of Waterloo.",
         "canadian_connection_type": "education",
@@ -19521,13 +19457,15 @@
         "id": "skyler-chan",
         "name": "Skyler Chan",
         "role": "Founder & CEO",
-        "linkedin": "https://www.linkedin.com/in/skyler-chan",
+        "linkedin": "https://www.linkedin.com/in/skylerchan03",
         "x_url": "",
         "bio": "Founder & CEO of GRU Space. Grew up in Vancouver, BC; flew with the Royal Canadian Air Cadets glider program at 16. Studied EECS at UC Berkeley, graduating early.",
         "wikipedia_url": "",
-        "canadian_connection_type": "birthplace",
-        "canadian_institution": "",
-        "canadian_institutions": [],
+        "canadian_connection_type": "education",
+        "canadian_institution": "Sir Winston Churchill Secondary School",
+        "canadian_institutions": [
+          "Sir Winston Churchill Secondary School"
+        ],
         "canadian_city": "Vancouver, BC"
       }
     ],
@@ -19573,7 +19511,7 @@
       "valuation_usd": null,
       "valuation_display": "",
       "last_verified": "2026-08-17T13:30:00-08:00",
-      "notes": "Canadian founder Skyler Chan — raised in Vancouver BC (National Post: \"This 22-year-old Canadian is behind plans to build a hotel on the moon\"). Education is UC Berkeley, so the qualifying tie is upbringing, not schooling. Sole founder per YC. Total raised beyond the YC deal and the $100K SAFE is undisclosed."
+      "notes": "Canadian founder Skyler Chan — raised in Vancouver BC (National Post: \"This 22-year-old Canadian is behind plans to build a hotel on the moon\"). The qualifying tie is schooling: YC's founder page lists Sir Winston Churchill Secondary School (Vancouver) before UC Berkeley. Sole founder per YC. Total raised beyond the YC deal and the $100K SAFE is undisclosed."
     }
   },
   {
@@ -20188,7 +20126,7 @@
       {
         "id": "gautam-gupta",
         "name": "Gautam Gupta",
-        "linkedin": "https://www.linkedin.com/in/thegautamgupta",
+        "linkedin": "https://www.linkedin.com/in/gautamgpt",
         "role": "Co-Founder & CTO",
         "bio": "Co-Founder & CTO of Highbeam. BCS in Computer Science from University of Waterloo (graduated 2018). Previously at Shopify, Venmo, and Alloy.",
         "canadian_connection_type": "education",
@@ -21077,14 +21015,15 @@
         "name": "Jonathan Li",
         "role": "CEO & Co-Founder",
         "linkedin": "https://www.linkedin.com/in/jonatli",
-        "canadian_connection_type": "birthplace_education",
-        "canadian_institution": "University of Toronto",
+        "canadian_connection_type": "education",
+        "canadian_institution": "Kingston Secondary School",
         "x_url": "",
-        "bio": "From Kingston, ON. $100K Schulich Leader. Published at ACL & EMNLP. Youngest member of Cohere's modeling org at 17, promoted twice in 6 months.",
+        "bio": "CEO of Induction Labs. From Kingston, ON; graduated from Kingston Secondary School and won a $100K Schulich Leader Scholarship for the University of Toronto. Published at ACL & EMNLP. Youngest member of Cohere's modeling org at 17, promoted twice in 6 months.",
         "wikipedia_url": "",
         "canadian_institutions": [
-          "University of Toronto"
-        ]
+          "Kingston Secondary School"
+        ],
+        "canadian_city": "Kingston, ON"
       },
       {
         "id": "jeffrey-li",
@@ -21144,12 +21083,13 @@
         "https://www.linkedin.com/in/jonatli",
         "https://www.linkedin.com/in/jeffrey-dot-li",
         "https://www.linkedin.com/in/davidy-li",
-        "https://www.crunchbase.com/organization/induction-labs"
+        "https://www.crunchbase.com/organization/induction-labs",
+        "https://schulichleaders.com/scholars/jonathanli/"
       ],
       "last_verified": "2026-12-14T14:51:00-08:00",
       "valuation_usd": null,
       "valuation_display": "",
-      "notes": "14 Dec 2026: yc_batch W'26 -> S'26 to follow YC's directory and founder pages (Dealroom says S'25), YC round dated 2026 to match. YC now lists the brothers Jonathan Li and David Li (Waterloo software engineering) as founders; Jeffrey Li is still listed as a co-founder on Crunchbase and is kept. Description updated after the lab's shift from computer-use models to research environments."
+      "notes": "14 Dec 2026: yc_batch W'26 -> S'26 to follow YC's directory and founder pages (Dealroom says S'25), YC round dated 2026 to match. YC now lists the brothers Jonathan Li and David Li (Waterloo software engineering) as founders; Jeffrey Li is still listed as a co-founder on Crunchbase and is kept. Description updated after the lab's shift from computer-use models to research environments. EDUCATION CORRECTED December 2026: Jonathan Li's tie is now Kingston Secondary School, which the Schulich Leaders page confirms. The 2024 scholarship was for the University of Toronto, but no source shows Li attending, and no source was found for a Canadian birthplace."
     },
     "capital_raised_usd": 500000,
     "capital_raised_display": "$500K"
@@ -21940,7 +21880,7 @@
         "id": "clarence-tso",
         "name": "Clarence Tso",
         "role": "Head of Engineering & Co-Founder",
-        "linkedin": "https://www.linkedin.com/in/clarencetso2",
+        "linkedin": "https://www.linkedin.com/in/clarencetso",
         "canadian_connection_type": "education",
         "canadian_institution": "Upper Canada College",
         "x_url": "",
@@ -21974,7 +21914,6 @@
       "sources": [
         "https://www.madeinventive.com",
         "https://www.linkedin.com/in/erikkuld",
-        "https://www.linkedin.com/in/clarencetso2",
         "https://www.crunchbase.com/organization/inventive-8729"
       ],
       "last_verified": "2026-04-22T00:00:00Z",
@@ -24758,7 +24697,7 @@
         "id": "jacob-beckerman",
         "name": "Jacob Beckerman",
         "role": "CEO & Co-Founder",
-        "linkedin": "https://www.linkedin.com/in/jacob-beckerman",
+        "linkedin": "https://www.linkedin.com/in/jbecke",
         "canadian_connection_type": "education",
         "canadian_institution": "Upper Canada College",
         "x_url": "",
@@ -24804,7 +24743,6 @@
     "metadata": {
       "sources": [
         "https://www.macro.com",
-        "https://www.linkedin.com/in/jacob-beckerman",
         "https://www.crunchbase.com/organization/macro-software"
       ],
       "last_verified": "2026-08-14T12:00:00-08:00",
@@ -24840,7 +24778,7 @@
       {
         "id": "sean-li",
         "name": "Sean Li",
-        "linkedin": "https://www.linkedin.com/in/lishang",
+        "linkedin": "https://www.linkedin.com/in/lisean",
         "wikipedia_url": "",
         "x_url": "https://x.com/_seanli",
         "bio": "UWaterloo Software Engineering grad, co-created Kitematic (acquired by Docker), CEO of Magic Labs.",
@@ -25847,12 +25785,12 @@
         "linkedin": "https://www.linkedin.com/in/cayden-pierce",
         "wikipedia_url": "",
         "x_url": "https://x.com/caydengineer",
-        "bio": "MIT Media Lab researcher who worked with the inventor of smart glasses at UofT.",
+        "bio": "Co-founder and CEO of Mentra. Studied software engineering at Western University, did wearable computing research with the inventor of smart glasses at the University of Toronto, and left the MIT Media Lab to start Mentra.",
         "canadian_connection_type": "education",
-        "canadian_institution": "University of Toronto",
-        "canadian_city": "Toronto, ON",
+        "canadian_institution": "Western University",
+        "canadian_city": "London, ON",
         "canadian_institutions": [
-          "University of Toronto"
+          "Western University"
         ],
         "role": ""
       }
@@ -25880,12 +25818,13 @@
     ],
     "metadata": {
       "sources": [
-        "https://mentra.glass"
+        "https://mentra.glass",
+        "https://www.ycombinator.com/founders/cayden-pierce"
       ],
       "valuation_usd": null,
       "valuation_display": "",
       "last_verified": "2026-09-30T16:00:00-08:00",
-      "notes": ""
+      "notes": "EDUCATION CORRECTED December 2026: Cayden Pierce was listed under the University of Toronto, which YC's founder page gives as a past team rather than a school; the same page lists Western University and the MIT Media Lab under 'Alumnus of'."
     },
     "capital_raised_usd": 8000000,
     "capital_raised_display": "$8M"
@@ -31793,7 +31732,7 @@
         "id": "louis-castricato",
         "name": "Louis Castricato",
         "role": "Co-Founder & CEO",
-        "linkedin": "https://www.linkedin.com/in/louis-castricato",
+        "linkedin": "https://www.linkedin.com/in/louis-castricato-8b79383a",
         "x_url": "",
         "bio": "Co-Founder & CEO of Overworld. Studied mathematics at the University of Waterloo (co-authored with UW professor Jeff Orchard); left a Brown University PhD to found the company. Previously co-founded CarperAI (trlX), Head of LLMs at Stability AI, research scientist at EleutherAI.",
         "wikipedia_url": "",
@@ -31807,7 +31746,7 @@
         "id": "shahbuland-matiana",
         "name": "Shahbuland Matiana",
         "role": "Co-Founder & Head of Mathematical Research",
-        "linkedin": "https://www.linkedin.com/in/shahbuland-matiana",
+        "linkedin": "https://www.linkedin.com/in/shahbuland",
         "x_url": "",
         "bio": "Co-Founder of Overworld. BSc in Data Science, University of Waterloo (2018-2023). Previously co-founded CarperAI with Castricato; research scientist at Stability AI.",
         "wikipedia_url": "",
@@ -32070,7 +32009,7 @@
       {
         "id": "baskar-puvanathasan",
         "name": "Baskar Puvanathasan",
-        "linkedin": "https://www.linkedin.com/in/baskar",
+        "linkedin": "https://www.linkedin.com/in/baskarfx",
         "role": "Founder",
         "bio": "",
         "canadian_connection_type": "education",
@@ -32535,7 +32474,7 @@
       {
         "id": "arthur-jen",
         "name": "Arthur Jen",
-        "linkedin": "https://www.linkedin.com/in/arthurjen",
+        "linkedin": "https://www.linkedin.com/in/arthur-jen",
         "role": "Co-Founder & CTO",
         "bio": "Co-Founder & CTO of Patlytics. Bachelor of Computer Science from the University of Waterloo. Met co-founder Paul Lee at Waterloo in 2010.",
         "canadian_connection_type": "education",
@@ -37406,7 +37345,7 @@
         "id": "larry-hasson",
         "name": "Larry Hasson",
         "role": "Co-Founder & Board Member",
-        "linkedin": "https://www.linkedin.com/in/larry-hasson",
+        "linkedin": "https://www.linkedin.com/in/larry-hasson-7a511440",
         "x_url": "",
         "bio": "Co-Founder of Remitian (formerly TaxPay). Canadian CPA, CA and director at McIntyre & Associates, an Ottawa accounting firm, where the product originated. Built the original system against the CRA and registered it as a Canadian money services business.",
         "wikipedia_url": "",
@@ -37419,7 +37358,7 @@
         "id": "solon-angel",
         "name": "Solon Angel",
         "role": "Co-Founder & CEO",
-        "linkedin": "https://www.linkedin.com/in/solonangel",
+        "linkedin": "https://www.linkedin.com/in/innovationforall",
         "x_url": "",
         "bio": "Co-Founder & CEO of Remitian, joining in 2023-24 after diligence. MSc from Carleton University (Ottawa). Previously founded MindBridge AI in Ottawa; OBJ Forty Under 40 (2020).",
         "wikipedia_url": "",
@@ -37985,7 +37924,7 @@
       {
         "id": "louis-liu",
         "name": "Louis Liu",
-        "linkedin": "https://www.linkedin.com/in/louisliu1",
+        "linkedin": "https://www.linkedin.com/in/sp-louis-liu",
         "role": "Co-Founder & CEO",
         "bio": "Studied at the University of Toronto.",
         "canadian_connection_type": "education",
@@ -39941,7 +39880,7 @@
       {
         "id": "andrew-mcewen",
         "name": "Andrew McEwen",
-        "linkedin": "https://www.linkedin.com/in/andrew-mcewen-78b3bba7",
+        "linkedin": "https://www.linkedin.com/in/armcewen",
         "role": "Founder",
         "bio": "Co-founder and CTO of Secoda, Canadian software engineer and entrepreneur who previously co-founded Correly, acquired by GenM.",
         "canadian_connection_type": "education",
@@ -42448,12 +42387,12 @@
         "id": "sarah-tang",
         "name": "Sarah Tang",
         "linkedin": "https://www.linkedin.com/in/sarahtang12",
-        "bio": "Co-Founder & President. MES Sustainability Management from University of Waterloo.",
+        "bio": "Co-Founder & President. Holds a bachelor's degree from Queen's University and a dual master's degree from WU (Vienna University of Economics and Business). Previously a vice president at Freelancer.com.",
         "canadian_connection_type": "education",
-        "canadian_institution": "University of Waterloo",
-        "canadian_city": "Waterloo, ON",
+        "canadian_institution": "Queen's University",
+        "canadian_city": "Kingston, ON",
         "canadian_institutions": [
-          "University of Waterloo"
+          "Queen's University"
         ],
         "x_url": "",
         "wikipedia_url": "",
@@ -42485,7 +42424,7 @@
       "last_verified": "2026-09-30T16:00:00-08:00",
       "valuation_usd": null,
       "valuation_display": "",
-      "notes": ""
+      "notes": "EDUCATION CORRECTED December 2026: Sarah Tang was listed with a sustainability degree from the University of Waterloo, which appears to belong to a namesake; Tang's own profile data gives a bachelor's degree from Queen's University and no Waterloo study."
     },
     "id": "sluicebox",
     "legacy_id": "422"
@@ -47265,7 +47204,7 @@
       {
         "id": "parsa-bahraminejad",
         "name": "Parsa Bahraminejad",
-        "linkedin": "https://www.linkedin.com/in/parsabahr",
+        "linkedin": "https://www.linkedin.com/in/parsa-bahrami",
         "role": "Co-Founder & CEO",
         "bio": "Studied at the University of Waterloo.",
         "canadian_connection_type": "education",
@@ -47279,7 +47218,7 @@
       {
         "id": "zayaan-mulla",
         "name": "Zayaan Mulla",
-        "linkedin": "https://www.linkedin.com/in/zayaanmulla",
+        "linkedin": "https://www.linkedin.com/in/zayaan-mulla-95412b1b1",
         "role": "Co-Founder & CTO",
         "bio": "Studied at the University of Waterloo.",
         "canadian_connection_type": "education",
@@ -47332,7 +47271,7 @@
         "id": "louis-victor-jadavji",
         "name": "Louis-Victor Jadavji",
         "role": "CEO & Co-Founder",
-        "linkedin": "https://www.linkedin.com/in/louisvictorjadavji",
+        "linkedin": "https://www.linkedin.com/in/ljadavji",
         "canadian_connection_type": "education",
         "canadian_institution": "St. George's School",
         "x_url": "",
@@ -47382,7 +47321,6 @@
     "metadata": {
       "sources": [
         "https://www.taloflow.ai",
-        "https://www.linkedin.com/in/louisvictorjadavji",
         "https://www.crunchbase.com/organization/taloflow"
       ],
       "last_verified": "2026-04-22T00:00:00Z",
@@ -50014,7 +49952,7 @@
         "id": "dekai-li",
         "name": "Dekai Li",
         "role": "Co-Founder & CTO",
-        "linkedin": "https://www.linkedin.com/in/dekaili",
+        "linkedin": "https://www.linkedin.com/in/li-dekai-8287332a6",
         "x_url": "",
         "bio": "Co-Founder & CTO of Trident. Computer science at the University of Waterloo. Previously a software engineering intern at RevisionDojo (YC F24). Competitive math/CS background.",
         "wikipedia_url": "",
@@ -50307,7 +50245,7 @@
       {
         "id": "garrett-camp",
         "name": "Garrett Camp",
-        "linkedin": "https://www.linkedin.com/in/garrett-camp",
+        "linkedin": "https://www.linkedin.com/in/garrettcamp",
         "role": "Founder",
         "bio": "",
         "canadian_connection_type": "birthplace",
@@ -51223,7 +51161,7 @@
       "valuation_usd": null,
       "valuation_display": "",
       "last_verified": "2026-08-20T19:00:00-08:00",
-      "notes": "PRECEDENT FLAG — pending review by the DB owner. Aaron Smith's only Canadian tie is a POSTDOC at the University of Waterloo, not a degree; Smith's PhD is from Penn. Whether postdoctoral training counts as \"educated in Canada\" is an open question for this database, and the answer should be applied consistently. Confirmed via Unlearn's own founder bio page. Co-founder Charles Fisher (Michigan, Harvard, BU, ENS Paris) has NO Canadian tie, nor does Jon Walsh."
+      "notes": "KEPT AS AN OWNER EXCEPTION (December 2026). Aaron Smith's only Canadian tie is a postdoc at the University of Waterloo, not a degree; Smith's PhD is from Penn. Postdoctoral training does not otherwise count as a Canadian education in this database, so this entry is not a precedent. Confirmed via Unlearn's own founder bio page. Co-founder Charles Fisher (Michigan, Harvard, BU, ENS Paris) has no Canadian tie, nor does Jon Walsh."
     }
   },
   {
@@ -54314,7 +54252,7 @@
         "id": "steven-xu",
         "name": "Steven Xu",
         "role": "Co-Founder & CPO",
-        "linkedin": "",
+        "linkedin": "https://www.linkedin.com/in/sxu22",
         "x_url": "",
         "wikipedia_url": "",
         "bio": "Co-Founder & CPO of Greypoint Industries. Presidential Scholar at the University of British Columbia, Faculty of Applied Science. Previously at Bosch Quantum Sensing building satellite sensors; led a research project on detecting UAVs using passive radar.",
@@ -55350,7 +55288,7 @@
         "id": "chris-cunningham",
         "name": "Chris Cunningham",
         "role": "Co-Founder",
-        "linkedin": "",
+        "linkedin": "https://www.linkedin.com/in/crcunningham",
         "x_url": "",
         "bio": "Co-Founder of Rylo and a director on its board. BEng in electrical engineering from McMaster University, 2004–2008. Now a tech lead in developer productivity and applied AI at Apple.",
         "wikipedia_url": "",
@@ -55436,7 +55374,7 @@
         "id": "amy-xiao",
         "name": "Amy Xiao",
         "role": "Co-Founder & CEO",
-        "linkedin": "",
+        "linkedin": "https://www.linkedin.com/in/amyxiao",
         "x_url": "",
         "bio": "Co-Founder and CEO. Studied mathematics and physics at the University of Toronto; previously machine learning and infrastructure at Snapchat, AWS and Arize AI.",
         "wikipedia_url": "",
@@ -55628,7 +55566,7 @@
         "id": "jimmy-chan",
         "name": "Jimmy Chan",
         "role": "Co-Founder & CEO",
-        "linkedin": "",
+        "linkedin": "https://www.linkedin.com/in/jimmyechan",
         "x_url": "",
         "bio": "Co-Founder and CEO of Dropbase. BEng in computer engineering from McGill University and an MBA from the Rotman School of Management at the University of Toronto; also a Next 36 alumnus. Previously a management consultant at EY. Now at Anthropic.",
         "wikipedia_url": "",
@@ -55708,7 +55646,7 @@
         "id": "chak-ming-li",
         "name": "Chak Ming Li",
         "role": "Co-Founder & CTO",
-        "linkedin": "",
+        "linkedin": "https://www.linkedin.com/in/chakmingli",
         "x_url": "",
         "bio": "Co-Founder and CTO of Storm8 until leaving in 2021. University of Waterloo, computer engineering. Previously Facebook. Now an AI researcher at OpenAI.",
         "wikipedia_url": "",
@@ -55727,7 +55665,7 @@
         "id": "william-siu",
         "name": "William Siu",
         "role": "Co-Founder & Chief Product Officer",
-        "linkedin": "",
+        "linkedin": "https://www.linkedin.com/in/willhlsiu",
         "x_url": "",
         "bio": "Co-Founder and Chief Product Officer of Storm8. University of Waterloo. Previously Facebook.",
         "wikipedia_url": "",
@@ -55925,7 +55863,7 @@
         "id": "zihao-zhang",
         "name": "Zihao Zhang",
         "role": "Co-Founder & CTO",
-        "linkedin": "",
+        "linkedin": "https://www.linkedin.com/in/zzh8829",
         "x_url": "",
         "bio": "Co-Founder and CTO of Zeet. University of Waterloo, as a member of the ACM competition team and the CS and data science clubs; won a bronze medal for Canada at the 26th International Olympiad in Informatics. Now works on AI at OpenAI.",
         "wikipedia_url": "",
@@ -56095,7 +56033,7 @@
         "id": "taylor-gordon",
         "name": "Taylor Gordon",
         "role": "Co-Founder & CTO",
-        "linkedin": "",
+        "linkedin": "https://www.linkedin.com/in/taylor-gordon-175014b6",
         "x_url": "",
         "bio": "Co-Founder and CTO of Global Illumination. MMath from the University of Waterloo in 2010, supervised by Anna Lubiw and Ian Munro, on simultaneously embedding planar graphs at fixed vertex locations. Previously Google, YouTube and Meta; now at OpenAI.",
         "wikipedia_url": "",
@@ -57698,7 +57636,7 @@
         "id": "laura-mcgee",
         "name": "Laura McGee",
         "role": "Co-Founder & CEO",
-        "linkedin": "https://www.linkedin.com/in/lauraemcgee/",
+        "linkedin": "https://www.linkedin.com/in/laura-mcgee-1aa11261",
         "x_url": "",
         "wikipedia_url": "",
         "bio": "Co-Founder & CEO of Diversio. BA and MA from Western University and a JD from the University of Toronto Faculty of Law. Previously at McKinsey, and chaired the Canadian government’s Expert Panel on Women Entrepreneurship.",
@@ -58280,7 +58218,7 @@
         "id": "shirley-shiyi-peng",
         "name": "Shirley (Shiyi) Peng",
         "role": "Co-Founder & CEO",
-        "linkedin": "",
+        "linkedin": "https://www.linkedin.com/in/shiyi-peng",
         "x_url": "https://x.com/shiyi_peng",
         "wikipedia_url": "",
         "bio": "Co-founder and CEO of AnyAlpha (YC F26). Studied computer science at the University of Waterloo and built trading systems at Coinbase and LSEG. Previously created MasterInterview, a top-10 GPT in OpenAI's GPT Store, and bootstrapped apps to $500K ARR with co-founder Jerry Miao.",
@@ -58515,7 +58453,7 @@
         "id": "ariyaman-molanorouzi",
         "name": "Ariyaman Molanorouzi",
         "role": "Co-Founder & CTO",
-        "linkedin": "",
+        "linkedin": "https://www.linkedin.com/in/ariyaman",
         "x_url": "https://x.com/ariyamanmo",
         "wikipedia_url": "",
         "bio": "Co-founder and CTO of Fleety (YC F26). Attended École Félix-Leclerc and Cégep Gérald-Godin, both in Quebec. Previously CEO of Ciel PM, automating property management operations across more than 3,000 units in Montreal and Toronto.",
@@ -59295,7 +59233,7 @@
         "id": "ujjawal-madan",
         "name": "Ujjawal Madan",
         "role": "Co-Founder & CTO",
-        "linkedin": "",
+        "linkedin": "https://www.linkedin.com/in/ujjawalmadan",
         "x_url": "",
         "wikipedia_url": "",
         "bio": "Co-founder and CTO of Verno (YC F26). Trained as a classical trumpeter and graduated from the Glenn Gould School, the professional post-secondary school of the Royal Conservatory of Music in Toronto, before becoming a self-taught coder. Later took an M.S. at Georgia Tech. Previously principal data scientist and senior manager at Asurion and an AI engineer at Promise.",
@@ -64327,7 +64265,7 @@
         "id": "andrew-gritsevskiy",
         "name": "Andrew Gritsevskiy",
         "role": "Co-Founder",
-        "linkedin": "https://linkedin.com/in/agritsevskiy",
+        "linkedin": "https://www.linkedin.com/in/agritsevskiy",
         "x_url": "https://x.com/dyushag",
         "wikipedia_url": "",
         "bio": "Founder of RunRL. Gritsevskiy studied at the University of Toronto from 2019 to 2022 in an Honours B.Sc. program in mathematics, computer science, statistics and biology, working as a research assistant at the Vector Institute in Jimmy Ba's lab and on U of T's iGEM team. Then started a computer science PhD in reinforcement learning at UW–Madison, leaving it to build RunRL. Co-founded the AI safety research nonprofit Cavendish Labs and has been a MATS researcher.",
@@ -67829,7 +67767,7 @@
         "id": "aditya-sharma",
         "name": "Aditya Sharma",
         "role": "Founder & CEO",
-        "linkedin": "https://linkedin.com/in/sharmaed",
+        "linkedin": "https://www.linkedin.com/in/sharmaed",
         "x_url": "https://x.com/sharmaed",
         "wikipedia_url": "",
         "bio": "Founder and CEO of Untether Labs. Earned a BASc in mechatronics engineering with honours and distinction at the University of Waterloo in 2011, with awards in autonomous robotics. Led product at Uber and built the first telehealth infrastructure at Headspace, and over a longer career founded and scaled healthcare and marketplace companies.",
@@ -75382,7 +75320,7 @@
         "id": "steven-longay",
         "name": "Steven Longay",
         "role": "Co-Founder",
-        "linkedin": "",
+        "linkedin": "https://www.linkedin.com/in/steven-longay-976b0613",
         "x_url": "",
         "wikipedia_url": "",
         "bio": "Co-founder of Ixora (YC S18). Earned a PhD in Computer Science from the University of Calgary in 2014, with a thesis on interactive procedural modelling of trees and landscapes in Przemyslaw Prusinkiewicz's Algorithmic Botany group, and built TreeSketch, a tablet app for modelling trees.",
@@ -78458,7 +78396,7 @@
         "id": "katya-shteyn",
         "name": "Katya Shteyn",
         "role": "Co-Founder & CTO",
-        "linkedin": "https://www.linkedin.com/in/ekaterinashteyn/",
+        "linkedin": "https://www.linkedin.com/in/katyashteyn",
         "x_url": "",
         "wikipedia_url": "",
         "bio": "Co-founder and CTO of BioRender, leading development of the software from the start. Earned a BSc in computer science from the University of Toronto (University College, 2015). Previously a software engineer at Dropbox in New York, and moved to Toronto in 2017 to start BioRender.",
@@ -78801,7 +78739,7 @@
         "id": "jose-sotelo",
         "name": "Jose Sotelo",
         "role": "Co-Founder",
-        "linkedin": "https://www.linkedin.com/in/jos%C3%A9-sotelo-02496a50/",
+        "linkedin": "https://www.linkedin.com/in/jose-sotelo-02496a50",
         "x_url": "",
         "wikipedia_url": "",
         "bio": "Co-founder of Lyrebird. Moved to Montreal for a master's and PhD in computer science at the Université de Montréal, after a bachelor's degree in applied mathematics at ITAM. Joined Descript with the 2019 acquisition.",
@@ -82060,7 +81998,7 @@
         "id": "ahmed-beshry",
         "name": "Ahmed Beshry",
         "role": "Co-Founder & Chief Business Officer",
-        "linkedin": "https://ca.linkedin.com/in/ahmedbeshry",
+        "linkedin": "https://www.linkedin.com/in/ahmedbeshry",
         "x_url": "",
         "wikipedia_url": "",
         "bio": "Ahmed Beshry co-founded Caper and was its chief business officer, then a senior director at Instacart after the 2021 acquisition. Beshry has a BSc in computer science and chemistry from the University of Alberta and later founded NextSlide, which joined OpenAI in 2026.",
@@ -82199,7 +82137,7 @@
         "id": "ahmed-beshry",
         "name": "Ahmed Beshry",
         "role": "Founder & CEO",
-        "linkedin": "https://ca.linkedin.com/in/ahmedbeshry",
+        "linkedin": "https://www.linkedin.com/in/ahmedbeshry",
         "x_url": "",
         "wikipedia_url": "",
         "bio": "Ahmed Beshry founded NextSlide after co-founding Caper (YC W'16), the smart shopping cart company that Instacart acquired in 2021. Beshry has a BSc in computer science and chemistry from the University of Alberta.",
@@ -82264,7 +82202,7 @@
         "id": "tim-sze",
         "name": "Tim Sze",
         "role": "Co-Founder & CTO",
-        "linkedin": "http://www.linkedin.com/in/szetim/",
+        "linkedin": "https://www.linkedin.com/in/szetim",
         "x_url": "",
         "wikipedia_url": "",
         "bio": "Tim Sze co-founded Compgun and was its CTO. Sze has a BSc in quantitative economics and mathematics from the University of Toronto and attended Upper Canada College in Toronto.",
@@ -82330,7 +82268,7 @@
         "id": "jaime-bueza",
         "name": "Jaime Bueza",
         "role": "Co-Founder & CTO",
-        "linkedin": "https://ca.linkedin.com/in/jbueza",
+        "linkedin": "https://www.linkedin.com/in/jbueza",
         "x_url": "https://x.com/jbueza",
         "wikipedia_url": "",
         "bio": "Jaime Bueza co-founded ConstructVR and was its CTO. Bueza studied systems integration at the British Columbia Institute of Technology.",
@@ -82793,7 +82731,7 @@
         "id": "kyle-kaiser",
         "name": "Kyle Kaiser",
         "role": "Co-Founder & CEO",
-        "linkedin": "https://linkedin.com/in/kkaiser0",
+        "linkedin": "https://www.linkedin.com/in/kkaiser0",
         "x_url": "",
         "wikipedia_url": "",
         "bio": "Kyle Kaiser co-founded Chillabit, first called Chitter, and was its CEO. Kaiser has a BSc in engineering from the University of Alberta and later founded the tree-planting service Our Forest and the marketing software company Intelliminds.",
@@ -82839,7 +82777,7 @@
         "id": "mark-galloway",
         "name": "Mark Galloway",
         "role": "Technical Co-Founder",
-        "linkedin": "http://ca.linkedin.com/in/mgallowa",
+        "linkedin": "https://www.linkedin.com/in/mgallowa",
         "x_url": "",
         "wikipedia_url": "",
         "bio": "Mark Galloway was a technical co-founder of Chillabit, first called Chitter. Galloway has an honours BSc in computing science from the University of Alberta.",
@@ -82854,7 +82792,7 @@
         "id": "benjamin-lavin",
         "name": "Benjamin Lavin",
         "role": "Co-Founder",
-        "linkedin": "https://ca.linkedin.com/in/benjaminlavin",
+        "linkedin": "https://www.linkedin.com/in/benjaminlavin",
         "x_url": "",
         "wikipedia_url": "",
         "bio": "Benjamin Lavin co-founded Chillabit, first called Chitter, while a computing science student at the University of Alberta, and completed a BSc there in 2016. Lavin also studied at Grant MacEwan University.",
@@ -88714,7 +88652,7 @@
         "id": "michael-parkatti",
         "name": "Michael Parkatti",
         "role": "Co-Founder",
-        "linkedin": "https://linkedin.com/in/mparkatti",
+        "linkedin": "https://www.linkedin.com/in/mparkatti",
         "x_url": "",
         "wikipedia_url": "",
         "bio": "Co-founder of Precognate. Holds a Bachelor of Commerce from the University of Alberta, a master's in operations research from the London School of Economics and a master's in analytics from Georgia Tech. Was a product manager at Chaordix, later led economic analysis for the Government of Alberta, and is now vice president of hockey analytics and technology for the Edmonton Oilers.",
@@ -88892,7 +88830,7 @@
         "id": "edmond-yue",
         "name": "Edmond Yue",
         "role": "Co-Founder & COO",
-        "linkedin": "https://www.linkedin.com/in/edmond-yue-491a983",
+        "linkedin": "https://www.linkedin.com/in/ed-yue",
         "x_url": "",
         "wikipedia_url": "",
         "bio": "Co-founder and COO of TapZilla and its parent company, Ignition Mobile. Studied computer engineering at the University of Waterloo (2005), then spent about five years as a software engineer at Microsoft. Went on to co-found the Seattle warehousing company Flexe in 2013 and was its COO until 2019.",
@@ -89389,7 +89327,7 @@
         "id": "edmond-yue",
         "name": "Edmond Yue",
         "role": "Co-Founder & former COO",
-        "linkedin": "https://www.linkedin.com/in/edmond-yue-491a983",
+        "linkedin": "https://www.linkedin.com/in/ed-yue",
         "x_url": "",
         "wikipedia_url": "",
         "bio": "Co-founder of Flexe, COO from 2013 to 2019 and an adviser since. Studied computer engineering at the University of Waterloo (2005), then spent about five years as a software engineer at Microsoft. Before Flexe, co-founded the mobile app company Ignition Mobile, which ran TapZilla (YC S10).",
