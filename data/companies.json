@@ -13551,10 +13551,10 @@
     "id": "double-dusk",
     "legacy_id": "352",
     "name": "Double Dusk",
-    "website": "",
-    "description": "Character-based multiplayer gaming studio. a16z Speedrun backed.",
-    "hq_city": "Wilmington",
-    "hq_region": "DE",
+    "website": "https://doubledusk.com",
+    "description": "Remote game studio making two-player cooperative games. Its first title, Whisk, is a co-op platformer announced in January 2026 for PC and consoles, with a Nintendo Switch release set for February 18, 2027.",
+    "hq_city": "",
+    "hq_region": "",
     "hq_country": "US",
     "founding_year": 2024,
     "industry": "Consumer",
@@ -13600,12 +13600,17 @@
     ],
     "metadata": {
       "sources": [
-        "https://speedrun.a16z.com/companies/double-dusk"
+        "https://speedrun.a16z.com/companies/double-dusk",
+        "https://doubledusk.com/",
+        "https://indie-fund.com/articles/indie-fund-backs-whisk",
+        "https://nintendoeverything.com/co-op-platformer-whisk-coming-to-nintendo-switch-2-and-switch/",
+        "https://www.gamespress.com/Double-Dusk-Inc-Reveals-Whisk-and-Enters-Steam-Next-Fest",
+        "https://icis.corp.delaware.gov/ecorp/entitysearch/NameSearch.aspx"
       ],
       "last_verified": "2026-04-02T00:00:00Z",
       "valuation_usd": null,
       "valuation_display": "",
-      "notes": ""
+      "notes": "HQ: left empty. The studio is fully remote (its own site and a16z speedrun's page), and Delaware is only its state of registration. CAP TABLE: the site names Double Dusk Inc.; Delaware lists DOUBLE DUSK INC. as file 3940870, incorporated June 14, 2024. FUNDING: the a16z speedrun amount is not published. Indie Fund announced on February 22, 2026 that it backed Whisk; that is project funding with no amount published, so it is not listed as a round."
     },
     "capital_raised_usd": null,
     "capital_raised_display": ""
@@ -77995,6 +78000,683 @@
       "valuation_type": "secondary",
       "valuation_as_of": "2025-12",
       "valuation_source_url": "https://betakit.com/biorender-launches-ai-agent-for-building-scientific-research-images/"
+    }
+  },
+  {
+    "id": "gamelynx",
+    "name": "Gamelynx",
+    "website": "",
+    "description": "Game studio that built team-based competitive games for mobile, designed to be easy to watch as esports. Its first product was a website for playing digital board games with other people on phones. The studio closed at the end of 2020.",
+    "hq_city": "Santa Monica",
+    "hq_region": "CA",
+    "hq_country": "US",
+    "industry": "Consumer",
+    "stage": "Seed",
+    "status": "Inactive",
+    "founding_year": 2016,
+    "yc_batch": "S'17",
+    "icon_url": "https://bookface-images.s3.amazonaws.com/small_logos/4f594856da7516e2da32926b353dc6064da567fe.png",
+    "founders": [
+      {
+        "id": "alexander-mistakidis",
+        "name": "Alexander Mistakidis",
+        "role": "Co-Founder & CEO",
+        "linkedin": "https://www.linkedin.com/in/amist7",
+        "x_url": "https://x.com/alexanderzone7",
+        "wikipedia_url": "",
+        "bio": "Co-founder and CEO of Gamelynx. BSc Computer Science from the University of Waterloo (2017), with co-op terms that included Riot Games. Started the company at Waterloo's Velocity incubator and ran it until it closed in 2020. Later a game designer on VALORANT at Riot Games and, since 2024, founder and CEO of Double Dusk.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Waterloo",
+        "canadian_institutions": [
+          "University of Waterloo"
+        ],
+        "canadian_city": "Waterloo, ON"
+      },
+      {
+        "id": "carter-minshull",
+        "name": "Carter Minshull",
+        "role": "Co-Founder & CTO",
+        "linkedin": "https://www.linkedin.com/in/carter-minshull",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Co-founder and CTO of Gamelynx. BSc in Astronomy from the University of Waterloo (2017), and previously a quantum cryptography researcher at the university's Institute for Quantum Computing. First worked with co-founder Alexander Mistakidis at the Hack the North hackathon. Now lead game designer on BitCraft Online at Clockwork Labs.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Waterloo",
+        "canadian_institutions": [
+          "University of Waterloo"
+        ],
+        "canadian_city": "Waterloo, ON"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2018-05-18",
+        "round": "Seed",
+        "kind": "funding",
+        "amount_usd": 1200000,
+        "amount_display": "$1.2M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [
+          "Y Combinator",
+          "Riot Games",
+          "Skycatcher Fund",
+          "M Ventures",
+          "Everblue Esports Ventures",
+          "Leaf Ventures",
+          "Lyle Fong"
+        ],
+        "source_urls": [
+          "https://www.pocketgamer.biz/gamelynx-raises-1-2-million/",
+          "https://web.archive.org/web/20181120233631/http://www.gamelynx.gg/work-with-us/"
+        ],
+        "notes": "Reported May 18, 2018; no lead named. The company described $1.2M as its total raised to date and named Y Combinator among the investors, so this row includes the standard $120K YC deal (Summer 2017 batch) and there is no separate YC row."
+      }
+    ],
+    "capital_raised_usd": 1200000,
+    "capital_raised_display": "$1.2M",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.ycombinator.com/companies/gamelynx",
+        "https://www.pocketgamer.biz/gamelynx-raises-1-2-million/",
+        "https://web.archive.org/web/20181120233631/http://www.gamelynx.gg/work-with-us/",
+        "https://web.archive.org/web/20200513190714/https://gamelynx.gg/",
+        "https://www.velocityincubator.com/news/gamelynxs-alexander-mistakidis-shares-his-startup-journey-and-vision-for-competitive-mobile-gaming",
+        "https://www.ycombinator.com/blog/founder-stories-alexander-mistakidis-of-gamelynx/",
+        "https://mailman.csclub.uwaterloo.ca/hyperkitty/list/csc-industry@csclub.uwaterloo.ca/thread/DYIG6YYALKMOWV77XZBRPHI5ZHVBQEMK/?sort=date",
+        "https://icis.corp.delaware.gov/ecorp/entitysearch/NameSearch.aspx",
+        "https://ised-isde.canada.ca/cbr/srch/api/v1/search?q=gamelynx",
+        "https://www.bouncewatch.com/explore/startup/gamelynx"
+      ],
+      "last_verified": "",
+      "notes": "Found by the YC Summer 2017 (S'17) sweep. FOUNDERS: CEO Alexander Mistakidis (also listed under Double Dusk) holds a Waterloo BSc in Computer Science, confirmed by the YC blog and Velocity. CTO Carter Minshull lists a Waterloo BSc in Astronomy, 2012-2017 (public profile data); YC also lists Waterloo, and a 2018 hiring post to the Waterloo CS Club calls the founders 'UW alums'. YC links an older LinkedIn address for Minshull (carter-minshull-923b9a7a); the entry uses the one in current profile data. CAP TABLE: GAMELYNX, INC. is a Delaware corporation (file 6422405, incorporated 2017-05-25, just before the YC batch). An Ontario GAMELYNX INC. (2016-11-23, Kitchener) predates it, and an Ontario GAMELYNX NORTH, INC. was formed on 2017-06-19, 25 days after the Delaware company, which fits a move to a US parent with a Canadian subsidiary. That reading is inferred: no document found names the parent. Flag for recheck. HQ: the company's jobs page (Oct 2018) places the studio in Santa Monica; YC's directory says Los Angeles. STATUS: YC marks the company Inactive, and Mistakidis dates it from January 2016 to December 2020. PitchBook (search result only) records it as out of business in November 2020. No acquisition was found. The domain gamelynx.gg now redirects to a gambling site, so the website is blank. FUNDING: $1.2M in total, including YC. Aggregators show about $1.35M because they add the YC deal separately, plus $30K in Velocity grants ($5K and $25K), which are not counted. Press spells one investor 'verblue Esports Ventures'; recorded as Everblue."
+    }
+  },
+  {
+    "id": "gameday",
+    "name": "Gameday",
+    "website": "",
+    "description": "Free daily fantasy sports game played inside Facebook Messenger, where a chatbot walked players through entering contests and picking small lineups against friends or other users. It covered the NFL, NBA, MLB, NHL and Premier League, and winners earned in-app currency to spend on prizes. The company is no longer active.",
+    "hq_city": "San Francisco",
+    "hq_region": "CA",
+    "hq_country": "US",
+    "industry": "Consumer",
+    "stage": "Pre-Seed",
+    "status": "Inactive",
+    "founding_year": 2017,
+    "yc_batch": "S'17",
+    "icon_url": "",
+    "founders": [
+      {
+        "id": "lc-carrier",
+        "name": "LC Carrier",
+        "role": "Co-Founder & CEO",
+        "linkedin": "https://www.linkedin.com/in/lc-carrier",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Co-founder and CEO of Gameday (YC S17), from 2017 to 2018. Earned a BSc in Economics from Université de Montréal in 2015. Previously co-founded Whiteframe (2015-2016), which helped online stores turn customers into social media promoters, and was a product growth manager at Shopify in 2017.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "Université de Montréal",
+        "canadian_institutions": [
+          "Université de Montréal"
+        ],
+        "canadian_city": "Montreal, QC"
+      },
+      {
+        "id": "thierry-skoda",
+        "name": "Thierry Skoda",
+        "role": "Co-Founder & CTO",
+        "linkedin": "https://www.linkedin.com/in/thierry-skoda",
+        "x_url": "https://x.com/thskod",
+        "wikipedia_url": "",
+        "bio": "Co-founder and CTO of Gameday (YC S17). Earned a bachelor's degree in software engineering from Polytechnique Montréal in 2016. Also co-founded Whiteframe and later Walter, a Montréal building-management app acquired by GOLO Mobile in 2020, and worked at Ephemera, the company behind the XMTP messaging protocol.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "Polytechnique Montréal",
+        "canadian_institutions": [
+          "Polytechnique Montréal"
+        ],
+        "canadian_city": "Montreal, QC"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2017",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 120000,
+        "amount_display": "$120K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Y Combinator"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.ycombinator.com/companies/gameday"
+        ],
+        "notes": "Standard YC deal (Summer 2017 batch)."
+      }
+    ],
+    "capital_raised_usd": 120000,
+    "capital_raised_display": "$120K",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.ycombinator.com/companies/gameday",
+        "https://www.ycombinator.com/founders/101432-lc-carrier",
+        "https://www.ycombinator.com/founders/178850-thierry-skoda",
+        "https://foundertrace.com/founders/lc-carrier/",
+        "https://foundertrace.com/companies/gameday/",
+        "https://www.crunchbase.com/organization/gameday-3",
+        "https://www.crunchbase.com/person/thierry-skoda",
+        "https://techcrunch.com/2017/08/04/gameday-lets-you-play-daily-fantasy-sports-inside-facebook-messenger/",
+        "https://web.archive.org/web/20180312144030/http://playgameday.com/",
+        "https://icis.corp.delaware.gov/ecorp/entitysearch/NameSearch.aspx",
+        "https://ised-isde.canada.ca/cbr/srch/api/v1/search?q=gameday"
+      ],
+      "last_verified": "",
+      "notes": "Found by the YC Summer 2017 (S'17) sweep. FOUNDERS: both co-founders qualify through completed Montréal degrees. LC Carrier (CEO): BSc, Economics, Université de Montréal, 2015 (FounderTrace); YC also lists the school, plus Lambda School. Thierry Skoda (CTO): YC lists Polytechnic School of Montreal and Université de Montréal, both 2016; a Crunchbase search snippet gives a software engineering bachelor's, 2012-2016, and a portfolio snippet names École Polytechnique de Montréal. Treated as one degree, since Polytechnique is affiliated with the university. YC's company page shows only Carrier; Skoda's own YC founder page names Gameday and lists Carrier as co-founder. CAP TABLE: legal entity unconfirmed. The archived site (March and August 2018) has no terms, footer entity or address. Delaware's name search returns more than 50 Gameday names (the list is cut off), and the two called exactly Gameday, Inc. have dates of 2011 and 2023, not the batch era; none could be tied to this company. Canada's business registry has no Gameday corporation that fits: the closest in date, Gameday Retail Inc. (Ontario, August 2017) and Gameday Live Inc. (federal, July 2018, Toronto), have no known link. Added under the US-HQ rule; a Québec corporation under another name cannot be ruled out. HQ: San Francisco per YC. FUNDING: standard YC deal only; no other round found. STATUS: Inactive per YC; Carrier's role ended in August 2018 (FounderTrace). Founding year from FounderTrace (May 2017), though TechCrunch describes players before the 2017 NHL season ended. playgameday.com now belongs to an unrelated sports prediction game, so the website is left empty. No icon: YC has no logo, and the original site's wide wordmark does not fit a square icon. FOLLOW-ON: Skoda's later company Walter (Walter Innovations Inc.) is a Québec corporation and is excluded."
+    }
+  },
+  {
+    "id": "lyrebird",
+    "name": "Lyrebird",
+    "website": "",
+    "description": "Voice-cloning software that built a synthetic copy of a person's voice from about a minute of recorded audio, offered through a web app and an API. Descript acquired the company in 2019 and used its technology for Overdub, which lets podcasters correct recordings by editing a transcript.",
+    "hq_city": "",
+    "hq_region": "",
+    "hq_country": "US",
+    "industry": "AI",
+    "stage": "Pre-Seed",
+    "status": "Acquired",
+    "founding_year": 2017,
+    "yc_batch": "S'17",
+    "icon_url": "https://bookface-images.s3.amazonaws.com/logos/20a1b75b58f8e254cba8b213085c231cf18f3bab.png",
+    "founders": [
+      {
+        "id": "alexandre-de-br-bisson",
+        "name": "Alexandre de Brébisson",
+        "role": "Co-Founder & CEO",
+        "linkedin": "https://www.linkedin.com/in/adebrebisson/",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Co-founder and CEO of Lyrebird. Was a PhD student at the Université de Montréal's MILA lab from 2015, supervised by Pascal Vincent and Yoshua Bengio, and left in 2017 to start the company. Earlier studied at CentraleSupélec and Imperial College London. Worked on AI research at Descript after the 2019 acquisition, then co-founded Strange Attractor, maker of the AI receptionist YouSquared.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "Université de Montréal",
+        "canadian_institutions": [
+          "Université de Montréal"
+        ],
+        "canadian_city": "Montreal, QC"
+      },
+      {
+        "id": "kundan-kumar",
+        "name": "Kundan Kumar",
+        "role": "Co-Founder",
+        "linkedin": "https://www.linkedin.com/in/kundan2510/",
+        "x_url": "https://x.com/kundan2510",
+        "wikipedia_url": "",
+        "bio": "Co-founder of Lyrebird. Came to the Université de Montréal's MILA lab in 2016 after a computer science degree at IIT Kanpur and was a PhD student there from 2017 to 2022. Was head of AI and a board member at Descript after the 2019 acquisition, and later joined Character.AI and OpenAI.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "Université de Montréal",
+        "canadian_institutions": [
+          "Université de Montréal"
+        ],
+        "canadian_city": "Montreal, QC"
+      },
+      {
+        "id": "jose-sotelo",
+        "name": "Jose Sotelo",
+        "role": "Co-Founder",
+        "linkedin": "https://www.linkedin.com/in/jos%C3%A9-sotelo-02496a50/",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Co-founder of Lyrebird. Moved to Montreal for a master's and PhD in computer science at the Université de Montréal, after a bachelor's degree in applied mathematics at ITAM. Joined Descript with the 2019 acquisition.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "Université de Montréal",
+        "canadian_institutions": [
+          "Université de Montréal"
+        ],
+        "canadian_city": "Montreal, QC"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2017",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 120000,
+        "amount_display": "$120K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Y Combinator"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.ycombinator.com/companies/lyrebird"
+        ],
+        "notes": "Standard YC deal (Summer 2017 batch)."
+      },
+      {
+        "date": "2019-09-18",
+        "round": "Acquired",
+        "kind": "event",
+        "amount_usd": null,
+        "amount_display": "Undisclosed",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [],
+        "source_urls": [
+          "https://techcrunch.com/2019/09/18/descript-audio/",
+          "https://www.descript.com/research"
+        ],
+        "notes": "Acquired by Descript (San Francisco). Announced September 18, 2019 with Descript's own $15M round; one founder's public profile dates the deal to July 2019. Terms were not disclosed.",
+        "acquirer": "Descript"
+      }
+    ],
+    "capital_raised_usd": 120000,
+    "capital_raised_display": "$120K",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.ycombinator.com/companies/lyrebird",
+        "https://www.descript.com/research",
+        "https://techcrunch.com/2019/09/18/descript-audio/",
+        "https://techcrunch.com/2017/04/25/lyrebird-is-a-voice-mimic-for-the-fake-news-era/",
+        "https://voicebot.ai/2019/09/18/descript-acquires-lyrebird-and-lands-15-million-in-funding-from-andreessen-horowitz-and-redpoint/",
+        "https://alexandre-de-brebisson.com/",
+        "https://montreal.mutek.org/en/speakers/jose-sotelo",
+        "https://mila.quebec/en/person/kundan-kumar",
+        "https://foundertrace.com/companies/lyrebird",
+        "https://icis.corp.delaware.gov/ecorp/entitysearch/NameSearch.aspx",
+        "https://ised-isde.canada.ca/cbr/srch/api/v1/search?q=Lyrebird"
+      ],
+      "last_verified": "",
+      "notes": "Found by the YC Summer 2017 (S'17) sweep. FOUNDER: Alexandre de Brébisson (CEO) was a PhD student at the LISA/MILA lab, with Pascal Vincent and Yoshua Bengio as supervisors, and says on a personal site 'I dropped out in 2017 to start Lyrebird'; public profile data gives 2015 to 2017. Kundan Kumar is listed by Mila as an alumnus, and public profile data gives a PhD student role from September 2017 to August 2022, after a research internship from 2016; no thesis was found, so completion is unconfirmed. Jose Sotelo's MUTEK speaker page says 'master's and PhD in Computer Science at Université de Montréal'; completion of the PhD is unconfirmed. YC lists the university for all three. CAP TABLE: Delaware lists LYREBIRD AI INC. as file 6435246, incorporated June 5, 2017, as the batch began; 'Lyrebird AI' is the name the founders used on the company's LinkedIn page and in research papers. The federal registry search, which also covers Quebec and five other provinces, returned no match for Lyrebird, Lyrebird AI or Lyrebird Technologies beyond an unrelated BC drama school. No document ties the Delaware file to the Montreal team by name, so the parent is inferred (same treatment as Penta Medical and Avro). A second Delaware namesake, LYREBIRD TECHNOLOGIES, INC. (file 6400101, May 4, 2017), is also unlinked. The archived terms pages did not load their text. HQ: Montreal per YC; no US office found, so HQ is left empty. FUNDING: voicebot.ai says the company had raised only YC's $120,000. A founder's site says Lyrebird was 'backed by Andreessen Horowitz, RedPoint Ventures and YCombinator', but both firms led Descript's $15M round, so no other Lyrebird round is recorded. WEBSITE: lyrebird.ai redirects to Descript's research page, so no website is listed. ICON: YC's copy of the logo."
+    }
+  },
+  {
+    "id": "roofr",
+    "name": "Roofr",
+    "website": "https://roofr.com",
+    "description": "Software for roofing contractors that covers a job from first quote to payment: roof measurement reports from aerial imagery, instant estimates, proposals, a CRM, material ordering, invoicing and payments. Customers are roofing companies across North America.",
+    "hq_city": "San Francisco",
+    "hq_region": "CA",
+    "hq_country": "US",
+    "industry": "Enterprise",
+    "stage": "Series B",
+    "status": "Private",
+    "founding_year": 2016,
+    "yc_batch": "S'17",
+    "icon_url": "https://cdn.prod.website-files.com/6493173e3cea69ef8852e657/6493173e3cea69ef8852e716_Roofr-Icon-Colour.png",
+    "founders": [
+      {
+        "id": "richard-nelson",
+        "name": "Richard Nelson",
+        "role": "Co-Founder & CEO",
+        "linkedin": "https://www.linkedin.com/in/richard-nelson-105b7593/",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Co-founder and CEO of Roofr, also known as Richy Nelson. Born and raised in Toronto. A third-generation roofer who worked as an installer and then in sales at one of Toronto's larger roofing contractors before starting Roofr in 2016 at the DMZ incubator.",
+        "canadian_connection_type": "birthplace",
+        "canadian_institution": "",
+        "canadian_institutions": [],
+        "canadian_city": "Toronto, ON"
+      },
+      {
+        "id": "kevin-redman",
+        "name": "Kevin Redman",
+        "role": "Co-Founder & CTO",
+        "linkedin": "https://www.linkedin.com/in/iredmedia/",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Co-founder and CTO of Roofr. Born and raised in Toronto. Attended Brock University (2008-2009) and studied new media web design at Niagara College (2009-2011), then worked as a developer at Canadian companies including Instaclick, Myplanet and FanXchange before starting Roofr in 2016.",
+        "canadian_connection_type": "birthplace_education",
+        "canadian_institution": "Niagara College",
+        "canadian_institutions": [
+          "Niagara College",
+          "Brock University"
+        ],
+        "canadian_city": "Toronto, ON"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2019-02-06",
+        "round": "Seed",
+        "kind": "funding",
+        "amount_usd": 4000000,
+        "amount_display": "$4M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Crosslink Capital"
+        ],
+        "other_investors": [
+          "Y Combinator",
+          "Ace & Company",
+          "Louis Beryl"
+        ],
+        "source_urls": [
+          "https://betakit.com/roofr-raises-4-million-after-completing-y-combinator/",
+          "https://news.crunchbase.com/venture/roofr-raises-3m-to-make-roofing-transparent/"
+        ],
+        "notes": "BetaKit calls it a $4M seed: $1M in SAFEs, then $3M of priced equity led by Crosslink Capital. Y Combinator is named as a participant, so this row includes the 2017 YC investment and there is no separate $120K YC row."
+      },
+      {
+        "date": "2021-05-18",
+        "round": "Seed Extension",
+        "kind": "funding",
+        "amount_usd": 4250000,
+        "amount_display": "$4.25M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Bullpen Capital"
+        ],
+        "other_investors": [
+          "Avidbank",
+          "Crosslink Capital"
+        ],
+        "source_urls": [
+          "https://techcrunch.com/2021/05/18/roofr-just-nailed-down-a-second-seed-round-to-make-new-roofing-sales-a-cinch-to-close/",
+          "https://www.roofingcontractor.com/articles/95675-roofr-adds-425-million-to-build-out-saas-platform-for-roofers"
+        ],
+        "notes": "Described as post-seed funding. TechCrunch says it brought the total to $8.25M, which matches the two rows."
+      },
+      {
+        "date": "2022-09-13",
+        "round": "Series A",
+        "kind": "funding",
+        "amount_usd": 12000000,
+        "amount_display": "$12M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [
+          "Bullpen Capital",
+          "Crosslink Capital",
+          "K5 Global",
+          "Vertical Venture Partners",
+          "Interplay",
+          "Ace & Company",
+          "i2BF"
+        ],
+        "source_urls": [
+          "https://www.roofingcontractor.com/articles/97428-roofr-closes-series-a-round-adding-12-million-in-funding-to-build-out-saas-platform"
+        ],
+        "notes": "The announcement names no lead. It gives a total of $19M, slightly below the $20.25M sum of the announced rounds."
+      },
+      {
+        "date": "2023-10-18",
+        "round": "Series A Extension",
+        "kind": "funding",
+        "amount_usd": 23500000,
+        "amount_display": "$23.5M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Vertical Venture Partners"
+        ],
+        "other_investors": [
+          "ABC Supply",
+          "Bullpen Capital",
+          "Interplay",
+          "i2BF",
+          "SVB",
+          "Ace & Company",
+          "MGFO",
+          "Podemsky Ventures"
+        ],
+        "source_urls": [
+          "https://roofr.com/blog/roofr-raises-23-5m-in-funding-to-build-out-the-end-to-end-roofing-software",
+          "https://www.roofingcontractor.com/articles/98843-roofr-raises-235m-in-series-a-funding-round"
+        ],
+        "notes": "Announced as a Series A+."
+      },
+      {
+        "date": "2025-01-28",
+        "round": "Series B",
+        "kind": "funding",
+        "amount_usd": null,
+        "amount_display": "Undisclosed",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "TCV"
+        ],
+        "other_investors": [
+          "ABC Supply",
+          "Crosslink Capital",
+          "Euclid Ventures",
+          "MGFO",
+          "i2BF"
+        ],
+        "source_urls": [
+          "https://roofr.com/blog/roofr-raises-series-b-funding-from-tcv-and-abc-supply-to-expand-roofing-crm",
+          "https://www.digitalcommerce360.com/2025/04/14/roofr-series-b-funding-expand-roofing-software/"
+        ],
+        "notes": "The company announced the round without an amount. Its headline credits both TCV and ABC Supply as leads; the text names TCV as lead."
+      }
+    ],
+    "capital_raised_usd": 43750000,
+    "capital_raised_display": "$43.75M",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.ycombinator.com/companies/roofr",
+        "https://roofr.com/about",
+        "https://roofr.com/terms",
+        "https://betakit.com/roofr-raises-4-million-after-completing-y-combinator/",
+        "https://news.crunchbase.com/venture/roofr-raises-3m-to-make-roofing-transparent/",
+        "https://techcrunch.com/2021/05/18/roofr-just-nailed-down-a-second-seed-round-to-make-new-roofing-sales-a-cinch-to-close/",
+        "https://www.roofingcontractor.com/articles/95675-roofr-adds-425-million-to-build-out-saas-platform-for-roofers",
+        "https://www.roofingcontractor.com/articles/97428-roofr-closes-series-a-round-adding-12-million-in-funding-to-build-out-saas-platform",
+        "https://roofr.com/blog/roofr-raises-23-5m-in-funding-to-build-out-the-end-to-end-roofing-software",
+        "https://roofr.com/blog/roofr-raises-series-b-funding-from-tcv-and-abc-supply-to-expand-roofing-crm",
+        "https://dmz.torontomu.ca/post/toronto-roofing-startup-roofr",
+        "https://foundertrace.com/companies/roofr",
+        "https://icis.corp.delaware.gov/ecorp/entitysearch/NameSearch.aspx",
+        "https://ised-isde.canada.ca/cbr/srch/api/v1/search?q=Roofr"
+      ],
+      "last_verified": "",
+      "notes": "Found by the YC Summer 2017 (S'17) sweep. FOUNDER: CEO Richard (Richy) Nelson told BetaKit in February 2019 'Myself and my co-founder, Kevin, were both born and raised in Toronto'; Crunchbase News also calls Nelson a Toronto native. No school is published for Nelson. Kevin Redman (CTO): YC lists Brock University and Niagara College; public profile data gives Brock 2008-2009 and Niagara College, New Media Web Design, 2009-2011, without stating a credential. A 2017 DMZ article and other profiles name a third co-founder, Zach Melo, who is not on YC's or the company's current pages and whose background was not found, so Melo is omitted. CAP TABLE: Delaware lists ROOFR INC. as file 6401095, incorporated May 5, 2017. The site's terms name 'ROOFR INC.' without a state, under California law with San Francisco arbitration. An Ontario ROOFR INC. (1945391, incorporated December 1, 2015, Toronto) is inactive. HQ: San Francisco per YC, the company's press releases and BetaKit ('moved our office'); the terms give a Sacramento mailing address. The About page says the company 'operates on a multinational level'. FOUNDING YEAR: 2016 per the About page; YC says 2017. FUNDING: $43.75M over four announced rounds; CB Insights (search snippet) and profile databases show about $43.9M. The Series B amount is undisclosed, so the total is a floor. No 2026 round or sale was found."
+    }
+  },
+  {
+    "id": "pullrequest",
+    "name": "PullRequest",
+    "website": "https://www.pullrequest.com",
+    "description": "Code review as a service for software teams: a network of vetted engineers reviewed each pull request, with automated analysis flagging bugs, security issues and performance problems. HackerOne acquired the company in 2022 and now sells the product as H1 Code.",
+    "hq_city": "Austin",
+    "hq_region": "TX",
+    "hq_country": "US",
+    "industry": "Enterprise",
+    "stage": "Series A",
+    "status": "Acquired",
+    "founding_year": 2017,
+    "yc_batch": "S'17",
+    "icon_url": "https://bookface-images.s3.amazonaws.com/small_logos/0d273feda3c98c77e8a69cbc192e821b1ed15e25.png",
+    "founders": [
+      {
+        "id": "lyal-avery",
+        "name": "Lyal Avery",
+        "role": "Founder & CEO",
+        "linkedin": "https://www.linkedin.com/in/lyalavery/",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Founder and CEO of PullRequest. Went to secondary school in British Columbia, including Penticton Secondary School, and attended the University of British Columbia from 1998 to 2003 without finishing a degree. Was CTO of the Vancouver video-contest company Strutta and co-founded the games-advertising company Playerize, which Perk.com acquired in 2015. Led developer products at HackerOne for a year after it bought PullRequest.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of British Columbia",
+        "canadian_institutions": [
+          "University of British Columbia",
+          "Penticton Secondary School"
+        ],
+        "canadian_city": "Vancouver, BC"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2017",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 120000,
+        "amount_display": "$120K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Y Combinator"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.ycombinator.com/companies/pullrequest"
+        ],
+        "notes": "Standard YC deal (Summer 2017 batch)."
+      },
+      {
+        "date": "2017-12-07",
+        "round": "Seed",
+        "kind": "funding",
+        "amount_usd": 2300000,
+        "amount_display": "$2.3M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Gradient Ventures"
+        ],
+        "other_investors": [
+          "Slack Fund",
+          "Fika Ventures",
+          "Defy Partners",
+          "Lynett Capital",
+          "FundersClub",
+          "Liquid 2 Ventures"
+        ],
+        "source_urls": [
+          "https://techcrunch.com/2017/12/07/pullrequest-pulls-in-2-3m-seed-round-led-by-googles-gradient-ventures/"
+        ],
+        "notes": "The announcement does not name Y Combinator, so the YC deal is kept as its own row."
+      },
+      {
+        "date": "2018-04-13",
+        "round": "Series A",
+        "kind": "funding",
+        "amount_usd": 8000000,
+        "amount_display": "$8M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Gradient Ventures"
+        ],
+        "other_investors": [
+          "Y Combinator",
+          "Fika Ventures",
+          "Lynett Capital",
+          "Defy Partners"
+        ],
+        "source_urls": [
+          "https://techcrunch.com/2018/04/13/pullrequest-pulls-in-8m-series-just-months-after-scoring-seed-round/"
+        ],
+        "notes": "TechCrunch gives a total of $10.3M after this round, which is the seed plus the Series A."
+      },
+      {
+        "date": "2022-04-28",
+        "round": "Acquired",
+        "kind": "event",
+        "amount_usd": null,
+        "amount_display": "Undisclosed",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [],
+        "source_urls": [
+          "https://techcrunch.com/2022/04/28/hackerone-buys-yc-backed-pullrequest-to-add-code-review-to-bug-squashing-platform/",
+          "https://www.hackerone.com/press-release/hackerone-acquires-pullrequest-power-developer-first-security-testing-solutions"
+        ],
+        "notes": "Acquired by HackerOne; all 12 employees moved over. The price was not disclosed.",
+        "acquirer": "HackerOne"
+      }
+    ],
+    "capital_raised_usd": 10420000,
+    "capital_raised_display": "$10.42M",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.ycombinator.com/companies/pullrequest",
+        "https://www.pullrequest.com/about/",
+        "https://web.archive.org/web/20191023004350/https://www.pullrequest.com/terms/",
+        "https://web.archive.org/web/20190826001911/https://www.pullrequest.com/about/",
+        "https://techcrunch.com/2017/12/07/pullrequest-pulls-in-2-3m-seed-round-led-by-googles-gradient-ventures/",
+        "https://techcrunch.com/2018/04/13/pullrequest-pulls-in-8m-series-just-months-after-scoring-seed-round/",
+        "https://techcrunch.com/2022/04/28/hackerone-buys-yc-backed-pullrequest-to-add-code-review-to-bug-squashing-platform/",
+        "https://www.hackerone.com/press-release/hackerone-acquires-pullrequest-power-developer-first-security-testing-solutions",
+        "https://dealroom.co/companies/pullrequest/",
+        "https://getlatka.com/people/lyal--avery",
+        "https://foundertrace.com/companies/pullrequest/",
+        "https://icis.corp.delaware.gov/ecorp/entitysearch/NameSearch.aspx"
+      ],
+      "last_verified": "",
+      "notes": "Found by the YC Summer 2017 (S'17) sweep. FOUNDER: Lyal Avery (CEO) appears on YC's page with the University of British Columbia. Public profile data gives UBC 1998 to 2003, marked 'Dropout', plus Penticton Secondary School and Similkameen Secondary School, both in BC, so Avery qualifies as a university dropout and through high school. No independent article on Avery's education was found; a Latka bio confirms the Vancouver career. FounderTrace also lists co-founders Tyler Mann (CTO; public profile data shows a Georgia Tech degree, no Canadian link) and Patrick Barsallo (education not found); both are omitted. CAP TABLE: Delaware lists PULLREQUEST, INC. as file 6390380, incorporated April 24, 2017. The archived terms (October 2019 copy) name 'PullRequest, Inc.' at 720 Brazos Street, Austin, under California law. PULLREQUEST, LLC (file 6704635) was formed April 7, 2022, just before the sale. The federal registry search shows no Canadian company of that name; a Vancouver partnership called Pull Request Syndicate LP (August 2017) is not linked by any document. HQ: Austin per YC, the terms and the HackerOne release, which also mentions the San Francisco Bay Area. FUNDING: $10.42M itemised, matching Dealroom's $10.4M over three rounds and TechCrunch's $10.3M at the Series A. Crunchbase-based figures are higher: 'more than $12 million' (Built In, 2020), 'almost $13 million' (TechCrunch, 2022) and $12.82M over four rounds (CB Insights, search snippet). The difference of about $2.4M is close to the size of the seed, and TechCrunch says the Series A was the last raise, so it looks like a double count and no row was added. In February 2020 PullRequest bought Moonlight, a developer-hiring startup. WEBSITE: pullrequest.com is live and now run by HackerOne. ICON: YC's copy of the logo, since the site has been rebranded."
+    }
+  },
+  {
+    "id": "yousquared",
+    "name": "YouSquared",
+    "website": "https://www.yousquared.ai",
+    "description": "AI receptionist that answers calls and texts, screens and transfers callers, and books appointments for businesses. Customers include medical practices, law firms, real estate agents and home-services companies.",
+    "hq_city": "New York",
+    "hq_region": "NY",
+    "hq_country": "US",
+    "industry": "AI",
+    "stage": "Early Stage",
+    "status": "Private",
+    "founding_year": 2024,
+    "yc_batch": "",
+    "icon_url": "https://www.yousquared.ai/icon.png",
+    "founders": [
+      {
+        "id": "alexandre-de-br-bisson",
+        "name": "Alexandre de Brébisson",
+        "role": "Co-Founder & CTO",
+        "linkedin": "https://www.linkedin.com/in/adebrebisson/",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Co-founder and CTO of Strange Attractor, the company behind YouSquared. Was a PhD student at the Université de Montréal's MILA lab from 2015, supervised by Pascal Vincent and Yoshua Bengio, and left in 2017 to co-found the voice-cloning company Lyrebird (YC S17), serving as CEO. Worked on AI research at Descript, which acquired Lyrebird in 2019, until 2024.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "Université de Montréal",
+        "canadian_institutions": [
+          "Université de Montréal"
+        ],
+        "canadian_city": "Montreal, QC"
+      }
+    ],
+    "funding_rounds": [],
+    "capital_raised_usd": null,
+    "capital_raised_display": "",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.yousquared.ai/",
+        "https://www.yousquared.ai/about/",
+        "https://www.yousquared.ai/legal/terms/",
+        "https://www.yousquared.ai/legal/privacy/",
+        "https://strange-attractor.com/",
+        "https://alexandre-de-brebisson.com/",
+        "https://icis.corp.delaware.gov/ecorp/entitysearch/NameSearch.aspx",
+        "https://ised-isde.canada.ca/cbr/srch/api/v1/search?q=Strange%20Attractor%20Technologies",
+        "https://www.wework.com/buildings/575-lexington-avenue--new-york-city--NY"
+      ],
+      "last_verified": "",
+      "notes": "Found by the YC Summer 2017 (S'17) sweep as a follow-on to Lyrebird. FOUNDER: Alexandre de Brébisson (CTO) was a PhD student at LISA/MILA and left in 2017 (personal site); public profile data gives 2015 to 2017. The company's About page says 'PhD in deep learning at MILA', while the personal site says the degree was not finished. Co-founder and CEO Alex Dalyac (earlier co-founder of Tractable) studied at Imperial College London; no Canadian link found. CAP TABLE: the terms and privacy policy name Strange Attractor Technologies Inc. Delaware lists it as file 4949996, incorporated September 4, 2024. Quebec's registry lists the same name (1180385677, same date) with its office in Dover, Delaware, which fits a Delaware company registered to operate in Quebec. HQ: the site footer gives 575 Lexington Ave, New York, and the terms say 'New York, United States'. That building is a WeWork location, so it may be a shared or mail address; the About page describes a team across three continents. FUNDING: none announced."
     }
   }
 ]
