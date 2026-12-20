@@ -13243,8 +13243,8 @@
     "status": "Private",
     "yc_batch": "",
     "icon_url": "https://cdn.prod.website-files.com/65fa82259e6e009786e67958/65fa82e7b665d288a406ebe8_favicon.png",
-    "capital_raised_usd": 4100000,
-    "capital_raised_display": "$4.1M",
+    "capital_raised_usd": 2100000,
+    "capital_raised_display": "$2.1M",
     "founders": [
       {
         "id": "akshat-jagga",
@@ -13259,7 +13259,7 @@
         ],
         "x_url": "",
         "wikipedia_url": "",
-        "role": ""
+        "role": "Co-Founder & CEO"
       },
       {
         "id": "angad-singh-arneja",
@@ -13274,16 +13274,16 @@
         ],
         "x_url": "",
         "wikipedia_url": "",
-        "role": ""
+        "role": "Co-Founder & COO"
       }
     ],
     "funding_rounds": [
       {
-        "date": "2023",
+        "date": "2023-10-23",
         "round": "Pre-Seed",
         "kind": "funding",
-        "amount_usd": 4100000,
-        "amount_display": "$4.1M",
+        "amount_usd": 2100000,
+        "amount_display": "$2.1M",
         "valuation_usd": null,
         "valuation_display": "",
         "lead_investors": [
@@ -13291,20 +13291,25 @@
         ],
         "other_investors": [
           "Carya VC",
-          "Z Fellows",
+          "Cory Levy",
           "Hustle Fund",
-          "Pareto20",
-          "Digital Currency Group"
+          "Pareto20"
         ],
-        "source_urls": [],
-        "notes": ""
+        "source_urls": [
+          "https://www.intelligentcio.com/north-america/2024/10/23/dippy-ai-launches-censorship-free-proactive-ai-companions/"
+        ],
+        "notes": "Raised when the company had just incorporated and was building an assistant called Impel; announced on October 23, 2024. The date comes from Aviato. Corrected from $4.1M: the company's announcement and Aviato both give $2.1M. Z Fellows and Digital Currency Group were removed as investors in this round because no source for them was found."
       }
     ],
     "metadata": {
       "last_verified": "2026-05-05T17:26:00-08:00",
       "valuation_usd": null,
       "valuation_display": "",
-      "notes": ""
+      "notes": "",
+      "sources": [
+        "https://www.intelligentcio.com/north-america/2024/10/23/dippy-ai-launches-censorship-free-proactive-ai-companions/",
+        "https://dippy.ai/terms"
+      ]
     }
   },
   {
@@ -91428,6 +91433,627 @@
       ],
       "last_verified": "",
       "notes": "Earlier company of Maestro founder Prahar Shah, added with it from the a16z speedrun sweep (SR007). FOUNDER: MIT Technology Review's profile of Shah covers both Mobee and the undergraduate degree from the Ivey Business School at Western University. No Canadian link was found for co-founder and CTO Thibault Le Conte, whose schooling was not found. Hal Charnley was CEO by August 2015. Mobee bought the shopping app Kickscout in January 2014. FUNDING: PitchBook lists $11.2M in total; only the two confirmed rounds ($6.1M) are counted. CAP TABLE: a Boston company. The legal name is probably Hooky, Inc. (Delaware file 5092399, Jan 9, 2012): a merger database files the September 13, 2017 deal under that name, but no company page confirms it. WEBSITE: left blank because getmobee.com no longer loads and mobee.com belongs to an unrelated company."
+    }
+  },
+  {
+    "id": "wombo",
+    "name": "WOMBO",
+    "website": "https://wombo.ai",
+    "description": "Consumer AI app maker behind the WOMBO lip-sync app, the Dream image generator and WOMBO Me avatars, with more than 200 million downloads. Also runs w.ai, a network where people rent out spare computing power for rewards.",
+    "hq_city": "",
+    "hq_region": "",
+    "hq_country": "US",
+    "industry": "Consumer",
+    "stage": "Early Stage",
+    "status": "Private",
+    "founding_year": 2020,
+    "yc_batch": "",
+    "icon_url": "https://wombo.ai/apple-touch-icon.png",
+    "founders": [
+      {
+        "id": "ben-zion-benkhin",
+        "name": "Ben-Zion Benkhin",
+        "role": "Co-Founder & CEO",
+        "linkedin": "https://www.linkedin.com/in/ben-zion-benkhin-759192128",
+        "x_url": "https://x.com/benzion_b",
+        "wikipedia_url": "",
+        "bio": "Co-founder and CEO of WOMBO. Studied mathematics and philosophy at the University of Toronto from 2015 to 2020, leaving before finishing, and was president of the student group UofT AI.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Toronto",
+        "canadian_institutions": [
+          "University of Toronto"
+        ],
+        "canadian_city": "Toronto, ON"
+      },
+      {
+        "id": "parshant-utam",
+        "name": "Parshant Utam",
+        "role": "Co-Founder & Head of AI",
+        "linkedin": "https://www.linkedin.com/in/putam",
+        "x_url": "https://x.com/parshantdeep",
+        "wikipedia_url": "",
+        "bio": "Co-founder and head of AI at WOMBO, and founder of OMEGA Labs. Studied mathematical physics at the University of Waterloo from 2018 to 2023.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Waterloo",
+        "canadian_institutions": [
+          "University of Waterloo"
+        ],
+        "canadian_city": "Waterloo, ON"
+      },
+      {
+        "id": "akshat-jagga",
+        "name": "Akshat Jagga",
+        "role": "Co-Founder (former Head of Product)",
+        "linkedin": "https://www.linkedin.com/in/akshat-jagga-580331183",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Co-founder of WOMBO and its head of product until January 2023, then co-founder and CEO of Dippy AI. Studied computer science at the University of Toronto from 2018 to 2022.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Toronto",
+        "canadian_institutions": [
+          "University of Toronto"
+        ],
+        "canadian_city": "Toronto, ON"
+      },
+      {
+        "id": "angad-singh-arneja",
+        "name": "Angad Singh Arneja",
+        "role": "Co-Founder (former)",
+        "linkedin": "https://www.linkedin.com/in/angad-arneja-8999b31b5",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Co-founder of WOMBO, leaving in January 2023, then co-founder and COO of Dippy AI. Studied at the University of Toronto from 2018 to 2022.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Toronto",
+        "canadian_institutions": [
+          "University of Toronto"
+        ],
+        "canadian_city": "Toronto, ON"
+      },
+      {
+        "id": "paul-pavel",
+        "name": "Paul Pavel",
+        "role": "Co-Founder (former head of operations)",
+        "linkedin": "https://www.linkedin.com/in/paulpavel",
+        "x_url": "https://x.com/polpvl",
+        "wikipedia_url": "",
+        "bio": "Co-founder of WOMBO, where Pavel ran operations until January 2023. Bachelor of Commerce from the University of Toronto.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Toronto",
+        "canadian_institutions": [
+          "University of Toronto"
+        ],
+        "canadian_city": "Toronto, ON"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2021-06",
+        "round": "Seed",
+        "kind": "funding",
+        "amount_usd": 6000000,
+        "amount_display": "$6M",
+        "valuation_usd": 40000000,
+        "valuation_display": "$40M",
+        "lead_investors": [],
+        "other_investors": [
+          "Global Founders Capital",
+          "Sound Ventures",
+          "Launch House",
+          "468 Capital"
+        ],
+        "source_urls": [
+          "https://betakit.com/round13-nvidia-backed-wombo-announces-12-2-million-cad-to-launch-more-generative-ai-apps/"
+        ],
+        "notes": "BetaKit reports a $6M seed raised shortly after the app's 2021 launch, with the CEOs of Product Hunt and Machine Zone also taking part, at a $40M valuation. Databases date it to May or June 2021."
+      },
+      {
+        "date": "2024-09-04",
+        "round": "Venture",
+        "kind": "funding",
+        "amount_usd": 9000000,
+        "amount_display": "$9M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Round13"
+        ],
+        "other_investors": [
+          "NVIDIA",
+          "CoreWeave",
+          "SBI",
+          "Web3.com"
+        ],
+        "source_urls": [
+          "https://betakit.com/round13-nvidia-backed-wombo-announces-12-2-million-cad-to-launch-more-generative-ai-apps/",
+          "https://thelogic.co/briefing/wombo-raises-us9m-to-make-more-ai-content-apps/"
+        ],
+        "notes": "All-equity round led by Round13's Digital Asset Fund, an existing backer. It closed earlier in 2024 and was announced on September 4, 2024. The company chose not to classify it and did not disclose the valuation."
+      }
+    ],
+    "capital_raised_usd": 15000000,
+    "capital_raised_display": "$15M",
+    "metadata": {
+      "valuation_usd": 40000000,
+      "valuation_display": "$40M",
+      "sources": [
+        "https://betakit.com/round13-nvidia-backed-wombo-announces-12-2-million-cad-to-launch-more-generative-ai-apps/",
+        "https://thelogic.co/briefing/wombo-raises-us9m-to-make-more-ai-content-apps/",
+        "https://uwaterloo.ca/news/science/artificial-intelligence-fun",
+        "https://uwaterloo.ca/physics-astronomy/news/mathematical-physics-student-uses-deepfake-ai-viral",
+        "https://parshant.com/timeline",
+        "https://en.wikipedia.org/wiki/Wombo",
+        "https://wombo.ai/privacy",
+        "https://f.inc/portfolio/wombo",
+        "https://icis.corp.delaware.gov/ecorp/entitysearch/NameSearch.aspx"
+      ],
+      "last_verified": "",
+      "notes": "Found in the Founders, Inc. sweep. FOUNDERS: five co-founders qualify on education. Ben-Zion Benkhin, Akshat Jagga, Angad Singh Arneja and Paul Pavel attended the University of Toronto (per their LinkedIn profiles); Parshant Utam attended the University of Waterloo (per the university and Utam's site). Jagga, Arneja and Pavel left in January 2023; the first two went on to start Dippy AI. Co-founder Vivek Bhakta (Cal Poly) has no known Canadian link. FUNDING: BetaKit puts the total at more than $15M, which fits the two rounds counted here ($15M) plus a small bridge of undisclosed size that brought in Round13. Founders, Inc. also lists WOMBO in its portfolio, and the company took part in AI Grant's first batch in 2022; neither amount was published. CAP TABLE: the privacy policy names WOMBO Studios, Inc.; Delaware file 4290876, Dec 1, 2020. No matching Canadian company was found. HQ left empty: the team is based in Toronto and no US office was found.",
+      "valuation_type": "post_money",
+      "valuation_as_of": "2021-06",
+      "valuation_source_url": "https://betakit.com/round13-nvidia-backed-wombo-announces-12-2-million-cad-to-launch-more-generative-ai-apps/"
+    }
+  },
+  {
+    "id": "agentbox",
+    "name": "Agentbox",
+    "website": "https://agentbox.ac",
+    "description": "Free, open-source app that gives coding agents such as Claude Code and Codex an inbox, so one person can hand out many tasks and answer each agent when it needs input. Formerly Astral.",
+    "hq_city": "",
+    "hq_region": "",
+    "hq_country": "US",
+    "industry": "AI",
+    "stage": "Pre-Seed",
+    "status": "Private",
+    "founding_year": 2024,
+    "yc_batch": "",
+    "icon_url": "https://agentbox.ac/assets/mark.svg",
+    "founders": [
+      {
+        "id": "savannah-feder",
+        "name": "Savannah Feder",
+        "role": "Founder & CEO",
+        "linkedin": "https://www.linkedin.com/in/savannahfeder",
+        "x_url": "https://x.com/SavannahFeder",
+        "wikipedia_url": "",
+        "bio": "Founder and CEO of Agentbox and Astral. Previously founded the AI market research tool Probe and was the first marketing hire at RemNote. Bachelor of Commerce in marketing from the University of British Columbia.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of British Columbia",
+        "canadian_institutions": [
+          "University of British Columbia"
+        ],
+        "canadian_city": "Vancouver, BC"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2025-01-20",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 1200000,
+        "amount_display": "$1.2M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Abstract Ventures"
+        ],
+        "other_investors": [
+          "Founders, Inc.",
+          "Stratus Ventures"
+        ],
+        "source_urls": [
+          "https://f.inc/portfolio/astral"
+        ],
+        "notes": "The founder's LinkedIn profile gives the amount and the three investors. Aviato lists the same $1.2M round, led by Abstract Ventures, on January 20, 2025."
+      }
+    ],
+    "capital_raised_usd": 1200000,
+    "capital_raised_display": "$1.2M",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://f.inc/portfolio/astral",
+        "https://agentbox.ac/terms",
+        "https://agentbox.ac/privacy",
+        "https://astral.now/",
+        "https://github.com/savannahfeder/agentbox",
+        "https://icis.corp.delaware.gov/ecorp/entitysearch/NameSearch.aspx"
+      ],
+      "last_verified": "",
+      "notes": "Found in the Founders, Inc. sweep, where it is listed as Astral. FOUNDER: Savannah Feder's LinkedIn profile lists a Bachelor of Commerce at the University of British Columbia (2018–2023). PRODUCT: Astral began as an AI marketing agent; astral.now still sells AI-made launch videos, and Agentbox is the newer product. Listed as Agentbox because the database already has an unrelated company called Astral. CAP TABLE: Agentbox's terms and privacy policy name Astral AI Inc. under Delaware law; Delaware file 10069871, Jan 16, 2025. HQ left empty: no company page gives a city. Founding year 2024 per Founders, Inc."
+    }
+  },
+  {
+    "id": "matrix-biotech",
+    "name": "Matrix",
+    "website": "https://www.trymatrix.bio",
+    "description": "At-home and point-of-care blood testing: a paper strip reads hormone levels from two drops of blood and a phone camera gives the result in about 15 minutes.",
+    "hq_city": "San Francisco",
+    "hq_region": "CA",
+    "hq_country": "US",
+    "industry": "Health",
+    "stage": "Pre-Seed",
+    "status": "Private",
+    "founding_year": 2025,
+    "yc_batch": "",
+    "icon_url": "https://img.logo.dev/trymatrix.bio?token=pk_TMPlbc0JR9SVBY_55sZSPQ&retina=true&fallback=404",
+    "founders": [
+      {
+        "id": "liam-mcnamara",
+        "name": "Liam McNamara",
+        "role": "Co-Founder & CEO",
+        "linkedin": "https://www.linkedin.com/in/mcnamara-liam",
+        "x_url": "https://x.com/mc_liamm",
+        "wikipedia_url": "",
+        "bio": "Co-founder and CEO of Matrix. Began a health sciences degree at Queen's University in 2024 and left to build the company. Z Fellow and EWOR fellow.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "Queen's University",
+        "canadian_institutions": [
+          "Queen's University"
+        ],
+        "canadian_city": "Kingston, ON"
+      },
+      {
+        "id": "krish-mendapara",
+        "name": "Krish Mendapara",
+        "role": "Co-Founder & CTO",
+        "linkedin": "https://www.linkedin.com/in/krish-mendapara",
+        "x_url": "https://x.com/krish_mendapara",
+        "wikipedia_url": "",
+        "bio": "Co-founder and CTO of Matrix. Attended St. Edmund Campion Secondary School in Brampton, Ontario, then began a health sciences degree at Queen's University in 2024 and did research there. Previously an intern at BenchSci. EWOR fellow.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "Queen's University",
+        "canadian_institutions": [
+          "Queen's University",
+          "St. Edmund Campion Secondary School"
+        ],
+        "canadian_city": "Kingston, ON"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": null,
+        "amount_display": "Undisclosed",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [
+          "EWOR",
+          "Long Journey Ventures",
+          "General Catalyst"
+        ],
+        "source_urls": [
+          "https://www.ewor.com/podcast/20"
+        ],
+        "notes": "EWOR's podcast confirms the founders raised money and joined its fellowship. LinkedIn posts by people at Matrix and EWOR describe a $1M pre-seed from EWOR and scouts for Long Journey Ventures and General Catalyst. The amount is not counted because the posts could not be opened to confirm it."
+      },
+      {
+        "date": "2026-09",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 150000,
+        "amount_display": "$150K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Founders, Inc."
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.eomag.io/article/founders-inc-blueprint-ii",
+          "https://f.inc/portfolio/matrixbio"
+        ],
+        "notes": "EO Magazine reports that all 27 teams in Founders, Inc.'s Blueprint II batch (September to December 2026) received $150K up front, and names Matrix among them."
+      }
+    ],
+    "capital_raised_usd": 150000,
+    "capital_raised_display": "$150K",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.eomag.io/article/founders-inc-blueprint-ii",
+        "https://f.inc/portfolio/matrixbio",
+        "https://www.trymatrix.bio/",
+        "https://www.ewor.com/podcast/20",
+        "https://www.analyticsinsight.net/technology/krish-mendapara-is-developing-a-15-minute-at-home-blood-testing-platform",
+        "https://icis.corp.delaware.gov/ecorp/entitysearch/NameSearch.aspx"
+      ],
+      "last_verified": "",
+      "notes": "Found in the Founders, Inc. sweep. FOUNDERS: both started a health sciences degree at Queen's University in September 2024 per their LinkedIn profiles; EWOR describes them leaving Canada for the Bay Area. FUNDING: only the $150K from Founders, Inc. is counted; a separate LinkedIn post by a founder mentions a $600,000 investment, and how it relates to the $1M figure is unclear. PRODUCT: an article from November 2026 says the test had been tried on about 100 clinical samples and was not yet cleared by the FDA. CAP TABLE: Delaware lists MATRIX BIOTECH INC. (file 10094167, Feb 7, 2025), the name Founders, Inc. uses. HQ: San Francisco per the founders' profiles and the Founders, Inc. program."
+    }
+  },
+  {
+    "id": "pieline",
+    "name": "PieLine",
+    "website": "https://getpieline.com",
+    "description": "Voice AI that answers restaurant phone calls, takes orders with menu changes and specials, and passes them into the restaurant's ordering system.",
+    "hq_city": "San Francisco",
+    "hq_region": "CA",
+    "hq_country": "US",
+    "industry": "AI",
+    "stage": "Pre-Seed",
+    "status": "Private",
+    "founding_year": 2025,
+    "yc_batch": "",
+    "icon_url": "https://www.getpieline.com/icon1.png",
+    "founders": [
+      {
+        "id": "gurbaz-dhillon",
+        "name": "Gurbaz Dhillon",
+        "role": "Co-Founder",
+        "linkedin": "https://www.linkedin.com/in/gurbaz",
+        "x_url": "https://x.com/gurbazo",
+        "wikipedia_url": "",
+        "bio": "Co-founder of PieLine. Previously a technical product manager at Age of Learning and a product manager at Spotkey. Mechanical engineering degree from the University of British Columbia.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of British Columbia",
+        "canadian_institutions": [
+          "University of British Columbia"
+        ],
+        "canadian_city": "Vancouver, BC"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": null,
+        "amount_display": "Undisclosed",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Founders, Inc."
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://f.inc/portfolio/pieline"
+        ],
+        "notes": "Listed in the Founders, Inc. portfolio. The amount and date were not published. Aviato lists the round in June 2026."
+      }
+    ],
+    "capital_raised_usd": null,
+    "capital_raised_display": "",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://f.inc/portfolio/pieline",
+        "https://getpieline.com/",
+        "https://icis.corp.delaware.gov/ecorp/entitysearch/NameSearch.aspx"
+      ],
+      "last_verified": "",
+      "notes": "Found in the Founders, Inc. sweep. FOUNDER: Gurbaz Dhillon's LinkedIn profile lists a mechanical engineering degree from the University of British Columbia (2015–2019). Co-founder Aridam Kumar (UC Berkeley) has no known Canadian link. CAP TABLE: the privacy policy names Aereus Inc. and the terms use California law; Delaware file 4563380, Aug 5, 2024; San Francisco. Founding year 2025 is when Dhillon's profile starts the company."
+    }
+  },
+  {
+    "id": "dead-reckoning",
+    "name": "Dead Reckoning",
+    "website": "https://dreckoning.com",
+    "description": "Builds custom wire harnesses for robots and other machines using robots with a sense of touch. Runs harness shops in five US cities while it builds an automated factory in the San Francisco Bay Area.",
+    "hq_city": "San Francisco",
+    "hq_region": "CA",
+    "hq_country": "US",
+    "industry": "Industrial",
+    "stage": "Pre-Seed",
+    "status": "Private",
+    "founding_year": 2026,
+    "yc_batch": "",
+    "icon_url": "https://dreckoning.com/assets/favicon.svg",
+    "founders": [
+      {
+        "id": "leo-liu",
+        "name": "Leo Liu",
+        "role": "Co-Founder",
+        "linkedin": "https://www.linkedin.com/in/liu-leo",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Co-founder of Dead Reckoning. Earlier interned in chip engineering at Nuro and Cruise. Electrical engineering degree from the University of Waterloo, followed by a PhD in electrical engineering at Stanford.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Waterloo",
+        "canadian_institutions": [
+          "University of Waterloo"
+        ],
+        "canadian_city": "Waterloo, ON"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": null,
+        "amount_display": "Undisclosed",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Founders, Inc."
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://f.inc/portfolio/deadreckoning"
+        ],
+        "notes": "Listed in the Founders, Inc. portfolio. The amount and date were not published."
+      }
+    ],
+    "capital_raised_usd": null,
+    "capital_raised_display": "",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://f.inc/portfolio/deadreckoning",
+        "https://dreckoning.com/",
+        "https://icis.corp.delaware.gov/ecorp/entitysearch/NameSearch.aspx"
+      ],
+      "last_verified": "",
+      "notes": "Found in the Founders, Inc. sweep. FOUNDER: Leo Liu's LinkedIn profile lists a BASc in electrical engineering at the University of Waterloo (2016–2021) and a Stanford PhD (2021–2026); Founders, Inc. names Liu as co-founder. CEO Param Nayar (UT Austin) has no known Canadian link. FUNDING: the site names Founders, Inc. and NVIDIA's Inception program as backers; Inception does not invest. CAP TABLE: the site's legal pages name Dead Reckoning Inc.; Delaware file 10593237, Apr 21, 2026; San Francisco."
+    }
+  },
+  {
+    "id": "world-intelligence",
+    "name": "World Intelligence",
+    "website": "https://worldintelligence.company",
+    "description": "Data infrastructure for physical AI, built around real-world multimodal data.",
+    "hq_city": "",
+    "hq_region": "",
+    "hq_country": "US",
+    "industry": "AI",
+    "stage": "Pre-Seed",
+    "status": "Private",
+    "founding_year": 2025,
+    "yc_batch": "",
+    "icon_url": "https://worldintelligence.company/favicon.svg",
+    "founders": [
+      {
+        "id": "grace-zhang",
+        "name": "Grace Zhang",
+        "role": "Co-Founder & CEO",
+        "linkedin": "https://www.linkedin.com/in/grace-zhang-cs",
+        "x_url": "https://x.com/GZinMetaverse",
+        "wikipedia_url": "",
+        "bio": "Co-founder and CEO of World Intelligence. Previously co-founded a startup making smart glasses for people with vision loss. Electrical and computer engineering degree from the University of British Columbia.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of British Columbia",
+        "canadian_institutions": [
+          "University of British Columbia"
+        ],
+        "canadian_city": "Vancouver, BC"
+      },
+      {
+        "id": "kyle-jiang",
+        "name": "Kyle Jiang",
+        "role": "Co-Founder",
+        "linkedin": "https://www.linkedin.com/in/kyle-jiang-43b141140",
+        "x_url": "https://x.com/KyleHeJiang",
+        "wikipedia_url": "",
+        "bio": "Co-founder of World Intelligence. Previously a software engineer at NetApp. Computer engineering degree from the University of British Columbia and a Master of Engineering from Western University.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of British Columbia",
+        "canadian_institutions": [
+          "University of British Columbia",
+          "Western University"
+        ],
+        "canadian_city": "Vancouver, BC"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": null,
+        "amount_display": "Undisclosed",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Founders, Inc."
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://f.inc/portfolio/world-intelligence"
+        ],
+        "notes": "Listed in the Founders, Inc. portfolio. The amount and date were not published."
+      }
+    ],
+    "capital_raised_usd": null,
+    "capital_raised_display": "",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://f.inc/portfolio/world-intelligence",
+        "https://worldintelligence.company/",
+        "https://icis.corp.delaware.gov/ecorp/entitysearch/NameSearch.aspx"
+      ],
+      "last_verified": "",
+      "notes": "Found in the Founders, Inc. sweep. FOUNDERS: both qualify on education per their LinkedIn profiles: Grace Zhang (University of British Columbia, 2018–2024) and Kyle Jiang (University of British Columbia, 2016–2020; Western University, 2021–2022). CAP TABLE: Delaware lists WORLD INTELLIGENCE, INC. (file 10431384, Dec 9, 2025), the month Zhang's profile starts the Founders, Inc. residency; no company page names the legal entity. HQ left empty: both profiles show Vancouver and the site gives no address."
+    }
+  },
+  {
+    "id": "operand",
+    "name": "Operand",
+    "website": "",
+    "description": "AI search and question-answering tools that let people and developers query their own files and apps. Began as a personal assistant in 2021 and ended as a hosted service for storing and searching embeddings.",
+    "hq_city": "",
+    "hq_region": "",
+    "hq_country": "US",
+    "industry": "AI",
+    "stage": "Pre-Seed",
+    "status": "Inactive",
+    "founding_year": 2021,
+    "yc_batch": "",
+    "icon_url": "",
+    "founders": [
+      {
+        "id": "morgan-gallant",
+        "name": "Morgan Gallant",
+        "role": "Co-Founder & CEO",
+        "linkedin": "https://www.linkedin.com/in/morganagallant",
+        "x_url": "https://x.com/morgallant",
+        "wikipedia_url": "",
+        "bio": "Co-founder of Operand and its CEO from 2021 to October 2023. Now a software engineer at turbopuffer. Computer engineering degree from the University of Waterloo.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Waterloo",
+        "canadian_institutions": [
+          "University of Waterloo"
+        ],
+        "canadian_city": "Waterloo, ON"
+      },
+      {
+        "id": "xander-don-wauchope",
+        "name": "Xander Don-Wauchope",
+        "role": "Co-Founder",
+        "linkedin": "https://www.linkedin.com/in/alexander-don-wauchope",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Co-founder of Operand. Later the founding platform engineer at Glaive. Attended Oakville Trafalgar High School in Ontario, then earned a Bachelor of Commerce from McGill University.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "McGill University",
+        "canadian_institutions": [
+          "McGill University",
+          "Oakville Trafalgar High School"
+        ],
+        "canadian_city": "Montreal, QC"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": null,
+        "amount_display": "Undisclosed",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Founders, Inc."
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://f.inc/portfolio/operand"
+        ],
+        "notes": "Listed in the Founders, Inc. portfolio. The amount and date were not published. Aviato lists the round in January 2023."
+      }
+    ],
+    "capital_raised_usd": null,
+    "capital_raised_display": "",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://f.inc/portfolio/operand",
+        "https://web.archive.org/web/20230923020911/https://operand.ai/",
+        "https://web.archive.org/web/20220809090910/https://operand.ai/",
+        "https://icis.corp.delaware.gov/ecorp/entitysearch/NameSearch.aspx"
+      ],
+      "last_verified": "",
+      "notes": "Found in the Founders, Inc. sweep. FOUNDERS: both qualify on education per their LinkedIn profiles: Morgan Gallant (University of Waterloo, 2018–2023) and Xander Don-Wauchope (McGill University, 2018–2022). STATUS: recorded as Inactive because Gallant's profile ends the company in October 2023, both founders have moved to other jobs and the last archived product page dates from September 2023. No shutdown announcement was found. Founders, Inc. describes Operand as a pricing engine for retail brands, which no archived page shows. WEBSITE: left blank because operand.ai is now a personal page. CAP TABLE: archived pages name Operand, Inc. and its terms used California law; Delaware file 5503768, Mar 15, 2021. HQ left empty: the founders worked from Canada and no US office was found."
     }
   }
 ]
