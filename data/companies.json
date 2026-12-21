@@ -47164,8 +47164,8 @@
         "date": "2025",
         "round": "Pre-Seed",
         "kind": "funding",
-        "amount_usd": null,
-        "amount_display": "Undisclosed",
+        "amount_usd": 125000,
+        "amount_display": "$125K",
         "valuation_usd": null,
         "valuation_display": "",
         "lead_investors": [
@@ -47173,13 +47173,14 @@
         ],
         "other_investors": [],
         "source_urls": [
-          "https://www.joinef.com/companies/tacit-machines/"
+          "https://www.joinef.com/companies/tacit-machines/",
+          "https://www.joinef.com/posts/updating-our-global-pre-seed-investment-offer/"
         ],
-        "notes": "EF standard pre-seed; amount undisclosed."
+        "notes": "Entrepreneurs First's published standard deal: $125,000 for 8% on a SAFE. An optional second $125,000 from Transpose Platform is not counted because nothing shows whether the company took it."
       }
     ],
-    "capital_raised_usd": null,
-    "capital_raised_display": "",
+    "capital_raised_usd": 125000,
+    "capital_raised_display": "$125K",
     "status": "Private",
     "yc_batch": "",
     "metadata": {
@@ -92054,6 +92055,248 @@
       ],
       "last_verified": "",
       "notes": "Found in the Founders, Inc. sweep. FOUNDERS: both qualify on education per their LinkedIn profiles: Morgan Gallant (University of Waterloo, 2018–2023) and Xander Don-Wauchope (McGill University, 2018–2022). STATUS: recorded as Inactive because Gallant's profile ends the company in October 2023, both founders have moved to other jobs and the last archived product page dates from September 2023. No shutdown announcement was found. Founders, Inc. describes Operand as a pricing engine for retail brands, which no archived page shows. WEBSITE: left blank because operand.ai is now a personal page. CAP TABLE: archived pages name Operand, Inc. and its terms used California law; Delaware file 5503768, Mar 15, 2021. HQ left empty: the founders worked from Canada and no US office was found."
+    }
+  },
+  {
+    "id": "peripheral-labs",
+    "name": "Peripheral Labs",
+    "website": "https://www.peripheral.so",
+    "description": "Turns ordinary multi-camera sports footage into 3D video that viewers can move around in, for broadcasters, leagues and coaches.",
+    "hq_city": "",
+    "hq_region": "",
+    "hq_country": "US",
+    "industry": "AI",
+    "stage": "Seed",
+    "status": "Private",
+    "founding_year": 2024,
+    "yc_batch": "",
+    "icon_url": "https://www.peripheral.so/assets/logos/peripheral-monogram.svg",
+    "founders": [
+      {
+        "id": "kelvin-cui",
+        "name": "Kelvin Cui",
+        "role": "Co-Founder & CEO",
+        "linkedin": "https://www.linkedin.com/in/kelvinwcui",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Co-founder and CEO of Peripheral Labs. Previously led aUToronto, the University of Toronto's self-driving car team, and worked as a systems engineer at Tesla. Bachelor's degree in engineering science and master's in aerospace engineering from the University of Toronto.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Toronto",
+        "canadian_institutions": [
+          "University of Toronto"
+        ],
+        "canadian_city": "Toronto, ON"
+      },
+      {
+        "id": "mustafa-khan",
+        "name": "Mustafa Khan",
+        "role": "Co-Founder & CTO",
+        "linkedin": "https://www.linkedin.com/in/mustafarehanahmadkhan",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Co-founder and CTO of Peripheral Labs. Previously a researcher at Huawei and the Vector Institute, working on 3D reconstruction of driving scenes. Studied engineering science at the University of Toronto and was on its self-driving car team.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Toronto",
+        "canadian_institutions": [
+          "University of Toronto"
+        ],
+        "canadian_city": "Toronto, ON"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2025-12-18",
+        "round": "Seed",
+        "kind": "funding",
+        "amount_usd": 3600000,
+        "amount_display": "$3.6M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Khosla Ventures"
+        ],
+        "other_investors": [
+          "Daybreak Capital",
+          "Entrepreneurs First",
+          "Transpose Platform"
+        ],
+        "source_urls": [
+          "https://techcrunch.com/2025/12/18/peripheral-labs-taps-into-self-driving-car-sensors-to-bring-sports-fans-right-into-the-game/",
+          "https://betakit.com/peripheral-nets-8-7-million-usd-to-bring-spatial-intelligence-tech-to-sports/"
+        ],
+        "notes": "Announced December 18, 2025. BetaKit dates the round to May 2025."
+      },
+      {
+        "date": "2026-08-17",
+        "round": "Seed",
+        "kind": "funding",
+        "amount_usd": 8700000,
+        "amount_display": "$8.7M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Inovia Capital",
+          "Deloitte Ventures"
+        ],
+        "other_investors": [
+          "Khosla Ventures",
+          "Entrepreneurs First"
+        ],
+        "source_urls": [
+          "https://betakit.com/peripheral-nets-8-7-million-usd-to-bring-spatial-intelligence-tech-to-sports/",
+          "https://thelogic.co/briefing/peripheral-raises-us8-7m-for-ai-replay-tools/"
+        ],
+        "notes": "Second seed financing, announced August 17, 2026."
+      }
+    ],
+    "capital_raised_usd": 12300000,
+    "capital_raised_display": "$12.3M",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://techcrunch.com/2025/12/18/peripheral-labs-taps-into-self-driving-car-sensors-to-bring-sports-fans-right-into-the-game/",
+        "https://betakit.com/peripheral-nets-8-7-million-usd-to-bring-spatial-intelligence-tech-to-sports/",
+        "https://thelogic.co/briefing/peripheral-raises-us8-7m-for-ai-replay-tools/",
+        "https://www.joinef.com/companies/peripheral-labs/",
+        "https://icis.corp.delaware.gov/ecorp/entitysearch/NameSearch.aspx"
+      ],
+      "last_verified": "",
+      "notes": "Found in the Entrepreneurs First sweep. FOUNDERS: both studied at the University of Toronto and built self-driving cars for its team, per BetaKit and TechCrunch. FUNDING: BetaKit gives a $12.5M total; the two announced rounds add up to $12.3M, and nothing explains the other $0.2M. Entrepreneurs First's standard deal is not shown separately because the firm is named in both rounds. CAP TABLE: Peripheral Labs, Inc. is a Delaware corporation (file 5175377, Sept 19, 2024); Peripheral Labs Canada, Inc. is a later Canadian federal company (1756274-8, Dec 19, 2025). HQ left empty: the company moved from San Francisco to Toronto in 2025, per BetaKit."
+    }
+  },
+  {
+    "id": "krew",
+    "name": "Krew",
+    "website": "https://www.withkrew.com",
+    "description": "AI agents that handle regulated operations for financial institutions, such as loan servicing, collections and disputes, by voice, text and email under rules the client sets.",
+    "hq_city": "San Francisco",
+    "hq_region": "CA",
+    "hq_country": "US",
+    "industry": "Enterprise",
+    "stage": "Pre-Seed",
+    "status": "Private",
+    "founding_year": 2025,
+    "yc_batch": "",
+    "icon_url": "https://www.withkrew.com/favicon.ico",
+    "founders": [
+      {
+        "id": "rafael-khaykin",
+        "name": "Rafael Khaykin",
+        "role": "Co-Founder",
+        "linkedin": "https://www.linkedin.com/in/rafael-khaykin-b83b84196",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Co-founder of Krew. Previously an algorithms engineer on robot dexterity at Figure, and co-founder and CTO of MyBite. Studied computer science at the University of British Columbia after attending the University of Toronto Schools, a high school in Toronto.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of British Columbia",
+        "canadian_institutions": [
+          "University of British Columbia",
+          "University of Toronto Schools"
+        ],
+        "canadian_city": "Vancouver, BC"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 125000,
+        "amount_display": "$125K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Entrepreneurs First"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.joinef.com/companies/krew/",
+          "https://www.joinef.com/posts/updating-our-global-pre-seed-investment-offer/"
+        ],
+        "notes": "Entrepreneurs First's published standard deal: $125,000 for 8% on a SAFE. An optional second $125,000 from Transpose Platform is not counted because nothing shows whether the company took it. The date was not published; Aviato lists a pre-seed of undisclosed size in October 2025."
+      }
+    ],
+    "capital_raised_usd": 125000,
+    "capital_raised_display": "$125K",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.joinef.com/companies/krew/",
+        "https://www.withkrew.com/about",
+        "https://www.withkrew.com/terms",
+        "https://www.joinef.com/posts/updating-our-global-pre-seed-investment-offer/",
+        "https://icis.corp.delaware.gov/ecorp/entitysearch/NameSearch.aspx"
+      ],
+      "last_verified": "",
+      "notes": "Found in the Entrepreneurs First sweep. FOUNDER: the company's About page lists Rafael Khaykin's computer science studies at the University of British Columbia; Khaykin's LinkedIn profile lists the University of Toronto Schools (2019–2024). Co-founder and CEO Michael Goh (Oxford, University of Chicago) has no known Canadian link. FUNDING: Caplight shows $1.71M in total and a $1.6M seed dated September 2021. Neither is counted, because that date is more than three years before the company was formed. CAP TABLE: Krew Inc. is a Delaware corporation (file 10140124, Mar 24, 2025); its terms give a San Francisco address."
+    }
+  },
+  {
+    "id": "fidaris",
+    "name": "Fidaris",
+    "website": "https://fidaris.ai",
+    "description": "AI platform and operating partner for US health insurance and employee benefits brokerages. Its agents and staff take on back-office work so agencies can grow.",
+    "hq_city": "San Francisco",
+    "hq_region": "CA",
+    "hq_country": "US",
+    "industry": "Fintech",
+    "stage": "Pre-Seed",
+    "status": "Private",
+    "founding_year": 2025,
+    "yc_batch": "",
+    "icon_url": "https://fidaris.ai/icon.png",
+    "founders": [
+      {
+        "id": "in-woo-park",
+        "name": "In-Woo Park",
+        "role": "Founder & CEO",
+        "linkedin": "https://www.linkedin.com/in/in-woopark",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Founder and CEO of Fidaris. Previously an engineer at MedMe Health, building AI voice agents for pharmacies. Attended Langley Fundamental Middle and Secondary School in Langley, British Columbia, then left Minerva University after a month. Masason Foundation member.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "Langley Fundamental Middle and Secondary School",
+        "canadian_institutions": [
+          "Langley Fundamental Middle and Secondary School"
+        ],
+        "canadian_city": "Langley, BC"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 125000,
+        "amount_display": "$125K",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Entrepreneurs First"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.joinef.com/companies/fidaris/",
+          "https://www.joinef.com/posts/updating-our-global-pre-seed-investment-offer/"
+        ],
+        "notes": "Entrepreneurs First's published standard deal: $125,000 for 8% on a SAFE. An optional second $125,000 from Transpose Platform is not counted because nothing shows whether the company took it. Analytics Insight reported in May 2026 that Fidaris had raised a pre-seed from Entrepreneurs First in San Francisco; no amount or date was given."
+      }
+    ],
+    "capital_raised_usd": 125000,
+    "capital_raised_display": "$125K",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.joinef.com/companies/fidaris/",
+        "https://www.analyticsinsight.net/finance/in-woo-park-is-building-the-new-way-health-insurance-brokerages-scale",
+        "https://fidaris.ai/legal/terms-conditions",
+        "https://www.joinef.com/posts/updating-our-global-pre-seed-investment-offer/"
+      ],
+      "last_verified": "",
+      "notes": "Found in the Entrepreneurs First sweep. FOUNDER: In-Woo Park's LinkedIn profile lists Langley Fundamental Middle and Secondary School (2019–2024). CAP TABLE: the site's terms name 262, Inc., a Delaware corporation doing business as Fidaris. HQ: San Francisco per Entrepreneurs First."
     }
   }
 ]
