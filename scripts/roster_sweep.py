@@ -185,28 +185,51 @@ def fetch_ef():
     return roster
 
 
+AFORE_REGIONS = {"Bay Area": "San Francisco, California", "NYC": "New York, New York",
+                 "LA": "Los Angeles, California", "Boston": "Boston, Massachusetts",
+                 "Seattle": "Seattle, Washington", "Denver": "Denver, Colorado",
+                 "Portland": "Portland, Oregon", "Remote": ""}
+
+
 def fetch_afore():
-    """afore.vc/portfolio is a server-rendered Webflow list: website link, name,
-    one-liner and an HQ region ("Bay Area", "NYC", "Canada"...). No founders.
-    Webflow caps a list at 100 items, so a longer portfolio would be cut off."""
+    """afore.vc/portfolio is server-rendered Webflow: website link, name, one-liner
+    and an HQ region ("Bay Area", "NYC", "Canada"...). No founders. It holds two
+    lists of the same portfolio: a plain list capped at 100 items, and a featured
+    list paged 25 at a time through ?6e013cc4_page=N (its "Load More" button).
+    Neither is complete on its own, so both are read and merged by name."""
     src = PROGRAMS["afore"]["source"]
     roster, seen = [], set()
-    for item in get(src).split('role="listitem" class="w-dyn-item"')[1:]:
+
+    def add(name, site, region, blurb):
+        name = html.unescape(name.strip())
+        if not site or not name or name in seen:
+            return
+        seen.add(name)
+        region = html.unescape(region.strip())
+        roster.append({"name": name, "website": site, "location": AFORE_REGIONS.get(region, region),
+                       "one_liner": text_of(blurb) if blurb else "", "source_url": src, "founders": []})
+
+    page = get(src)
+    for item in page.split('role="listitem" class="w-dyn-item"')[1:]:
         site = re.search(r'<a href="(https?://[^"]+)"', item)
         name = re.search(r'<h3 class="t-48">([^<]+)</h3>', item)
-        if not site or not name or name.group(1) in seen:
-            continue
-        seen.add(name.group(1))
         blurb = re.search(r'<p class="t-16">(.*?)</p>', item, re.S)
         region = re.search(r'text-all-caps">([^<]+)<', item)
-        region = html.unescape(region.group(1).strip()) if region else ""
-        loc = {"Bay Area": "San Francisco, California", "NYC": "New York, New York",
-               "LA": "Los Angeles, California", "Remote": ""}.get(region, region)
-        roster.append({"name": html.unescape(name.group(1).strip()), "website": site.group(1), "location": loc,
-                       "one_liner": text_of(blurb.group(1)) if blurb else "", "source_url": src, "founders": []})
-    if len(roster) >= 100:
-        print(f"  ! Afore lists {len(roster)} companies; Webflow caps lists at 100, so some may be missing",
-              file=sys.stderr)
+        if site and name:
+            add(name.group(1), site.group(1), region.group(1) if region else "", blurb.group(1) if blurb else "")
+    n = 1
+    while True:
+        for item in page.split("portfolio__featured-list-item_reg w-dyn-item")[1:]:
+            site = re.search(r'<a href="(https?://[^"]+)" class="portfolio-link', item)
+            name = re.search(r'<h3 class="t-48 is-portfolio">([^<]+)</h3>', item)
+            blurb = re.search(r'<p class="t-16 is-portfolio-2">(.*?)</p>', item, re.S)
+            region = re.search(r'<div class="tag-item">([^<]+)</div>', item)
+            if site and name:
+                add(name.group(1), site.group(1), region.group(1) if region else "", blurb.group(1) if blurb else "")
+        n += 1
+        if f"?6e013cc4_page={n}" not in page or n > 20:
+            break
+        page = get(f"{src}?6e013cc4_page={n}")
     return roster
 
 
