@@ -557,8 +557,8 @@ def main(argv):
         i = argv.index("--set")
         e = log["companies"][argv[i + 1]]
         e.update(outcome=argv[i + 2], decided=today())
-        if len(argv) > i + 3:
-            e["note"] = argv[i + 3]
+        if len(argv) > i + 3:  # adds to an earlier note instead of replacing it
+            e["note"] = f"{e['note']} {argv[i + 3]}" if e.get("note") else argv[i + 3]
         save(log, path)
         return print(f"{argv[i + 1]}: {argv[i + 2]}")
 
