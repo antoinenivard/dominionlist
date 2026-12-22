@@ -24,12 +24,14 @@ Screening is the same as for Speedrun:
     python3 scripts/roster_sweep.py <program> --queue 20       # founders needing a LinkedIn check
     python3 scripts/roster_sweep.py <program> --edu results.json   # {"<linkedin url>": ["School", ...]}
     python3 scripts/roster_sweep.py <program> --set <key> <outcome> "note"
-    python3 scripts/roster_sweep.py <program> --todo /tmp/grp [--groups 3] [--since YYYY-MM-DD]
+    python3 scripts/roster_sweep.py <program> --todo /tmp/grp [--groups 3] [--since YYYY-MM-DD] [--outcomes unchecked]
         # write the companies still to screen into agent batch files grp1.json, grp2.json...
     python3 scripts/roster_sweep.py <program> --results res1.json res2.json
         # merge research-agent output (local/sweep-brief.md, "Roster screening"):
         # qualifies/unclear -> pending, not-found -> no-founders, not-us -> out-of-scope,
-        # no-canadian-link -> unchecked when no founder's school was found
+        # no-canadian-link -> unchecked while any founder's schooling is unknown,
+        # not-reached -> unchanged. --todo and --results also work on any research/<log>.json
+        # (speedrun, yc-w26...), for rechecks.
 
 A program without a fetcher prints where its roster comes from ("refresh" in
 PROGRAMS) when run without --import.
@@ -431,13 +433,19 @@ def screen_roster(log, roster, db, label):
 TODO_OUTCOMES = ("no-founders", "unchecked", "pending")
 
 
-def export_todo(log, prefix, groups=3, since=None):
+def export_todo(log, prefix, groups=3, since=None, outcomes=TODO_OUTCOMES):
     """Split the companies still to screen into agent batch files <prefix>N.json."""
-    todo = [e for e in log["companies"].values() if e["outcome"] in TODO_OUTCOMES
+    todo = [e for e in log["companies"].values() if e.get("outcome") in outcomes
             and (not since or e.get("first_seen", "") >= since)]
-    rows = [{"key": e["key"], "name": e["name"], "website": e["website"], "cohort": e["cohort"],
-             "location": e["location"], "one_liner": e["one_liner"], "source": (e.get("sources") or [""])[0],
-             "known_founders": [f["name"] for f in e["founders"]]} for e in todo]
+    keys = {id(e): k for k, e in log["companies"].items()}
+    rows = [{"key": keys[id(e)], "name": e["name"], "website": e.get("website") or "", "cohort": e.get("cohort") or "",
+             "location": e.get("location") or "", "one_liner": e.get("one_liner") or "",
+             "source": (e.get("sources") or [""])[0], "note": e.get("note") or "",
+             # founders already screened keep their schools; agents check only "to_check"
+             "founders": [{"name": f["name"], "title": f.get("title") or "", "schools": f.get("schools") or [],
+                           "linkedin": f.get("linkedin") or ""} for f in e["founders"]],
+             "to_check": [f["name"] for f in e["founders"] if f.get("edu") == "unchecked"] or ["(identify the founders)"]}
+            for e in todo]
     groups = max(1, min(groups, len(rows) or 1))
     paths = []
     for g in range(groups):
@@ -453,14 +461,14 @@ def export_todo(log, prefix, groups=3, since=None):
 # manual decision (then --set added/held/excluded); the rest are recorded as
 # decided so a later re-import or rescore keeps them.
 VERDICTS = {"qualifies": "pending", "unclear": "pending", "not-found": "no-founders",
-            "not-us": "out-of-scope", "no-canadian-link": "no-canadian-link"}
+            "not-us": "out-of-scope", "no-canadian-link": "no-canadian-link", "not-reached": None}
 
 
 def apply_results(log, results, people):
     """Merge research-agent output (local/sweep-brief.md, 'Roster screening')."""
     done, missing = 0, []
     for r in results:
-        e = log["companies"].get(r.get("key")) or find_logged(log, {"name": r.get("name", ""),
+        e = log["companies"].get(r.get("key") or "") or find_logged(log, {"name": r.get("name", ""),
                                                                     "website": r.get("website")}, r.get("key", ""))
         if not e:
             missing.append(r.get("key") or r.get("name"))
@@ -494,21 +502,32 @@ def apply_results(log, results, people):
             if f.get("x"):
                 row["x"] = f["x"]
         verdict = r.get("verdict", "")
-        out = VERDICTS.get(verdict)
-        if out is None:
-            missing.append(f"{e['key']} (unknown verdict {verdict!r})")
+        if verdict not in VERDICTS:
+            missing.append(f"{r.get('key')} (unknown verdict {verdict!r})")
             continue
-        # No Canadian tie seen, but no founder's school found either: not screened.
-        if out == "no-canadian-link" and not any(f["schools"] for f in e["founders"]):
+        out = VERDICTS[verdict]
+        if out is None:  # not-reached: founders found so far are kept, the outcome stays
+            rescore(e, people)
+            continue
+        # "not-found" for a company whose founders are known means their schools weren't found.
+        if out == "no-founders" and e["founders"]:
             out = "unchecked"
+        # No Canadian tie seen, but a founder's schooling is still unknown: not fully
+        # screened (the same rule rescore() applies).
+        if out == "no-canadian-link" and (not e["founders"] or any(not f["schools"] for f in e["founders"])):
+            out = "unchecked"
+        # A Canadian school in what the agent reported always gets a manual look.
+        if out in ("no-canadian-link", "unchecked") and any(school_flags(f["schools"]) for f in e["founders"]):
+            out = "pending"
         if e.get("outcome") not in MANUAL:
             e["outcome"] = out
             if out in ("unchecked", "no-founders"):
                 e.pop("decided", None)  # still open: let a later import with new founders rescore it
             else:
                 e["decided"] = today()
-        if r.get("note"):
-            e["note"] = r["note"]
+        if r.get("note"):  # a recheck adds to the earlier note instead of replacing it
+            old = e.get("note") or ""
+            e["note"] = r["note"] if not old else old if r["note"] in old else f"{old} Recheck {today()}: {r['note']}"
         e["sources"] = list(dict.fromkeys((e.get("sources") or [])
                                           + [u for u in r.get("sources") or [] if "linkedin.com" not in u]))
         rescore(e, people)
@@ -525,6 +544,9 @@ def main(argv):
             print(f"{p:18} {cfg['name']:22} {how:11} {counts}")
         return
     prog, argv = argv[0], argv[1:]
+    if prog not in PROGRAMS and os.path.exists(log_path(prog)) and ("--todo" in argv or "--results" in argv):
+        # rechecks work on any sweep log (YC, Speedrun, Neo...), not only roster programs
+        PROGRAMS[prog] = {"name": prog, "source": ""}
     if prog not in PROGRAMS:
         return print(f"unknown program {prog!r}; add it to PROGRAMS. Known: {', '.join(PROGRAMS)}", file=sys.stderr)
     cfg, path = PROGRAMS[prog], log_path(prog)
@@ -570,7 +592,8 @@ def main(argv):
         prefix = argv[i + 1]
         groups = int(argv[argv.index("--groups") + 1]) if "--groups" in argv else 3
         since = argv[argv.index("--since") + 1] if "--since" in argv else None
-        n, paths = export_todo(log, prefix, groups, since)
+        outs = tuple(argv[argv.index("--outcomes") + 1].split(",")) if "--outcomes" in argv else TODO_OUTCOMES
+        n, paths = export_todo(log, prefix, groups, since, outs)
         return print(f"{n} companies to screen -> {', '.join(paths) or 'nothing to do'} "
                      f"(brief: local/sweep-brief.md, 'Roster screening'; then --results)")
 
@@ -582,9 +605,9 @@ def main(argv):
         print(f"applied {n} results; outcomes: {outcome_counts(log['companies'].values())}")
         if missing:
             print(f"  not applied: {', '.join(map(str, missing))}", file=sys.stderr)
-        for e in log["companies"].values():
-            if e["outcome"] == "pending":
-                print(f"  PENDING {e['key']}: {e.get('note', '')[:160]}")
+        for k, e in log["companies"].items():
+            if e.get("outcome") == "pending":
+                print(f"  PENDING {k}: {(e.get('note') or '')[-160:]}")
         return
 
     if "--import" in argv:
