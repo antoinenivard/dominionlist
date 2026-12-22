@@ -92606,5 +92606,200 @@
       "last_verified": "2026-12-21T16:28:00-08:00",
       "notes": "HF0 portfolio (HF0 joined the March 2025 seed; Featherless pitched in HF0's showcase at the AI Engineer conference). Qualifies on co-founder and COO Wesley George: University of Waterloo (BMath) and University of Toronto (MSc in computer science), per U of T Entrepreneurship; BetaKit calls the company Canadian co-founded and George its Canadian COO. CEO Eugene Cheah (previously co-founded Uilicious) and CTO Harrison Vanderbyl have no Canadian school found and are not listed. The company began in 2023 as Recursal.AI and rebranded as Featherless in 2024. CAP TABLE: the terms of service name Featherless as a Delaware limited liability company, and the about page gives a San Francisco HQ (717 Market Street) with satellite offices in Toronto, Singapore and Europe. A Singapore company, Recursal AI Pte. Ltd., was registered in January 2024; how it relates to the Delaware entity isn't published. The Canadian federal registry shows only an unrelated, inactive Quebec namesake."
     }
+  },
+  {
+    "id": "llamaindex",
+    "name": "LlamaIndex",
+    "website": "https://www.llamaindex.ai",
+    "description": "Platform for building AI agents that work over enterprise documents. It maintains the open-source LlamaIndex framework for connecting language models to private data, and sells LlamaCloud, whose LlamaParse service turns PDFs, slides and spreadsheets into data that models can use.",
+    "hq_city": "San Francisco",
+    "hq_region": "CA",
+    "hq_country": "US",
+    "industry": "AI",
+    "stage": "Series A",
+    "status": "Private",
+    "founding_year": 2023,
+    "yc_batch": "",
+    "icon_url": "https://img.logo.dev/llamaindex.ai?token=pk_TMPlbc0JR9SVBY_55sZSPQ&retina=true&fallback=404",
+    "founders": [
+      {
+        "id": "simon-suo",
+        "name": "Simon Suo",
+        "role": "Co-Founder & CTO",
+        "linkedin": "",
+        "x_url": "https://x.com/disiok",
+        "wikipedia_url": "",
+        "bio": "Co-founder and CTO of LlamaIndex. Holds a Bachelor of Computer Science from the University of Waterloo (2018) and a master's in computer science from the University of Toronto (2020), then began a PhD at U of T under Raquel Urtasun while working as a research scientist at Uber ATG. Met co-founder Jerry Liu while both did machine-learning research at Uber.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Waterloo",
+        "canadian_institutions": [
+          "University of Waterloo",
+          "University of Toronto"
+        ],
+        "canadian_city": "Waterloo, ON"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2023-06",
+        "round": "Seed",
+        "kind": "funding",
+        "amount_usd": 8500000,
+        "amount_display": "$8.5M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Greylock"
+        ],
+        "other_investors": [
+          "Jack Altman",
+          "Lenny Rachitsky",
+          "Charles Xie"
+        ],
+        "source_urls": [
+          "https://techcrunch.com/2023/06/06/llamaindex-adds-private-data-to-large-language-models/",
+          "https://llamaindex.ai/blog/building-the-data-framework-for-llms-bca068e89e0e"
+        ],
+        "notes": "The company's post also names Mathilde Collin, Raquel Urtasun and Joey Gonzalez among the angels."
+      },
+      {
+        "date": "2025-03",
+        "round": "Series A",
+        "kind": "funding",
+        "amount_usd": 19000000,
+        "amount_display": "$19M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Norwest"
+        ],
+        "other_investors": [
+          "Greylock"
+        ],
+        "source_urls": [
+          "https://www.llamaindex.ai/blog/announcing-our-series-a-and-llamacloud-general-availability",
+          "https://siliconangle.com/2025/03/04/ai-agent-knowledge-development-platform-llamaindex-raises-19m/"
+        ],
+        "notes": "Brought total capital raised to $27.5M, per the company."
+      },
+      {
+        "date": "2025-05",
+        "round": "Strategic",
+        "kind": "funding",
+        "amount_usd": null,
+        "amount_display": "Undisclosed",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [
+          "Databricks Ventures",
+          "KPMG Ventures"
+        ],
+        "source_urls": [
+          "https://www.llamaindex.ai/blog/llamaindex-welcomes-investments-from-databricks-and-kpmg",
+          "https://kpmg.com/us/en/media/news/llamaIndex-announces-investments-from-databricks-and-kpmg.html"
+        ],
+        "notes": "Minority investments; amounts not disclosed."
+      }
+    ],
+    "capital_raised_usd": 27500000,
+    "capital_raised_display": "$27.5M",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.agihouse.org/",
+        "https://www.cs.toronto.edu/~suo/",
+        "https://www.llamaindex.ai/terms-of-service",
+        "https://www.llamaindex.ai/careers",
+        "https://www.llamaindex.ai/blog/announcing-our-series-a-and-llamacloud-general-availability",
+        "https://llamaindex.ai/blog/building-the-data-framework-for-llms-bca068e89e0e",
+        "https://techcrunch.com/2023/06/06/llamaindex-adds-private-data-to-large-language-models/",
+        "https://siliconangle.com/2025/03/04/ai-agent-knowledge-development-platform-llamaindex-raises-19m/",
+        "https://www.llamaindex.ai/blog/llamaindex-welcomes-investments-from-databricks-and-kpmg"
+      ],
+      "last_verified": "2026-12-21T16:49:00-08:00",
+      "notes": "Found by the AGI House portfolio sweep (agihouse.org lists LlamaIndex in its portfolio). FOUNDER: co-founder and CTO Simon Suo holds a Bachelor of Computer Science from the University of Waterloo (2018) and an MSc in computer science from the University of Toronto (2020), per Suo's own U of T page, which also describes PhD study at U of T under Raquel Urtasun and research at Uber ATG. CEO Jerry Liu (Princeton) has no Canadian tie found and is not listed. CAP TABLE: the terms of service (last updated October 25, 2026) name LlamaIndex, Inc. and are governed by Delaware law; the state of incorporation is not stated outright. HQ: the careers page describes an office in San Francisco; the only address in the terms is a private mailbox at 447 Sutter Street. FUNDING: $8.5M seed led by Greylock (June 2023); $19M Series A led by Norwest with Greylock (March 2025), bringing the total to $27.5M; undisclosed minority investments from Databricks Ventures and KPMG Ventures (May 2025)."
+    }
+  },
+  {
+    "id": "inception",
+    "name": "Inception",
+    "website": "https://www.inceptionlabs.ai",
+    "description": "Builds diffusion large language models, which generate text and code by refining many tokens in parallel rather than writing one token at a time. Its Mercury models are offered through an API and inside coding tools, and the company says they run several times faster than comparable models.",
+    "hq_city": "Redwood City",
+    "hq_region": "CA",
+    "hq_country": "US",
+    "industry": "AI",
+    "stage": "Seed",
+    "status": "Private",
+    "founding_year": 2024,
+    "yc_batch": "",
+    "icon_url": "https://img.logo.dev/inceptionlabs.ai?token=pk_TMPlbc0JR9SVBY_55sZSPQ&retina=true&fallback=404",
+    "founders": [
+      {
+        "id": "volodymyr-kuleshov",
+        "name": "Volodymyr Kuleshov",
+        "role": "Co-Founder",
+        "linkedin": "https://www.linkedin.com/in/volodymyr-kuleshov-6aa83294/",
+        "x_url": "https://x.com/volokuleshov",
+        "wikipedia_url": "",
+        "bio": "Co-founder of Inception and a computer science professor at Cornell Tech. Holds a Bachelor of Science in mathematics and computer science from McGill University and a PhD in computer science from Stanford, where Inception CEO Stefano Ermon was an advisor.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "McGill University",
+        "canadian_institutions": [
+          "McGill University"
+        ],
+        "canadian_city": "Montreal, QC"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2025-11",
+        "round": "Seed",
+        "kind": "funding",
+        "amount_usd": 50000000,
+        "amount_display": "$50M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Menlo Ventures"
+        ],
+        "other_investors": [
+          "Mayfield",
+          "Innovation Endeavors",
+          "NVentures",
+          "M12",
+          "Snowflake Ventures",
+          "Databricks Ventures",
+          "Andrew Ng",
+          "Andrej Karpathy"
+        ],
+        "source_urls": [
+          "https://techcrunch.com/2025/11/06/inception-raises-50-million-to-build-diffusion-models-for-code-and-text/",
+          "https://siliconangle.com/2025/11/06/low-latency-llm-pioneer-inception-nabs-50m-led-menlo-ventures/"
+        ],
+        "notes": "Press calls it a seed round; the company calls it a financing round. Mayfield also describes leading an earlier investment in Inception, with no separate amount published, so the $50M may include it. Andrew Ng and Andrej Karpathy invested as angels."
+      }
+    ],
+    "capital_raised_usd": 50000000,
+    "capital_raised_display": "$50M",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.agihouse.org/",
+        "https://tech.cornell.edu/news/two-distinguished-professors-join-cornell-tech-faculty/",
+        "https://tech.cornell.edu/people/volodymyr-kuleshov/",
+        "https://www.inceptionlabs.ai/docs/terms-of-use",
+        "https://techcrunch.com/2025/02/26/inception-emerges-from-stealth-with-a-new-type-of-ai-model",
+        "https://www.pymnts.com/artificial-intelligence-2/2025/silicon-valley-startup-inception-labs-creates-faster-llm/",
+        "https://techcrunch.com/2025/11/06/inception-raises-50-million-to-build-diffusion-models-for-code-and-text/",
+        "https://siliconangle.com/2025/11/06/low-latency-llm-pioneer-inception-nabs-50m-led-menlo-ventures/",
+        "https://www.mayfield.com/introducing-inception/"
+      ],
+      "last_verified": "2026-12-21T16:49:00-08:00",
+      "notes": "Found by the AGI House portfolio sweep (agihouse.org lists Inception in its portfolio). FOUNDER: co-founder Volodymyr Kuleshov earned a Bachelor of Science in mathematics and computer science at McGill University before a Stanford PhD, per Cornell Tech; Cornell Tech's faculty page gives the McGill degree as 2011. CEO Stefano Ermon (Stanford professor) and co-founder Aditya Grover (UCLA professor; IIT Delhi, Stanford) have no Canadian tie found and are not listed; Grover and Kuleshov were Ermon's PhD students. CAP TABLE: the terms of use (effective September 1, 2025) name Inception AI, Inc. HQ: the terms give 2317 Broadway, 2nd Floor, Redwood City, California; press and CB Insights describe the company as Palo Alto-based. Founded in 2024 and out of stealth in February 2025. FUNDING: $50M round led by Menlo Ventures (November 2025)."
+    }
   }
 ]

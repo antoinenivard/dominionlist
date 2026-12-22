@@ -24,6 +24,15 @@ Screening is the same as for Speedrun:
     python3 scripts/roster_sweep.py <program> --queue 20       # founders needing a LinkedIn check
     python3 scripts/roster_sweep.py <program> --edu results.json   # {"<linkedin url>": ["School", ...]}
     python3 scripts/roster_sweep.py <program> --set <key> <outcome> "note"
+    python3 scripts/roster_sweep.py <program> --todo /tmp/grp [--groups 3] [--since YYYY-MM-DD]
+        # write the companies still to screen into agent batch files grp1.json, grp2.json...
+    python3 scripts/roster_sweep.py <program> --results res1.json res2.json
+        # merge research-agent output (local/sweep-brief.md, "Roster screening"):
+        # qualifies/unclear -> pending, not-found -> no-founders, not-us -> out-of-scope,
+        # no-canadian-link -> unchecked when no founder's school was found
+
+A program without a fetcher prints where its roster comes from ("refresh" in
+PROGRAMS) when run without --import.
 
 A roster file is a JSON list of companies:
   {"name", "website", "cohort", "location", "one_liner", "source_url",
@@ -56,9 +65,9 @@ NOT_A_SITE = {"linkedin.com", "x.com", "twitter.com", "docs.google.com", "notion
 # Triaged in December 2026 from a list of founder programs VCs were discussing
 # (YC, Thiel, Speedrun, Neo and SPC have their own scripts). Not listed, with
 # the reason: Z Fellows (first names only), Null Fellows and FR8 (European
-# individuals, no roster), The Residency, Pareto and Accelr8 (no roster), EWOR
-# (European fellowship, few US companies) and AGI House (25-company portfolio
-# hard-coded in a JS bundle; everything else needs a login).
+# individuals, no roster), The Residency, Pareto and Accelr8 (no roster) and EWOR
+# (European fellowship, few US companies). AGI House was skipped at first (its
+# community needs a login) and added in December 2026 for its public portfolio.
 PROGRAMS = {
     "discipulus": {"name": "Discipulus Ventures", "source": "https://www.discipulusventures.com/cohort",
                    "fetcher": "discipulus"},
@@ -67,8 +76,28 @@ PROGRAMS = {
     "afore": {"name": "Afore Capital", "source": "https://www.afore.vc/portfolio", "fetcher": "afore"},
     "founders-embassy": {"name": "Founders Embassy", "source": "https://www.foundersembassy.com/alumni",
                          "fetcher": "founders_embassy"},
-    "conviction-embed": {"name": "Conviction Embed", "source": "https://embed.conviction.com"},
-    "hf0": {"name": "HF0", "source": "https://www.hf0.com"},
+    "conviction-embed": {"name": "Conviction Embed", "source": "https://embed.conviction.com", "refresh": [
+        "embed.conviction.com names no cohorts. Each batch is announced in a demo-day thread on X, read in "
+        "Chrome: Bella Garcia-Camargo @igarciacamargo (batch 7, x.com/igarciacamargo/status/"
+        "2121321630605701455), Pranav Reddy @pranavreddy (batches 2-6), Sarah Guo @saranormous (batch 1).",
+        "Each post gives the company, a one-liner and the founders' X handles; the handles identify "
+        "the founders.",
+    ]},
+    "agi-house": {"name": "AGI House", "source": "https://www.agihouse.org", "fetcher": "agi_house"},
+    "hf0": {"name": "HF0", "source": "https://www.hf0.com", "refresh": [
+        "hf0.com has no portfolio page (only /, /thesis, /team). Demo days fall around March, June and "
+        "early December (W/S/F batches of 10-16 teams); sweep after each one.",
+        "Aviato via Firecrawl's Alexandria: aviato companies/investments-outbound {website: hf0.com, "
+        "perPage: 25}; page 0 then page 2 (page 1 repeats page 0). Free credits; 41 rows on 21 Dec 2026.",
+        "X, read in Chrome: x.com/hf0 posts name companies as 'Name (S24)'; search "
+        "'hf0 demo day since:<date> until:<date>' for recaps (Dave Fontenot @davefontenot, "
+        "Evan Stites-Clayton @stitesclay, Robert Scoble, Alex Salnikov @insider0x); demo-day banner "
+        "photos list every team (F25: Michael Guan @dralaska_).",
+        "YouTube @hf0667 (April 2022 demo day; descriptions give each site) and AI Engineer's "
+        "'Next Unicorns: 7 Top AI startups from the HF0 Residency' (L8-5ezsoI5A).",
+        "Most teams stay in stealth until demo day: re-import a batch once the teams launch; known "
+        "companies are matched by website or name, so only new rows are screened.",
+    ]},
 }
 
 
@@ -274,8 +303,28 @@ def fetch_founders_embassy():
     return roster
 
 
+def fetch_agi_house():
+    """agihouse.org is a single-page app: its portfolio (name, tag, link, logo) is
+    hard-coded in the main JS bundle, /assets/index-<hash>.js, whose name changes
+    with each deploy, so the bundle is found from the home page first. No founders
+    or locations. The bundle's own AGI House Labs entry is skipped."""
+    home = get(PROGRAMS["agi-house"]["source"])
+    js = re.search(r'src="(/assets/index-[^"]+\.js)"', home)
+    if not js:
+        return []
+    bundle = get("https://www.agihouse.org" + js.group(1))
+    roster = []
+    for m in re.finditer(r'\{name:"([^"]+)",tag:"([^"]*)",href:"(https?://[^"]+)",logo:', bundle):
+        name, tag, site = m.groups()
+        if domain(site) == "agihouse.org":
+            continue
+        roster.append({"name": name, "website": site, "one_liner": tag, "cohort": "portfolio",
+                       "source_url": "https://www.agihouse.org/", "founders": []})
+    return roster
+
+
 FETCHERS = {"discipulus": fetch_discipulus, "founders_inc": fetch_founders_inc, "ef": fetch_ef,
-            "afore": fetch_afore, "founders_embassy": fetch_founders_embassy}
+            "afore": fetch_afore, "founders_embassy": fetch_founders_embassy, "agi_house": fetch_agi_house}
 
 
 # ── screening ──
@@ -313,6 +362,29 @@ def entry_key(c):
     return d if d and d not in NOT_A_SITE else name_key(c["name"])
 
 
+def find_logged(log, c, k):
+    """The logged entry for roster row c, or None.
+
+    Keys are fixed at first sight, so a company first logged by name (no website
+    yet) keeps its name key after its website is filled in, and a website fixed
+    by hand later no longer matches its key. Match on the key, then on the
+    logged website's domain, then on the name when one side has no website or
+    both sites agree, so a re-import never logs the same company twice."""
+    if k in log["companies"]:
+        return log["companies"][k]
+    dom = domain(c.get("website"))
+    dom = "" if dom in NOT_A_SITE else dom
+    nk = name_key(c["name"])
+    for e in log["companies"].values():
+        edom = domain(e.get("website"))
+        edom = "" if edom in NOT_A_SITE else edom
+        if dom and edom == dom:
+            return e
+        if name_key(e["name"]) == nk and (not dom or not edom or dom == edom):
+            return e
+    return None
+
+
 def screen_roster(log, roster, db, label):
     _, by_dom, by_name, people = db
     by_key = {name_key(n): i for n, i in by_name.items()}
@@ -320,7 +392,7 @@ def screen_roster(log, roster, db, label):
     for c in roster:
         k = entry_key(c)
         founders = [founder(f, label) for f in c.get("founders") or [] if f.get("name")]
-        e = log["companies"].get(k)
+        e = find_logged(log, c, k)
         if e:  # known company: add only founders not logged before, fill gaps
             known = {f["name"].lower() for f in e["founders"]}
             added = [f for f in founders if f["name"].lower() not in known]
@@ -354,6 +426,94 @@ def screen_roster(log, roster, db, label):
         log["companies"][k] = e
         new.append(e)
     return new, grown
+
+
+TODO_OUTCOMES = ("no-founders", "unchecked", "pending")
+
+
+def export_todo(log, prefix, groups=3, since=None):
+    """Split the companies still to screen into agent batch files <prefix>N.json."""
+    todo = [e for e in log["companies"].values() if e["outcome"] in TODO_OUTCOMES
+            and (not since or e.get("first_seen", "") >= since)]
+    rows = [{"key": e["key"], "name": e["name"], "website": e["website"], "cohort": e["cohort"],
+             "location": e["location"], "one_liner": e["one_liner"], "source": (e.get("sources") or [""])[0],
+             "known_founders": [f["name"] for f in e["founders"]]} for e in todo]
+    groups = max(1, min(groups, len(rows) or 1))
+    paths = []
+    for g in range(groups):
+        part = rows[g::groups]
+        if part:
+            paths.append(f"{prefix}{g + 1}.json")
+            with open(paths[-1], "w") as fh:
+                json.dump(part, fh, indent=1, ensure_ascii=False)
+    return len(rows), paths
+
+
+# Agent verdict -> log outcome. "qualifies" and "unclear" become pending for a
+# manual decision (then --set added/held/excluded); the rest are recorded as
+# decided so a later re-import or rescore keeps them.
+VERDICTS = {"qualifies": "pending", "unclear": "pending", "not-found": "no-founders",
+            "not-us": "out-of-scope", "no-canadian-link": "no-canadian-link"}
+
+
+def apply_results(log, results, people):
+    """Merge research-agent output (local/sweep-brief.md, 'Roster screening')."""
+    done, missing = 0, []
+    for r in results:
+        e = log["companies"].get(r.get("key")) or find_logged(log, {"name": r.get("name", ""),
+                                                                    "website": r.get("website")}, r.get("key", ""))
+        if not e:
+            missing.append(r.get("key") or r.get("name"))
+            continue
+        if r.get("website") and not e.get("website"):
+            e["website"] = r["website"]
+        for row in e["founders"]:  # schools are a list; never a joined string
+            if isinstance(row.get("schools"), str):
+                row["schools"] = [s.strip() for s in row["schools"].split(";") if s.strip()]
+            if not row["schools"]:
+                row["edu"] = "unchecked"
+        known = {f["name"].lower(): f for f in e["founders"]}
+        for f in r.get("founders") or []:
+            if not f.get("name"):
+                continue
+            sch = f.get("schools") or []
+            sch = [sch] if isinstance(sch, str) else list(sch)
+            sch = [s for s in sch if s and not re.match(r"(?i)\s*(not found|unknown|none)\b", str(s))]
+            li = f.get("linkedin") or ""
+            li = linkedin_url(li) if "linkedin.com/" in li else ""
+            row = known.get(f["name"].lower())
+            if row is None:
+                row = {"name": f["name"].strip(), "title": f.get("title") or "", "linkedin": li,
+                       "schools": [], "edu": "unchecked", "bio_flags": [], "flags": []}
+                e["founders"].append(row)
+                known[row["name"].lower()] = row
+            if sch:
+                row["schools"], row["edu"] = sch, "web"
+            row["title"] = row.get("title") or f.get("title") or ""
+            row["linkedin"] = row.get("linkedin") or li
+            if f.get("x"):
+                row["x"] = f["x"]
+        verdict = r.get("verdict", "")
+        out = VERDICTS.get(verdict)
+        if out is None:
+            missing.append(f"{e['key']} (unknown verdict {verdict!r})")
+            continue
+        # No Canadian tie seen, but no founder's school found either: not screened.
+        if out == "no-canadian-link" and not any(f["schools"] for f in e["founders"]):
+            out = "unchecked"
+        if e.get("outcome") not in MANUAL:
+            e["outcome"] = out
+            if out in ("unchecked", "no-founders"):
+                e.pop("decided", None)  # still open: let a later import with new founders rescore it
+            else:
+                e["decided"] = today()
+        if r.get("note"):
+            e["note"] = r["note"]
+        e["sources"] = list(dict.fromkeys((e.get("sources") or [])
+                                          + [u for u in r.get("sources") or [] if "linkedin.com" not in u]))
+        rescore(e, people)
+        done += 1
+    return done, missing
 
 
 def main(argv):
@@ -405,6 +565,28 @@ def main(argv):
         save(log, path)
         return print(f"imported education for {n} founders; outcomes: {outcome_counts(log['companies'].values())}")
 
+    if "--todo" in argv:
+        i = argv.index("--todo")
+        prefix = argv[i + 1]
+        groups = int(argv[argv.index("--groups") + 1]) if "--groups" in argv else 3
+        since = argv[argv.index("--since") + 1] if "--since" in argv else None
+        n, paths = export_todo(log, prefix, groups, since)
+        return print(f"{n} companies to screen -> {', '.join(paths) or 'nothing to do'} "
+                     f"(brief: local/sweep-brief.md, 'Roster screening'; then --results)")
+
+    if "--results" in argv:
+        files = [a for a in argv[argv.index("--results") + 1:] if not a.startswith("--")]
+        results = [r for f in files for r in json.load(open(f))]
+        n, missing = apply_results(log, results, db[3])
+        save(log, path)
+        print(f"applied {n} results; outcomes: {outcome_counts(log['companies'].values())}")
+        if missing:
+            print(f"  not applied: {', '.join(map(str, missing))}", file=sys.stderr)
+        for e in log["companies"].values():
+            if e["outcome"] == "pending":
+                print(f"  PENDING {e['key']}: {e.get('note', '')[:160]}")
+        return
+
     if "--import" in argv:
         src = argv[argv.index("--import") + 1]
         roster, how = json.load(open(src)), f"import {os.path.basename(src)}"
@@ -413,7 +595,10 @@ def main(argv):
         if not roster:
             return print(f"could not read {cfg['source']}; the page may have changed", file=sys.stderr)
     else:
-        return print(f"{prog} has no fetcher; build a roster file and use --import", file=sys.stderr)
+        print(f"{prog} has no fetcher; build a roster file and use --import", file=sys.stderr)
+        if cfg.get("refresh"):
+            print("Where its roster comes from:\n  - " + "\n  - ".join(cfg["refresh"]), file=sys.stderr)
+        return
 
     new, grown = screen_roster(log, roster, db, "roster")
     log["sweeps"].append({"date": today(), "how": how, "listed": len(roster), "new": len(new),
