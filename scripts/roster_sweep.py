@@ -86,6 +86,10 @@ PROGRAMS = {
         "the founders.",
     ]},
     "agi-house": {"name": "AGI House", "source": "https://www.agihouse.org", "fetcher": "agi_house"},
+    # Canadian seed fund (added Dec 22 2026): founders are mostly Canadian, so the
+    # cap table is the main filter; Tailscale, for one, is a Canadian corporation.
+    "panache": {"name": "Panache Ventures", "source": "https://www.panache.vc/portfolio", "fetcher": "panache"},
+    "n49p": {"name": "N49P", "source": "https://n49p.com/portfolio", "fetcher": "n49p"},
     "hf0": {"name": "HF0", "source": "https://www.hf0.com", "refresh": [
         "hf0.com has no portfolio page (only /, /thesis, /team). Demo days fall around March, June and "
         "early December (W/S/F batches of 10-16 teams); sweep after each one.",
@@ -325,8 +329,60 @@ def fetch_agi_house():
     return roster
 
 
+def fetch_panache():
+    """panache.vc/portfolio is a server-rendered Wix repeater: each list item has the
+    company's link, its name and a 'City, Province, Country' line (and 'ACQUIRED' for
+    exits). No founders. Most companies are Canadian-headquartered, so the legal
+    entity (terms/privacy pages) decides scope before any founder research."""
+    page = get(PROGRAMS["panache"]["source"])
+    roster, seen = [], set()
+    for item in page.split('role="listitem"')[1:]:
+        links = [u for u in re.findall(r'href="(https?://[^"]+)"', item)
+                 if not re.search(r"panache\.vc|linkedin\.com", u)]
+        texts = [html.unescape(re.sub(r"<[^>]+>", "", t)).replace("\u200b", "").strip()
+                 for t in re.findall(r"<h\d[^>]*>(.*?)</h\d>", item, re.S)]
+        texts = [t for t in texts if t]
+        if not links or not texts or domain(links[0]) in seen:
+            continue
+        seen.add(domain(links[0]))
+        loc = next((t for t in texts[1:] if "," in t), "")
+        roster.append({"name": texts[0], "website": links[0], "location": loc,
+                       "cohort": "acquired" if "ACQUIRED" in texts else "portfolio",
+                       "source_url": PROGRAMS["panache"]["source"], "founders": []})
+    return roster
+
+
+def fetch_n49p():
+    """n49p.com/portfolio is a Webflow list paged with ?f9f32908_page=N (about 20 a
+    page). Each card has the name, a one-liner, an Active/Exited tag (with the buyer
+    when known) and the company link; no founders or locations. N49P backs
+    Canadian founders, so as with Panache the entity decides scope first."""
+    roster, seen = [], set()
+    for page in range(1, 20):
+        t = get(f"{PROGRAMS['n49p']['source']}?f9f32908_page={page}")
+        new = 0
+        for card in t.split('role="listitem"')[1:]:
+            name = re.search(r'class="[^"]*(?:heading|portfolio)[^"]*"[^>]*>([^<]{2,60})<', card)
+            if not name or name.group(1) in seen:
+                continue
+            seen.add(name.group(1))
+            new += 1
+            links = [u for u in re.findall(r'href="(https?://[^"]+)"', card)
+                     if not re.search(r"n49p\.com|linkedin\.com", u)]
+            text = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", card))).strip()
+            blurb = text.split(name.group(1), 1)[-1].split("●")[0].strip().lstrip('"> ').strip()
+            roster.append({"name": html.unescape(name.group(1)).strip(), "website": links[0].split("#")[0] if links else "",
+                           "cohort": "exited" if "Exited" in text else "portfolio", "one_liner": blurb[:200],
+                           "source_url": PROGRAMS["n49p"]["source"], "founders": []})
+        if not new or f"f9f32908_page={page + 1}" not in t:
+            break
+        time.sleep(0.5)
+    return roster
+
+
 FETCHERS = {"discipulus": fetch_discipulus, "founders_inc": fetch_founders_inc, "ef": fetch_ef,
-            "afore": fetch_afore, "founders_embassy": fetch_founders_embassy, "agi_house": fetch_agi_house}
+            "afore": fetch_afore, "founders_embassy": fetch_founders_embassy, "agi_house": fetch_agi_house,
+            "panache": fetch_panache, "n49p": fetch_n49p}
 
 
 # ── screening ──
