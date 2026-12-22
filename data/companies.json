@@ -92509,5 +92509,102 @@
       "last_verified": "2026-12-21T15:56:00-08:00",
       "notes": "Conviction Embed batch 7 (Fall 2026): the announcement lists Intelligent Machines, deploying adaptable, commercial-grade robots, with Daniel Jabbour (@tacobellkingpin) and Yousef Hindy (@yhindy96). Qualifies on Daniel Jabbour, a computer engineering student at McMaster University (personal site from 2017-2018, written during a co-op term and linking the LinkedIn profile; GitHub projects from 2017 to 2019; LinkedIn lists McMaster's Faculty of Engineering). The X account, the LinkedIn profile and the McMaster site tie together through Applied Intuition, where Jabbour and Hindy both worked. The LinkedIn profile does not list Intelligent Machines yet. The Information (7 Oct 2026, via Dealroom) reported that Ashish Kumar, a former AI lead on Tesla's Optimus robots, co-founded Intelligent Machines in San Francisco; Kumar (IIT Jodhpur, UC Berkeley PhD) and Hindy (Stanford) have no Canadian school found and are not listed. It was reported to be raising a seed round that could reach about $100M; that round is on the watchlist and is not counted until it closes, and the Embed investment amount is not disclosed. CAP TABLE: legal entity not published; the federal registry shows only unrelated Ontario and Quebec namesakes."
     }
+  },
+  {
+    "id": "featherless-ai",
+    "name": "Featherless AI",
+    "website": "https://featherless.ai",
+    "description": "Serverless inference platform that runs tens of thousands of open-source AI models through a single API, so customers don't have to manage GPUs. Its founders co-lead RWKV, an open-source project building attention-free model architectures, and use that research to cut inference costs.",
+    "hq_city": "San Francisco",
+    "hq_region": "CA",
+    "hq_country": "US",
+    "industry": "AI",
+    "stage": "Series A",
+    "status": "Private",
+    "founding_year": 2023,
+    "yc_batch": "",
+    "icon_url": "https://img.logo.dev/featherless.ai?token=pk_TMPlbc0JR9SVBY_55sZSPQ&retina=true&fallback=404",
+    "founders": [
+      {
+        "id": "wesley-george",
+        "name": "Wesley George",
+        "role": "Co-Founder & COO",
+        "linkedin": "",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Co-founder and COO of Featherless AI and a co-lead of the RWKV open-source model project. Holds a bachelor's in mathematics from the University of Waterloo and a master's in computer science from the University of Toronto. Previously co-founded Toronto-based Proof, a document platform for the public sector acquired by Daylight Automation in 2022, and led engineering teams at Clearco and Nymi.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Waterloo",
+        "canadian_institutions": [
+          "University of Waterloo",
+          "University of Toronto"
+        ],
+        "canadian_city": "Waterloo, ON"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2025-03",
+        "round": "Seed",
+        "kind": "funding",
+        "amount_usd": 5000000,
+        "amount_display": "$5M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [
+          "Airbus Ventures",
+          "500 Global",
+          "Kickstart Ventures",
+          "HF0",
+          "Panache Ventures",
+          "Oakseed Ventures"
+        ],
+        "source_urls": [
+          "https://featherless.ai/blog/featherless-ai-raises-usd5m-in-seed-funding-to-democratize-access-to-open-source-ai-models"
+        ],
+        "notes": "No lead named."
+      },
+      {
+        "date": "2026-04",
+        "round": "Series A",
+        "kind": "funding",
+        "amount_usd": 20000000,
+        "amount_display": "$20M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "AMD Ventures",
+          "Airbus Ventures"
+        ],
+        "other_investors": [
+          "BMW i Ventures",
+          "Kickstart Ventures",
+          "Wavemaker Ventures",
+          "Panache Ventures"
+        ],
+        "source_urls": [
+          "https://betakit.com/canadian-co-founded-featherless-ai-secures-20-million-usd-to-build-open-source-ai-infrastructure/",
+          "https://featherless.ai/about"
+        ],
+        "notes": ""
+      }
+    ],
+    "capital_raised_usd": 25000000,
+    "capital_raised_display": "$25M",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://featherless.ai/about",
+        "https://featherless.ai/terms",
+        "https://entrepreneurs.utoronto.ca/people/wesley-george/",
+        "https://betakit.com/canadian-co-founded-featherless-ai-secures-20-million-usd-to-build-open-source-ai-infrastructure/",
+        "https://featherless.ai/blog/featherless-ai-raises-usd5m-in-seed-funding-to-democratize-access-to-open-source-ai-models",
+        "https://www.youtube.com/watch?v=L8-5ezsoI5A"
+      ],
+      "last_verified": "2026-12-21T16:28:00-08:00",
+      "notes": "HF0 portfolio (HF0 joined the March 2025 seed; Featherless pitched in HF0's showcase at the AI Engineer conference). Qualifies on co-founder and COO Wesley George: University of Waterloo (BMath) and University of Toronto (MSc in computer science), per U of T Entrepreneurship; BetaKit calls the company Canadian co-founded and George its Canadian COO. CEO Eugene Cheah (previously co-founded Uilicious) and CTO Harrison Vanderbyl have no Canadian school found and are not listed. The company began in 2023 as Recursal.AI and rebranded as Featherless in 2024. CAP TABLE: the terms of service name Featherless as a Delaware limited liability company, and the about page gives a San Francisco HQ (717 Market Street) with satellite offices in Toronto, Singapore and Europe. A Singapore company, Recursal AI Pte. Ltd., was registered in January 2024; how it relates to the Delaware entity isn't published. The Canadian federal registry shows only an unrelated, inactive Quebec namesake."
+    }
   }
 ]
