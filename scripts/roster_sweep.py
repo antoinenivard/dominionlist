@@ -109,6 +109,15 @@ PROGRAMS = {
     # Northside Ventures (Toronto pre-seed fund for Canadian founders): one Webflow page of cards
     # with the company site, sector tags, name and one-liner. No founders or HQ; two "Stealth Company" cards.
     "northside": {"name": "Northside Ventures", "source": "https://www.northside.ventures/portfolio", "fetcher": "northside"},
+    # Front Row backs Canadian student founders; its Astro page puts province, schools, founders and site
+    # in data- attributes on each tile. Geography is always a Canadian province, so the HQ needs checking.
+    "frontrow": {"name": "Front Row Ventures", "source": "https://frontrow.ventures/en/portfolio/", "fetcher": "frontrow"},
+    # Garage Capital ("best-in-class Canadian and YC startups"): /portfolio 404s but the Webflow homepage
+    # lists every company under Moonshots, Enterprise and Exits headings.
+    "garage": {"name": "Garage Capital", "source": "https://garage.vc/", "fetcher": "garage"},
+    # StandUp Ventures (Toronto; backs women-led startups): Webflow list of /portfolio/<slug> tiles, and
+    # each company page names founders, sector, location ("Kitchener, ON") and status.
+    "standup": {"name": "StandUp Ventures", "source": "https://www.standupvc.com/portfolio", "fetcher": "standup"},
     "velocity": {"name": "Velocity (University of Waterloo)", "source": "https://www.velocityincubator.com/companies",
                  "fetcher": "velocity"},
     "hf0": {"name": "HF0", "source": "https://www.hf0.com", "refresh": [
@@ -610,11 +619,82 @@ def fetch_northside():
     return roster
 
 
+def fetch_frontrow():
+    """frontrow.ventures is Astro: every company is a <button class="company-tile"> whose data-
+    attributes hold the name, province (data-geography), schools of the team as a comma list
+    (data-school, not per founder), stage label, founders as a comma list, website and description."""
+    page = get(PROGRAMS["frontrow"]["source"])
+    roster = []
+    for tag in re.findall(r'<button type="button" class="company-tile"(.*?)>', page, re.S):
+        a = {k: html.unescape(v).strip() for k, v in re.findall(r'data-([a-z-]+)="([^"]*)"', tag)}
+        if not a.get("company-name"): continue
+        schools = [x.strip() for x in a.get("school", "").split(",") if x.strip() and x.strip() != "Other"]
+        roster.append({"name": a["company-name"], "website": a.get("website", ""),
+                       "location": f"{a['geography']}, Canada" if a.get("geography") else "",
+                       "cohort": a.get("stage-label", ""), "one_liner": a.get("description", ""),
+                       "source_url": PROGRAMS["frontrow"]["source"],
+                       "founders": [{"name": n.strip(), "title": "Founder",
+                                     "bio": "Front Row Ventures portfolio founder; team schools: " + ", ".join(schools)}
+                                    for n in a.get("founders", "").split(",") if n.strip()]})
+    return roster
+
+def fetch_garage():
+    """garage.vc homepage: <h1 class="heading-5"> section titles (Moonshots, Enterprise, Exits) each followed
+    by Webflow list items holding text-block-8 (name), text-block-10 (one-liner) and a link. Exit links often
+    point to an acquisition press release, so a link with a path is kept as the source, not the website."""
+    page = get(PROGRAMS["garage"]["source"])
+    unesc = lambda x: html.unescape(re.sub(r"<[^>]+>", "", x)).strip()
+    heads = [(m.start(), unesc(m.group(1))) for m in re.finditer(r'<h1 class="heading-5">(.*?)</h1>', page, re.S)]
+    roster, seen = [], set()
+    for n, (start, sect) in enumerate(heads):
+        end = heads[n + 1][0] if n + 1 < len(heads) else len(page)
+        for name, one, link in re.findall(r'class="text-block-8">(.*?)</div><div class="text-block-10">(.*?)</div>'
+                                          r'<a href="([^"]*)"', page[start:end], re.S):
+            name = unesc(name)
+            if name.lower() in seen: continue
+            seen.add(name.lower())
+            press = sect == "Exits" and re.sub(r"^https?://[^/]+", "", link).strip("/") != ""
+            roster.append({"name": name, "website": "" if press else link, "location": "", "cohort": sect,
+                           "one_liner": unesc(one), "source_url": link if press else PROGRAMS["garage"]["source"],
+                           "founders": []})
+    return roster
+
+def fetch_standup():
+    """standupvc.com: the list page links /portfolio/<slug>; each company page has h1.port_company-name, a
+    "Company Website" port_link, founders as <br>-separated lines in .portfolio-founders, and h6 values after
+    the Sector/Location/Status subheads (the live status lacks w-condition-invisible). US state codes are
+    expanded so in_us() can read them; Canadian provinces stay as they are and fail in_us()."""
+    base = "https://www.standupvc.com"
+    slugs = sorted(set(re.findall(r'href="/portfolio/([^"/#?]+)"', get(PROGRAMS["standup"]["source"]))))
+    unesc = lambda x: html.unescape(re.sub(r"<[^>]+>", "", x)).strip()
+    roster = []
+    for slug in slugs:
+        page = get(f"{base}/portfolio/{slug}")
+        time.sleep(0.4)
+        name = re.search(r'<h1 class="port_company-name">(.*?)</h1>', page, re.S)
+        if not name: continue
+        site = re.search(r'<a href="([^"]+)" class="port_link">Company Website</a>', page)
+        fblock = re.search(r'class="portfolio-founders w-richtext">(.*?)</div>', page, re.S)
+        founders = [unesc(x) for x in re.split(r"<br\s*/?>|</p>\s*<p>", fblock.group(1))] if fblock else []
+        field = lambda label: (re.search(rf'is-portfolio">{label}</div>\s*<h6[^>]*>(.*?)</h6>', page, re.S) or [None, ""])[1]
+        loc = unesc(field("Location"))
+        parts = [x.strip() for x in loc.split(",")]
+        if len(parts) >= 2 and parts[-1].upper() in US_STATE:
+            loc = ", ".join(parts[:-1] + [US_STATE[parts[-1].upper()]])
+        exited = 'class="status-exited"' in page
+        overview = re.search(r'<div class="port_overview">(.*?)</div>', page, re.S)
+        roster.append({"name": unesc(name.group(1)), "website": site.group(1) if site else "", "location": loc,
+                       "cohort": ("Exited" if exited else "Active") + (" / " + unesc(field("Sector")) if field("Sector") else ""),
+                       "one_liner": unesc(overview.group(1))[:300] if overview else "",
+                       "source_url": f"{base}/portfolio/{slug}",
+                       "founders": [{"name": n, "title": "Founder", "bio": ""} for n in founders if n]})
+    return roster
+
 FETCHERS = {"discipulus": fetch_discipulus, "founders_inc": fetch_founders_inc, "ef": fetch_ef,
             "afore": fetch_afore, "founders_embassy": fetch_founders_embassy, "agi_house": fetch_agi_house,
             "panache": fetch_panache, "n49p": fetch_n49p, "maple": fetch_maple,
             "velocity": fetch_velocity, "ripple": fetch_ripple, "radical": fetch_radical, "golden": fetch_golden,
-            "northside": fetch_northside}
+            "northside": fetch_northside, "frontrow": fetch_frontrow, "garage": fetch_garage, "standup": fetch_standup}
 
 
 # ── screening ──

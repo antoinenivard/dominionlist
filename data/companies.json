@@ -94353,5 +94353,145 @@
       "last_verified": "2026-12-23T00:30:00-08:00",
       "notes": "Found by the Northside Ventures portfolio sweep; added on the owner's decision. FOUNDER: Fatima Yusuf's University of Toronto (Rotman Commerce) finance and economics degree comes from a profile summary in search results; no dated source was reachable, so it should be confirmed on LinkedIn once checks resume in January 2027. Wifi Hifi's Q&A covers the Shopify and New York e-commerce background. CAP TABLE: the terms are with Fytech Corp under Delaware law; FYTECH CORP is a Delaware corporation (file 7382654, incorporated Mar 30, 2023). HQ: New York per CB Insights and the privacy policy's mailing address. CAPITAL: the 2023 pre-seed amount is undisclosed, so only the $1M seed is counted."
     }
+  },
+  {
+    "id": "thinkwell",
+    "name": "Thinkwell",
+    "website": "https://www.askthinkwell.com",
+    "description": "An AI paid-media agency for B2B companies: agents research what target accounts publish, hire for, buy and say on calls, then build audiences and ads around the specific problems those buyers face.",
+    "hq_city": "San Francisco",
+    "hq_region": "CA",
+    "hq_country": "US",
+    "industry": "AI",
+    "stage": "Early Stage",
+    "status": "Private",
+    "founding_year": 2024,
+    "yc_batch": "",
+    "icon_url": "https://img.logo.dev/askthinkwell.com?token=pk_TMPlbc0JR9SVBY_55sZSPQ&retina=true&fallback=404",
+    "founders": [
+      {
+        "id": "nishant-singh",
+        "name": "Nishant Singh",
+        "role": "Co-Founder",
+        "linkedin": "https://www.linkedin.com/in/nishsingh1",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Co-founder of Thinkwell. Earned bachelor's degrees in computer science and in economics at McGill University. Previously an investor at Playground Global, an associate consultant at Bain & Company and a software engineer at Flinks, and earlier founded and led UniR.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "McGill University",
+        "canadian_institutions": [
+          "McGill University"
+        ],
+        "canadian_city": "Montreal, QC"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "",
+        "round": "Not announced",
+        "kind": "funding",
+        "amount_usd": null,
+        "amount_display": "",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [
+          "8VC",
+          "Garage Capital",
+          "Northside Ventures"
+        ],
+        "source_urls": [
+          "https://www.askthinkwell.com/company.html",
+          "https://www.northside.ventures/portfolio"
+        ],
+        "notes": "Thinkwell says it is backed by 8VC, Garage Capital and Northside Ventures; no round size or type has been announced."
+      }
+    ],
+    "capital_raised_usd": null,
+    "capital_raised_display": "",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.askthinkwell.com/",
+        "https://www.askthinkwell.com/company.html",
+        "https://www.askthinkwell.com/terms",
+        "https://www.northside.ventures/portfolio",
+        "https://icis.corp.delaware.gov/ecorp/entitysearch/NameSearch.aspx"
+      ],
+      "last_verified": "2026-12-23T09:00:00-08:00",
+      "notes": "Found by the Northside Ventures portfolio sweep (listed as thinkwell.co, which now redirects to askthinkwell.com). FOUNDER: the owner identified Nishant Singh, whose LinkedIn profile (owner screenshot, confirmed with a people-data lookup) lists Thinkwell from Nov 2024 and two McGill bachelor's degrees, in computer science and economics; the company describes itself as 'a small team from Palantir, MIT and Bain'. Other co-founders are not named publicly. CAP TABLE: the terms name Thinkwell Enterprises, Inc. under Delaware law; THINKWELL ENTERPRISES INC. is a Delaware corporation (file 4469865, incorporated July 29, 2024). HQ: all four open roles are full-time in the SF Bay Area; the city is not stated, so San Francisco is approximate. The product pivoted from software procurement (Northside's description) to B2B advertising."
+    }
+  },
+  {
+    "id": "colare",
+    "name": "Colare",
+    "website": "https://www.colare.com",
+    "description": "Screens hardware engineering candidates with simulation-based assessments, such as CAD modelling and circuit board design tasks, so employers see how a candidate works before an interview. About half its clients are in space, aviation and defence.",
+    "hq_city": "San Francisco",
+    "hq_region": "CA",
+    "hq_country": "US",
+    "industry": "Enterprise",
+    "stage": "Pre-Seed",
+    "status": "Private",
+    "founding_year": 2024,
+    "yc_batch": "",
+    "icon_url": "https://img.logo.dev/colare.com?token=pk_TMPlbc0JR9SVBY_55sZSPQ&retina=true&fallback=404",
+    "founders": [
+      {
+        "id": "nain-abdi",
+        "name": "Nain Abdi",
+        "role": "Co-Founder & Co-CEO",
+        "linkedin": "",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Co-founder and co-CEO of Colare. Electrical engineering student at the University of Waterloo (in third year as of February 2026). Shaped the idea at Waterloo's Velocity Cornerstone program in fall 2024, winning its pitch competition, and built the company through Waterloo's E Co-op program, drawing on their own co-op hiring experience.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Waterloo",
+        "canadian_institutions": [
+          "University of Waterloo"
+        ],
+        "canadian_city": "Waterloo, ON"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2026-10-26",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 2500000,
+        "amount_display": "$2.5M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [
+          "Afore Capital",
+          "Garage Capital",
+          "Acadian Ventures"
+        ],
+        "source_urls": [
+          "https://payloadspace.com/colare-raises-2-5m-to-expand-its-hardware-focused-hiring-platform/",
+          "https://thenextweb.com/news/colare-2-5m-hardware-engineer-hiring-tests"
+        ],
+        "notes": "$2.5M pre-seed announced at launch on Oct 26, 2026, with Afore Capital, Garage Capital and Acadian Ventures; neither report names a lead."
+      }
+    ],
+    "capital_raised_usd": 2500000,
+    "capital_raised_display": "$2.5M",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://payloadspace.com/colare-raises-2-5m-to-expand-its-hardware-focused-hiring-platform/",
+        "https://thenextweb.com/news/colare-2-5m-hardware-engineer-hiring-tests",
+        "https://uwaterloo.ca/engineering/news/student-startup-makes-hiring-good-engineers-easier",
+        "https://www.colare.com/privacy-policy",
+        "https://www.colare.com/terms-of-service",
+        "https://garage.vc/",
+        "https://icis.corp.delaware.gov/ecorp/entitysearch/NameSearch.aspx"
+      ],
+      "last_verified": "2026-12-23T09:17:00-08:00",
+      "notes": "Found by the Garage Capital portfolio sweep. FOUNDER: Waterloo Engineering describes Nain Abdi as a third-year electrical engineering student (Feb 2026); TNW calls Abdi a student at the University of Waterloo. Co-founder and co-CEO Esther Thomas is not listed: no Canadian schooling, birth or citizenship found. CAP TABLE: the site's privacy policy and terms name Colare Inc. at 1550 Mission St, San Francisco, under California law. Delaware has COLARE AI, INC. (file 10002935, incorporated Nov 12, 2024) and COLARE INC. (file 10377911, Nov 10, 2025). HQ: San Francisco per TNW and Payload. FOUNDED: 2024, the first Delaware incorporation; Waterloo and Payload say the founders co-founded it in 2025."
+    }
   }
 ]
