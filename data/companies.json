@@ -92376,11 +92376,14 @@
         "lead_investors": [
           "Discipulus Ventures"
         ],
-        "other_investors": [],
-        "source_urls": [
-          "https://www.discipulusventures.com/cohort"
+        "other_investors": [
+          "Northside Ventures"
         ],
-        "notes": "GRAM is listed among Discipulus Ventures' cohort investments. The program's check has changed over time (directories cite $175,000; the cohort page now offers $305,000), and GRAM's cohort date is not published, so no amount is counted."
+        "source_urls": [
+          "https://www.discipulusventures.com/cohort",
+          "https://www.northside.ventures/portfolio"
+        ],
+        "notes": "GRAM is listed among Discipulus Ventures' cohort investments. The program's check has changed over time (directories cite $175,000; the cohort page now offers $305,000), and GRAM's cohort date is not published, so no amount is counted. Northside Ventures also lists GRAM in its portfolio; which round it joined is not stated."
       }
     ],
     "capital_raised_usd": null,
@@ -92395,9 +92398,10 @@
         "https://foresight.org/people/ulys-sorok/",
         "https://job-boards.greenhouse.io/gram",
         "https://icis.corp.delaware.gov/ecorp/entitysearch/NameSearch.aspx",
-        "https://ised-isde.canada.ca/cbr/srch/api/v1/search?q=Galactic%20Resource%20Advancement"
+        "https://ised-isde.canada.ca/cbr/srch/api/v1/search?q=Galactic%20Resource%20Advancement",
+        "https://www.northside.ventures/portfolio"
       ],
-      "last_verified": "",
+      "last_verified": "2026-12-23T00:30:00-08:00",
       "notes": "Found in the Discipulus Ventures sweep. FOUNDER: the Lindsay Advocate (Oct 2025) reports that Ulys Sorok spent ages 14 to 18 in Lindsay, Ontario, and attended I.E. Weldon Secondary School. Sorok's LinkedIn profile also lists the University of Waterloo, without dates or a degree. CAP TABLE: Galactic Resource Advancement Mechanism Technologies Corporation is a Delaware corporation (file 7697057, Nov 6, 2024), the name the company uses. Galactic Resource Advancement Mechanism Technologies (Canada) Corporation is a later Ontario company (1001156715, Feb 25, 2025); its name points to a Canadian subsidiary, and GRAM describes a Canadian test site, GRAM North. HQ: El Segundo per the Foresight Institute and the company's job postings. FUNDING: no round has been announced; job postings say only that GRAM is backed by leading investors."
     }
   },
@@ -94042,6 +94046,312 @@
       ],
       "last_verified": "2026-12-22T22:30:00-08:00",
       "notes": "Found by the Northside Ventures portfolio sweep. FOUNDERS: the site says Bread was founded by Cameron Witkowski and Aman Bhargava ('U of T Engineering Science, Caltech'). Witkowski's site gives birth in Ajax, ON and a U of T Engineering Science degree; Bhargava's CV gives a U of T BASc in Engineering Science (2018-2022). CAP TABLE: BREAD TECHNOLOGIES, INC. is a Delaware corporation (file 10046570, incorporated January 1, 2025). HQ: 'A team of six in San Francisco' per the site. CAPITAL: $5M seed led by Menlo Ventures."
+    }
+  },
+  {
+    "id": "aron",
+    "name": "Aron",
+    "website": "https://www.aron.ai",
+    "description": "Builds an AI chief of staff for procurement teams: agents that run requests for quote with suppliers over email, check proposed contracts against company policy, flag invoices that differ from contract prices and track contracts that renew automatically.",
+    "hq_city": "San Francisco",
+    "hq_region": "CA",
+    "hq_country": "US",
+    "industry": "AI",
+    "stage": "Seed",
+    "status": "Private",
+    "founding_year": 2024,
+    "yc_batch": "",
+    "icon_url": "https://img.logo.dev/aron.ai?token=pk_TMPlbc0JR9SVBY_55sZSPQ&retina=true&fallback=404",
+    "founders": [
+      {
+        "id": "dominic-toselli",
+        "name": "Dominic Toselli",
+        "role": "Founder & CEO",
+        "linkedin": "https://www.linkedin.com/in/dominic-toselli-80722b27",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Founder and CEO of Aron (incorporated as NegotiateAI Inc.). Bachelor's in mechanical engineering from the University of Waterloo, with a Master of Engineering from UC Berkeley. Spent about a decade at Apple in supply chain and procurement, most recently as head of worldwide logistics procurement, and earlier co-founded the oil-and-gas leak analytics company PetroPredict.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Waterloo",
+        "canadian_institutions": [
+          "University of Waterloo"
+        ],
+        "canadian_city": "Waterloo, ON"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2025",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 2000000,
+        "amount_display": "$2M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Menlo Ventures"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.thesaasnews.com/news/aron-raises-8m-pre-seed-seed/",
+          "https://siliconangle.com/2026/09/14/procurement-automation-startup-aron-launches-with-8m-in-funding/"
+        ],
+        "notes": "Menlo Ventures led the first of two rounds; The SaaS News gives it as a $2M pre-seed. It was announced with the seed at launch on Sept 14, 2026; Aviato's funding database dates it to 2025. Toselli was an entrepreneur in residence at Menlo from Oct 2024 to Mar 2025."
+      },
+      {
+        "date": "2026-09",
+        "round": "Seed",
+        "kind": "funding",
+        "amount_usd": 6000000,
+        "amount_display": "$6M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Storm Ventures"
+        ],
+        "other_investors": [
+          "Menlo Ventures"
+        ],
+        "source_urls": [
+          "https://siliconangle.com/2026/09/14/procurement-automation-startup-aron-launches-with-8m-in-funding/",
+          "https://www.thesaasnews.com/news/aron-raises-8m-pre-seed-seed/"
+        ],
+        "notes": "$6M seed led by Storm Ventures with Menlo Ventures participating, announced when Aron came out of stealth on Sept 14, 2026, for a total of $8M."
+      }
+    ],
+    "capital_raised_usd": 8000000,
+    "capital_raised_display": "$8M",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://siliconangle.com/2026/09/14/procurement-automation-startup-aron-launches-with-8m-in-funding/",
+        "https://www.thesaasnews.com/news/aron-raises-8m-pre-seed-seed/",
+        "https://www.northside.ventures/portfolio",
+        "https://www.efficientlyconnected.com/aron-ai-chief-of-staff-procurement/",
+        "https://icis.corp.delaware.gov/ecorp/entitysearch/NameSearch.aspx"
+      ],
+      "last_verified": "2026-12-23T00:30:00-08:00",
+      "notes": "Found by the Northside Ventures portfolio sweep; Northside lists Aron in its portfolio but no round names it. FOUNDER: Dominic Toselli's profile (confirmed through a people-data lookup of the LinkedIn address the owner supplied) lists a bachelor's in mechanical engineering from the University of Waterloo (Dean's Honours List) and an MEng from UC Berkeley, and says Maclean's named Toselli among Canada's Future Leaders under 25 in 2014. CAP TABLE: NEGOTIATEAI INC. is a Delaware corporation (file 3597993, incorporated May 6, 2024); SiliconANGLE calls the company Aron Inc. HQ: San Francisco per The SaaS News; job posts are in the SF Bay Area. FOUNDED: 2024, the incorporation year; The SaaS News says 2026, the launch year."
+    }
+  },
+  {
+    "id": "solderable",
+    "name": "Solderable",
+    "website": "https://solderable.dev",
+    "description": "Builds AI tools and services that take hardware teams from idea to manufacturable circuit board, covering schematic review, PCB layout, component sourcing and manufacturing support.",
+    "hq_city": "San Francisco",
+    "hq_region": "CA",
+    "hq_country": "US",
+    "industry": "AI",
+    "stage": "Early Stage",
+    "status": "Private",
+    "founding_year": 2025,
+    "yc_batch": "",
+    "icon_url": "https://img.logo.dev/solderable.dev?token=pk_TMPlbc0JR9SVBY_55sZSPQ&retina=true&fallback=404",
+    "founders": [
+      {
+        "id": "daniel-liu",
+        "name": "Daniel Liu",
+        "role": "Founder & CEO",
+        "linkedin": "https://www.linkedin.com/in/danieliu3120",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Founder and CEO of Solderable. Studied computer science with a digital hardware specialization at the University of Waterloo (2020 to 2025), with co-op terms at Voiceflow and Wind River and an internship on Tesla's Optimus robot software. Earlier co-founded Pex Labs, which built a handheld retro game console.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Waterloo",
+        "canadian_institutions": [
+          "University of Waterloo"
+        ],
+        "canadian_city": "Waterloo, ON"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "",
+        "round": "Not announced",
+        "kind": "funding",
+        "amount_usd": null,
+        "amount_display": "",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [
+          "Northside Ventures"
+        ],
+        "source_urls": [
+          "https://www.northside.ventures/portfolio",
+          "https://pitchbook.com/profiles/company/1153071-46"
+        ],
+        "notes": "Northside Ventures lists Solderable in its portfolio; PitchBook shows two investors. No round size or type has been announced."
+      }
+    ],
+    "capital_raised_usd": null,
+    "capital_raised_display": "",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://solderable.dev/about",
+        "https://solderable.dev/careers",
+        "https://www.northside.ventures/portfolio",
+        "https://pitchbook.com/profiles/company/1153071-46",
+        "https://icis.corp.delaware.gov/ecorp/entitysearch/NameSearch.aspx"
+      ],
+      "last_verified": "2026-12-23T00:30:00-08:00",
+      "notes": "Found by the Northside Ventures portfolio sweep. FOUNDER: Daniel Liu's LinkedIn headline reads 'cs @ uwaterloo' (owner screenshot); a people-data lookup of the profile lists the University of Waterloo, Computer Science with Digital Hardware Specialization, Sept 2020 to Aug 2025, plus exchange terms at TU Munich and Akita International University. CAP TABLE: SOLDERABLE, INC. is a Delaware corporation (file 10295503, incorporated Aug 14, 2025); the site's about page names Solderable, Inc. HQ: San Francisco; all roles are on-site in San Francisco, and PitchBook lists a San Francisco office."
+    }
+  },
+  {
+    "id": "predictive-horizons",
+    "name": "Predictive Horizons",
+    "website": "https://www.predictivehorizons.ai",
+    "description": "Builds an agentic prognostics platform that predicts vehicle failures from vehicle data for automakers, dealerships and fleets.",
+    "hq_city": "San Ramon",
+    "hq_region": "CA",
+    "hq_country": "US",
+    "industry": "AI",
+    "stage": "Seed",
+    "status": "Private",
+    "founding_year": 2024,
+    "yc_batch": "",
+    "icon_url": "https://img.logo.dev/predictivehorizons.ai?token=pk_TMPlbc0JR9SVBY_55sZSPQ&retina=true&fallback=404",
+    "founders": [
+      {
+        "id": "jason-zhang",
+        "name": "Jason Zhang",
+        "role": "Co-Founder & CTO",
+        "linkedin": "https://www.linkedin.com/in/jason-x-zhang",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Co-founder and CTO of Predictive Horizons. Earned a PhD in mechanical engineering at the University of Victoria (2010 to 2014) after bachelor's and master's degrees at Tongji University. Previously a data scientist at Tesla and AWS and a machine learning engineer at Apple.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Victoria",
+        "canadian_institutions": [
+          "University of Victoria"
+        ],
+        "canadian_city": "Victoria, BC"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2026-02",
+        "round": "Seed",
+        "kind": "funding",
+        "amount_usd": 3500000,
+        "amount_display": "$3.5M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [
+          "Northside Ventures"
+        ],
+        "source_urls": [
+          "https://startupintros.com/news/2026-02-13-predictive-horizons-seed"
+        ],
+        "notes": "Startup Intros lists a $3.5M seed announced Feb 13, 2026 (its summary also says $4M); Aviato's funding database lists the same round with Northside Ventures as an investor. No lead named."
+      }
+    ],
+    "capital_raised_usd": 3500000,
+    "capital_raised_display": "$3.5M",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.predictivehorizons.ai/company/team",
+        "https://www.einpresswire.com/article/915325024/predictive-horizons-unveils-breakthrough-ai-model-eliminating-need-for-human-reporting-in-autonomous-fleet-diagnostics",
+        "https://startupintros.com/news/2026-02-13-predictive-horizons-seed",
+        "https://www.northside.ventures/portfolio",
+        "https://icis.corp.delaware.gov/ecorp/entitysearch/NameSearch.aspx"
+      ],
+      "last_verified": "2026-12-23T00:30:00-08:00",
+      "notes": "Found by the Northside Ventures portfolio sweep. FOUNDERS: only CTO Jason Zhang is listed. A people-data lookup of the LinkedIn address the owner supplied shows a PhD in mechanical engineering from the University of Victoria (2010 to 2014). CEO Mohamad Yassine studied at Michigan State and has no Canadian tie found; COO David Nalder's schooling was not found. CAP TABLE: PREDICTIVE HORIZONS INC is a Delaware corporation (file 3115292, incorporated Feb 15, 2024). HQ: the May 2026 press release is datelined San Ramon, CA; roles are remote within the US."
+    }
+  },
+  {
+    "id": "imaginecreate-ai",
+    "name": "ImagineCreate AI",
+    "website": "https://www.imaginecreate.ai",
+    "description": "Generates AI product and fashion photography and video for e-commerce brands, turning flat-lay garment photos into model shots, lookbooks and campaign imagery.",
+    "hq_city": "New York",
+    "hq_region": "NY",
+    "hq_country": "US",
+    "industry": "AI",
+    "stage": "Seed",
+    "status": "Private",
+    "founding_year": 2023,
+    "yc_batch": "",
+    "icon_url": "https://img.logo.dev/imaginecreate.ai?token=pk_TMPlbc0JR9SVBY_55sZSPQ&retina=true&fallback=404",
+    "founders": [
+      {
+        "id": "fatima-yusuf",
+        "name": "Fatima Yusuf",
+        "role": "Founder & CEO",
+        "linkedin": "",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Founder and CEO of ImagineCreate AI. Earned a Bachelor of Commerce in finance and economics through the University of Toronto's Rotman Commerce program. Worked in consulting, co-founded an e-commerce company in New York, then spent several years at Shopify, latterly as a director in its app and partner ecosystem.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Toronto",
+        "canadian_institutions": [
+          "University of Toronto"
+        ],
+        "canadian_city": "Toronto, ON"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2023-10",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": null,
+        "amount_display": "Undisclosed",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Precursor Ventures"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.businessinsider.com/former-shopify-leader-launches-ai-imaging-tool-2023-10"
+        ],
+        "notes": "Business Insider reported an undisclosed pre-seed from Precursor Ventures at launch in October 2023."
+      },
+      {
+        "date": "2025",
+        "round": "Seed",
+        "kind": "funding",
+        "amount_usd": 1000000,
+        "amount_display": "$1M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [
+          "Precursor Ventures",
+          "Northside Ventures"
+        ],
+        "source_urls": [
+          "https://www.cbinsights.com/company/imaginecreate-ai"
+        ],
+        "notes": "Aviato's funding database lists a $1M seed in 2025 with Precursor Ventures and Northside Ventures; CB Insights lists the same two investors."
+      }
+    ],
+    "capital_raised_usd": 1000000,
+    "capital_raised_display": "$1M",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.businessinsider.com/former-shopify-leader-launches-ai-imaging-tool-2023-10",
+        "https://wifihifi.com/women-in-tech-qa-fatima-yusuf-imaginecreate-ai/",
+        "https://www.retailbrew.com/stories/2025/03/18/coworking-with-fatima-yusuf",
+        "https://www.imaginecreate.ai/terms",
+        "https://www.cbinsights.com/company/imaginecreate-ai",
+        "https://www.northside.ventures/portfolio",
+        "https://icis.corp.delaware.gov/ecorp/entitysearch/NameSearch.aspx"
+      ],
+      "last_verified": "2026-12-23T00:30:00-08:00",
+      "notes": "Found by the Northside Ventures portfolio sweep; added on the owner's decision. FOUNDER: Fatima Yusuf's University of Toronto (Rotman Commerce) finance and economics degree comes from a profile summary in search results; no dated source was reachable, so it should be confirmed on LinkedIn once checks resume in January 2027. Wifi Hifi's Q&A covers the Shopify and New York e-commerce background. CAP TABLE: the terms are with Fytech Corp under Delaware law; FYTECH CORP is a Delaware corporation (file 7382654, incorporated Mar 30, 2023). HQ: New York per CB Insights and the privacy policy's mailing address. CAPITAL: the 2023 pre-seed amount is undisclosed, so only the $1M seed is counted."
     }
   }
 ]
