@@ -90,6 +90,16 @@ PROGRAMS = {
     # cap table is the main filter; Tailscale, for one, is a Canadian corporation.
     "panache": {"name": "Panache Ventures", "source": "https://www.panache.vc/portfolio", "fetcher": "panache"},
     "n49p": {"name": "N49P", "source": "https://n49p.com/portfolio", "fetcher": "n49p"},
+    # San Francisco seed fund for Canadian founders (added Dec 22 2026): each card names
+    # one founder with a "From <school or place>" line and the company's HQ city.
+    "maple": {"name": "Maple VC", "source": "https://maplevc.com/portfolio", "fetcher": "maple"},
+    # University of Waterloo incubator (added Dec 22 2026): ~650 company pages, each with
+    # founders and a "Location: City, ST" line; only US-located companies need screening.
+    # Toronto pre-seed fund (added Dec 22 2026): a plain list of name, site, one-liner,
+    # fund and year; no founders or locations, so the entity scan does the first cut.
+    "ripple": {"name": "Ripple Ventures", "source": "https://www.rippleventures.com/portfolio", "fetcher": "ripple"},
+    "velocity": {"name": "Velocity (University of Waterloo)", "source": "https://www.velocityincubator.com/companies",
+                 "fetcher": "velocity"},
     "hf0": {"name": "HF0", "source": "https://www.hf0.com", "refresh": [
         "hf0.com has no portfolio page (only /, /thesis, /team). Demo days fall around March, June and "
         "early December (W/S/F batches of 10-16 teams); sweep after each one.",
@@ -380,9 +390,116 @@ def fetch_n49p():
     return roster
 
 
+MAPLE_HQ = {"San Francisco": "San Francisco, California", "Santa Cruz": "Santa Cruz, California", "Brooklyn": "Brooklyn, New York",
+            "New York": "New York, New York", "Boston": "Boston, Massachusetts", "Austin": "Austin, Texas", "Miami": "Miami, Florida",
+            "Toronto": "Toronto, ON, Canada", "Vancouver": "Vancouver, BC, Canada", "Calgary": "Calgary, AB, Canada",
+            "Montreal": "Montreal, QC, Canada", "Saskatchewan": "Saskatchewan, Canada",
+            "Singapore": "Singapore, Singapore", "Korea": "Seoul, South Korea"}
+
+
+def fetch_maple():
+    """maplevc.com/portfolio is static HTML: one <a class="port-card"> per company with
+    the site link (sometimes "#"), the logo's alt text as the name, one founder, a
+    tagline, "From <X>" / "HQ <City>" meta items and a data-stage (seed ... acquired).
+    "From <X>" is usually a school (McGill, Waterloo) but can be a place (Toronto,
+    Saskatchewan) or "Dropped Out", so it goes in the founder's bio, not schools."""
+    page = get(PROGRAMS["maple"]["source"])
+    roster = []
+    for card in re.findall(r'<a class="port-card[^"]*"(.*?)</a>', page, re.S):
+        clean = lambda x: html.unescape(re.sub(r"<[^>]+>", "", x)).strip()
+        href = re.search(r'href="([^"]*)"', card)
+        name = re.search(r'port-card-logo"><img[^>]*alt="([^"]*)"', card)
+        founder = re.search(r'port-card-founder">(.*?)</div>', card, re.S)
+        tag = re.search(r'port-card-tag">(.*?)</div>', card, re.S)
+        meta = [clean(m) for m in re.findall(r'port-card-meta-item">(.*?)</span>', card, re.S)]
+        stage = re.search(r'data-stage="([^"]+)"', card)  # "acquired" for exits (the badge is inside the card)
+        if not name:
+            continue
+        origin = next((m for m in meta if m.startswith("From ") or m == "Dropped Out"), "")
+        hq = next((m[3:] for m in meta if m.startswith("HQ ")), "")
+        # Cards give a bare city; add the state or country so in_us() can tell.
+        hq = MAPLE_HQ.get(hq, hq)
+        site = href.group(1) if href and href.group(1).startswith("http") else ""
+        roster.append({"name": html.unescape(name.group(1)).strip(), "website": site, "location": hq,
+                       "cohort": stage.group(1) if stage else "portfolio",
+                       "one_liner": clean(tag.group(1)) if tag else "",
+                       "source_url": PROGRAMS["maple"]["source"],
+                       "founders": [{"name": clean(founder.group(1)), "title": "Founder",
+                                     "bio": f"Maple VC portfolio card: {origin}" if origin else ""}] if founder else []})
+    return roster
+
+
+US_STATE = {"AL": "Alabama", "AK": "Alaska", "AZ": "Arizona", "AR": "Arkansas", "CA": "California", "CO": "Colorado",
+            "CT": "Connecticut", "DE": "Delaware", "FL": "Florida", "GA": "Georgia", "HI": "Hawaii", "ID": "Idaho",
+            "IL": "Illinois", "IN": "Indiana", "IA": "Iowa", "KS": "Kansas", "KY": "Kentucky", "LA": "Louisiana",
+            "ME": "Maine", "MD": "Maryland", "MA": "Massachusetts", "MI": "Michigan", "MN": "Minnesota",
+            "MS": "Mississippi", "MO": "Missouri", "MT": "Montana", "NE": "Nebraska", "NV": "Nevada",
+            "NH": "New Hampshire", "NJ": "New Jersey", "NM": "New Mexico", "NY": "New York", "NC": "North Carolina",
+            "ND": "North Dakota", "OH": "Ohio", "OK": "Oklahoma", "OR": "Oregon", "PA": "Pennsylvania",
+            "RI": "Rhode Island", "SC": "South Carolina", "SD": "South Dakota", "TN": "Tennessee", "TX": "Texas",
+            "UT": "Utah", "VT": "Vermont", "VA": "Virginia", "WA": "Washington", "WV": "West Virginia",
+            "WI": "Wisconsin", "WY": "Wyoming", "DC": "District of Columbia"}
+CA_PROV = {"ON", "QC", "BC", "AB", "SK", "MB", "NS", "NB", "NL", "PE", "YT", "NT", "NU"}
+
+
+def fetch_velocity():
+    """Velocity lists ~650 companies; the /companies grid has no locations, so read each
+    /company/<slug> page from the sitemap (0.4 s apart). A page gives the name, the
+    site link, 'Founders <names>', 'Location: City, ST', 'Status:' and 'Year joined:'.
+    US state codes become full names (so in_us() works) and provinces get ', Canada'.
+    Velocity backs Waterloo students, alumni and some outside founders, so the bio
+    marks the lead but schooling still needs confirming."""
+    sm = get("https://www.velocityincubator.com/sitemap.xml")
+    slugs = sorted(set(re.findall(r"velocityincubator\.com/company/([a-z0-9-]+)", sm)) - {"uwvelocity"})
+    roster = []
+    for slug in slugs:
+        url = f"https://www.velocityincubator.com/company/{slug}"
+        try:
+            t = get(url)
+        except Exception:
+            continue
+        clean = lambda x: re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", x))).strip()
+        name = re.search(r'<h1 class="company_heading[^"]*">(.*?)</h1>', t, re.S)
+        name = clean(name.group(1)) if name else slug
+        # The "Visit company" button carries the site; other links (LinkedIn, Threads) are socials.
+        site = re.search(r'<a href="(https?://[^"]+)"[^>]*class="ext_button_url[^"]*"[^>]*><div class="linkedin-text">Visit company', t)
+        site = site.group(1) if site else ""
+        names = [clean(n) for n in re.findall(r'class="text-block-9-copy founder">(.*?)</div>', t, re.S)]
+        names = list(dict.fromkeys(n for n in names if n))
+        det = dict((clean(k).rstrip(":"), clean(v)) for k, v in re.findall(
+            r'<div class="detail_item"><div[^>]*class="text-block-9">(.*?)</div><div class="text-block-9-copy">(.*?)</div>', t, re.S))
+        loc, status, year = det.get("Location", ""), det.get("Status", ""), det.get("Year joined", "")
+        parts = [p.strip() for p in loc.split(",")]
+        if len(parts) >= 2 and parts[-1].upper() in US_STATE:
+            loc = ", ".join(parts[:-1] + [US_STATE[parts[-1].upper()]])
+        elif len(parts) >= 2 and parts[-1].upper() in CA_PROV:
+            loc = loc + ", Canada"
+        roster.append({"name": name, "website": site, "location": loc,
+                       "cohort": f"{status.lower() or 'unknown'} {year}".strip(), "source_url": url,
+                       "founders": [{"name": n, "title": "Founder", "bio": "Velocity (University of Waterloo) founder"} for n in names]})
+        time.sleep(0.4)
+    return roster
+
+
+def fetch_ripple():
+    """rippleventures.com/portfolio renders <li><a href=SITE class="inline-link">Name</a> — one-liner.
+    [Fund N] (YEAR)</li>. No founders or HQ are given."""
+    page = get(PROGRAMS["ripple"]["source"])
+    page = page.replace("<!-- -->", "")
+    roster = []
+    for site, name, rest in re.findall(r'<li><a href="(https?://[^"]+)"[^>]*class="inline-link">(.*?)</a>(.*?)</li>', page, re.S):
+        rest = html.unescape(re.sub(r"<[^>]+>", "", rest)).strip(" —-")
+        m = re.match(r"(.*?)\s*\[(.*?)\]\s*\((\d{4})\)", rest)
+        roster.append({"name": html.unescape(name).strip(), "website": site,
+                       "cohort": f"{m.group(2)} {m.group(3)}" if m else "", "one_liner": m.group(1).strip() if m else rest,
+                       "source_url": PROGRAMS["ripple"]["source"], "founders": []})
+    return roster
+
+
 FETCHERS = {"discipulus": fetch_discipulus, "founders_inc": fetch_founders_inc, "ef": fetch_ef,
             "afore": fetch_afore, "founders_embassy": fetch_founders_embassy, "agi_house": fetch_agi_house,
-            "panache": fetch_panache, "n49p": fetch_n49p}
+            "panache": fetch_panache, "n49p": fetch_n49p, "maple": fetch_maple,
+            "velocity": fetch_velocity, "ripple": fetch_ripple}
 
 
 # ── screening ──
