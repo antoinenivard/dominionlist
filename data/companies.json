@@ -94493,5 +94493,156 @@
       "last_verified": "2026-12-23T09:17:00-08:00",
       "notes": "Found by the Garage Capital portfolio sweep. FOUNDER: Waterloo Engineering describes Nain Abdi as a third-year electrical engineering student (Feb 2026); TNW calls Abdi a student at the University of Waterloo. Co-founder and co-CEO Esther Thomas is not listed: no Canadian schooling, birth or citizenship found. CAP TABLE: the site's privacy policy and terms name Colare Inc. at 1550 Mission St, San Francisco, under California law. Delaware has COLARE AI, INC. (file 10002935, incorporated Nov 12, 2024) and COLARE INC. (file 10377911, Nov 10, 2025). HQ: San Francisco per TNW and Payload. FOUNDED: 2024, the first Delaware incorporation; Waterloo and Payload say the founders co-founded it in 2025."
     }
+  },
+  {
+    "id": "cyberfilm",
+    "name": "CyberFilm AI",
+    "website": "https://www.createsagas.com",
+    "description": "Makes Saga, an AI filmmaking platform that takes a project from screenplay and storyboards to generated video, music and editing in one place, built for independent filmmakers and storytellers.",
+    "hq_city": "San Francisco",
+    "hq_region": "CA",
+    "hq_country": "US",
+    "industry": "AI",
+    "stage": "Pre-Seed",
+    "status": "Private",
+    "founding_year": 2021,
+    "yc_batch": "",
+    "icon_url": "https://img.logo.dev/createsagas.com?token=pk_TMPlbc0JR9SVBY_55sZSPQ&retina=true&fallback=404",
+    "founders": [
+      {
+        "id": "russell-palmer",
+        "name": "Russell Palmer",
+        "role": "Co-Founder, President & CEO",
+        "linkedin": "",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Co-founder and CEO of CyberFilm AI. Born and raised in Toronto; graduated from Western University in engineering and computer science (BESc and BS, 2008). Previously a product manager at Microsoft (Office, Redmond), Viv Labs, Samsung and JPMorgan Chase's AI lab in Palo Alto.",
+        "canadian_connection_type": "birthplace_education",
+        "canadian_institution": "Western University",
+        "canadian_institutions": [
+          "Western University"
+        ],
+        "canadian_city": "London, ON"
+      },
+      {
+        "id": "andrew-palmer",
+        "name": "Andrew Palmer",
+        "role": "Co-Founder & Chief Story Officer",
+        "linkedin": "",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Co-founder and chief story officer of CyberFilm AI. Studied computer engineering at McMaster University and film and television production at Sheridan College. An author, screenwriter and director who has worked for 15 years as an assistant director on film and TV sets in Toronto and Vancouver, and founded Synapz Productions in 2014.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "McMaster University",
+        "canadian_institutions": [
+          "McMaster University",
+          "Sheridan College"
+        ],
+        "canadian_city": "Hamilton, ON"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "",
+        "round": "Not announced",
+        "kind": "funding",
+        "amount_usd": null,
+        "amount_display": "",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [
+          "Jason Calacanis",
+          "Shed Capital"
+        ],
+        "source_urls": [
+          "https://www.createsagas.com/press"
+        ],
+        "notes": "The company says it was bootstrapped in 2021-22, then raised a friends-and-family round that included Shed Capital (Canada) and an angel investment from Jason Calacanis; no amounts have been disclosed."
+      }
+    ],
+    "capital_raised_usd": null,
+    "capital_raised_display": "",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.createsagas.com/",
+        "https://www.createsagas.com/press",
+        "https://www.eng.uwo.ca/media/news/2023/Alum-helps-filmmakers-unleash-their-creativity-with-the-power-of-AI.html",
+        "https://wellfound.com/company/cyberfilm-ai",
+        "https://www.nextcanada.com/directory/ventures/"
+      ],
+      "last_verified": "2026-12-23T12:14:00-08:00",
+      "notes": "Found by the NEXT Canada sweep (Next AI Montreal, 2024; listed under writeonsaga.com, now createsagas.com). FOUNDER: Western Engineering profiles Russell Palmer as BESc'08, BS'08; the company's press page says he was born and raised in Toronto, and that Andrew Palmer studied computer engineering at McMaster and film and television at Sheridan College. CAP TABLE: the press page names CYBERFILM.AI CORPORATION and says the brothers co-founded it in California after YC's Startup School; no Canadian parent found. HQ: Western Engineering says the company was founded in San Francisco in 2021; Russell Palmer moved to Silicon Valley in 2017. Investors are named, but round sizes are not."
+    }
+  },
+  {
+    "id": "unilingo",
+    "name": "Unilingo",
+    "website": "https://www.getunilingo.com",
+    "description": "Dubbing and localization for YouTube creators and media outlets: Unilingo translates videos and runs multilingual channels for them in more than 20 languages, and says it has taken creators such as MrBeast, Dude Perfect and Veritasium global.",
+    "hq_city": "Atlanta",
+    "hq_region": "GA",
+    "hq_country": "US",
+    "industry": "Enterprise",
+    "stage": "Pre-Seed",
+    "status": "Private",
+    "founding_year": 2017,
+    "yc_batch": "",
+    "icon_url": "https://img.logo.dev/getunilingo.com?token=pk_TMPlbc0JR9SVBY_55sZSPQ&retina=true&fallback=404",
+    "founders": [
+      {
+        "id": "farbod-mansorian",
+        "name": "Farbod Mansorian",
+        "role": "Founder & CEO",
+        "linkedin": "https://www.linkedin.com/in/farbodmansorian",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Founder and CEO of Unilingo since 2017. Earned a bachelor's degree in mechanical engineering at Toronto Metropolitan University (2012-2016) and took part in Next 36 in 2017. Earlier founded PawCharge, a phone battery-sharing kiosk startup.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "Toronto Metropolitan University",
+        "canadian_institutions": [
+          "Toronto Metropolitan University"
+        ],
+        "canadian_city": "Toronto, ON"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "",
+        "round": "Not announced",
+        "kind": "funding",
+        "amount_usd": null,
+        "amount_display": "",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [
+          "Right Side Capital",
+          "The Farm"
+        ],
+        "source_urls": [
+          "https://www.cbinsights.com/company/unilingo"
+        ],
+        "notes": "CB Insights lists Right Side Capital Management and The Farm accelerator as investors and about $40K raised; the company has announced no round, so no amount is recorded."
+      }
+    ],
+    "capital_raised_usd": null,
+    "capital_raised_display": "",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.getunilingo.com/",
+        "https://www.getunilingo.com/privacy-policy",
+        "https://www.nextcanada.com/farbod-mansorian/",
+        "https://www.nextcanada.com/directory/ventures/",
+        "https://www.cbinsights.com/company/unilingo",
+        "https://icis.corp.delaware.gov/ecorp/entitysearch/NameSearch.aspx"
+      ],
+      "last_verified": "2026-12-23T12:14:00-08:00",
+      "notes": "Found by the NEXT Canada sweep (Next 36, 2017). FOUNDER: a people-data lookup of the LinkedIn profile listed in NEXT's directory gives a bachelor's in mechanical engineering at Toronto Metropolitan University (2012-2016), Unilingo from Oct 2017 and a current location of Los Angeles; NEXT's alumni page confirms the Next 36 2017 cohort. CAP TABLE: the privacy policy names Unilingo Technologies Inc., a Delaware corporation governed by Delaware law; UNILINGO TECHNOLOGIES INC. is Delaware file 7886143. No Canadian parent found, though Comcast LIFT Labs once listed the company's location as Canada. HQ: the privacy policy gives the principal office as 2605 Circle 75 Pkwy SE, Atlanta, GA; the CEO works remotely from Los Angeles. FUNDING: amounts are unconfirmed (CB Insights about $40K; another aggregator about $58K)."
+    }
   }
 ]

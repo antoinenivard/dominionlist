@@ -118,6 +118,8 @@ PROGRAMS = {
     # StandUp Ventures (Toronto; backs women-led startups): Webflow list of /portfolio/<slug> tiles, and
     # each company page names founders, sector, location ("Kitchener, ON") and status.
     "standup": {"name": "StandUp Ventures", "source": "https://www.standupvc.com/portfolio", "fetcher": "standup"},
+    "nextcanada": {"name": "NEXT Canada (Next 36, Next AI, Next Founders)",
+                   "source": "https://www.nextcanada.com/directory/ventures/", "fetcher": "nextcanada"},
     "velocity": {"name": "Velocity (University of Waterloo)", "source": "https://www.velocityincubator.com/companies",
                  "fetcher": "velocity"},
     "hf0": {"name": "HF0", "source": "https://www.hf0.com", "refresh": [
@@ -690,11 +692,41 @@ def fetch_standup():
                        "founders": [{"name": n, "title": "Founder", "bio": ""} for n in founders if n]})
     return roster
 
+def fetch_nextcanada():
+    """nextcanada.com/directory/ventures/ lists every venture on one page as <section class="venture">
+    with h1.name, p.description, a Website link, a Cohort line (program, year) and founders as
+    <a class="name" href="linkedin">Name<svg></a>, or <div class="name"> when no link is given.
+    Next 36 and Next AI take people studying or living in Canada, so founders are usually
+    Canadian-educated (residence alone doesn't count); the screen is mostly about US HQ."""
+    page = get(PROGRAMS["nextcanada"]["source"])
+    unesc = lambda x: html.unescape(re.sub(r"<[^>]+>", "", x)).strip()
+    roster = []
+    for block in page.split('<section class="venture">')[1:]:
+        block = re.sub(r"<svg.*?</svg>", "", block.split("</section>")[0], flags=re.S)
+        name = re.search(r'<h1 class="name">(.*?)</h1>', block, re.S)
+        if not name: continue
+        desc = re.search(r'<p class="description">(.*?)</p>', block, re.S)
+        site = re.search(r'Website:</h2><div class="value"><a href="([^"]*)"', block)
+        cohort = re.search(r'Cohort:</h2><div class="value">(.*?)</div></div>', block, re.S)
+        cohort = unesc(cohort.group(1)) if cohort else ""
+        founders = []
+        for tag, attrs, nm in re.findall(r'<(a|div) class="name"([^>]*)>(.*?)</\1>', block, re.S):
+            href = re.search(r'href="([^"]*)"', attrs)
+            li = href.group(1).strip() if href and "linkedin.com/in/" in href.group(1) else ""
+            nm = re.sub(r'<span class="cohort">.*?</span>', "", nm, flags=re.S)  # alumni of an earlier cohort
+            founders.append({"name": unesc(nm), "title": "Founder", "linkedin": li,
+                             "bio": f"NEXT Canada founder ({cohort})"})
+        roster.append({"name": unesc(name.group(1)), "website": site.group(1).strip() if site else "",
+                       "location": "", "cohort": cohort, "one_liner": unesc(desc.group(1)) if desc else "",
+                       "source_url": PROGRAMS["nextcanada"]["source"], "founders": founders})
+    return roster
+
 FETCHERS = {"discipulus": fetch_discipulus, "founders_inc": fetch_founders_inc, "ef": fetch_ef,
             "afore": fetch_afore, "founders_embassy": fetch_founders_embassy, "agi_house": fetch_agi_house,
             "panache": fetch_panache, "n49p": fetch_n49p, "maple": fetch_maple,
             "velocity": fetch_velocity, "ripple": fetch_ripple, "radical": fetch_radical, "golden": fetch_golden,
-            "northside": fetch_northside, "frontrow": fetch_frontrow, "garage": fetch_garage, "standup": fetch_standup}
+            "northside": fetch_northside, "frontrow": fetch_frontrow, "garage": fetch_garage, "standup": fetch_standup,
+            "nextcanada": fetch_nextcanada}
 
 
 # ── screening ──
