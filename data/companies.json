@@ -93499,43 +93499,57 @@
         "kind": "funding",
         "amount_usd": 240000000,
         "amount_display": "$240M",
-        "valuation_usd": null,
-        "valuation_display": "",
+        "valuation_usd": 2170000000,
+        "valuation_display": "$2.17B",
         "lead_investors": [
           "Tiger Global",
           "Capricorn's Technology Impact Fund",
           "Ridgeline"
         ],
         "other_investors": [
+          "Umami Capital",
+          "Greycroft",
+          "Tau Capital",
+          "FedEx",
           "Fidelity Management & Research Company",
           "Squarepoint Capital",
-          "Xantium",
+          "Tudor Investment",
           "Maniv",
-          "Greycroft",
-          "FedEx",
-          "THOR Industries"
+          "Australian Gulf Capital",
+          "Panacea VC",
+          "ArcTern Ventures",
+          "Leitmotif",
+          "THOR Industries",
+          "TechNexus Venture Collaborative",
+          "BuildGroup",
+          "Xantium"
         ],
         "source_urls": [
-          "https://www.freightwaves.com/?p=585117"
+          "https://www.freightwaves.com/?p=585117",
+          "https://pitchbook.com/profiles/company/507303-28"
         ],
-        "notes": "Announced November 5, 2026. FedEx and THOR Industries invested as strategic investors through TechNexus. Valuation not disclosed."
+        "notes": "Announced November 5, 2026. Valuation is post-money derived from PitchBook's $1.93B pre-money plus the $240M of equity; no news outlet reported it. PitchBook records the round as $340M including about $100M of debt financing, which is not counted here. FedEx and THOR Industries invested as strategic investors through TechNexus."
       }
     ],
     "capital_raised_usd": 650000000,
     "capital_raised_display": "$650M+",
     "metadata": {
-      "valuation_usd": null,
-      "valuation_display": "",
+      "valuation_usd": 2170000000,
+      "valuation_display": "$2.17B",
       "sources": [
         "https://harbingermotors.com/?p=97",
         "https://en.wikipedia.org/wiki/Harbinger_(company)",
         "https://harbingermotors.com/?p=66",
         "https://techcrunch.com/2025/11/13/harbinger-raises-160m-will-build-trucks-for-fedex",
         "https://www.freightwaves.com/?p=585117",
-        "https://icis.corp.delaware.gov/ecorp/entitysearch/NameSearch.aspx"
+        "https://icis.corp.delaware.gov/ecorp/entitysearch/NameSearch.aspx",
+        "https://pitchbook.com/profiles/company/507303-28",
+        "https://www.axios.com/pro/climate-deals/2026/05/26/harbinger-motors-weighs-ipo-electric-trucks-evs"
       ],
-      "last_verified": "2026-12-22T17:45:00-08:00",
-      "notes": "Lead from a LinkedIn post mapping Canadian founders of US unicorns (Dec 2026). FOUNDER: Harbinger's leadership page lists Phillip Weicker as Chief Technology Officer and co-founder, with a McMaster bachelor's in electrical and computer engineering and a McGill master's in computational electromagnetics. Co-founders John Harris (CEO) and Will Eberts have no Canadian tie found, so are not listed. Alexi Charbonneau (Polytechnique Montréal) is on the team but is described as a Canoo co-founder, not a Harbinger one. CAP TABLE: HARBINGER MOTORS INC. is a Delaware corporation (file 4998300, incorporated February 5, 2021, domestic); Wikipedia gives a July 2021 founding. CAPITAL: Harbinger said at the Series D that it has raised more than $650 million since 2021; the four itemised rounds total $573M."
+      "last_verified": "2026-12-22T19:30:00-08:00",
+      "notes": "Lead from a LinkedIn post mapping Canadian founders of US unicorns (Dec 2026). FOUNDER: Harbinger's leadership page lists Phillip Weicker as Chief Technology Officer and co-founder, with a McMaster bachelor's in electrical and computer engineering and a McGill master's in computational electromagnetics. Co-founders John Harris (CEO) and Will Eberts have no Canadian tie found, so are not listed. Alexi Charbonneau (Polytechnique Montréal) is on the team but is described as a Canoo co-founder, not a Harbinger one. CAP TABLE: HARBINGER MOTORS INC. is a Delaware corporation (file 4998300, incorporated February 5, 2021, domestic); Wikipedia gives a July 2021 founding. CAPITAL: Harbinger said at the Series D that it has raised more than $650 million since 2021; the four itemised rounds total $573M. Valuation source: Series D 2026 (PitchBook pre-money plus equity). Axios Pro reported in May 2026 that Harbinger was working with Goldman Sachs on a potential IPO; PitchBook lists it as in IPO registration, but no public filing is confirmed, so the status stays Private.",
+      "valuation_type": "post_money",
+      "valuation_as_of": "2026-11"
     }
   },
   {
@@ -93626,6 +93640,408 @@
       ],
       "last_verified": "2026-12-22T18:30:00-08:00",
       "notes": "Found by the Velocity (University of Waterloo) sweep; Velocity lists Ryan Close as founder (joined 2014) and the company in Chicago. FOUNDER: Bartesian's press page says Close holds a Bachelor of Business from Western University. CAP TABLE: a Delaware-namesake case. BARTESIAN CORP. is a Delaware corporation (file 6615357, incorporated November 14, 2017) and LEADERS Magazine (2019) calls the company Bartesian Corp.; the site's terms name a Bartesian Inc. under Ontario law. Included under the owner's rule for such cases: the CEO's LinkedIn role location is Chicago (owner's check, Dec 22, 2026). CAPITAL: $20M Series A plus an undisclosed seven-figure Beam investment; 2024 media-for-equity deals with Channel 4 Ventures and Forecast Labs are not counted."
+    }
+  },
+  {
+    "id": "channel-1",
+    "name": "Channel 1",
+    "website": "https://www.channel1.ai",
+    "description": "Generative-AI news network that produces personalized newscasts with AI-generated anchors, and licenses its AI news production tools to other media companies.",
+    "hq_city": "Los Angeles",
+    "hq_region": "CA",
+    "hq_country": "US",
+    "industry": "AI",
+    "stage": "Seed",
+    "status": "Private",
+    "founding_year": 2023,
+    "yc_batch": "",
+    "icon_url": "https://img.logo.dev/channel1.ai?token=pk_TMPlbc0JR9SVBY_55sZSPQ&retina=true&fallback=404",
+    "founders": [
+      {
+        "id": "adam-mosam",
+        "name": "Adam Mosam",
+        "role": "Co-Founder",
+        "linkedin": "",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Co-founded Channel 1 in 2023 with producer Scott Zabielski. Holds a Bachelor of Software Engineering & Management from McMaster University (2003). Previously founded Binspy Systems (sold to AnyDATA) and Pivotshare (sold to Chicken Soup for the Soul Entertainment in 2018).",
+        "canadian_connection_type": "education",
+        "canadian_institution": "McMaster University",
+        "canadian_institutions": [
+          "McMaster University"
+        ],
+        "canadian_city": "Hamilton, ON"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2024-09",
+        "round": "Seed",
+        "kind": "funding",
+        "amount_usd": null,
+        "amount_display": "",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [
+          "Golden Ventures",
+          "AiNews.com"
+        ],
+        "source_urls": [
+          "https://golden.ventures/portfolio/channel-1",
+          "https://www.cbinsights.com/company/channel-1-2/financials"
+        ],
+        "notes": "Seed round dated September 2024 by CB Insights, with AiNews.com and Golden Ventures as investors; the amount was not disclosed."
+      }
+    ],
+    "capital_raised_usd": null,
+    "capital_raised_display": "",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.channel1.ai/legal/terms.html",
+        "https://ca.news.yahoo.com/generated-anchor-startup-channel-1-171541078.html",
+        "https://tvtechnology.com/news/startup-to-use-generative-ai-to-create-personalized-news-network",
+        "https://contentamericas.net/speaker/adam-mosam/",
+        "https://golden.ventures/portfolio/channel-1",
+        "https://www.cbinsights.com/company/channel-1-2/financials",
+        "https://icis.corp.delaware.gov/ecorp/entitysearch/NameSearch.aspx"
+      ],
+      "last_verified": "2026-12-22T21:30:00-08:00",
+      "notes": "Found by the Golden Ventures portfolio sweep (Golden lists the company under Toronto, likely the founder's base). FOUNDER: a Content Americas speaker bio says Adam Mosam earned a Bachelor of Software Engineering & Management from McMaster University in 2003 (seen through search results; the page now redirects to the event's home page). Co-founder Scott Zabielski has no known Canadian connection and is not listed. CAP TABLE: CHANNEL 1, INC. is a Delaware corporation (file 7571465, incorporated July 17, 2023); the site's terms name Channel 1, Inc. under US federal and California law, and press calls it Los Angeles-based. CAPITAL: one seed round of undisclosed size."
+    }
+  },
+  {
+    "id": "pivotshare",
+    "name": "Pivotshare",
+    "website": "https://www.pivotshare.com",
+    "description": "Subscription video-on-demand platform that let creators and brands run their own paid streaming channels, keeping a share of viewer revenue. Acquired by Chicken Soup for the Soul Entertainment in 2018.",
+    "hq_city": "Irvine",
+    "hq_region": "CA",
+    "hq_country": "US",
+    "industry": "Consumer",
+    "stage": "Series A",
+    "status": "Acquired",
+    "founding_year": 2010,
+    "yc_batch": "",
+    "icon_url": "https://img.logo.dev/pivotshare.com?token=pk_TMPlbc0JR9SVBY_55sZSPQ&retina=true&fallback=404",
+    "founders": [
+      {
+        "id": "adam-mosam",
+        "name": "Adam Mosam",
+        "role": "Co-Founder",
+        "linkedin": "",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Founded Pivotshare and ran it until its 2018 sale to Chicken Soup for the Soul Entertainment, receiving part of the price in CSSE stock. Holds a Bachelor of Software Engineering & Management from McMaster University (2003). Earlier founded Binspy Systems (sold to AnyDATA); later co-founded Channel 1.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "McMaster University",
+        "canadian_institutions": [
+          "McMaster University"
+        ],
+        "canadian_city": "Hamilton, ON"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2012-08",
+        "round": "Series A",
+        "kind": "funding",
+        "amount_usd": 1000000,
+        "amount_display": "$1M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Townsgate Media"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.siliconrepublic.com/start-ups/california-start-up-raises-us1m-to-develop-self-service-digital-media-platform"
+        ],
+        "notes": "Closed August 2012; Townsgate Media, an Orange County and LA early-stage fund, provided the round."
+      },
+      {
+        "date": "2018-08",
+        "round": "Acquired",
+        "kind": "event",
+        "amount_usd": 4350000,
+        "amount_display": "$4.35M",
+        "valuation_usd": 4350000,
+        "valuation_display": "$4.35M",
+        "lead_investors": [],
+        "other_investors": [],
+        "source_urls": [
+          "https://finance.yahoo.com/news/csse-reports-q2-results-announces-174500820.html"
+        ],
+        "notes": "CSSE paid $4.35M: $3.35M in perpetual preferred stock, $257,000 in cash and 74,235 CSSE common shares to Adam Mosam. Closed in August 2018.",
+        "acquirer": "Chicken Soup for the Soul Entertainment"
+      }
+    ],
+    "capital_raised_usd": 1000000,
+    "capital_raised_display": "$1M",
+    "metadata": {
+      "valuation_usd": 4350000,
+      "valuation_display": "$4.35M",
+      "valuation_type": "acquisition",
+      "valuation_as_of": "2018-08",
+      "sources": [
+        "https://finance.yahoo.com/news/csse-reports-q2-results-announces-174500820.html",
+        "https://www.siliconrepublic.com/start-ups/california-start-up-raises-us1m-to-develop-self-service-digital-media-platform",
+        "https://contentamericas.net/speaker/adam-mosam/",
+        "https://icis.corp.delaware.gov/ecorp/entitysearch/NameSearch.aspx"
+      ],
+      "last_verified": "2026-12-22T21:30:00-08:00",
+      "notes": "Follow-on find from Channel 1 (same founder). FOUNDER: Adam Mosam, McMaster University (Content Americas speaker bio). CAP TABLE: PIVOTSHARE, INC. is a Delaware corporation (file 4831014, incorporated June 1, 2010); Silicon Republic (2012) called it Irvine, California-based and quoted Adam Mosam as founder. EXIT: bought by Chicken Soup for the Soul Entertainment for $4.35M in August 2018."
+    }
+  },
+  {
+    "id": "ramper",
+    "name": "Ramper",
+    "website": "https://www.ramper.xyz",
+    "description": "Web3 onboarding SDK and non-custodial wallet that let users sign in to crypto apps with email, social logins or Face ID instead of seed phrases. Acquired by Coin98 in 2023.",
+    "hq_city": "",
+    "hq_region": "",
+    "hq_country": "US",
+    "industry": "Crypto",
+    "stage": "Pre-Seed",
+    "status": "Acquired",
+    "founding_year": 2022,
+    "yc_batch": "",
+    "icon_url": "https://img.logo.dev/ramper.xyz?token=pk_TMPlbc0JR9SVBY_55sZSPQ&retina=true&fallback=404",
+    "founders": [
+      {
+        "id": "sisun-lee",
+        "name": "Sisun Lee",
+        "role": "Co-Founder",
+        "linkedin": "https://www.linkedin.com/in/sisunlee",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Co-founded Ramper in 2022 while an entrepreneur in residence at Hashed, with Hoa Mai, Karl Jin and Chris Yang. Bachelor of Applied Science in Systems Design Engineering, University of Waterloo, 2014; grew up in Toronto. Also co-founded More Labs.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Waterloo",
+        "canadian_institutions": [
+          "University of Waterloo"
+        ],
+        "canadian_city": "Toronto, ON"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2022-03",
+        "round": "Pre-Seed",
+        "kind": "funding",
+        "amount_usd": 3000000,
+        "amount_display": "$3M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Hashed"
+        ],
+        "other_investors": [
+          "Terra",
+          "Polygon",
+          "Goodwater Capital",
+          "Samsung NEXT",
+          "Golden Ventures",
+          "R7 Partners",
+          "500 Global",
+          "Maple VC"
+        ],
+        "source_urls": [
+          "https://chainwire.org/2022/03/11/ramper-raises-a-3m-pre-seed-round-led-by-hashed"
+        ],
+        "notes": "Announced March 11, 2022 (datelined Seoul)."
+      },
+      {
+        "date": "2023-04",
+        "round": "Acquired",
+        "kind": "event",
+        "amount_usd": null,
+        "amount_display": "Undisclosed",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.cbinsights.com/company/ramper-1"
+        ],
+        "notes": "CB Insights dates the acquisition April 11, 2023; terms not disclosed.",
+        "acquirer": "Coin98"
+      }
+    ],
+    "capital_raised_usd": 3000000,
+    "capital_raised_display": "$3M",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://chainwire.org/2022/03/11/ramper-raises-a-3m-pre-seed-round-led-by-hashed",
+        "https://www.cbinsights.com/company/ramper-1",
+        "https://golden.ventures/portfolio/ramper",
+        "https://icis.corp.delaware.gov/ecorp/entitysearch/NameSearch.aspx"
+      ],
+      "last_verified": "2026-12-22T21:30:00-08:00",
+      "notes": "Found by the Golden Ventures portfolio sweep. FOUNDER: Sisun Lee (University of Waterloo; also in the database through More Labs) is named a co-founder in the pre-seed release. CAP TABLE: RAMPER, INC. is a Delaware corporation (file 6572151, incorporated January 27, 2022); its iOS app is published by Ramper Labs, LLC. HQ left empty: Golden and Dealroom list San Francisco, but the funding release was datelined Seoul. EXIT: acquired by Coin98 in April 2023 per CB Insights (terms undisclosed)."
+    }
+  },
+  {
+    "id": "athanor-ai",
+    "name": "Athanor",
+    "website": "https://athanor-ai.com",
+    "description": "Builds Kairos, a verification engine that proves or refutes computational claims in hardware and software, such as RTL designs, optimization candidates and repair proposals, and returns replayable formal evidence.",
+    "hq_city": "Seattle",
+    "hq_region": "WA",
+    "hq_country": "US",
+    "industry": "AI",
+    "stage": "Seed",
+    "status": "Private",
+    "founding_year": 2026,
+    "yc_batch": "",
+    "icon_url": "https://img.logo.dev/athanor-ai.com?token=pk_TMPlbc0JR9SVBY_55sZSPQ&retina=true&fallback=404",
+    "founders": [
+      {
+        "id": "aidan-yang",
+        "name": "Aidan Yang",
+        "role": "Founder & CEO",
+        "linkedin": "",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Founder and CEO of Athanor. Originally from Calgary; completed an undergraduate degree in Computer Engineering and Mathematics at Queen's University, then PhD studies at Carnegie Mellon. Previously interned at AWS's Automated Reasoning Group and Microsoft Research.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "Queen's University",
+        "canadian_institutions": [
+          "Queen's University"
+        ],
+        "canadian_city": "Kingston, ON"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2026-07",
+        "round": "Seed",
+        "kind": "funding",
+        "amount_usd": null,
+        "amount_display": "",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [],
+        "other_investors": [
+          "Ascend",
+          "Fuse",
+          "Village Global",
+          "SBI Holdings",
+          "Plug and Play",
+          "Northside Ventures"
+        ],
+        "source_urls": [
+          "https://pitchbook.com/profiles/company/1442724-94",
+          "https://athanor-ai.com/"
+        ],
+        "notes": "PitchBook dates a seed round to July 1, 2026 (amount not shown) with Ascend as investor; the company's site lists Fuse, Ascend, Village Global, SBI Holdings, Plug and Play and Northside Ventures as backers."
+      }
+    ],
+    "capital_raised_usd": null,
+    "capital_raised_display": "",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://athanor-ai.com/",
+        "https://aidanby.github.io/",
+        "https://api.github.com/users/aidanby",
+        "https://jobs.ascend.vc/companies/athanor-2-671da695-f0ff-4579-9fa0-3f78d84bb09c",
+        "https://pitchbook.com/profiles/company/1442724-94",
+        "https://www.northside.ventures/portfolio",
+        "https://icis.corp.delaware.gov/ecorp/entitysearch/NameSearch.aspx"
+      ],
+      "last_verified": "2026-12-22T22:30:00-08:00",
+      "notes": "Found by the Northside Ventures portfolio sweep. FOUNDER: Aidan Yang's site says they are originally from Calgary and completed an undergraduate degree at Queen's University (Computer Engineering and Math); their GitHub profile reads 'Founder + CEO, Athanor AI', Seattle. CAP TABLE: ATHANOR AI, INC. is a Delaware corporation (file 10558465, incorporated March 24, 2026); the site footer says athanor ai, inc. HQ: Seattle per PitchBook and Ascend's job board. CAPITAL: seed round of undisclosed size."
+    }
+  },
+  {
+    "id": "bread-technologies",
+    "name": "Bread Technologies",
+    "website": "https://www.aibread.com",
+    "description": "Builds OpenLens and other AI-visibility tools that show businesses how AI assistants talk about them, plus agent-traffic detection and agent-readiness work for websites; its research includes prompt baking for model fine-tuning.",
+    "hq_city": "San Francisco",
+    "hq_region": "CA",
+    "hq_country": "US",
+    "industry": "AI",
+    "stage": "Seed",
+    "status": "Private",
+    "founding_year": 2025,
+    "yc_batch": "",
+    "icon_url": "https://img.logo.dev/aibread.com?token=pk_TMPlbc0JR9SVBY_55sZSPQ&retina=true&fallback=404",
+    "founders": [
+      {
+        "id": "cameron-witkowski",
+        "name": "Cameron Witkowski",
+        "role": "Co-Founder",
+        "linkedin": "",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Co-founder of Bread Technologies. Born in Ajax and raised in Whitby, Ontario; earned a bachelor's in Engineering Science (Robotics) at the University of Toronto and left a MASc in Electrical and Computer Engineering partway through to start Bread.",
+        "canadian_connection_type": "birthplace_education",
+        "canadian_institution": "University of Toronto",
+        "canadian_institutions": [
+          "University of Toronto"
+        ],
+        "canadian_city": "Toronto, ON"
+      },
+      {
+        "id": "aman-bhargava",
+        "name": "Aman Bhargava",
+        "role": "Co-Founder",
+        "linkedin": "",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Co-founder of Bread Technologies. BASc in Engineering Science (Machine Intelligence) from the University of Toronto (2022); now a PhD student in Computation and Neural Systems at Caltech.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "University of Toronto",
+        "canadian_institutions": [
+          "University of Toronto"
+        ],
+        "canadian_city": "Toronto, ON"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2025",
+        "round": "Seed",
+        "kind": "funding",
+        "amount_usd": 5000000,
+        "amount_display": "$5M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Menlo Ventures"
+        ],
+        "other_investors": [
+          "Northside Ventures"
+        ],
+        "source_urls": [
+          "https://www.aibread.com/",
+          "https://www.northside.ventures/portfolio"
+        ],
+        "notes": "The company's site states a $5M seed led by Menlo Ventures; the date is not given (the company was incorporated in January 2025). Northside lists Bread in its portfolio."
+      }
+    ],
+    "capital_raised_usd": 5000000,
+    "capital_raised_display": "$5M",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.aibread.com/",
+        "https://www.cameronwitkowski.com/",
+        "https://amanb2000.github.io/",
+        "https://amanb2000.github.io/resume/Aman_Bhargava.pdf",
+        "https://www.northside.ventures/portfolio",
+        "https://icis.corp.delaware.gov/ecorp/entitysearch/NameSearch.aspx"
+      ],
+      "last_verified": "2026-12-22T22:30:00-08:00",
+      "notes": "Found by the Northside Ventures portfolio sweep. FOUNDERS: the site says Bread was founded by Cameron Witkowski and Aman Bhargava ('U of T Engineering Science, Caltech'). Witkowski's site gives birth in Ajax, ON and a U of T Engineering Science degree; Bhargava's CV gives a U of T BASc in Engineering Science (2018-2022). CAP TABLE: BREAD TECHNOLOGIES, INC. is a Delaware corporation (file 10046570, incorporated January 1, 2025). HQ: 'A team of six in San Francisco' per the site. CAPITAL: $5M seed led by Menlo Ventures."
     }
   }
 ]

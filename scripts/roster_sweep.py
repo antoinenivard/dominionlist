@@ -98,6 +98,17 @@ PROGRAMS = {
     # Toronto pre-seed fund (added Dec 22 2026): a plain list of name, site, one-liner,
     # fund and year; no founders or locations, so the entity scan does the first cut.
     "ripple": {"name": "Ripple Ventures", "source": "https://www.rippleventures.com/portfolio", "fetcher": "ripple"},
+    # Toronto AI fund (added Dec 22 2026): WordPress "company" posts list ~60 companies; each
+    # page gives the site, investment year, founder names and a paragraph that often says
+    # where the company was founded or is based. No locations, so triage reads the paragraph.
+    # Toronto seed fund (added Dec 22 2026): Webflow CMS, two list pages (?ab2cb7d2_page=N)
+    # of /portfolio/<slug> links; each company page gives Leaders, Year Invested, Category,
+    # Location (a city, e.g. "San Francisco") and the site behind "Visit Site".
+    "golden": {"name": "Golden Ventures", "source": "https://golden.ventures/portfolio", "fetcher": "golden"},
+    "radical": {"name": "Radical Ventures", "source": "https://radical.vc/portfolio/", "fetcher": "radical"},
+    # Northside Ventures (Toronto pre-seed fund for Canadian founders): one Webflow page of cards
+    # with the company site, sector tags, name and one-liner. No founders or HQ; two "Stealth Company" cards.
+    "northside": {"name": "Northside Ventures", "source": "https://www.northside.ventures/portfolio", "fetcher": "northside"},
     "velocity": {"name": "Velocity (University of Waterloo)", "source": "https://www.velocityincubator.com/companies",
                  "fetcher": "velocity"},
     "hf0": {"name": "HF0", "source": "https://www.hf0.com", "refresh": [
@@ -429,6 +440,90 @@ def fetch_maple():
     return roster
 
 
+def fetch_radical():
+    """radical.vc is WordPress: /wp-json/wp/v2/company lists the portfolio posts (title,
+    link) with empty content, so each /portfolio/<slug>/ page is read. Pages give the
+    site (co-meta-item-web), Investment Year, a co-desc paragraph that often says where
+    the company was founded or is based, status tags (Acquired, IPO) and the founders,
+    either as co-founder-name/co-founder-role cards or as a comma list in a "Founders"
+    meta item on newer pages."""
+    api = json.loads(get("https://radical.vc/wp-json/wp/v2/company?per_page=100"))
+    clean = lambda x: re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", x))).strip()
+    roster = []
+    for post in api:
+        url = post["link"]
+        try: t = get(url)
+        except Exception: continue
+        name = html.unescape(post["title"]["rendered"]).strip()
+        site = re.search(r'co-meta-item-web">.*?<a href="(https?://[^"]+)"', t, re.S)
+        meta = dict((clean(k), clean(v)) for k, v in re.findall(
+            r'<div class="co-meta-item[^"]*">\s*<label>(.*?)</label>\s*<span>(.*?)</span>', t, re.S))
+        desc = " ".join(clean(d) for d in re.findall(r'<div class="co-desc">(.*?)</div>', t, re.S))
+        tags = [clean(x) for x in re.findall(r'<span class="co-tag[^"]*">(.*?)</span>', t, re.S)]
+        cards = re.findall(r'co-founder-name">(.*?)</div>\s*<div class="co-founder-role">(.*?)</div>', t, re.S)
+        people = [(clean(n), clean(r)) for n, r in cards] or \
+                 [(n.strip(), "Founder") for n in re.split(r",| & ", meta.get("Founders", "")) if n.strip()]
+        status = [x for x in tags if x.lower() in ("acquired", "ipo", "public")]
+        roster.append({"name": name, "website": site.group(1) if site else "", "location": "",
+                       "cohort": " ".join([meta.get("Investment Year", "")] + status).strip(),
+                       "one_liner": desc[:900], "source_url": url,
+                       "founders": [{"name": n, "title": r, "bio": "Radical Ventures portfolio founder"} for n, r in people]})
+        time.sleep(0.4)
+    return roster
+
+GOLDEN_PLACE = {"san francisco": "San Francisco, California", "new york": "New York, New York", "nyc": "New York, New York",
+                "boston": "Boston, Massachusetts", "los angeles": "Los Angeles, California", "toronto": "Toronto, ON, Canada",
+                "waterloo": "Waterloo, ON, Canada", "kitchener": "Kitchener, ON, Canada", "vancouver": "Vancouver, BC, Canada",
+                "montreal": "Montreal, QC, Canada", "calgary": "Calgary, AB, Canada", "ottawa": "Ottawa, ON, Canada",
+                "edmonton": "Edmonton, AB, Canada", "winnipeg": "Winnipeg, MB, Canada", "victoria": "Victoria, BC, Canada",
+                "kitchener/waterloo": "Kitchener-Waterloo, ON, Canada", "toronto & waterloo": "Toronto, ON, Canada",
+                "canada west": "Vancouver, BC, Canada", "new york city": "New York, New York",
+                "bay area": "San Francisco Bay Area, California", "rochester": "Rochester, New York",
+                "austin": "Austin, Texas", "miami": "Miami, Florida", "seattle": "Seattle, Washington",
+                "new york city, boston": "New York, New York", "halifax": "Halifax, NS, Canada",
+                "saskatoon": "Saskatoon, SK, Canada", "quebec city": "Quebec City, QC, Canada"}
+# Golden's Location is sometimes a company's Canadian office (Faire shows Kitchener/Waterloo),
+# so Canadian-located rows get a legal-page scan for US entity text before they are set aside.
+
+
+def fetch_golden():
+    """golden.ventures/portfolio (Webflow): /portfolio/<slug> links across ?ab2cb7d2_page=1,2...
+    Each company page has the name in h4.modal__title, a modal__description, a LEADERS
+    line, Year Invested, Category, Location and a "Visit Site" link. Both the "acquired"
+    and "IPO" badges are in every page; the one that applies lacks w-condition-invisible."""
+    slugs = []
+    for n in range(1, 8):
+        page = get(f"{PROGRAMS['golden']['source']}?ab2cb7d2_page={n}")
+        new = [x for x in dict.fromkeys(re.findall(r'href="/portfolio/([a-z0-9-]+)"', page)) if x not in slugs]
+        if not new:
+            break
+        slugs += new
+    clean = lambda x: re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " | ", x))).strip()
+    roster = []
+    for slug in slugs:
+        url = f"https://golden.ventures/portfolio/{slug}"
+        try: t = get(url)
+        except Exception: continue
+        t = re.sub(r"(?is)<(script|style|noscript)[^>]*>.*?</\1>", " ", t)
+        text = re.sub(r"(\s*\|\s*)+", " | ", clean(t))
+        name = re.search(r'<h4 class="modal__title">(.*?)</h4>', t, re.S)
+        name = html.unescape(re.sub(r"<[^>]+>", "", name.group(1))).strip() if name else slug
+        status = [b for b, cls in (("acquired", "acquired-badge2"), ("IPO", "ipo_badge"))
+                  if re.search(r'class="' + cls + r'"', t)]
+        desc = re.search(r'<div class="modal__description">(.*?)</div>', t, re.S)
+        field = lambda label: (re.search(re.escape(label) + r" \| (.*?) \|", text) or [None, ""])[1]
+        leaders = [x.strip() for x in re.split(r",| & ", field("LEADERS")) if x.strip()]
+        loc = field("Location")
+        loc = GOLDEN_PLACE.get(loc.lower(), loc)
+        site = re.search(r'href="(https?://[^"]+)"[^>]*>\s*(?:<[^>]+>\s*)*Visit Site', t)
+        roster.append({"name": name, "website": site.group(1) if site else "", "location": loc,
+                       "cohort": " ".join(x for x in (field("Year Invested"), field("Category"), *status) if x),
+                       "one_liner": clean(desc.group(1)).strip(" |") if desc else "", "source_url": url,
+                       "founders": [{"name": n, "title": "Leader", "bio": "Golden Ventures portfolio leader"} for n in leaders]})
+        time.sleep(0.4)
+    return roster
+
+
 US_STATE = {"AL": "Alabama", "AK": "Alaska", "AZ": "Arizona", "AR": "Arkansas", "CA": "California", "CO": "Colorado",
             "CT": "Connecticut", "DE": "Delaware", "FL": "Florida", "GA": "Georgia", "HI": "Hawaii", "ID": "Idaho",
             "IL": "Illinois", "IN": "Indiana", "IA": "Iowa", "KS": "Kansas", "KY": "Kentucky", "LA": "Louisiana",
@@ -496,10 +591,30 @@ def fetch_ripple():
     return roster
 
 
+def fetch_northside():
+    """northside.ventures/portfolio: <a href=SITE class="portfolio_card"> with a tagline (sectors),
+    an h3 name and a one-liner. Stealth cards link to "#", so their names get the sector added."""
+    page = get(PROGRAMS["northside"]["source"])
+    unesc = lambda x: html.unescape(re.sub(r"<[^>]+>", "", x)).strip()
+    roster = []
+    for site, body in re.findall(r'<a [^>]*href="([^"]*)"[^>]*class="portfolio_card[^"]*"(.*?)</a>', page, re.S):
+        tag = re.search(r'text-style-tagline">(.*?)</div>', body)
+        name = re.search(r"<h3[^>]*>(.*?)</h3>", body)
+        one = re.search(r"<p[^>]*>(.*?)</p>", body)
+        tag, name = unesc(tag.group(1)) if tag else "", unesc(name.group(1)) if name else ""
+        if not site.startswith("http"):
+            site, name = "", f"{name} ({tag})"
+        roster.append({"name": name, "website": site, "location": "", "cohort": tag,
+                       "one_liner": unesc(one.group(1)) if one else "",
+                       "source_url": PROGRAMS["northside"]["source"], "founders": []})
+    return roster
+
+
 FETCHERS = {"discipulus": fetch_discipulus, "founders_inc": fetch_founders_inc, "ef": fetch_ef,
             "afore": fetch_afore, "founders_embassy": fetch_founders_embassy, "agi_house": fetch_agi_house,
             "panache": fetch_panache, "n49p": fetch_n49p, "maple": fetch_maple,
-            "velocity": fetch_velocity, "ripple": fetch_ripple}
+            "velocity": fetch_velocity, "ripple": fetch_ripple, "radical": fetch_radical, "golden": fetch_golden,
+            "northside": fetch_northside}
 
 
 # ── screening ──
