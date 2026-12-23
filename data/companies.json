@@ -93537,5 +93537,95 @@
       "last_verified": "2026-12-22T17:45:00-08:00",
       "notes": "Lead from a LinkedIn post mapping Canadian founders of US unicorns (Dec 2026). FOUNDER: Harbinger's leadership page lists Phillip Weicker as Chief Technology Officer and co-founder, with a McMaster bachelor's in electrical and computer engineering and a McGill master's in computational electromagnetics. Co-founders John Harris (CEO) and Will Eberts have no Canadian tie found, so are not listed. Alexi Charbonneau (Polytechnique Montréal) is on the team but is described as a Canoo co-founder, not a Harbinger one. CAP TABLE: HARBINGER MOTORS INC. is a Delaware corporation (file 4998300, incorporated February 5, 2021, domestic); Wikipedia gives a July 2021 founding. CAPITAL: Harbinger said at the Series D that it has raised more than $650 million since 2021; the four itemised rounds total $573M."
     }
+  },
+  {
+    "id": "bartesian",
+    "name": "Bartesian",
+    "website": "https://www.bartesian.com",
+    "description": "Makes a countertop cocktail machine that mixes the user's own spirits with single-serve capsules of real juices, bitters and syrups, with more than 30 core cocktails and new flavours released monthly. It sells the machine and capsule subscriptions direct and through retailers such as Walmart, Williams Sonoma, Costco and Amazon.",
+    "hq_city": "Chicago",
+    "hq_region": "IL",
+    "hq_country": "US",
+    "industry": "Consumer",
+    "stage": "Series A",
+    "status": "Private",
+    "founding_year": 2014,
+    "yc_batch": "",
+    "icon_url": "https://img.logo.dev/bartesian.com?token=pk_TMPlbc0JR9SVBY_55sZSPQ&retina=true&fallback=404",
+    "founders": [
+      {
+        "id": "ryan-close",
+        "name": "Ryan Close",
+        "role": "Founder & CEO",
+        "linkedin": "",
+        "x_url": "",
+        "wikipedia_url": "",
+        "bio": "Founder and CEO of Bartesian. Holds a Bachelor of Business from Western University and worked in sales and account management at Unisync before starting the company.",
+        "canadian_connection_type": "education",
+        "canadian_institution": "Western University",
+        "canadian_institutions": [
+          "Western University"
+        ],
+        "canadian_city": "London, ON"
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2017-09",
+        "round": "Strategic",
+        "kind": "funding",
+        "amount_usd": null,
+        "amount_display": "",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Beam Suntory"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://thespoon.tech/bartesian-maker-of-home-cocktail-robot-raises-seven-figure-round-from-beam"
+        ],
+        "notes": "Reported as a \"seven figure\" investment from the spirits maker Beam; the exact amount was not disclosed."
+      },
+      {
+        "date": "2021-04",
+        "round": "Series A",
+        "kind": "funding",
+        "amount_usd": 20000000,
+        "amount_display": "$20M",
+        "valuation_usd": null,
+        "valuation_display": "",
+        "lead_investors": [
+          "Cleveland Avenue"
+        ],
+        "other_investors": [
+          "Stanley Ventures"
+        ],
+        "source_urls": [
+          "https://thespoon.tech/bartesian-raises-20m-series-a-for-its-countertop-cocktail-appliance/",
+          "https://www.builtinchicago.org/articles/bartesian-raises-20m-series-a-mila-kunis-hiring"
+        ],
+        "notes": "Announced April 6, 2021, alongside Mila Kunis joining the board of advisors."
+      }
+    ],
+    "capital_raised_usd": 20000000,
+    "capital_raised_display": "$20M+",
+    "metadata": {
+      "valuation_usd": null,
+      "valuation_display": "",
+      "sources": [
+        "https://www.bartesian.com/pages/press",
+        "https://www.bartesian.com/pages/about-us",
+        "https://www.velocityincubator.com/company/bartesian",
+        "https://leadersmag.com/issues/2019.4_Oct/Lifestyle/LEADERS-Ryan-Close-Bartesian.html",
+        "https://thespoon.tech/bartesian-maker-of-home-cocktail-robot-raises-seven-figure-round-from-beam",
+        "https://thespoon.tech/bartesian-raises-20m-series-a-for-its-countertop-cocktail-appliance/",
+        "https://www.builtinchicago.org/articles/bartesian-raises-20m-series-a-mila-kunis-hiring",
+        "https://blog.stevieawards.com/hubfs/IBA25%20Gold%20Entry%20PDFs_new%20URL/293_Ryan%20Close.pdf",
+        "https://icis.corp.delaware.gov/ecorp/entitysearch/NameSearch.aspx"
+      ],
+      "last_verified": "2026-12-22T18:30:00-08:00",
+      "notes": "Found by the Velocity (University of Waterloo) sweep; Velocity lists Ryan Close as founder (joined 2014) and the company in Chicago. FOUNDER: Bartesian's press page says Close holds a Bachelor of Business from Western University. CAP TABLE: a Delaware-namesake case. BARTESIAN CORP. is a Delaware corporation (file 6615357, incorporated November 14, 2017) and LEADERS Magazine (2019) calls the company Bartesian Corp.; the site's terms name a Bartesian Inc. under Ontario law. Included under the owner's rule for such cases: the CEO's LinkedIn role location is Chicago (owner's check, Dec 22, 2026). CAPITAL: $20M Series A plus an undisclosed seven-figure Beam investment; 2024 media-for-equity deals with Channel 4 Ventures and Forecast Labs are not counted."
+    }
   }
 ]
