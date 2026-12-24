@@ -120,6 +120,34 @@ PROGRAMS = {
     "standup": {"name": "StandUp Ventures", "source": "https://www.standupvc.com/portfolio", "fetcher": "standup"},
     "nextcanada": {"name": "NEXT Canada (Next 36, Next AI, Next Founders)",
                    "source": "https://www.nextcanada.com/directory/ventures/", "fetcher": "nextcanada"},
+    "neo-aviato": {"name": "Neo (investments missing from the portfolio page)", "source": "https://neo.com", "refresh": [
+        "neo_sweep.py covers portal.neo.com/embed/portfolio (112 companies on 23 Dec 2026); Aviato records "
+        "227 Neo investments (215 companies), so the rest (accelerator, Scholars and older deals) live here.",
+        "Aviato via Firecrawl's Alexandria: aviato companies/investments-outbound {website: neo.com, perPage: 25}, "
+        "pages 0-10 (page 1 repeats page 0). Run them as one firecrawl_job_create (async) and export as json "
+        "with inline false, then curl the downloadUrl: rows stay out of the chat. Free credits on 23 Dec 2026.",
+        "Drop companies already in research/neo.json (by domain or name), then --import the rest; "
+        "Aviato gives no founders, so agents identify them (--todo/--results).",
+    ]},
+    "zfellows": {"name": "Z Fellows", "source": "https://www.zfellows.com", "refresh": [
+        "zfellows.com has no fellow or portfolio list; the homepage 'Alumni' strip names about 20 alumni "
+        "and companies (Cursor, Cognition, Etched, Whop, Micro1, Mach, Aaru, Avoca, Mintlify, Greptile...).",
+        "Aviato via Alexandria: companies/investments-outbound {website: zfellows.com, perPage: 25}; "
+        "23 rows on 23 Dec 2026 (free credits).",
+        "Best screen (24 Dec 2026): fellows who list Z Fellows on LinkedIn, crossed with Canadian schools. "
+        "Never open linkedin.com; use Alexandria's harvestapi linkedin/search-profiles (about 2 credits a page): "
+        "{search: 'Z Fellows', location: 'Canada'} (pages 1-3 hold the real fellows), {search: 'Z Fellows' "
+        "or 'Z Fellow', keywordsSchool: <Waterloo, Toronto, British Columbia, McGill, Queen's, McMaster...>}, "
+        "and the Z Fellows company page (LinkedIn company id 80045987) as pastCompany/currentCompany, alone "
+        "(about 67 past, 25 current) or with keywordsSchool. 'search' matches loosely, so keep only rows that "
+        "mention Z Fellows or a company.",
+        "Then Firecrawl search (lane instant, about 2 credits) for snippets: 'site:linkedin.com/in \"Z Fellows\" "
+        "<school>' per Canadian school, 'site:ca.linkedin.com/in \"Z Fellows\"', and '\"<name>\" Z Fellows' "
+        "for each lead; snippets show Education lines (high schools too).",
+        "Compare leads with data/companies.json first: on 24 Dec 2026 Trident, Matrix, Sentradel, Mecka, Shor, "
+        "TISC, Dippy, Codag and Hilt were already in. Rows 'Student at Z Fellows' with no company are noise.",
+        "X, read in Chrome: x.com/zfellows and Cory Levy's posts announce each cohort.",
+    ]},
     "velocity": {"name": "Velocity (University of Waterloo)", "source": "https://www.velocityincubator.com/companies",
                  "fetcher": "velocity"},
     "hf0": {"name": "HF0", "source": "https://www.hf0.com", "refresh": [
